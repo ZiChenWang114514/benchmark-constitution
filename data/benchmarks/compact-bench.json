@@ -1,0 +1,1263 @@
+{
+  "id": "compact-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "CompAct-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "CompAct-Bench：面向长程智能体任务中工作上下文压缩的基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.25673v1；200个评测实例，检索79、编码96、工作区25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.25673v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "工作上下文压缩",
+        "长程智能体",
+        "上下文管理"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；已获取的GitHub仓库主要为项目主页静态站点，未公布单独的代码许可证文件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.25673",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/compaction-eval/CompAct-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "https://compaction-eval.github.io/CompAct-Bench/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "复旦大学、腾讯混元团队与清华大学深圳国际研究生院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "据论文作者单位：复旦大学、腾讯混元团队、清华大学深圳国际研究生院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Jiayi Chen、Lizhe Chen、Yujia Chen、Shihan Dou、Ming Zhang、Chendi Ge、Shiguang Ni、Tao Gui、Qi Zhang、Xuanjing Huang、Maxm Pan；Chen与Lizhe Chen为共同第一作者，通讯作者为Tao Gui与Maxm Pan",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查作为压缩器的语言模型，能否把智能体在边界处已积累的交互历史压缩到目标保留比例，并使同一固定执行器在匹配动作预算下仍能从对应环境状态继续完成原任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为传统压缩与摘要基准主要衡量缩短文本是否保留原文内容，长上下文基准则衡量模型能否在更长输入上检索与推理，都没有直接把语言模型作为压缩器，检验压缩后的工作上下文是否仍能支持后续执行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "200个过程级任务来自BrowseComp（检索，79题，平均30.4轮、35.3千词元）、SWE-bench（编码，96题，平均19.4轮、8.8千词元）以及内部的CompanyBench（工作区，25题，平均58.5轮、122.8千词元）。候选任务须由固定执行器在三次独立预压缩筛选中全部成功，并去掉少于八轮的轨迹；每条保留轨迹被分层分配到执行进度25%、50%或75%的一个压缩边界",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自复旦大学、腾讯混元团队与清华大学深圳国际研究生院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "仅保留三次预压缩筛选全部通过的任务；附录说明对失败案例的分阶段标注采取致盲，压缩器身份与数值分数全程隐藏，后续阶段不能看到不该看到的信息",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "迭代比例校准把压缩输出约束在目标保留比例附近；系统提示与任务指令作为保留头部原样前传，不计入保留比例的分母。每个压缩上下文生成一次，并以三次独立续跑报告平均三次准确率",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "200个评测实例：检索79、编码96、工作区25；主实验以12个压缩器在10%字符级保留目标下评测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "过程级压缩续跑任务：压缩器改写边界前历史，固定执行器从边界环境状态继续，由原任务自动评判器判定成败",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本交互历史、工具观察与可执行环境状态",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "评测集为通过筛选的200个实例；CompanyBench为内部套件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主指标为压缩后任务准确率（平均三次）：续跑须在匹配预算内被判正确且正常结束。总体为全部实例的微平均，并按检索、编码、工作区及25%、50%、75%边界分组报告",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "成功仅当新生成的续跑在匹配执行预算内完成原任务并正常终止；BrowseComp与SWE-bench的固定执行器为Claude Opus 4.8，CompanyBench为GPT-5.5 Codex",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "主实验使用统一压缩提示与经迭代比例校准的10%字符级保留目标；执行器获得原任务指令、压缩后的工作上下文和固定续跑指令，从边界状态重新生成续跑，而不是重放参考轨迹的剩余部分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "项目网站公布基准介绍、排行榜与分析页面；已获取的GitHub仓库为该静态站点源码，完整评测流水线代码未在该仓库中出现",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "保留的任务在压缩前三次筛选全部成功，因此压缩后准确率直接反映信息损失。编码任务中边界前已写入仓库的修改会留在环境里，即使没有压缩上下文，从重建边界状态续跑也可达到较高准确率。系统与任务头部不计入10%保留比例",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本；项目网站与之对应",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：尽管每个保留任务在压缩前三次筛选均成功，12个压缩器的平均压缩后总体准确率降至56.7%，最好模型也仅为68.5%，最差为46.0%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "失败分析指出两条路径：遗漏导致重复劳动与预算耗尽；状态扭曲把尚不确定的证据写成结论并过早终止。论文未设独立的局限性章节，资助信息也未在已读正文中出现",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://compaction-eval.github.io/CompAct-Bench/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表2在默认10%保留设置下报告：Claude Opus 5（Max）总体68.5%（检索62.0%、编码81.2%、工作区40.0%），为最高；Gemini 3.8 Flash（High）65.5%；Kimi K3（Max）62.0%；最低为Doubao Seed 2.1 Pro（High）的46.0%。十二个压缩器总体平均为56.7%。这些数字均为作者自测，项目网站给出相同的平均与最佳准确率",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；主表评测十二个前沿语言模型作为压缩器，执行器固定为Claude Opus 4.8或GPT-5.5 Codex，不在压缩器对照之列",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的联系邮箱：jiayichen25@m.fudan.edu.cn、maxmpan@tencent.com",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/compaction-eval/CompAct-Bench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.25673",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "b6dd1265eb034a372a8fcd1847de52ea85a1fab8dd10ae33c89cbd010e52e837",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1671738",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25673",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25673",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://compaction-eval.github.io/CompAct-Bench/",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/compaction-eval/CompAct-Bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25673",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25673",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://compaction-eval.github.io/CompAct-Bench/",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/compaction-eval/CompAct-Bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

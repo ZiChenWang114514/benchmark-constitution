@@ -1,0 +1,803 @@
+{
+  "id": "rfbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "RFBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "RFBench：面向无源射频版图设计与理解的仿真锚定多模态基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.23410v1；10,000个双端口平面版图、七项任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.23410v1（2026-11-17）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-17",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "物理",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "射频电磁仿真",
+        "无源版图设计",
+        "多模态电路理解",
+        "散射参数预测"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 arXiv 非独占分发许可；论文列出的代码与数据地址在查阅时未能打开，许可证文本待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.23410",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "论文列出 https://github.com/jerry66s6/RFBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "论文列出 https://huggingface.co/datasets/Jerry1030/RFBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "加州大学洛杉矶分校电气与计算机工程系",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Jiarui Cui、Boxun Yan；二人贡献等同",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查多模态模型能否把无源射频设计意图、可编辑金属版图几何与全波电磁行为联系起来，任务包括按指标生成版图、表示翻译、响应预测、仿真器验证、设计诊断与改进、结构理解与响应分类",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为虽然多模态模型已能解读图示并生成结构化输出，但其连接无源射频设计意图、版图几何与电磁行为的能力此前缺乏统一的仿真锚定数据集与评测协议",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "10,000个经 ADS Momentum 仿真的双端口平面版图，无精确重复；每个样本含可编辑几何基元、光栅图像、16×16占用网格、201个频率点上的复数散射参数（1至10吉赫共网格）、结构类别与射频响应标签，并经过确定性一致性检查",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自加州大学洛杉矶分校电气与计算机工程系，联系邮箱为 jiaruicui99@ucla.edu 与 boxun@ucla.edu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "七项任务使用留出模型输出或独立 ADS 评估；作者不以单一总分作为主排行榜标准，并在补充表中报告跨任务汇总与敏感性分析",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "不完整版图或响应被丢弃；最终语料含10,000个唯一设计标识与10,000个互异基元几何，散射参数在全部频率点有限；质量由确定性一致性检查保证",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文称全部报告的基准分数来自留出模型输出或独立 ADS 评估",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "10,000个双端口平面版图；T1 与部分任务使用共享的1,000个设计面板，T4 使用250个目标的平衡子集，T5 含100个案例（64正、36负）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "指标条件版图生成、受约束生成、表示翻译、散射参数响应预测、ADS 仿真验证、诊断与再设计、结构理解与响应分类",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "可编辑几何基元、版图图像、占用网格、复数散射参数与文本或结构化指标",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "评测分数在留出设计或独立仿真上计算；精确划分比例除上述任务子集外待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "端口与金属有效性、可仿真比例、散射参数地标平均绝对误差、精确匹配、前景 F1、类别准确率与 F1 等任务特定指标；T4 的严格标准要求全部12个地标误差在3分贝以内，并将 ADS 失败计为不成功",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "各任务单独报告指标，不以单一总分作为主标准；生成任务的 Valid 表示可仿真的有效版图比例",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "比较闭源与开源多模态模型，以及作者训练的 Qwen3 监督微调与 GRPO 适配器；补充材料给出奖励分支与启动命令",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文称代码与数据将在所列 GitHub 与 Hugging Face 地址发布，但查阅时这些地址未能打开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "2026-11-22 查阅时，论文列出的 GitHub 仓库返回404，Hugging Face 数据集接口返回401，因而无法核验已发布文件、许可证或下载量；作者训练的适配器在若干任务上远高于未微调的通用模型，比较时须区分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-17 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：在版图生成的 Valid 指标上，未微调的 Claude 4.5 与 GPT-5.4-mini 为0.0%，而 Qwen3 GRPO 在 T1a/T1b 上分别为83.2%与86.4%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：在共享1,000个设计的 T1a/T1b 生成任务上，未微调模型的 Valid 均为0.0%，Qwen3 GRPO 分别为83.2%与86.4%，严格 T4 地标通过率为2.8%。在表示翻译等任务上，Qwen3 监督微调在基元输入下的精确匹配为99.4%。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，覆盖 AnalogSeeker、Claude 4.5、GPT-5.4-mini、Llama 3.2-11B、Qwen3-VL-8B 以及作者的 Qwen3 监督微调与 GRPO 适配器",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的作者邮箱：jiaruicui99@ucla.edu、boxun@ucla.edu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.23410",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "752e3ff527a73e662c9a7d28de6ec4d3a9339d0a0175626c34cce39a1d0b9bde",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1362190",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.23410",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.23410",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.23410",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.23410",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

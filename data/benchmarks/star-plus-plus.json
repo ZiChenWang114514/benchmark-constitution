@@ -1,0 +1,805 @@
+{
+  "id": "star-plus-plus",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "STAR++",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "STAR++：面向多滤光片天文超分辨率的物理感知基准与框架",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.24023v1；1,697,816对通量一致的低–高分辨率图像对、36个滤光片、2,019幅哈勃科学图像",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.24023v1（2026-11-18）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-18",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "地球与天文",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "天文超分辨率",
+        "通量一致性",
+        "跨滤光片泛化",
+        "哈勃空间望远镜成像"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；数据与代码许可证未在论文中公布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.24023",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "STAR++: A Physical-Aware Benchmark and Framework for Astronomical Super-Resolution across Multiple Filters",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "合肥工业大学、中国科学技术大学、香港中文大学、上海人工智能实验室与天津大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "上海人工智能实验室为部分作者的兼职或实习单位",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Guohang Zhuang、Jiaze Li、Kuo-Cheng Wu、Hao Du、Jinyang Huang、Xiang Zhang、Wanli Ouyang、Yan Lu；Guohang Zhuang 与 Jiaze Li 贡献等同",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "由香港赛马会慈善信托基金资助的 JC STEM Lab of AI for Science and Engineering，以及香港研究资助局项目 CUHK14213224；第一作者部分工作完成于在上海人工智能实验室的实习期间",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查模型能否在多滤光片条件下由低分辨率天文观测重建高分辨率星场，并保持恒星通量一致性、星体位置与轮廓，以及向未见滤光片泛化",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为已有天文超分辨率基准覆盖的滤光片有限，缺少对未见滤光片的系统评测；现有方法往往不能在不同空间分辨率下保持恒星通量，且相对自然图像超分辨率具有更强的空间不适定性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "由2,019幅哈勃空间望远镜科学图像经保通量数据生成流程构造低–高分辨率对，覆盖36个滤光片、波长范围222.4至906.0纳米；平均每幅图像约55个天体，并包含多天体、天体交互与弱引力透镜等情形；该基准将先前 STAR 由单一滤光片扩展到36个滤光片",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位包括合肥工业大学计算机与信息工程学院、中国科学技术大学、香港中文大学、上海人工智能实验室与天津大学网络空间安全学院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "除常规重建质量外，引入通量误差（Flux Error，FE）从物理角度评测；并在插值与外推的未见滤光片设置下比较方法",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "数据生成流程被描述为保通量，以在不同空间分辨率下保持测光一致性；论文提出空间模糊解耦损失，将像素位移不确定性与图像重建分离",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文未描述针对模型预训练语料的去污染程序；评测强调对未见滤光片的泛化",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "1,697,816对通量一致的低–高分辨率图像对，来自2,019幅哈勃科学图像，覆盖36个滤光片（222.4至906.0纳米）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "场级天文图像超分辨率，含通量保持与跨滤光片泛化评测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "多滤光片天文图像对与滤光片元数据",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "峰值信噪比（PSNR）、结构相似性（SSIM）与通量误差（FE）；并分析恒星质心偏移",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "在重建质量、通量精度与未见滤光片泛化上比较方法；通量误差用于衡量物理一致性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "不适用为语言模型提示设置；作者提出的 FISR++ 含滤光片感知适配器与空间模糊解耦损失，推理时去掉不确定性项以得到清晰高分辨率图像",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "论文未提供已解析的官方代码或数据发布地址；摘要写作“约170万”对，正文统计表给出精确总数1,697,816",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-18 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "作者报告所提 FISR++ 在 STAR++ 上达到 PSNR 35.42、通量误差0.4341，并优于比较方法，但论文将其作为尚待研究的大规模基准发布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：作者提出的 FISR++ 在 STAR++ 上的 PSNR 为35.42、通量误差为0.4341，相对会议版 FISR 提升1.1分贝的 PSNR，并在未见插值与外推滤光片上保持更小的恒星质心偏移。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，比较对象包括双三次插值、SwinIR 与 FISR 等超分辨率方法",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的作者邮箱：guohang_zhuang@mail.hfut.edu.cn、hjy@hfut.edu.cn、zhuangguohang@pjlab.org.cn、jz_li@mail.ustc.edu.cn、dh97@mail.ustc.edu.cn、12guocheng@gmail.com、wlouyang@ie.cuhk.edu.hk、luyan@pjlab.org.cn、zhangxiang@ieee.org",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.24023",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "8d55ae672a0d2f7add6a3ae6881012e167978ec2744c781dc216a530e1c0fd19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "8809298",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24023",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24023",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24023",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24023",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

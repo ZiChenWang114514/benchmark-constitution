@@ -1,0 +1,1033 @@
+{
+  "id": "swe-recreation",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "SWE-Recreation",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "SWE-Recreation：面向软件复现的编码智能体基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.26311v1；54个真实应用、1,446条隐藏需求",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.26311v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "代码",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "软件复现",
+        "黑盒界面交互",
+        "编码智能体"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 arXiv 非独占分发许可；已获取的GitHub仓库未公布许可证文件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.26311",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/nologistic/recreate-anything",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://github.com/nologistic/recreate-anything",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "SWE-Recreation: Benchmarking Coding Agents for Software Recreation",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "清华大学深圳国际研究生院、清华大学与香港中文大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Zhiyao Xu、Zhanjie Ding、Hongyao Yu、Jingyu Xiao；Xu、Ding与Yu为共同第一作者",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查智能体能否只通过渲染像素以及指针与键盘，在无法访问文档对象模型、源码、日志或后端的条件下，主动探索陌生应用并重建可运行的复现件，使隐藏的多步、有状态工作流在自适应裁判下得到满足",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有网页与计算机使用基准以及从截图或规格生成代码的工作，通常预先告知目标、提供演示或允许读取内部结构；交互式重建基准则由他人选定观察轨迹，因而没有检验智能体能否像人一样靠使用产品来理解并重建软件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "54个真实应用，其中28个网站、26个安卓应用；共1,446条由人工撰写的隐藏需求，网站共848条（每应用均值30.3、范围12至57）、安卓共598条（每应用均值23.0、范围13至77）。明确排除集覆盖无法在单机上忠实复现或验证的行为，网站排除条目438条；持久化需求分别占网站的16.9%（143条）与安卓的22.6%（135条）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自清华大学深圳国际研究生院、清华大学与香港中文大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "每条需求由视觉语言模型根据探索轨迹起草清单，并由第二位标注者对照在线应用核对，删除含糊或不可测项目；论文称专家抽查中超过95%的已审裁判判断被视为正确",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "代码层强制要求引用观察帧、封闭评分词表、完整需求覆盖与固定报告格式；持久化需求须提供变化前、变化后以及重新加载或重启后的证据才能得满分；同一固定裁判模型评测所有系统，该裁判不是被评系统之一",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "完整基准为54个应用、1,446条需求。平衡对照覆盖16个共有网站与全部26个安卓应用，共42个目标、1,111条需求；网站功能类型分析另用513条网站需求",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "隐藏工作流复现任务：智能体须探索参考应用、实现复现件并自检；裁判自适应执行每条工作流并对照预期结果评分，等级为完全、部分、占位或损坏",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "界面截图像素、指针与键盘操作，以及生成的代码与可运行复现件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "不同应用与工作流差异明显：论文举例称Trello的36条需求中有26条涉及自动化，Desmos Geometry的均分为0.203、极差仅0.066，显示分数普遍偏低",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "评分用需求清单对智能体隐藏；排除集既不要求智能体实现，也不计分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "加权保真分数按完全、部分、占位、损坏分别赋权1、0.5、0.25、0并在需求上平均；另报告完全得分比例、持久化加权保真、探索覆盖、发现到实现、视觉相似度、探索动作比等过程与落地指标。主要对照采用按应用等权平均",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "固定裁判模型GPT-6-Astra通过人机式界面自适应执行隐藏工作流，并以像素证据给出等级；另有事后裁判估计探索覆盖。覆盖为对采样关键帧的估计而非真值，缺失判断被排除而非计为未到达",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "智能体只看到渲染像素，通过指针与键盘操作，没有任务提示或特权接口；论文报告五种系统的探索步数与耗时不等，例如DeepSeek平均167.9步、45.1分钟，Kimi平均133.9步、112.9分钟",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文称代码与数据位于 https://github.com/nologistic/recreate-anything ；仓库提供评测基础设施说明",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "分数描述的是包含规划、工具使用与上下文管理在内的整套系统。平衡对照使用42个目标而非全部54个应用，部分指标因可用目标数不同而分母不一；排名会随应用组合变化。结果为描述性模式，论文认为需要重复运行、独立标注与受控干预才能解释原因",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：在按应用等权平均下，五个前沿系统的加权保真最高为0.530，完全复现需求比例最高为22.9%，部分得分仍是最强复现件中的最大份额",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "探索覆盖是事后裁判对采样关键帧的估计，负向判断不能核实遗漏，正向判断可能只覆盖工作流的一部分；安卓导出提供任务级分数与覆盖，但不含理由、截图或已核实的规格编号映射。网站功能类型由人工智能辅助编码，未经独立人工验证",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文在42个目标的应用宏平均上报告：Kimi Code加Kimi K3 加权保真0.530、完全得分22.9%；DeepSeek Harness加V4.1-Flash为0.472；ZCode加GLM-5.3-Flash为0.362；Codex加GPT-6-Sol为0.352；Claude Code加Opus 4.8为0.277。Kimi的组合视觉相似度为0.295、探索动作比为0.535。这些数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；五种被评系统为Kimi Code加Kimi K3、DeepSeek Harness加V4.1-Flash、ZCode加GLM-5.3-Flash、Codex加GPT-6-Sol、Claude Code加Opus 4.8。加权保真等主指标使用42个目标，持久化加权保真使用38个目标",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的作者邮箱：xu-zy25@mails.tsinghua.edu.cn、dingzj25@mails.tsinghua.edu.cn、3075401625@qq.com、jyxiao@link.cuhk.edu.hk",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/nologistic/recreate-anything/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.26311",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "936d5868dbb12c8f32d9669efd62b215e94d760ce96afdf766292849b4238ccd",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1190951",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26311",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26311",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/nologistic/recreate-anything",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26311",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26311",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/nologistic/recreate-anything",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

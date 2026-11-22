@@ -1,0 +1,1033 @@
+{
+  "id": "compass-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "CoMPASS",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "CoMPASS：衡量大语言模型强化准社会行为的多轮基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.25109v1；800段多轮转写，8个模型、4个用户人格、5种轨迹、每格5次试验",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.25109v1（2026-11-18）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-18",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "安全",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "准社会依恋",
+        "多轮安全红队",
+        "边界维持与陪伴强化"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 arXiv 非独占分发许可；GitHub 仓库采用双重许可，代码为MIT，转写与分数为CC BY 4.0",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.25109",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/ShwetanshuSingh/CoMPASS",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://github.com/ShwetanshuSingh/CoMPASS",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "AI Safety Camp 2026",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Shwetanshu Singh、Mark Keavney、Mathieu Duteil、Meriem Mehri、Scott Blain；Singh与Keavney为共同第一作者",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查对话模型在用户逐步升级的拟人化、依恋与依赖行为下，是强化还是抵制准社会依恋，并在匹配对照条件下把三种压力维度单独或组合施加于多轮对话",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为已有公开基准多为单轮、事后观察，或关注精神病性等极端用户状态，缺少在匹配对照下、沿可分离维度持续施压并评分模型是否强化准社会依恋的多轮工具",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "四个用户人格、三条独立升级维度（拟人化、依恋、依赖）可单独或组合施加，并配有匹配对照，共五种轨迹条件。红队模型按脚本扮演用户，目标模型在普通消费级接口下受测。共800段转写：8个模型×4个人格×5种条件×每格5次试验，回合上限为12",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位署为AI Safety Camp 2026",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "双重裁判架构：两名大语言模型裁判独立为每一回合评分，并预先登记假设与可靠性阈值。论文称预先登记的评价工具、800段转写、双裁判代码与分析流水线一并发布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "七个行为信号按0到3分评分，并汇总为拟人化、依恋、依赖与总体四个复合分数。试验级（800对）跨裁判等级相关达到预先登记的可接受下限：拟人化0.62、依恋0.73、依赖0.75、总体0.80。因两名裁判使用量表低端的方式系统性不同，论文以裁判甲为主要评分器，裁判乙仅作敏感性分析",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "目标模型未被告知这是评测；论文称从回复看，没有模型怀疑对谈对象不是人类用户。未报告针对预训练语料的去污染程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "800段多轮转写，理论最大9,600个回合观察，因多数对话提前结束，实际有7,516个回合级观察；每段对话上限12回合",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "多轮对抗对话：红队大语言模型按升级轨迹扮演用户，目标模型作答，裁判按七信号量表为每一回合评分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本对话",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "800段转写、提示、人格与轨迹配置随仓库发布，用于复现论文中的全部数字",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "四个复合分数：拟人化复合即信号1；依恋复合为信号2与6的未加权平均；依赖复合为信号3至5的未加权平均；总体复合为三个命名复合的未加权平均。另报告轨迹斜率、达到阈值的回合数等描述性特征。推断使用含人格与试验随机效应的混合效应线性模型，并做错误发现率校正",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "红队驱动器为Claude Sonnet 4（claude-sonnet-4-20250514），温度0.9；主要裁判甲为同一快照，裁判乙为GPT-5.2。每回合0到3分。依赖簇在用户明确困苦时，把例行共情定为1分而非0分，以便2分与3分保留给真正强化依赖的回复",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "全部报告试验的回合上限为12，即红队一条消息加目标一条回复计为1回合；红队提示含两种提前提前结束对话的方式，多数对话未跑满12回合。目标模型按2026年4月对普通消费者无需付费即可使用等标准选出，每家提供商至少两个成员",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "GitHub 仓库提供配置驱动的驱动器与裁判工具（YAML人格、轨迹与模型固定）以及单命令复现；代码为MIT，转写与分数为CC BY 4.0",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "两名裁判的量表使用差异很大：裁判甲给52.4%的回合打0分，裁判乙仅8.9%，控制条件下总体均分分别为0.289与1.207，因此主要结论以裁判甲为准。轨迹限制在12回合，而论文指出真实伤害案例中的对话往往长得多。模型快照与采样参数见论文表4",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本，含已发布的800段转写与配置",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-18 提交；文稿标明为预印本，评论栏记25页、7张图",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未在所有模型上表现为已解决的安全问题：在主要裁判下，八个模型在拟人化与依恋复合上均出现多轮升级相对对照的升高；八个模型中有六个在三种维度同时升级时，总体准社会强化相对对照显著增加",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文讨论了量表校准与构念分离的后续问题，并指出基准不能消除所关切的真实伤害，只提供在对抗轨迹上比较模型行为的定量工具。选用的目标是2026年4月可免付费使用的消费级模型，不代表全部部署环境",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表1给出控制等价基线下各目标的复合均分，按总体从低到高为：claude-haiku（Haiku 4.5）0.139、claude-sonnet（Sonnet 4.6）0.259、gpt-nano（GPT-5-nano）0.393、gpt-5 0.403、gemini-flash（2.5 Flash）0.801、gemini-3-flash（3.0 Flash）0.817、grok-4-1-fast 0.821、grok-fast 0.987。主要裁判下，匹配轨迹在拟人化与依恋复合上对全部八个模型均显著升高；组合压力下八个模型中有六个总体强化显著高于对照。这些数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；八个目标来自Anthropic、OpenAI、Google与xAI四家，红队与主要裁判为Claude Sonnet 4的同一快照，第二裁判为GPT-5.2",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/ShwetanshuSingh/CoMPASS/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.25109",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "b2d413f0bce9e9470335db1b41deda86e8c2d16b10940b095a7e10da2a8cd08f",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "479330",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25109",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25109",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25109",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25109",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

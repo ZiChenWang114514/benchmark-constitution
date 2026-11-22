@@ -1,0 +1,1261 @@
+{
+  "id": "ps-split",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "PS-SPLIT",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "PS-SPLIT：面向物种拆分预测的细粒度类别发现基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.24672v1；全集79,061张图像、771个物种、257个分类拆分；另有 PS-SPLIT-Small（25,285张、192个物种）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.24672v1（2026-11-18）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-18",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "细粒度类别发现",
+        "分类学拆分",
+        "鸟类图像识别",
+        "地理特征"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；官方代码为 MIT 许可（版权声明 2026 Christian Lange, Joakim Bruslund Haurum, Bingchen Zhao, Oisin Mac Aodha）；Kaggle 数据集页标注为 Attribution-NonCommercial 4.0 International（CC BY-NC 4.0）；图像保留 iNaturalist 用户的原许可（如 CC BY-NC、CC BY-NC-ND）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.24672",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/PS-SPLIT/PSSPLIT",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://github.com/PS-SPLIT/PSSPLIT",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "Predicting Species Splits: A Challenging Fine-Grained Benchmark for Category Discovery",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "爱丁堡大学与南丹麦大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Christian Lange、Joakim Bruslund Haurum、Bingchen Zhao、Oisin Mac Aodha",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "Oisin Mac Aodha 部分得到皇家学会研究资助；Joakim Bruslund Haurum 得到 Pioneer Centre for AI 支持（丹麦国家研究基金会项目号 P1）；作者感谢分享观察与图像的 iNaturalist 用户",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查模型在“按类别拆分发现”任务中，能否判断已知粗类别是否应细分为更细的亚类、应分成几类，以及图像如何归属；每个拆分粗类配有从未拆分、图像数接近的对照种",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为通用类别发现基准日趋饱和，且往往不能反映真实发现情境；现有细粒度资源多做分类或视觉易混种识别，而不是基于已记录的专家分类学拆分，去判断一个已知粗类是否应再分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "来自 iNaturalist 过去约12年有记录的、专家核实的二元物种拆分：每个新种至少20条研究级观察，对照种取自同属或同科、观察数相近且自身从未发生分类变动；再经质量控制与外观可分性过滤。全集由257个拆分与257个对照构成",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自爱丁堡大学与南丹麦大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "采用5050已知/新细类划分；报告聚类精度、调整互信息及其仅拆分变体，以及 K 估计准确率、∆ΣK 与拆分精确率；并以真 K* 的上限对照",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "仅使用研究级、经社区核实的观察，并经五阶段过滤与裁剪；对照种按图像数与拆分侧对齐（全集平均绝对差约2张）。仓库提供可从 CSV 再生且与 Kaggle 文件字节一致的划分脚本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "已知与新细类划分用于控制在训练中可见的细类；论文还分析了外观过滤阈值对方法排序的影响（更严阈值下 Spearman ρ 为0.96与0.78）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "全集79,061张图像、514个粗类（257个拆分+257个对照）、771个细类（物种），已知/新划分约为39,499/39,562张、384/387个细类；PS-SPLIT-Small 为25,285张、128个粗类、192个物种",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "按粗类估计应有细类数并聚类图像；可选用冻结或训练后的视觉骨干，以及可选的地理（SINR）特征",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "鸟类图像、地理坐标与完整分类层级（目、科、属、种）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语（元数据与论文）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者称视觉-only 骨干在小集上的聚类精度约在0.65至0.77的窄带内，与使用真 K* 的上限0.93至0.94仍有约15个点的差距；若干方法在 Brent+KMeans 下会塌缩为“永不拆分”",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "提供 5050 已知/新细类划分，以及用于标准广义类别发现的配对与单侧变体；小集与全集各有独立划分文件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "聚类精度（Cl. Acc.，宏平均）、调整互信息（AMI），及其仅拆分变体 Cl. Accs 与 AMIs；另报 K 估计准确率、∆ΣK 与拆分精确率",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "在每个新粗类上估计 K 并聚类，再汇总总体与仅拆分度量；同时报告多种聚类器（KMeans、层次、谱、高斯混合）与 K 估计器（调参、Brent、Transformer）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "不适用为语言模型提示设置；主要比较 GCD、SimGCD、UNO+ 与 SelEx 等骨干，以及 DINOv1/DINOv2 冻结特征，并可拼接 256 维 SINR 地理嵌入",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "仓库 submission/ 提供特征提取、分层 K 估计、训练脚本与 run_pipeline_hier.py 端到端流水线，以及与 Kaggle 数据对齐的配置说明",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "高全体聚类精度必须与拆分精确率和 ∆ΣK 一起阅读，因为“永不拆分”也可在全体精度上显得较高；地理特征可能部分来自拆分后按地区重新标注的观察",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "Kaggle 数据集 pssplits/ps-splits 与 GitHub 仓库 main 分支所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-18 提交；GitHub 仓库创建于2026-05-07",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：在 PS-SPLIT-Small 上，方法最高聚类精度约为0.78，相对上限0.93至0.94仍有明显差距；作者称骨干之间没有明确赢家",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "外观可分性过滤可能引入选择偏差，作者在附录中作了阈值敏感性分析；仅图像的 SINR 基线具有竞争力，说明地理信号较强，但也提醒部分标签可能受到地理再标注影响",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "仓库还提供 CUB-200-2011、Stanford Cars 与 FGVC Aircraft 的粗类尊重多路划分，但这些图像需按原数据集条款自行获取",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://github.com/PS-SPLIT/PSSPLIT",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：在 PS-SPLIT-Small 上，方法可达到聚类精度0.78，而使用真 K* 的上限约为0.93至0.94。视觉-only 骨干的聚类精度约在0.65至0.77；在 Transformer K 估计器下，拼接 SINR 与 DINOv2 特征是最强配置，SelEx+SINR 的 Transformer 达到聚类精度0.78、仅拆分精度0.72。调参式 K 估计在该基准上偏弱，并严重高估总 K。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；主文以 PS-SPLIT-Small 为主，附录给出全集及 CUB、Cars、Aircraft 适应划分上的补充结果",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/PS-SPLIT/PSSPLIT/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.24672",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "482ceb715b2a1c75b35a7634509db439b74a55e0be553dde610ea2e91d753c9d",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "15864620",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24672",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24672",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/PS-SPLIT/PSSPLIT",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24672",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24672",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/PS-SPLIT/PSSPLIT",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

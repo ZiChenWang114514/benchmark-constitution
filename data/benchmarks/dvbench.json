@@ -1,0 +1,1262 @@
+{
+  "id": "dvbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "DVBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "DVBench：面向真实通用验证方法学设计验证智能体的端到端基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.25066v1；95个任务、9个功能域、5个难度等级",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.25066v1（2026-11-18）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-18",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "硬件设计验证",
+        "通用验证方法学",
+        "端到端验证智能体"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；已获取的GitHub仓库未公布许可证文件，Hugging Face 数据集接口也未返回许可证字段",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.25066",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/JiaruQian/DVBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/qianjiaru/DVBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "DVBench: End-to-End Benchmark for Real-World UVM Design Verification Agents",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "北京大学、SiliconMind、Omnicom-tech、清华大学、中国人民大学、aiXcoder 与高可信软件技术教育部重点实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "据论文作者单位：北京大学计算机学院、SiliconMind、Omnicom-tech、清华大学、中国人民大学、aiXcoder、高可信软件技术教育部重点实验室。论文页眉还列出上海交通大学，但作者上标中未见对应编号",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Jiaru Qian、Jiawei Li、Xiaolong Hu、Zheng Shen、LiMing Zhao、Xin Zhang、Siyuan Jiang、Yongqiang Wei、Dong Liu、Jianyang Li、Yihua Chen、Yangxu Liao、Yuxin Wu、Jing Liang、Bin Wen、Junjie Zhang、Yongsheng Han、Yihong Dong、Ge Li；Qian与Jiawei Li为共同第一作者，通讯作者为Ge Li",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查智能体能否根据设计规格与输入输出接口，独立完成通用验证方法学验证环境的全流程构建，包括特征列表、测试计划、参考模型与完整测试平台，并使最终测试平台在编译、覆盖率与缺陷检测上通过评测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有基准多把验证工作拆成相互解耦的子任务，偏离真实的通用验证方法学工作流，因而不足以评价智能体能否端到端地完成验证环境构建",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "95个任务覆盖9个功能域与5个难度等级，从基本逻辑到集成子系统。任务收录条件包括专家开发的测试平台能够成功编译，并且在全部覆盖率指标上超过90%。人工专家为全部95个任务撰写基准特征列表、测试计划与评分量表",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自北京大学、SiliconMind、Omnicom-tech、清华大学、中国人民大学、aiXcoder 与高可信软件技术教育部重点实验室等单位",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "公开任务向智能体提供验证目标与提交要求，隐藏结果不对智能体反馈；特征列表与测试计划由裁判按声明与义务评分，并与确定性检查一并汇总",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "最终提交接受特征列表评估、测试计划评估、参考模型准确率检查与完整测试平台评估。裁判对声明与义务给出0、1、2分，分别表示缺失或错误、部分支持与完全支持，并据此计算精确率、召回率与F1；同一条件上相互矛盾的声明视为错误。任务计划覆盖分数取设置、激励、期望、采样与检查五项中的最低分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文将公开任务说明与隐藏评测结果分开，避免智能体直接针对基准分数优化；未报告针对预训练语料的去污染程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "95个任务，跨越9个功能域与5个难度等级",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "端到端硬件验证环境构建：智能体编写验证文件，独立评测服务对照正确设计以及故意引入故障的版本进行检查",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本规格、硬件设计与验证代码",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "五个难度等级，从基本逻辑到集成子系统；论文称即便最强配置总体成功率也仅为21.05%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "智能体只看到公开任务说明；编译、覆盖率、缺陷检测与中间产物评分使用隐藏结果，不作为过程反馈返回",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主指标为总体成功率，并报告杀死全部10个突变体、参考模型精确匹配、全部覆盖率至少90%、编译通过、黄金设计通过、平均突变体击杀率，以及行、条件、分支、翻转等平均被测设计覆盖率和特征列表、测试计划的平均F1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "独立评测服务检查提交的测试平台能否编译、覆盖率是否达标、能否检测故障，并分别评估特征列表、测试计划与参考模型。中间产物分数用于诊断，不替代最终测试平台评价",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "论文评测了Claude Code、OpenCode与Codex三类智能体框架，搭配多种前沿模型；智能体根据任务指令独立完成全流程，评测服务与隐藏结果不在其交互中提供分数反馈",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "GitHub 仓库提供环境准备、智能体运行与评测服务说明；Hugging Face 数据集为 qianjiaru/DVBench，仓库文档含95个任务的目录",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "不同框架与模型组合在编译率、覆盖率与特征列表F1上可以接近，但总体成功率仍差距明显。表1中部分列因排版紧凑，引用时以论文正文给出的总体成功率与主要对照为准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述的95任务版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-18 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：13个智能体—模型配置中，最强的Codex加GPT-6 Astra 总体成功率仅为21.05%，Claude Code加Claude Opus 5.5 为16.84%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文强调这是首个面向真实通用验证方法学的端到端基准，但现有智能体在复杂验证任务上仍有很大提升空间。GitHub 仓库未找到许可证文件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表1在95个任务上报告：Codex加GPT-6 Astra 总体成功率21.05%，为最高，杀死全部10个突变体的比例为55.79%；Codex加GPT-6.1 Sol 为20.00%；Claude Code加GPT-6 Astra 为18.95%；Claude Code加Claude Opus 5.5 为16.84%。这些数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；表中包含Claude Code、OpenCode与Codex三类框架及多种模型，共13个配置",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的邮箱：qianjiaru26@stu.pku.edu.cn、lige@pku.edu.cn",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/JiaruQian/DVBench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.25066",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "c9affb0b53263733eeba81f1e12281cf1d9b31f7cf1268eedaafbffd0e80d0af",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "3525023",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25066",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25066",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/JiaruQian/DVBench",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25066",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25066",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/JiaruQian/DVBench",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

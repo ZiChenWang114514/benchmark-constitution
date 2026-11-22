@@ -1,0 +1,801 @@
+{
+  "id": "fg-graphbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "FG-GraphBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "FG-GraphBench：面向细粒度视觉理解的多模态场景图基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.25408v1；含FG-QA、FG-Caption与FG-Description三项任务，并配套方法FiGRA",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.25408v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "多模态",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "细粒度视觉理解",
+        "多模态场景图",
+        "视觉问答与描述"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 arXiv 非独占分发许可；代码与数据许可证未在论文中公布，也未检索到已解析的官方仓库",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.25408",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "北京理工大学计算机学院与山东大学空天科学与工程学院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "据论文作者单位：北京理工大学计算机学院、山东大学空天科学与工程学院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Sicheng Liu、Xunkai Li、Ziyu Han、Xingnan Zhang、Ru Zhang、Rong-Hua Li；通讯作者 Rong-Hua Li",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查多模态大模型能否识别细粒度视觉实体并理解其关系，分别通过细粒度视觉问答、图像字幕与图像描述三项任务，以及在引入细粒度多模态场景图后这些能力能否提升",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有场景图基准对细粒度实体及其关系的覆盖不足，而已有细粒度视觉理解方法也尚未把这类图结构信息有效用于多模态大模型",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "三项任务分别建立在已有场景图数据上：FG-QA来自GQA（并排除与MS COCO Captions重叠的图像），FG-Caption来自COCO，FG-Description来自Action Genome。构建分两阶段：先用词表接地与两轮视觉语言模型发现扩充实体并过滤不可靠项，再预测整体视觉关系并用依赖候选树构造依赖关系。与原始图相比，FG-Description、FG-Caption与FG-QA的节点数分别增至155,373、491,677与1,244,016，边数分别增至336,586、1,421,056与3,523,486",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自北京理工大学计算机学院与山东大学空天科学与工程学院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "人工检查新引入节点与边是否与原图及掩码一致。质量抽查覆盖FG-QA 100个样本、FG-Description 74个样本、FG-Caption 100个样本，并按相对原始图的扩展幅度分为简单组与高风险组",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "人工核验报告新增实体准确率为88.0%至90.4%、关系准确率为83.4%至86.0%；细粒度实体与关系准确率略低，分别为85.1%至86.0%与79.8%至82.2%。FG-QA含四类问题：queryRel 24,824题、verifyRel 6,977题、existRel 6,974题、chooseRel 4,609题，合计43,384题，其中55.19%为三跳",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "构建FG-QA时排除与MS COCO Captions重叠的GQA图像；未报告针对模型预训练语料的去污染程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "FG-QA共43,384题；论文给出的扩充后节点数为FG-Description 155,373、FG-Caption 491,677、FG-QA 1,244,016，对应边数为336,586、1,421,056与3,523,486。各数据集按6:2:2划分为训练、验证与测试，论文写明训练集用于训练、测试集用于模型选择、验证集用于最终评价。表12的分项样本数在文本抽取中未能可靠读出，记为待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "FG-QA为细粒度关系问答，类型包括查询关系、验证关系、存在关系与选择关系；FG-Caption为细粒度图像字幕；FG-Description为细粒度图像描述生成",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "图像、场景图与文本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "FG-QA中55.19%的问题为三跳推理；论文报告其方法在FG-QA上的总体准确率为59.59%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "各数据集按6:2:2划分训练、验证与测试。论文写明测试集用于模型选择、验证集用于最终评价，与常见命名习惯不同，引用时以原文为准。官方数据发布地址待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "FG-QA报告总体及分类型准确率、WUPS与宏平均F1，以及备选答案集准确率；FG-Description与FG-Caption报告BLEU、CIDEr、ROUGE-L、METEOR与CLIP-Score，其中对照表常用BLEU-4",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "问答按与参考答案或备选答案匹配计分；生成任务使用标准文本生成与图像—文本相似性指标。论文还用实体准确率与CAPTURE等指标比较场景图质量",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "论文在多个多模态大模型上评测有无细粒度场景图及作者提出的FiGRA方法；具体提示模板见论文与附录，此处不展开未独立核验的超参",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "场景图由自动流程扩充后再经抽样人工核验，质量指标针对新引入节点与边，并不等于全图无错误。移除不同比例的节点会降低问答准确率，例如论文称总体准确率可由59.59%降至53.09%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未显示已饱和：作者方法FiGRA在FG-QA上总体准确率为59.59%，并在四类问题上均为最高；去掉部分图节点后准确率下降",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文与已获取的页面中未给出可解析的官方代码或数据链接。划分说明中测试集与验证集的用途与常见习惯相反，使用时需按原文执行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "作者同时提出增强方法FiGRA，用于把细粒度多模态场景图引入多模态大模型，但该方法本身不是独立基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告FiGRA在FG-QA上总体准确率为59.59%，并在全部四类问题上取得最高准确率；去掉部分场景图节点后，准确率可降至53.09%。作者还称FG-GraphBench在四个多模态大模型上均取得最高的实体准确率与CAPTURE分数。这些数字均为作者自测。完整分模型对照表的逐行数字以论文表格为准，未在此全部转写",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；同时报告基准本身与增强方法FiGRA。因未找到官方评测脚本或排行榜，无法核对外源复现数字",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的通讯作者邮箱：lironghuabit@126.com",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.25408",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "073e9ac2b8db085342bfa537fad83d0b27869c4d97fb2733000900908d393cd4",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "3782496",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25408",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25408",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25408",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25408",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

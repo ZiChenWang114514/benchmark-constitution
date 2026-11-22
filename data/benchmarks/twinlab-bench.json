@@ -1,0 +1,1494 @@
+{
+  "id": "twinlab-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "TwinLab-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "TwinLab-Bench：在真实实验室智能体孪生中评测人工智能科学家",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.26248v1；52项任务、100余种实验动作类型",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.26248v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "综合科学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "人工智能科学家",
+        "自主实验设计",
+        "实验室数字孪生",
+        "智能体评测"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；官方代码仓库与 Hugging Face 数据集卡片未公布单独的代码或数据许可证；各任务沿用其原始实验室记录的许可条款，必要时作者已联系数据提供方",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.26248",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/ZJUSCL/TwinLab-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://twinlab-bench.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "浙江大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Yang Wan、Linchao Zhu（通讯作者）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查人工智能科学家自行设计实验的能力：被试智能体在预算内向实验室孪生提出实验请求并提交报告，报告与取自真实实验室记录的隐藏答案对照评分；基准支持100余种实验动作类型，每项任务配备独立的 TwinLab 环境智能体",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有基准主要评测给定计算流程的正确执行，或在封闭循环中从预定候选中选择下一次测量，而评测自行设计实验需要能可靠执行智能体所设计的实验，并使读数锚定于真实实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "52项任务中49项直接改编自单一实验室记录，3项为有根据的综合任务，覆盖物理科学20项、生命科学20项、工程12项；来源包括期刊论文与实验室笔记，附录表14列出每项任务的源记录与文献",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自浙江大学；Linchao Zhu 为通讯作者",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "每项任务的报告按与隐藏真实答案比较评分，分数缩放到0至100，并标记若干核心条目；评测含环境审计（泄漏、不一致、覆盖缺口均可判无效）以及无工具闭卷记忆探测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "作者报告：76%的实验结果来自记录或在同一实验室数据上校准的计算器，专家路线上78%的决定性实验条件见于记录；在三项任务中隐藏记录条件后，插值读数中位误差为0.74%，外推为2.47%；环境相对仅见任务描述的语言模型，偏离真实记录的比例由41%降至2%，重复请求不一致由31%降至4%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "设有泄漏防护、回放脚本与环境审计；闭卷无工具探测用于控制由记忆直接回忆答案的情况；作者报告 Opus 5.5 在闭卷条件下对全部52项任务均未点名源研究，仅对2项在无数据时推出答案，Fable 5.2 仅回忆起1项任务的结论",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "52项任务（物理科学20、生命科学20、工程12；按任务形式为排查5、主张复核37、战役10），支持100余种实验动作类型",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "开放式实验设计与报告写作，智能体需在孪生环境中请求实验并提交可评分报告",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本实验室记录、原始数据与实验读数；部分任务含图像等实验室材料",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者将其描述为对前沿模型仍然困难；最强模型 Claude Fable 5.2 均分仅为45.0（满分100）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "每项任务的答案取自真实实验室后续记录并对被试隐藏；环境智能体执行实验并返回记录结果或由记录构建的计算器输出",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "任务分数缩放到0至100的均值；并按学科门类与任务形式分组报告，同时报告被试智能体在全部任务上的美元成本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "报告与隐藏答案比较评分，若干核心条目单独标记；作者用固定规则在21项同时含正确与错误终报的任务上检查区分度：其中19项上每份正确报告的总分均高于每份错误报告，平均高出满分的0.46；两位裁判智能体在20次运行中的19次对通过判定一致",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "默认在高推理力度下评测；环境智能体与裁判智能体为 DeepSeek-flash；作者给出的批量脚本示例限时10,800秒；零预算设置下 Opus 5.5 与 DeepSeek-flash 均未通过任何任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "官方仓库提供 scripts/run_case.py 与 scripts/run_batch.py 等评测脚本，并说明需 Linux、bubblewrap、Python 3.11 或更高版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "主表为每项任务的首次有效运行；GPT-6.1-sol 低力度在一项任务上无有效运行（n=51）；Fable 5.2、Opus 5.5 与 GPT-6-astra 的运行日期为2026-11-10，其余为2026-11-01；成本按官方标价计，未记录用量的运行按已记录运行的均值计入",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 与官方 GitHub、Hugging Face 数据集所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：最强模型 Claude Fable 5.2 均分为45.0，专家路线在孪生中回放均分为97.8",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "作者报告多数结论依赖记录数据，外推建模选择对评测结局影响有限；仍存在计算器外推与环境保真风险，并以泄漏防护、回放与审计加以限制",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://twinlab-bench.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告（作者自测，DeepSeek-flash 作为 TwinLab 与裁判智能体）：Claude Fable 5.2 高力度均分45.0（物理科学34.0、生命科学48.0、工程58.3），被试成本424美元；Claude Opus 5.5 高力度40.2（成本141美元）；GPT-6.1-sol 高力度31.7（成本46美元）；其余被试智能体均分介于5.4与30.9之间。专家路线回放均分为97.8。官方排行榜见 Hugging Face Spaces",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；主结果为每项任务的首次有效运行，覆盖文中列出的多个模型与推理力度",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "官方 GitHub 说明列出的联系邮箱：wanyang@zju.edu.cn",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/ZJUSCL/TwinLab-Bench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.26248",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "ee8206b11a9a13d2b4b6526e9dd2187b79f41526708889d9d52620e64ecc93aa",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "3252248",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26248",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26248",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://twinlab-bench.github.io/",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26248",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26248",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://twinlab-bench.github.io/",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

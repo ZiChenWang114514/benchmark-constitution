@@ -1,0 +1,1031 @@
+{
+  "id": "appsci-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "AppSci-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "AppSci-Bench：考查大语言模型能否构建智能体并加以改进的基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.25360v1；七个应用科学智能体构建任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.25360v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "智能体构建",
+        "需求引出",
+        "内部评测与优化"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；GitHub 仓库采用 Apache 2.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.25360",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/sanjari-orb/appsci-bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://github.com/sanjari-orb/appsci-bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Uniphore",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Sanjari Srivastava、Manpreet Kaur、Cheng Chang、Sofía Ramos Antón、Oumaima Essamadi、Rishu Garg、Alejandro Lavale Jiménez、Marcos Caballero Yus、Mercedes García Martínez、Peng Qi",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查大语言模型作为应用科学家，能否向模拟业务用户引出任务需求、探索业务基础设施，并通过设计实验与内部基准科学地改进目标智能体，使最终产物在留出评测套件上泛化",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为许多基准评价的是大语言模型所驱动的智能体质量，却很少评价模型本身是否善于构建这些智能体",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "七个现实领域：新设的幻灯片生成、订单到现金、合规审查、客户通话洞察与客户关系管理洞察，以及由τ³-bench改写的航空与银行两项，后两项直接复用原评测数据与计分器。每个领域配有针对该任务定制的留出评测套件",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位为Uniphore",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "附录说明每个任务在允许计分运行前须通过四道发布闸门，其中包括自动泄漏检测与人工阅读轨迹；论文还讨论产物中的隐私与数据泄漏检查",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "主指标对每个留出样本在三次独立构建中取最低分再平均，以衡量构建质量的稳定性；未能提交可用产物的构建在该次所有样本上记零，一次失败就会把该任务的三次最低平均分打到零。基准总分为七个任务三次最低平均分的未加权平均",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "附录L描述环境隔离与泄漏检查：任务在计分运行前经过四道发布闸门，其中一道为自动泄漏检测并辅以人工审阅轨迹",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "七个智能体构建任务，每个任务配有定制的留出评测套件；分任务样本计数以论文任务一览表为准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "长时限智能体构建任务：应用科学家智能体与模拟业务用户交互，提交可评测的产物系统，由留出套件评分。计分可为程序化指标与视觉或语言模型裁判的加权组合",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本、代码、业务系统接口；部分任务含视觉布局质量等评分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "论文认为基准具有挑战性：最强配置三次最低平均分总体为59.1%，最弱模型在全部任务上为0%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "每个任务使用留出评测套件，采用新数据与新情景评估泛化；构建阶段使用的内部评测不得替代留出评分。GitHub 仓库说明含可再分发数据集与来源说明",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主指标为三次构建的平均最低分：对每个留出评测样本，取三次独立构建产物中的最低分，再对任务样本平均。同时报告平均任务准确率，以对照稳定表现与典型表现",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "留出套件按任务使用程序化度量与裁判模型的组合，例如订单到现金的故障分类准确率、客户关系管理的答题正确性、幻灯片的视觉布局质量。航空与银行任务复用τ³-bench的计分器",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "主要对照使用作者的AppSciAgent工具框架，限制构建墙钟不超过3小时、顶层回合不超过40、编码子智能体回合不超过50；优化层可开关，即是否允许构建内部基准来改进产物。此外还评测了Claude Code与Codex等原厂工具框架",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文称基准代码位于 https://github.com/sanjari-orb/appsci-bench ；仓库采用 Apache 2.0 许可并提供任务定义",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "同一模型在有无优化层、以及AppSciAgent与原厂工具框架之间分数可相差很大。内部评测饱和并不等于留出任务成功：论文称模型有65%的时候在自建评测上饱和，却仍无法解决留出任务。部分构建因推理过慢而以更大时间预算重跑",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：表2中最佳结果为Claude Opus 5.0 搭配 Claude Code 且启用优化，七项三次最低平均分为59.1%；在仅用AppSciAgent时，Opus 5 最高为55.7%（关闭优化）。Claude Haiku 4.5 与 GPT-OSS-120B 总体为0%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "局限性指出贡献受当前任务难度约束，随着前沿模型提高，还需要在需求、环境基础设施、任务规模与预算等轴向上增加复杂度。论文含人工智能使用声明，说明曾用生成式人工智能辅助编码、任务规划与文献比较，但不是提出想法的来源",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表2报告七项三次最低平均分。全部工具框架对照中，Claude Opus 5 加 Claude Code（启用优化）总体59.1%；同一模型在AppSciAgent上关闭优化为55.7%，启用优化为44.7%。GPT-5.5 加 Codex（关闭优化）为33.3%。在AppSciAgent最佳设置下，Opus 4.8 为39.9%，Kimi K3 为31.3%，Sonnet 4.6 为11.9%，Haiku 4.5 与 GPT-OSS-120B 为0%。论文还称Opus 5.0 的需求引出率仅为65%。这些数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；在AppSciAgent上对照了五个闭源模型与两个开源模型，并对Opus 5.0 与 GPT-5.5 另评原厂工具框架",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的作者邮箱组为 {sanjari.srivastava,manpreet,peng}@uniphore.edu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/sanjari-orb/appsci-bench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.25360",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "c35ddb36ae7156d3a6dbb5257987cd90a29e2827bab14eaa2aec231bfba557a4",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1143806",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25360",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25360",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/sanjari-orb/appsci-bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.25360",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.25360",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://github.com/sanjari-orb/appsci-bench",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1264 @@
+{
+  "id": "stembench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "STEMBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "STEMBench：面向博士后水平自然科学问题的语言模型评测基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.24321v1；Zenodo 软件 v1.0.0 与配套数据记录；12项研究任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.24321v1（2026-11-18）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-09-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "综合科学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "高能物理",
+        "天体物理",
+        "神经科学",
+        "可执行科学智能体",
+        "领域优值评分"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；Zenodo 软件记录中代码、任务契约、评分器、参考解答与文档为 MIT 许可；任务说明与合成数据载荷为 CC-BY-4.0；由外部来源派生的数据保留原许可与署名要求；ABIDE 来源为 CC-BY-NC-SA，不随记录再分发",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.24321",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://doi.org/10.5281/zenodo.22959834",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://doi.org/10.5281/zenodo.22960135",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://zenodo.org/records/22959834",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "Benchmarking LLM abilities on postdoc-level natural science problems",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "莫斯科高等经济大学、俄罗斯科学院别赫捷列娃人脑研究所、AI Foundation and Algorithm Lab、Constructor Labs 与 Constructor University",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "独立研究者 Liqun Deng 据论文作者单位参与",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Alina Avanesyan、Alexey Boldyrev、Liqun Deng、Denis Derkach、Mary Godunova、Mikhail Hushchyn、Dmitry Ilvovsky、Irina Knyazeva、Irina Piontkovskaya、Dmitry Polubotko、Fedor Ratnikov、Ekaterina Trofimova、Zhenhe Zhang",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查语言模型智能体在高能物理、天体物理与神经科学的12项研究问题上，按各领域既有优值产生可执行计算方案的能力；智能体在沙箱中对0.1至12吉字节的分级数据离线工作，并由主机端在留出划分上评分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有基准或以符号答案对照标准答案，或以单元测试、量表或竞赛排行榜评分可执行工作，这些都不是某一领域判定一种已发表方法优于另一种的标准；STEMBench 直接采用各领域自己的优值，并为每项任务提供可运行的无领域知识下限与复现已发表方法的专家上限",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "12项任务分属三个领域：天体物理（模拟与真实 Stokes 反演、PLAsTiCC 光变曲线分类）、高能物理（顶夸克标记、HiggsML 不确定性量化、LHC Olympics 与 DarkMachines 异常检测）、神经科学（ABIDE 多中心诊断与年龄预测、静息态 BOLD 的 HRF 反卷积、神经质量模型族分类、参数恢复与数字孪生）；外部数据按 DOI 引用，ABIDE 派生数据需由脚本从源归档本地重建",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位包括莫斯科高等经济大学、俄罗斯科学院别赫捷列娃人脑研究所、AI Foundation and Algorithm Lab、Constructor Labs、Constructor University，以及一名独立研究者",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "每项任务有统一契约布局，真值保留在主机端，检索限于按任务策展的文献库；数值分数与正式提交有效性分开报告；保留运行指模型对话完成的运行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "每项任务附带评分定义、评分器、逐文件 SHA-256 校验和、文献索引，以及可在单台工作站端到端运行的基线与专家参考提交；度量含覆盖惩罚与几何门控等防利用设计；专家提交在不查阅评分器实现的情况下复现已发表方法",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "真值留在主机端，智能体只看到公开工作区数据；专家参考分与同方法已发表分数的差异可提示泄漏攻击",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "12项研究任务，分属高能物理、天体物理与神经科学；智能体处理0.1至12吉字节的分级数据；高力度交叉比较含288次保留运行（8个模型、每项任务3次）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "可执行科学研究方案，按各任务社区优值评分，包括分类、异常检测、不确定性量化、反演与神经模型推断等",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "科学数据文件、代码与任务说明文本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者定位为博士后水平研究问题；在高力度比较中，12项里有7项至少有一个模型的均分超过专家锚点，其余5项涉及不确定性估计、潜在与因果推断及跨站点临床分类",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "每项任务在工作区提供公开划分，评分器使用留出的私有真值；ABIDE 派生载荷不随数据记录再分发，需按校验和本地重建；HiggsML 测试输入中一个5.56吉字节文件需按清单从上游 CC-BY 发布再生",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "各任务采用其领域既有优值，例如 LHC Olympics 所用的 SIC-AUC、NeurIPS 2024 FAIR Universe 比赛的覆盖–宽度评分规则、固定信号效率下的本底抑制、Dark Machines 按单元的信号效率、PLAsTiCC 排名度量，以及太阳反演与神经科学验证指标；同时报告相对基线与专家锚点的位置，以及正式提交有效性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "主机端评分器按任务契约计算；表5每个单元格为三次保留高力度运行的均值（含零分）；领域均值为各任务均值的未加权平均，在四舍五入前计算",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "基本智能体在 Inspect AI 沙箱中工作，工具包括 bash、python、数据探查、文献检索、文档阅读与提交校验；高力度交叉比较为报告主设置；论文记录部分运行触及墙钟上限",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "Zenodo 软件记录提供基于 Inspect AI 的装具、命令行入口、评分器、重现清单 REPRODUCING.md，以及校验数据的 scripts/verify_data.py",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "报告分数来自无固定随机种子或温度的托管预览模型快照，是分布中的样本而非比特级可复现值；该版归档未钉死依赖版本；正式提交有效性与数值分数是不同结局：288次保留运行中168次有效标志为肯定、64次为否定、56次为不可用",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "Zenodo 软件与数据记录 v1.0.0（2026-09-25）：10.5281/zenodo.22959834 与 10.5281/zenodo.22960135",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "装具与数据于2026-09-25在 Zenodo 以 v1.0.0 发布；论文 arXiv:2611.24321v1 于2026-11-18提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "部分饱和、部分仍难：高力度比较中12项里有7项至少有一个模型均分超过专家锚点；Gemini 3.1 Pro 的领域均值从神经科学0.32到天体物理0.84，跨度为0.52",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文指出自动度量与盲评专家排序的一致性尚待测量；部分模型运行触及墙钟上限的频率不同（例如 MiMo V2.5 为14/36，DeepSeek V4 Pro 为15/36，Gemini 3.7 Flash 为2/36）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://doi.org/10.5281/zenodo.22959834",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告基本智能体、三次高力度保留运行的均值（含零分）：DeepSeek V4 Pro 高能物理领域均值最高，为0.60；Gemini 3.1 Pro 在天体物理为0.84、在神经科学为0.32，均居领域首位。Opus 5 与 Gemini 3.1 Pro 各在12项中的5项上领先，但 Opus 5 不领先任何领域均值（高能物理为0.55）。任务层面，Gemini 3.1 Pro 在模拟 Stokes 反演上均分为0.78、在真实 Stokes 反演上为0.82，Opus 5 在顶夸克标记上为0.94。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测；主表为8个前沿模型的基本智能体高力度设置，每项任务3次保留运行，共288次",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.24321",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "88dd07c09d82e5bd85f2865a07d8bc3d5644e7e84921db1fb83cdaf5f2f4dceb",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "546188",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24321",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24321",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.22959834",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.22960135",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.24321",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.24321",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.22959834",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://doi.org/10.5281/zenodo.22960135",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

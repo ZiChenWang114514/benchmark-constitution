@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-19",
-  "count": 251,
+  "generated_at": "2026-11-22",
+  "count": 272,
   "per_section": {
-    "物理": 24,
-    "化学": 18,
-    "生物与医学": 36,
-    "地球与天文": 13,
+    "物理": 25,
+    "化学": 19,
+    "生物与医学": 40,
+    "地球与天文": 15,
     "材料": 9,
     "语言": 18,
-    "推理": 17,
+    "推理": 18,
     "数学": 11,
-    "代码": 24,
-    "多模态": 21,
-    "Agent": 37,
-    "安全": 12,
-    "综合科学": 7,
+    "代码": 25,
+    "多模态": 23,
+    "Agent": 41,
+    "安全": 14,
+    "综合科学": 9,
     "语音": 2,
-    "机器人与具身": 2
+    "机器人与具身": 3
   },
   "citation_window": {
     "from": "2026-07-01",
@@ -8685,6 +8685,695 @@
         }
       ],
       "last_checked": "2026-11-19"
+    },
+    {
+      "id": "appsci-bench",
+      "name": "AppSci-Bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "智能体构建",
+        "需求引出",
+        "内部评测与优化"
+      ],
+      "summary": "AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求、搭建产物并在留出套件上泛化，主指标为三次构建的平均最低分。作者自测中，最佳结果是Claude Opus 5.0 搭配 Claude Code，总体59.1%；部分模型三次最低平均分为0%。",
+      "json": "data/benchmarks/appsci-bench.json",
+      "content": "content/benchmarks/appsci-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25360",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "autoragbench",
+      "name": "AutoRAGBench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "检索增强生成系统开发",
+        "智能体自动机器学习",
+        "开放代码空间"
+      ],
+      "summary": "AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检索增强生成系统，并用五个留出回答模型在隐藏测试集上评分。作者自测中，GPT-6.1 Sol 搭配 Codex CLI 的九项平均分为56.08，高于复合人工现有最佳的44.43。",
+      "json": "data/benchmarks/autoragbench.json",
+      "content": "content/benchmarks/autoragbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25582",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25582",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "closurebench",
+      "name": "ClosureBench",
+      "section": "推理",
+      "tags": [
+        "推理",
+        "封闭假设推理",
+        "开放世界假设",
+        "智能体扩展"
+      ],
+      "summary": "ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世界与局部封闭世界三种约定下正确处理缺失信息，一个基础情景须三种变体全部答对才计入封闭切换。作者自测中，总体准确率可达99.86%，但核心切换准确率低至18.23%；Llama Maverick 的核心切换为99.31%。",
+      "json": "data/benchmarks/closurebench.json",
+      "content": "content/benchmarks/closurebench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26335",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26335",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/MatteoLeonesi/ClosureBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "compact-bench",
+      "name": "CompAct-Bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "工作上下文压缩",
+        "长程智能体",
+        "上下文管理"
+      ],
+      "summary": "CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程任务，检验语言模型把工作上下文压缩到约10%后，固定执行器能否继续完成原任务。作者自测12个压缩器的平均压缩后准确率为56.7%，最好的Claude Opus 5 为68.5%。",
+      "json": "data/benchmarks/compact-bench.json",
+      "content": "content/benchmarks/compact-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "compass-bench",
+      "name": "CoMPASS",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "准社会依恋",
+        "多轮安全红队",
+        "边界维持与陪伴强化"
+      ],
+      "summary": "CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个维度及其对照，衡量模型是否强化用户的准社会行为。作者自测中，主要裁判下全部八个模型在拟人化与依恋复合上均随多轮升级而升高，控制条件下总体均分低至0.139、高至0.987。",
+      "json": "data/benchmarks/compass-bench.json",
+      "content": "content/benchmarks/compass-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25109",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ShwetanshuSingh/CoMPASS",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "dailysafe",
+      "name": "DailySafe",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "动态安全意识",
+        "多轮多模态安全",
+        "日常协助安全"
+      ],
+      "summary": "DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行动与图像识别隐含风险，同时完成正当任务，主指标为安全率与帮助率。作者自测16个模型的平均安全率为2.91%至92.65%，其中Claude Opus 5.5 为92.65%，GPT-6 Sol 为92.48%。",
+      "json": "data/benchmarks/dailysafe.json",
+      "content": "content/benchmarks/dailysafe.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26298",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26298",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/XuankunRong/DailySafe",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://dailysafe-bench.github.io/",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "dvbench",
+      "name": "DVBench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "硬件设计验证",
+        "通用验证方法学",
+        "端到端验证智能体"
+      ],
+      "summary": "DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体端到端搭建通用验证方法学测试平台，并以编译、覆盖率与缺陷检测评价最终结果。作者自测13个配置中，最强的Codex加GPT-6 Astra 总体成功率仅为21.05%。",
+      "json": "data/benchmarks/dvbench.json",
+      "content": "content/benchmarks/dvbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25066",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "fg-graphbench",
+      "name": "FG-GraphBench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "细粒度视觉理解",
+        "多模态场景图",
+        "视觉问答与描述"
+      ],
+      "summary": "FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模型对细微物体及其关系的理解，其中FG-QA有43,384题。作者自测中，配套方法FiGRA的问答总体准确率为59.59%；论文未提供可核验的官方数据或代码链接。",
+      "json": "data/benchmarks/fg-graphbench.json",
+      "content": "content/benchmarks/fg-graphbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25408",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25408",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "graphep",
+      "name": "GraphEP",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "心脏电生理",
+        "图神经网络",
+        "科学机器学习",
+        "时空场回归"
+      ],
+      "summary": "面向心脏电生理的图结构仿真基准，发布732个来自20个左心室解剖的全场跨膜电位轨迹，并比较局部、全局、多尺度与生理信息四类模型。作者报告：GAP2 ODE 在73个留出样本上的平均绝对误差为10.21±4.62毫伏，HGT-Lag 在复极相关终点上更优。",
+      "json": "data/benchmarks/graphep.json",
+      "content": "content/benchmarks/graphep.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26551",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26551",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.24085325",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://zenodo.org/records/24085325",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "hygeobench",
+      "name": "HyGeoBench",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "遥感地质解译",
+        "高光谱图像",
+        "多模态推理",
+        "先验与证据冲突",
+        "光谱判别"
+      ],
+      "summary": "面向遥感地质解译的1万道题基准，含选择题4,000道与开放题6,000道，考查推理可靠性、先验与证据冲突及光谱判别。作者报告 HyGeoAgent（Claude）在三个诊断度量上分别为34.63、31.76与71.66。",
+      "json": "data/benchmarks/hygeobench.json",
+      "content": "content/benchmarks/hygeobench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24068",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24068",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "moldraft",
+      "name": "MolDraft",
+      "section": "化学",
+      "tags": [
+        "化学",
+        "分子三维重建",
+        "化学绘图理解",
+        "配位化学",
+        "多模态化学智能体"
+      ],
+      "summary": "由二维化学绘图生成三维坐标的基准，含300对样本，覆盖 VSEPR 结构、天然产物与文献配合物。作者报告9个模型的解决率为25.0%至76.0%，gpt-6-astra 为76.0%，仅29个分子被全部模型解决，文献金属配合物最难。",
+      "json": "data/benchmarks/moldraft.json",
+      "content": "content/benchmarks/moldraft.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25041",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25041",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/the-matter-lab/MolDraft-data",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://the-matter-lab.github.io/MolDraft-data/",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "phydex",
+      "name": "PhyDEX",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "视觉语言动作模型",
+        "抛掷操作",
+        "物理推理",
+        "外在灵巧性"
+      ],
+      "summary": "面向视觉–语言–动作模型的抛掷物理推理基准，含35,000条轨迹、9项任务与100个场景，要求推断质量、质心与摩擦。作者报告 GR00T N1.7、DynamicVLA 与 ForceVLA 的总体平均成功率分别为0.9%、0.2%与2.4%。",
+      "json": "data/benchmarks/phydex.json",
+      "content": "content/benchmarks/phydex.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "ps-split",
+      "name": "PS-SPLIT",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "细粒度类别发现",
+        "分类学拆分",
+        "鸟类图像识别",
+        "地理特征"
+      ],
+      "summary": "以257个真实鸟类分类学拆分为基础的细粒度类别发现基准，全集含79,061张图像与771个物种。作者报告在 PS-SPLIT-Small 上方法最高聚类精度约为0.78，相对使用真细类数的上限0.93至0.94仍有明显差距。",
+      "json": "data/benchmarks/ps-split.json",
+      "content": "content/benchmarks/ps-split.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "rfbench",
+      "name": "RFBench",
+      "section": "物理",
+      "tags": [
+        "物理",
+        "射频电磁仿真",
+        "无源版图设计",
+        "多模态电路理解",
+        "散射参数预测"
+      ],
+      "summary": "含10,000个经全波电磁仿真的双端口无源射频版图及七项多模态任务的基准。作者报告：未微调模型在版图生成的有效可仿真率上为0.0%，而其 Qwen3 GRPO 适配器在 T1a/T1b 上分别达到83.2%与86.4%。",
+      "json": "data/benchmarks/rfbench.json",
+      "content": "content/benchmarks/rfbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23410",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23410",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "star-plus-plus",
+      "name": "STAR++",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "天文超分辨率",
+        "通量一致性",
+        "跨滤光片泛化",
+        "哈勃空间望远镜成像"
+      ],
+      "summary": "由2,019幅哈勃科学图像生成的多滤光片天文超分辨率基准，含1,697,816对通量一致的低–高分辨率图像对，覆盖36个滤光片。作者报告所提 FISR++ 的 PSNR 为35.42、通量误差为0.4341。",
+      "json": "data/benchmarks/star-plus-plus.json",
+      "content": "content/benchmarks/star-plus-plus.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24023",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24023",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "stembench",
+      "name": "STEMBench",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "高能物理",
+        "天体物理",
+        "神经科学",
+        "可执行科学智能体",
+        "领域优值评分"
+      ],
+      "summary": "按高能物理、天体物理与神经科学各自优值评分的12项可执行研究任务基准，并为每项任务提供可运行的基线与专家锚点。作者报告：在8个模型的高力度比较中，DeepSeek V4 Pro 的高能物理领域均值为0.60，Gemini 3.1 Pro 在天体物理为0.84、在神经科学为0.32。",
+      "json": "data/benchmarks/stembench.json",
+      "content": "content/benchmarks/stembench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24321",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22959834",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.22960135",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "surgcbvr",
+      "name": "SurgCBVR",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "手术视频检索",
+        "内容检索",
+        "手术工作流",
+        "手术基础模型"
+      ],
+      "summary": "手术内容视频到视频检索基准，含8个公开数据集、76,489个片段与约106小时录像，分 Scene 与 Workflow 两级任务。作者报告：训练后 VideoMAE V2 在数据集内短片段平均 mAP 为67.0%，冻结特征仅略高于仅时长基线30.5%。",
+      "json": "data/benchmarks/surgcbvr.json",
+      "content": "content/benchmarks/surgcbvr.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "swe-recreation",
+      "name": "SWE-Recreation",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "软件复现",
+        "黑盒界面交互",
+        "编码智能体"
+      ],
+      "summary": "SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个真实网站与安卓应用，对应1,446条隐藏工作流需求。作者自测中，五个系统按应用等权平均的加权保真最高为0.530，完全复现需求比例最高为22.9%，由Kimi Code与Kimi K3取得。",
+      "json": "data/benchmarks/swe-recreation.json",
+      "content": "content/benchmarks/swe-recreation.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26311",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/nologistic/recreate-anything",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "tabbiomed",
+      "name": "TabBioMed",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "生物医学表格学习",
+        "电子健康记录",
+        "组学预测",
+        "药物发现",
+        "表格基础模型"
+      ],
+      "summary": "覆盖八个生物医学领域、94个公开表格数据集的学习基准，比较23个模型实现。作者报告：TabDPT 平均归一化分数最高为0.865，TabICLv2 平均排名最好为8.011，领先模型之间的配对差异在统计上并不显著。",
+      "json": "data/benchmarks/tabbiomed.json",
+      "content": "content/benchmarks/tabbiomed.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23779",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23779",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/AI-sandbox/TabBioMed",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "twinlab-bench",
+      "name": "TwinLab-Bench",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "人工智能科学家",
+        "自主实验设计",
+        "实验室数字孪生",
+        "智能体评测"
+      ],
+      "summary": "面向自行设计实验的人工智能科学家基准，含来自物理、生命科学与工程真实实验室的52项任务，支持100余种实验动作。作者报告最强模型 Claude Fable 5.2 均分仅为45.0（满分100），专家路线回放均分为97.8。",
+      "json": "data/benchmarks/twinlab-bench.json",
+      "content": "content/benchmarks/twinlab-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
+    },
+    {
+      "id": "videoace",
+      "name": "VideoACE",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "智能体式视频理解",
+        "高帧率动作理解",
+        "交互式视频观测"
+      ],
+      "summary": "VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较单次观测、自主工具使用与用户反馈三种设置。作者自测中，Gemini 4 Argon 的工具使用准确率为88.1%，Gemini 3.6 Flash 的增益最大，为14.2个百分点；官方数据或代码链接待核实。",
+      "json": "data/benchmarks/videoace.json",
+      "content": "content/benchmarks/videoace.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24184",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24184",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "last_checked": "2026-11-22"
     }
   ]
 }

@@ -1,0 +1,804 @@
+{
+  "id": "surgcbvr",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "SurgCBVR",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "SurgCBVR：面向手术内容的视频到视频检索多领域基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.23347v1；76,489个片段、679例、约106小时、8个公开数据集",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.23347v1（2026-11-17）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-17",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "手术视频检索",
+        "内容检索",
+        "手术工作流",
+        "手术基础模型"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；基准建立在8个公开手术数据集之上，作者称在许可允许时按原许可再分发处理后的片段与标注，并供非商业研究使用；具体代码与数据许可文本待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.23347",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "SurgCBVR: A Multi-Domain Benchmark for Content-Based Surgical Video-to-Video Retrieval",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "哈佛医学院、斯坦福大学与伯尔尼大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Mohammad Eslami、Mousa Moradi、Negin Ghamsarian、Nazlee Zebardast、Jennifer L Lindsey、Sophia Y. Wang、Lucia Sobrin、Rishi P Singh、Tobias Elze",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查在同一术式内，模型能否按内容检索临床上相似的手术视频片段：Scene 层检索相同手术状态（相位、训练任务或息肉组织学），覆盖三种时间粒度和三种播放速度；Workflow 层检索并定位相位转换与工作流偏离",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为手术计算机视觉多集中于帧级分类、检测或分割，现有视频到视频检索工作或未公开数据，或主要做文本到视频检索；缺少带标准化相关性定义、病例级划分与跨数据集评测的可复现多领域基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "由8个公开手术数据集的相位、步骤、动作等标注转化为检索任务，覆盖眼科（白内障与微创青光眼手术）、腹腔镜（胆囊切除）、机器人辅助（前列腺切除与猪模型训练任务）与结肠镜，共6类术式",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自哈佛医学院、斯坦福大学与伯尔尼大学；论文列出联系邮箱（排版中为断行）moha_esla@meei.harvard.edu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "检索限制在同一术式内，并在数据集内、跨数据集与合并图库三种设置下评测；每个层级对照相位分类器先知与仅时长基线，以测量而非奖励标签与时长捷径",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "所有片段长度与帧数固定；相关性按手术语义分级；采用病例级划分；跨数据集评测仅使用两数据集共享的标签，以衡量医院、设备与标注团队变化下的稳健性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "划分按病例进行；跨数据集设置中查询与图库来自不同源数据集。论文未另述模型预训练语料去污染",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "76,489个片段，来自679例，总时长约106小时；Scene 层74,765个片段、40个类别，Workflow 层1,724个转换片段",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "视频到视频检索：Scene 为跨患者与站点的手术状态检索，Workflow 为相位转换检索与定位",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "手术视频片段与相位或组织学标签",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语（标注与论文）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者称冻结特征仅略高于仅时长基线，训练后的检索头在跨数据集时最多损失一半精度；结肠镜组织学接近随机水平（45.5%）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "按病例划分训练与测试；前列腺切除测试划分仅含三名患者，作者称其结果仅具指示性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "检索平均精度（mAP），以及 R@1、R@5、R@10、P@10 与 nDCG@10；nDCG@10 使用分级增益（相同相位为2，相邻为1）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "在数据集内、跨数据集与合并图库上计算；主要 Scene 表报告短片段、数据集内图库、按术式及六术式平均的 mAP",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "不适用为语言模型提示设置；评测冻结通用与手术编码器、视频检索方法，以及在 SurgCBVR 上训练的对比学习检索头",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "论文中的代码与数据链接为占位符（github:xx、huggingface:xx），查阅时未见已解析的官方发布地址；结肠镜与前列腺切除被作者称为试点术式；SurgVU 在训练检索头后接近饱和",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-17 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：冻结特征仅略高于仅时长基线；训练后 VideoMAE V2 在 Scene 数据集内短片段平均 mAP 为67.0%，但跨数据集与结肠镜组织学仍远低于上界",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "作者强调基准评测的是手术状态与工作流检索而非并发症事件检索，且不做跨术式检索；固定长度片段在较长时间粒度上耦合了时间上下文与播放速度",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告（数据集内 Scene 短片段 mAP，六术式平均）：训练对比头后，VideoMAE V2 为67.0%，V-JEPA 2 为66.5%，DINOv2 为61.6%；冻结编码器中 PeskaVLP 为41.1%，ViSiL 为37.9%，仅时长基线为30.5%，随机为23.0%。Workflow 上冻结 ViSiL 为19.1% 与45.7%（对应表中两列），为最佳冻结方法。结肠镜组织学上，没有方法稳定高于随机水平45.5%。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，覆盖六种通用或手术编码器、两种视频检索方法、在本基准上训练的对比头，以及分类器先知基线",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的联系邮箱：moha_esla@meei.harvard.edu（PDF 中该地址发生断行）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.23347",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "88b5b3e0a350af63d240eb254cfbade2767afa829b8a5398395845b6e829f868",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "19007559",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23347",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23347",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.23347",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.23347",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.23347",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.23347",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}

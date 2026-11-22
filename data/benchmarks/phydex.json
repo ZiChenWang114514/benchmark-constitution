@@ -1,0 +1,805 @@
+{
+  "id": "phydex",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "PhyDEX",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "PhyDEX：通过动态外在灵巧性考查视觉–语言–动作模型物理推理的基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.26565v1；35,000条轨迹（143小时）、9项任务、100个场景",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.26565v1（2026-11-19）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-19",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "section": {
+      "value": "机器人与具身",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "视觉语言动作模型",
+        "抛掷操作",
+        "物理推理",
+        "外在灵巧性"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC-BY-4.0 许可；数据与代码许可证未在论文中公布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.26565",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "论文给出项目页 https://uark-aicv.github.io/PhyDEX/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "阿肯色大学 AICV Lab、VinUniversity、斯图加特大学、德国人工智能研究中心、马克斯·普朗克智能系统学院与利物浦大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Hao Vo、Taisei Hanyu、Yuki Ikebe、Pham Tri Quang、Sreevenkata Anjani Tishita Godavarthi、Nghi D. Q. Bui、Daniel Sonntag、Chase Rainwater、Duy Minh Ho Nguyen、Anh Nguyen、Ngan Le；Hao Vo、Taisei Hanyu 与 Yuki Ikebe 贡献等同",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查视觉–语言–动作模型能否在把物体抛向运动学工作空间之外的目标时，推断质量、质心与摩擦等物理属性并完成动态外在灵巧操作；覆盖均匀、不规则与变质量物体，以及静止、多个与移动目标",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为现有视觉–语言–动作评测主要关注夹爪与物体接触，较少考查物体通过重力、摩擦、惯性与质量分布与环境的相互作用，因而难以判断策略是真正理解物理还是仅在训练数据上插值",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "由可扩展的全自动仿真流水线生成，结合抓取生成、运动规划与在随机物理属性下的闭环抛掷优化；物理属性随机化包括质量缩放在0.5至2.0倍、质心沿各轴最多偏移15毫米等",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自阿肯色大学 AICV Lab、VinUniversity、斯图加特大学、德国人工智能研究中心、马克斯·普朗克智能系统学院与利物浦大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "评测 GR00T N1.7、DynamicVLA 与 ForceVLA 三个代表性策略，并在人形机器人与真实世界设置中报告相同失败模式；另做提供真实物理属性的消融",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "流水线将资产规格、技能策略、任务组合与渲染解耦；规划需满足关节、速度、加速度与到达开口等约束，不可行则重新抓取或调整瞄准偏移",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "数据为新生成的仿真轨迹；论文未描述与模型预训练数据的去重叠程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "35,000条轨迹（论文写作 35K），总时长143小时，跨越9项抛掷任务与100个场景",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "语言条件抛掷操作，按能否将物体送入目标评定成功，并按物体类型与目标类型分组",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "视觉观察、语言指令与机器人动作；部分模型使用力觉",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者称当前策略平均成功率低于3%，注入真实物理属性可显著提高向静止单一目标抛掷均匀物体的表现",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "任务成功率，按目标类型与物体类型分组，并报告总体平均",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "以物体是否到达目标开口等任务成功定义为准；论文给出总体平均成功率及按静止或多重目标等分组的成功率",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "对代表性视觉–语言–动作策略进行微调与闭环评测；提供真实物理属性的设置为分析用消融，而非主协议的默认输入",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "论文给出的项目页 https://uark-aicv.github.io/PhyDEX/ 在2026-11-22查阅时返回404，相关 GitHub 探测亦为404，官方代码与数据发布地址待核实；摘要写作成功率低于3%，引言另有低于10%的表述，主表总体平均为0.9%、0.2%与2.4%，引用时应标明来源表",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-19 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：三个代表性策略的总体平均成功率分别为0.9%、0.2%与2.4%，均低于3%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "作者将主要瓶颈归纳为预训练模型在抛出前即失败的有限稳健性，以及物理盲目；提供真实物理属性约可把成功率提高一倍",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：GR00T N1.7、DynamicVLA 与 ForceVLA 的总体平均成功率分别为0.9%、0.2%与2.4%。在多重目标设置上，ForceVLA 为10%，GR00T N1.7 为2%，DynamicVLA 为0%。人形机器人与真实世界实验呈现相同失败模式。结果为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，主比较为三个视觉–语言–动作策略，并包括人形与真实世界补充实验",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.26565",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "2ab3939c66583ba96a045115cd5a10e99100862242c6b60dadb084001caae21f",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "16826304",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26565",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26565",
+          "accessed": "2026-11-22"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26565",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26565",
+        "accessed": "2026-11-22"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-22",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.26565",
+        "accessed": "2026-11-22"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.26565",
+        "accessed": "2026-11-22"
+      }
+    ]
+  }
+}
