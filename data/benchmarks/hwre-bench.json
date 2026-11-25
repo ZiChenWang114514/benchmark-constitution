@@ -1,0 +1,802 @@
+{
+  "id": "hwre-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "HWRE-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "HWRE-Bench：智能体硬件逆向工程基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.30422v1；试点：四个种子任务、16种条件、148次运行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.30422v1（2026-11-23）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-23",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "硬件逆向工程",
+        "智能体工具使用",
+        "版图与网表理解",
+        "可执行交付物"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；数据与完整基准的许可证未公布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.30422",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "论文称阶段标注规则与抽取脚本已放出供审核，并称完整发布前还将审核程序生成设计中的风格规律，但未给出公开地址；2026年11月25日未发现官方代码仓库",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "中国科学院计算技术研究所处理器芯片全国重点实验室、中国科学院大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "先进交叉科学学院（据论文作者单位）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Peilong Zhou、Cangyuan Li、Kaiyan Chang；通讯作者 Ying Wang",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查语言模型智能体在面对并非由其设计的已实现硬件产物（如版图、门级网表或受保护的仿真模型）时，能否恢复正向流程中丢失的信息，并以产物本身无法提供的可执行交付物证明理解。基准规划五条轨道（Extract、Abstract、Audit、Interoperate、Modify）、四个信息损失等级以及白盒与黑盒访问。每项任务都有必须得零分的“复制网表”对照。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，现有硬件智能体基准都沿设计流程正向进行，而硬件逆向工程缺少可复现的产物与基准；仅要求与芯片等价的寄存器传输级模型会被机械的版图到网表抽取与转录解决。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "试点使用原创设计上的四个种子任务与16种条件，涵盖三个设计，包括交叉开关与经过处理的7纳米 softmax 加速器等。信息损失等级包括标签保留、清洗、无单元功能与匿名单元或黑盒。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自中国科学院计算技术研究所处理器芯片全国重点实验室、中国科学院大学，Peilong Zhou 同时署名为先进交叉科学学院。通讯邮箱为 wangying2009@ict.ac.cn。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "作者强调每项任务必须带有复制网表对照且该对照必须得零分，否则任务应被拒绝。若干轨道（例如 Extract 的 L3、仅金属层工程变更、微码恢复、参数化族）尚未实例化。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "一次运行在核验器给出奖励且试验未引发异常时视为有效；被提供方安全过滤器、智能体或接口崩溃、沙箱失败中止的运行记为无效，列入报告但不计为任务失败。阶段标签由针对命令文本的规则产生，规则与抽取脚本称已放出供审核。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "试点为两个智能体在四个种子任务、16种条件下的148次运行，有效运行101次；每个单元格约4至10次有效运行。局限部分写明覆盖三个设计。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "智能体硬件逆向工程任务，要求以可执行交付物证明对已实现产物的理解，并包含必须失败的复制网表对照。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "硬件设计产物（版图、网表或受保护模型）、终端工具轨迹与可执行交付物",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "有效运行通过率从0.00到0.80；中位运行持续21至194分钟、41至270轮。作者称等价级恢复可被转录解决，能否读取结构取决于任务表述而非必要性。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "论文称完整发布仍待完成，并写明将在发布前审核程序生成设计可能被利用的风格规律。未见公开数据集划分。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "有效运行通过率、轮次、分钟数、词元量与产物读取次数；并报告阶段标注轨迹。缺陷修复任务另有修复分数。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "核验器给出奖励；无效运行单独报告、不计为任务失败。复制网表对照必须得零分。作者主张除等价性外还要看交付物，并明确报告运行有效性。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "两个智能体为：在 Codex CLI 工具框架中、推理力度为 xhigh 的 GPT-6.1-sol，以及在 DeepSeek 工具框架中、力度为该框架最高档的 DeepSeek-flash。每次运行在全新沙箱中独立进行，并受任务墙钟限制。二者使用各自的原生工具框架，因此框架与模型效应被混淆。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文称阶段规则与抽取脚本已放出供审核，但未给出获取地址；2026年11月25日未发现官方仓库。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "试点规模小，只能检测大效应；混淆相关的空结果应据此理解。部分批次之间任务修订与提供方通道有变化，作者只比较同一修订与通道下的条件。若干规划中的轨道尚未实例化，模拟版图不在范围内。两个智能体的工具框架不同。摘要写148次运行，局限部分写101次有效运行。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述试点版本；完整发布情况待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-23 提交；摘要注释写明为进行中的工作",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：有效运行通过率从0.00到0.80；作者认为等价级恢复已被转录解决，更有信号的是 Abstract 与 Interoperate 等需要参数或编程模型知识的任务。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "提供方安全过滤器中止了其中一个智能体在审计任务上16%的运行；拒绝与沙箱失败合计去掉约三分之一的名额。作者提醒程序生成设计可能带有可被利用的风格规律，并称将在发布前审核。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告试点：智能体可自行构建版图抽取器，并在经过清洗的版图上达到与网表相当的审计可靠性，轮次约多27%。无密钥且保持等价的混淆既未改变通过率，也未改变缺陷修复分数。提供方安全过滤器中止了其中一个智能体在审计任务上16%的运行。案例中，Claude Opus 5.5 仅根据 GDSII 在十分钟内为经过清洗的7纳米 softmax 加速器写出在超过25万仿真周期上周期精确匹配的寄存器传输级模型，但按本基准规则该任务会因转录网表也能通过等价检查而被拒绝。表2中各条件的有效运行通过率从0.00到0.80。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测的试点，仅覆盖两个智能体、四个种子任务与16种条件中的有效运行。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的通讯邮箱：wangying2009@ict.ac.cn",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.30422",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "9e6b72372cbc56eb77a3ed0b5ad414ac4880eaa77cf1e12ebdc6dec24d5d2711",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "861341",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.30422",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.30422",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.30422",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.30422",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}

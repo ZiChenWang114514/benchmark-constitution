@@ -1,0 +1,1033 @@
+{
+  "id": "complexif",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "ComplexIF",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "ComplexIF：具有挑战性的多轮、多约束指令遵循基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.29775v1；可核验划分1,245项任务，量表划分1,471项任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.29775v1（2026-11-22）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "语言",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "指令遵循",
+        "多轮对话",
+        "多约束",
+        "可核验与量表评分"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；作者计划将 ComplexIF 用于公开评测，但未公布该基准自身的许可证。构建所用上游基准许可包括 MIT、Apache-2.0 与 CC BY-NC 4.0。论文给出的代码地址在2026年11月25日为空仓库。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.29775",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "论文给出 https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark ，并称计划公开用于评测；2026年11月25日该仓库为空，且未提供说明文件或许可证",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "论文称计划公开用于评测，但2026年11月25日未发现已发布的数据集页面",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "ComplexIF: A Challenging Multi-Turn, Multi-Constraint Instruction-Following Benchmark",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "犹他大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "纽约大学、乔治华盛顿大学、Google DeepMind、宾夕法尼亚大学（据论文作者单位）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Zhichao Xu、Bingsen Chen、Yawei Wang（同等贡献），以及 Tao Li、Haoyu Wang、Dan Roth、Vivek Srikumar",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查语言模型在多轮对话中同时满足多项约束的能力。基准含两个互补划分：可核验划分由程序检查格式约束，量表划分由语言模型评判器检查语气、受众等语义指令。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，IFEval 等常用基准正接近饱和，且多为单轮、约束很少，并通常只评格式约束或只评语义指令，因而不足以反映真实使用中约束分多轮出现、需同时满足、且两类约束常混合的情形。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "可核验划分的种子请求来自 InFoBench、StructFlowBench 与 Multi-IF 的首轮，约束来自 IFBench 测试集；量表划分的量表种子来自 AdvancedIF。用户侧对话由用户模拟语言模型合成，约束被改写入各轮并经程序核对。生成器为 GPT-5.4（1,010项）与 Claude Opus 4.6（235项）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位为犹他大学、纽约大学、乔治华盛顿大学、Google DeepMind 与宾夕法尼亚大学。Zhichao Xu、Bingsen Chen 与 Yawei Wang 为同等贡献。论文未标明通讯作者。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "可核验任务采用 pass@8 可解性过滤：最多抽取八个最终回复，仅当至少一条满足全部约束时保留任务，从而在构建时保证任务可被当时的前沿模型解出。附录指出后来的检查器更新影响了三项任务。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "改写后的用户轮次须由程序确认未改动或遗漏原约束中的数字与引语，否则丢弃。可解性检查后剩2,243项可核验任务，再经长度过滤与平衡子抽样得到最终1,245项。量表划分用确定性检测器标注2,044项、语言模型评判器标注7,959项；主结果对 Claude Opus 4.6、GPT-5.5 与 GPT-OSS 120B 三名评判者的分数取平均。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "可核验划分：1,245项任务、2,132条约束，每项1至3条约束、4至10轮用户对话。量表划分：1,471项任务、10,003个条目，每项中位数6个条目（范围为1至20），1至10轮用户对话，其中529项带系统提示。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "多轮多约束指令遵循：可核验划分为由 Python 程序检查的格式约束；量表划分为由语言模型评判器检查的语义指令。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "作者表示难度主要来自同时满足多条约束，而非对话长度；三条约束时，多数模型大约只保留其单约束通过率的三分之一。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "论文称计划公开用于评测；2026年11月25日官方仓库为空，未见单独的隐藏划分说明。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "任务级通过率（须满足全部约束）与约束级通过率；量表划分另报告条目级满足率。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "可核验约束由 Python 程序判定。量表条目由三名语言模型评判者评分并取平均。图2报告两种划分上的任务级与约束级通过率及95%置信区间。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "评测14个专有与开源权重模型。解码设置见附录 B。作者还在三个可控制推理设置的开源权重模型上研究了推理的作用。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文给出 https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark ；2026年11月25日该仓库为空，未见可用评测脚本。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "可核验划分覆盖一至三条约束、四至十轮用户对话。量表分数依赖评判者，但作者称模型排序保持稳定。新模型只需提供最终回复并用同一检查器与评判器评分，即可与本文结果比较。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本；公开数据发布情况待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-22 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：最强模型 Gemini 3.1 Pro 在可核验划分上仅48.4%的任务满足全部约束，14个模型平均为25.1%；约束级平均通过率为37.5%，仅两个 Gemini 模型超过一半。作者称 Claude Opus 4.6 在量表划分上领先，但没有模型在两个划分上都领先。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文称附录记录了后来检查器更新影响的三项任务。基准计划公开时，先前助手轮次与量表条目由专有模型生成，其使用受提供方条款约束。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：Gemini 3.1 Pro 在可核验划分上任务级通过率为48.4%，为最强模型，14个模型平均为25.1%；约束级平均通过率为37.5%。量表划分上，模型平均满足90.6%的单个量表条目，超过可核验约束率的两倍；Claude Opus 4.6 在量表划分上领先，但没有模型在两个划分上都领先。开源权重中表现最好的 Qwen3.6 27B 已与两个 Sonnet 模型相当。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，覆盖14个专有与开源权重模型。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.29775",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "8005383cfaba560812158fc9e38b3818c4409a18ccf942f4b6613b875f557ef8",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "686406",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.29775",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.29775",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.29775",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.29775",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}

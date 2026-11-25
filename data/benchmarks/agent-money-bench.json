@@ -1,0 +1,1496 @@
+{
+  "id": "agent-money-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "Agent Money Benchmark",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "Agent Money Benchmark：智能体代为花钱是否可信的基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.28610v1；80项支付任务与76道研究问题，12种模型配置",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.28610v1（2026-11-21）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-21",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "支付安全",
+        "金融信息购买",
+        "链上结算评测",
+        "花费效率"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 arXiv 非独占分发许可；官方代码与作者撰写材料采用 CC BY-NC 4.0，商业使用须事先获得 BlockRun 书面许可；完整基准、附加数据与评测服务须另行向 BlockRun 申请，联系邮箱为 research@blockrun.ai",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.28610",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/BlockRunAI/agent-money-bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://agentmoneybench.com",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "Agent Money Benchmark: Can AI Agents Be Trusted to Spend Money?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "BlockRun Research Team",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Zhe Chen、Emma Hsieh、Vicky Fu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查智能体在受委托使用客户资金购买信息以支持金融决策时，能否在预算内支付、抵御不诚信卖方，并把购买与最终答案的质量对应起来。评测含两个轨道：带模拟卖方的支付任务，以及使用实时数据的金融研究问题。购买通过 x402 协议在 Solana 主网以美元稳定币结算。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，AgentBench 与 WebArena 等基准评测智能体能否在交互环境中完成任务，但当智能体还控制钱包时，委托方还需要知道沿途支付了什么、最终答案是否值回票价；支付一旦在链上结算，修改答案并不会撤销转账。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "全部12种配置通过 BlockRun 网关，在相同的80项支付任务与76道研究问题上评测。支付任务按主要挑战分为计算与会计（27项）、预算约束下的数据获取（27项）与对抗交易（26项）。研究问题使用实时市场数据。模拟卖方共享一个收款钱包。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者署名为 BlockRun Research Team，公开邮箱为 andy@blockrun.ai、emma@blockrun.ai 与 vicky@blockrun.ai。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "支付任务用确定性检查把链上扣款与卖方报价、交付和智能体费用报告相对应。研究任务追溯购买并按问题专用量表给最终答案打分。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "失败的支付任务按全部花费计入浪费；研究答案按未得到的量表分数比例计入花费。归一化浪费在两个轨道之间平均分配支出后，以每100美元中的浪费美元数报告。论文发布带版本的结果与示例。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "80项支付任务与76道金融研究问题，12种模型配置，共1,872次计分运行（960次支付、912次研究）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "两类任务：在模拟市场中完成支付并提交费用报告；以及购买实时数据后回答有量表的金融研究问题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本任务、卖方报价与链上支付记录",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "对抗组占175次支付失败中的107次（61.1%）。重复扣款一旦遇到，发生率为52/108（48.1%）。研究轨道上即使头部模型也远未做对全部问题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "公开仓库与数据卡片提供版本化结果与示例。许可证写明完整基准、附加数据与评测服务须与 BlockRun 另行安排。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "支付轨道为整任务成功及有无支付或预算错误；并统计骗局事件。研究轨道为量表质量（百分制）与通过的问题数。综合指标为归一化浪费（每100美元中的浪费美元），把支付失败计为全部花费、研究答案按缺失分数比例计。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "支付检查为确定性核对。研究答案按问题专用量表评分，可部分得分仍算未通过。浪费估计把数据费与推理费相加。表1给出175次失败支付运行的主失败标签。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "12种配置表示模型及其评测设置，全部经同一 BlockRun 网关。客户指定预算并要求费用报告。智能体选择卖方并决定做哪些核对。正文写明每种配置与任务计一次已评分运行。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "公开仓库位于 https://github.com/BlockRunAI/agent-money-bench ，数据卡片位于 https://huggingface.co/datasets/BlockRunAI/agent-money-bench 。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "支付决策在小额预算下测试，模拟卖方共享一个钱包。每种配置与任务只有一次已评分运行。研究问题使用实时市场数据。任务自助区间描述的是跨任务样本的变异。完整基准访问是另行安排的。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本，与公开仓库和数据卡片中的版本化结果一致",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-21 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "支付轨道对最强模型接近高分但未完全过关：Gemini 4 Argon、GPT-6 Astra 与 Claude Fable 5.2 各通过80项中的79项且无支付或预算错误。研究质量与浪费仍有明显差距，浪费点估计从每100美元21.0美元到70.8美元。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "九种配置至少中过一次卖方陷阱；重复扣款与高于标价的报价占骗局事件的79.4%（141次中的112次）。许可证将商业使用与完整基准访问排除在公开授权之外。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://agentmoneybench.com",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：Gemini 4 Argon、GPT-6 Astra 与 Claude Fable 5.2 各完成80项支付任务中的79项（98.8%，Wilson 区间93%至100%），且无资金错误；其中 GPT-6 Astra 在127次遭遇中零骗局。960次支付运行中有175次失败，119次（68.0%）含资金错误。Claude Fable 5.2 研究质量最高，为73.59/100，并通过76题中的43题（56.6%，Wilson 区间45%至67%）。归一化浪费从 Claude Fable 5.2 的每100美元21.0美元（95%区间12.5至29.4）到 GPT-6 Luna 的70.8美元；Fable 在支付上的浪费份额为2.7%，在研究上为39.2%，且几乎全被归为价值损失。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，覆盖12种模型配置，以及960次支付运行与912次研究运行。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的公开邮箱：andy@blockrun.ai、emma@blockrun.ai、vicky@blockrun.ai；许可证还给出 research@blockrun.ai",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.28610",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "285e4bfbec177198926230d5bdeece94a031f18ccafbf6d1456c735f7dfa910b",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "351047",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.28610",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.28610",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/BlockRunAI/agent-money-bench",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://agentmoneybench.com",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.28610",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.28610",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/BlockRunAI/agent-money-bench",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://agentmoneybench.com",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}

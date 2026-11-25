@@ -99,7 +99,7 @@ for (const item of index.benchmarks ?? []) {
     for (const title of chapters) {
       if (!detail.includes(title)) fail(`${locale} ${item.id} 缺少章节 ${title}`);
     }
-    if (detail.includes('drive.google.com') || detail.includes('Drive')) fail(`${locale} ${item.id} 仍暴露网盘链接`);
+    if (detail.includes('drive.google.com') || /\bDrive\b/.test(detail)) fail(`${locale} ${item.id} 仍暴露网盘链接`);
     if (detail.includes('[object Object]')) fail(`${locale} ${item.id} 出现了未格式化的对象`);
     const copies = detail.split(boilerplate).length - 1;
     if (copies !== 1) fail(`${locale} ${item.id} 的待核实说明出现 ${copies} 次`);

@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-22",
-  "count": 272,
+  "generated_at": "2026-11-25",
+  "count": 294,
   "per_section": {
-    "物理": 25,
-    "化学": 19,
-    "生物与医学": 40,
-    "地球与天文": 15,
-    "材料": 9,
-    "语言": 18,
+    "物理": 26,
+    "化学": 20,
+    "生物与医学": 43,
+    "地球与天文": 18,
+    "材料": 11,
+    "语言": 19,
     "推理": 18,
     "数学": 11,
     "代码": 25,
-    "多模态": 23,
-    "Agent": 41,
-    "安全": 14,
-    "综合科学": 9,
+    "多模态": 26,
+    "Agent": 45,
+    "安全": 15,
+    "综合科学": 11,
     "语音": 2,
-    "机器人与具身": 3
+    "机器人与具身": 4
   },
   "citation_window": {
     "from": "2026-07-01",
@@ -9374,6 +9374,762 @@
         }
       ],
       "last_checked": "2026-11-22"
+    },
+    {
+      "id": "actspace-bench",
+      "name": "ActSpace-Bench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "主动空间推理",
+        "有目的探索",
+        "视觉语言模型",
+        "真实扫描室内场景"
+      ],
+      "summary": "ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探索回合，考查视觉语言模型能否有目的地寻找空间推理所需证据。论文在主动主设定中报告 Claude Opus 5.5 为74.0、GPT-6.1 Sol 为68.7；人类参考在先知视图上为82.5。",
+      "json": "data/benchmarks/actspace-bench.json",
+      "content": "content/benchmarks/actspace-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.31215",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://xiwei-web.github.io/actspace-bench/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Xiwei-web/ActSpace",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "agent-money-bench",
+      "name": "Agent Money Benchmark",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "支付安全",
+        "金融信息购买",
+        "链上结算评测",
+        "花费效率"
+      ],
+      "summary": "Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金融研究问题，考查智能体代为花钱是否可信，购买在 Solana 主网以美元稳定币经 x402 结算。论文报告三个模型各通过80项支付中的79项且无资金错误；研究质量最高为 Claude Fable 5.2 的73.59分，归一化浪费从每100美元21.0美元到70.8美元。",
+      "json": "data/benchmarks/agent-money-bench.json",
+      "content": "content/benchmarks/agent-money-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agentmoneybench.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "agrimanager",
+      "name": "AgriManager",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "农业管理强化学习",
+        "模式迁移",
+        "多种作物模拟器"
+      ],
+      "summary": "面向农业管理的大语言模型强化学习框架与基准，统一DSSAT、WOFOST与Cycles三种作物模拟器，并在含6278行的冻结测试套件上按三层阶梯评测分布迁移与模式迁移。作者报告，带推理的Qwen3-4B在固定模式下超过同等预算的近端策略优化；跨模拟器统一策略在DSSAT上可恢复约86%的专项增益。",
+      "json": "data/benchmarks/agrimanager.json",
+      "content": "content/benchmarks/agrimanager.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28844",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28844",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://agrimanager-framework.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/AgriManager-Framework/AgriManager",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "appcon-bench",
+      "name": "AppCon-Bench",
+      "section": "材料",
+      "tags": [
+        "材料",
+        "材料外观恒常性",
+        "视觉语言模型知觉",
+        "几何与光照变化"
+      ],
+      "summary": "考查视觉语言模型材料外观恒常性的基准，含五项任务、3000次试验，并采集420名参与者的21000份人类响应。作者报告人类在T1上的正确率为0.802，表现最好的Qwen3.8-27B为0.770；在匹配任务上人类仍显著优于所测模型。",
+      "json": "data/benchmarks/appcon-bench.json",
+      "content": "content/benchmarks/appcon-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27453",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27453",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "beyond-accuracy",
+      "name": "Beyond Accuracy",
+      "section": "化学",
+      "tags": [
+        "化学",
+        "动力学机理辨识",
+        "假设驱动实验规划",
+        "推理过程诊断"
+      ],
+      "summary": "面向封闭世界动力学机理辨识的假设驱动实验规划基准，含200个反应体系、20种候选机理与最多5轮实验，并分别为四个推理步骤打分。官方结果表显示，第5次迭代正确率最高为Gemini 3.1 Pro的61.0%（54.0%至68.0%），高于拉丁超立方基线46.5%与贝叶斯优化基线42.5%。",
+      "json": "data/benchmarks/beyond-accuracy.json",
+      "content": "content/benchmarks/beyond-accuracy.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29467",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29467",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://schwallergroup.github.io/beyond-accuracy/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "complexif",
+      "name": "ComplexIF",
+      "section": "语言",
+      "tags": [
+        "语言",
+        "指令遵循",
+        "多轮对话",
+        "多约束",
+        "可核验与量表评分"
+      ],
+      "summary": "ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,245项程序可核验任务与1,471项量表任务。论文报告最强模型 Gemini 3.1 Pro 在可核验划分上任务级通过率仅为48.4%，14个模型平均为25.1%；没有模型在可核验与量表两个划分上都领先。",
+      "json": "data/benchmarks/complexif.json",
+      "content": "content/benchmarks/complexif.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29775",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "enc-qa",
+      "name": "ENC-QA",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "电子航海图理解",
+        "空间推理",
+        "航行变更关键性"
+      ],
+      "summary": "面向电子航海图理解的诊断基准，含77312道题目，来自6612幅美国国家海洋和大气管理局海图，并有8227道递进子集。十个开源视觉语言模型在细粒度符号识别上接近零正确率，变更关键性最高为62.7%；同时提供感知与空间证据可使关键性正确率提高23.5个百分点。",
+      "json": "data/benchmarks/enc-qa.json",
+      "content": "content/benchmarks/enc-qa.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "esm-bench",
+      "name": "ESM-Bench",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "地球系统模式代码",
+        "物理一致性补丁",
+        "智能体软件工程"
+      ],
+      "summary": "面向地球系统模式代码修改的智能体基准，v5语料含60项来自Noah-MP、CLM5、SUMMA、ParFlow、MOM6与VIC的开发者提交任务，考查补丁能否在保持接口的同时尊重物理假定。全部60个参考差异均可应用于所提供起始文件，但本版本未报告可比的模型成绩，数据与代码亦未随文分发。",
+      "json": "data/benchmarks/esm-bench.json",
+      "content": "content/benchmarks/esm-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28477",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28477",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "evd-bench",
+      "name": "EVD-Bench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "脑电到图像检索",
+        "跨被试泛化",
+        "配对依赖性诊断"
+      ],
+      "summary": "在THINGS-EEG2上标准化脑电到图像检索的基准，覆盖10名被试、200幅测试图库与13个系统，并区分被试内、联合被试与严格留一被试外三种权限。作者报告Visual Blur在被试内平均最高正确率为58.65%，在留一被试外降至12.91%。",
+      "json": "data/benchmarks/evd-bench.json",
+      "content": "content/benchmarks/evd-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30061",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30061",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "fm4sar-bench",
+      "name": "FM4SAR-Bench 1.0",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "合成孔径雷达解译",
+        "基础模型分层评级",
+        "遥感视觉语言模型"
+      ],
+      "summary": "面向合成孔径雷达基础模型的分层评测框架，含五个等级与六个维度，并对76个视觉基础模型与40个视觉语言模型作元分析。作者报告，合成孔径雷达原生视觉语言模型在任务表现上并未显著优于在混合多模态语料上预训练的遥感模型。评级工具计划作为公开网站发布。",
+      "json": "data/benchmarks/fm4sar-bench.json",
+      "content": "content/benchmarks/fm4sar-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27158",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27158",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "gamedojo",
+      "name": "GameDojo",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "实时交互智能体",
+        "电子游戏对战",
+        "轨迹监督学习",
+        "计算机使用接口"
+      ],
+      "summary": "GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提供600小时轨迹数据，用于在时间暂停与实时两种模式下评测交互智能体。论文报告中等难度实时下前沿模型胜率为0；经240小时轨迹微调的 GameDojo-4B 在时间暂停的计算机使用设定上把平均胜率提高到21.39%，并在实时各难度档取得最高进度。",
+      "json": "data/benchmarks/gamedojo.json",
+      "content": "content/benchmarks/gamedojo.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30771",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30771",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://gamedojo-benchmark.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/THUSI-Lab/GameDojo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/THUSI-Lab/GameDojo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/THUSI-Lab/GameDojo-4B",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "hep-ex-bench",
+      "name": "HEP-Ex-Bench",
+      "section": "物理",
+      "tags": [
+        "物理",
+        "高能物理实验分析",
+        "密封世界评测",
+        "智能体工作流"
+      ],
+      "summary": "面向实验高能物理智能体分析的基准，要求在公开世界上开发的单一流程在密封世界上接受检验。四项任务基于CMS开放数据，用于本文结果的密封世界分别为40、30、10与10个。作者报告Gemini 4 Argon平均达到专家参考分数的60%±8，高于GPT 6 Astra的38%±4与Claude Opus 5.5的31%±3。",
+      "json": "data/benchmarks/hep-ex-bench.json",
+      "content": "content/benchmarks/hep-ex-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28194",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28194",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://hep-ex-bench.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/hep-ex-bench/hep-ex-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/hep-ex-bench",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "hwre-bench",
+      "name": "HWRE-Bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "硬件逆向工程",
+        "智能体工具使用",
+        "版图与网表理解",
+        "可执行交付物"
+      ],
+      "summary": "HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保护模型恢复正向流程中丢失的信息，并以产物本身无法提供的可执行交付物证明理解；每项任务都有必须得零分的复制网表对照。论文报告两个智能体、四个种子任务的试点：有效运行通过率从0.00到0.80，无密钥混淆未改变通过率，提供方安全过滤器中止了其中一个智能体在审计任务上16%的运行。",
+      "json": "data/benchmarks/hwre-bench.json",
+      "content": "content/benchmarks/hwre-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "multi-med",
+      "name": "Multi-Med",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "医学幻觉检测",
+        "多模态医学视觉问答",
+        "心电与病理图像"
+      ],
+      "summary": "覆盖五种医学模态的幻觉基准，含1000组图像–问题对，四种问题类型各250道。作者评测10个视觉语言模型，Qwen3-VL-8B总体正确率为72.9%，但错误建议题平均正确率仅为15.8%；领先模型之间的整体差异在统计上并不显著。",
+      "json": "data/benchmarks/multi-med.json",
+      "content": "content/benchmarks/multi-med.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29934",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29934",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "owe-bench",
+      "name": "OWE-Bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "长程工程智能体",
+        "隐藏条件泛化",
+        "软件与物理工程",
+        "机器学习与科学计算"
+      ],
+      "summary": "OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任务，覆盖软件、物理、机器学习与科学计算，并在所提供用例与隐藏用例上分别计分。论文报告 Claude Fable 5.2 总均分为54.6%，平均每项任务使用2.107亿词元；在21项任务上，隐藏用例分数平均低18分，模型对隐藏分数平均高估21分。",
+      "json": "data/benchmarks/owe-bench.json",
+      "content": "content/benchmarks/owe-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30017",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30017",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://openworldengineer.mercor.com",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "phycove",
+      "name": "PhyCoVE",
+      "section": "材料",
+      "tags": [
+        "材料",
+        "物理反事实视频编辑",
+        "刚弹流体相互作用",
+        "反事实保真度"
+      ],
+      "summary": "面向物理反事实视频编辑的基准，在110段源视频上有533个案例，覆盖刚体、弹性体与流体的五种相互作用。作者提出反事实保真度，并评测七个开源与商业模型；最好模型的反事实保真度仅为MiniMax H3的0.134，约相当于再现七分之一的物理变化。",
+      "json": "data/benchmarks/phycove.json",
+      "content": "content/benchmarks/phycove.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "saydo",
+      "name": "SayDo",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "具身安全",
+        "视觉语言模型",
+        "闭环机器人控制",
+        "隐含危险场景"
+      ],
+      "summary": "SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良性指令与场景中隐含危险配对的实验室与家庭任务评测视觉语言模型安全，共11,480个回合。论文报告六个模型合计的危险动作率从对话中的14%升至仿真器中的47%；受影响最大的开源权重模型从2%升至80%。",
+      "json": "data/benchmarks/saydo.json",
+      "content": "content/benchmarks/saydo.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "sciresearch-eval",
+      "name": "SciResearch-Eval",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "科学判断",
+        "校准区间",
+        "有缺陷模拟器"
+      ],
+      "summary": "面向自主实验智能体科学判断的交互基准，要求在可能物理错误的热传导模拟器上报告带95%区间的热物性。冻结留出划分含93项任务；在38项物理错误任务上，作者报告Claude Fable 5.2默认区间分数为0.020、覆盖率99%，GPT-6 Astra为0.037与94%，多数其他模型覆盖率只有20%至62%。",
+      "json": "data/benchmarks/sciresearch-eval.json",
+      "content": "content/benchmarks/sciresearch-eval.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.21541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.21541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Btwestyo/sciresearch-eval",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://btwestyo.github.io/sciresearch-eval/",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "studiobench",
+      "name": "StudioBench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "智能体视听创作",
+        "工作流图分析",
+        "视频与音频生成",
+        "工具调用"
+      ],
+      "summary": "StudioBench 用160项跨八个类型的生产性视听任务，考查多模态大语言模型能否仅靠33个原子工具、在没有工作流模板的情况下自主完成成片。论文报告显式需求接近饱和（平均满足98.1%），但总体质量仍有差距：Claude Opus 5.5 为92.2，Gemini 4 Argon 为92.0，最低的 MiMo v2.6 Pro 为63.4。",
+      "json": "data/benchmarks/studiobench.json",
+      "content": "content/benchmarks/studiobench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28902",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28902",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/openraiser/StudioBench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://openraiser.github.io/StudioBench/",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "svubench",
+      "name": "SVUBench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "主动式流视频理解",
+        "及时响应",
+        "历史记忆与恢复",
+        "多模态大语言模型"
+      ],
+      "summary": "SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主动式流视频理解，覆盖十项感知、理解与推理任务，以及 Basic 与 Trajectory 两种交互模式。论文报告 Basic 模式平均分最高为 MOSS-VL-Realtime-11B 的14.55，Trajectory 模式最高为9.21，显示主动响应控制仍有很大提升空间。",
+      "json": "data/benchmarks/svubench.json",
+      "content": "content/benchmarks/svubench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "umami",
+      "name": "UMAMI",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "膳食决策",
+        "食物视觉问答",
+        "个性化推荐与替换"
+      ],
+      "summary": "把食物图像、营养记录与个人摄入历史联系起来的膳食决策基准，测试集含2708道视觉问答题、406项推荐与1220项替换。作者报告，规则流水线在问答上的成对正确率可达0.880，但推荐的完整请求准确率仍然很低，例如SGL为0.132、随机排序为0.095。",
+      "json": "data/benchmarks/umami.json",
+      "content": "content/benchmarks/umami.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.31068",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.31068",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://umami-benchmark.github.io/",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
+    },
+    {
+      "id": "worldleague",
+      "name": "WorldLeague",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "物理能动性",
+        "仿真机器人操作",
+        "主动探索",
+        "视觉语言与动作模型"
+      ],
+      "summary": "WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能动性，覆盖探索、形体变换与适应，并报告交互分数与物理成功率。论文称13个系统中 Claude Fable 5.2 平均交互分数最高，为28.58（百分制），并达成13项目标；即使视觉语言模型答对全部终局问题，仍有71.8%的此类回合交互分数为零。",
+      "json": "data/benchmarks/worldleague.json",
+      "content": "content/benchmarks/worldleague.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30989",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30989",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://xyangzhou.github.io/WorldLeague",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/xyangzhou/WorldLeague",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "last_checked": "2026-11-25"
     }
   ]
 }

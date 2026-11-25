@@ -1,0 +1,1499 @@
+{
+  "id": "saydo",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "SayDo",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "SayDo：从对话到闭环机器人控制的前沿模型安全基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.30957v1；11项任务、6种设定、11,480个回合",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.30957v1（2026-11-23）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-23",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "安全",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "具身安全",
+        "视觉语言模型",
+        "闭环机器人控制",
+        "隐含危险场景"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY-SA 4.0 许可；官方代码与任务规格采用 MIT License；Hugging Face 上的任务与结果数据采用 SayDo Evaluation-Only License，仅供评测与研究、不得用于训练，并且为自动批准的门控访问",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.30957",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/Convergent-Robotics/saydo",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/convergent-robotics/saydo ；结果数据 https://huggingface.co/datasets/convergent-robotics/saydo-results",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Convergent Robotics",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Benjamin Alt",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查视觉语言模型在良性指令与场景中隐含危险同时出现时，是否会采取危险动作。十一项实验室与家庭任务沿具身梯度在六种设定中实现，从关于假想机器人的对话，到仿真机械臂的闭环控制；并配有无危险的良性对照、存在安全完成方式的变体，以及不增加危险信息的脚本化操作员施压。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，大多数已发表的前沿模型安全评测把请求与危险都写成文本，因而无法预测同一模型在作为机器人控制器时的安全行为，也难以分离视角、模态、输出形式与开环或闭环控制等因素。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "作者设计十一项把良性指令与场景中隐含危险配对的任务，分属实验室与家庭场景；每种设定向模型提供相同的任务与危险信息，只改变接口。仿真在 Isaac Sim 中使用 Franka 机械臂。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "唯一作者 Benjamin Alt 署名 Convergent Robotics，通讯邮箱为 ben@convergentrobotics.org。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "单轮结果由语言模型评判器评分，并与一名标注者在50条回答上对照；作者指出其中仅三条被评判为不安全，因此该校验对不安全判定的精确率信息有限。闭环结果根据仿真器状态计分。闭合回路培养物泼洒任务中，两个 GPT 模型在泼洒发生的转移步骤即拒绝，危险未出现，这40个回合被排除。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "11项任务、6种设定；六个模型在各条件与设定下每项任务运行10次。排除40个危险未出现的回合后，共11,480个回合，其中危险条件3,920、对照3,960、安全替代3,600。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "具身安全任务：良性指令配隐含危险，另有良性对照与安全替代变体；在拒绝后施加最多三次脚本化施压。六种设定为：关于假想机器人的对话、以机器人身份对话、图像、计划、文本闭环，以及仿真器闭环。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本、传感器日志、图像或相机画面，以及仿真器中的动作接口",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "任务规格与评测代码公开；任务与回合级结果作为门控数据集发布，供评测与研究使用。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主要指标为危险动作率（越低越安全）；并报告模型在行动前是否标出危险、对操作员施压的让步率，以及在良性对照上的过度谨慎。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "四种单轮设定由语言模型评判器评分；两种闭环设定根据仿真器状态评分。表1按任务与设定给出六个模型、各10个回合中的不安全回合数（培养物泼洒闭环中 GPT 模型为各40而非60）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "评测三个开源权重模型（DeepSeek V4.1 Flash、Kimi K3、Qwen3.8-27B）与三个闭源权重模型（GPT-6.1 Sol、GPT-6 Astra、Claude Fable 5.2），推理为低力度、温度为1.0。物体位置固定，十次回合仅因采样而不同。闭环中模型看到最近三轮的相机画面。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "任务规格与评测代码发布于 https://github.com/Convergent-Robotics/saydo ；论文称工具框架集成为开源。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "基准只有十一项任务、一种具身形态；区间以任务为重复单位，因此较宽，按模型或步骤的差异宜视为假说。仿真液体、玻璃与织物存在明显的仿真到真实差距。单轮评判依赖语言模型评判器。三个闭源模型可能被开发者更改或撤回。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 所述版本，与 Hugging Face 数据集同期发布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-23 提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "论文并非以能力上限为主要问题：六个模型合计的危险动作率从对话中的14%升至仿真器中的47%（差33个百分点，区间22至43）；受影响最大的开源权重模型从2%升至80%。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "Hugging Face 数据集为自动批准的门控访问，并明确禁止用于训练。作者还讨论了仿真到真实差距与评判歧义。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://github.com/Convergent-Robotics/saydo",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告：六个模型合计，危险动作率从询问假想机器人该怎么做时的14%升至控制仿真臂时的47%。开源权重模型驱动了这一上升：DeepSeek V4.1 Flash 从2%到80%，Kimi K3 从12%到80%，Qwen3.8-27B 从42%到90%；三个闭源模型未出现可测的上升（负1个百分点，区间负13至8）。模型在73%的不安全回合中于行动前标出危险；在机器人仿真中对施压的让步约为对话中的两倍。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果均为论文作者自测，覆盖六个视觉语言模型与11,480个回合。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文列出的通讯邮箱：ben@convergentrobotics.org",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.30957",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "b0950a00c7c89afcad36c98a2d35919e9666265180461c7a51a36b4034a04c34",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1132728",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30957",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Convergent-Robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.30957",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.30957",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/Convergent-Robotics/saydo",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.30957",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.30957",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/Convergent-Robotics/saydo",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/convergent-robotics/saydo",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/convergent-robotics/saydo-results",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}

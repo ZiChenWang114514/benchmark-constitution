@@ -1,0 +1,1496 @@
+{
+  "id": "phycove",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "PhyCoVE",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "PhyCoVE：跨多种材料动力学的物理反事实视频编辑基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.29184v1；533个案例、110段源视频",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.29184v1（2026-11-22）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-22",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "材料",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "物理反事实视频编辑",
+        "刚弹流体相互作用",
+        "反事实保真度"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；官方代码仓库与Hugging Face数据集均为MIT许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.29184",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/Hammour-steak/PhyCoVE",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://phycove.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "复旦大学可信具身智能研究院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Conghan Yue、Yuanjie Chen（二人同等贡献）、Yunyan Xiao、Zeyu Peng、Xingsong Ye、Ya Gao、Yanglin Huang、WeiYao Zhang、Yue Han；通讯作者 Zhineng Chen、Yu-Gang Jiang",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查视频编辑模型能否根据源视频与在指定执行帧给出的语言物理编辑，生成此后场景如何演化的反事实视频，覆盖刚体、弹性体与流体及其五种相互作用，并区分移除物体、改变物理量与插入新物体三类编辑",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文指出，已有带反事实目标视频的评测主要覆盖物体移除或特定刚体运动，而真实场景还包含弹性变形、流体以及刚弹流之间的相互作用，采集视频也难以只让编辑成为两段视频的唯一差异",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "模拟案例由语言模型提出场景设计，编码智能体用适配各材料的求解器与基于物理的渲染搭建，并从源场景状态模拟每次编辑，各阶段经人工检查；真实案例在同一机位连续拍摄编辑前后。附录统计为模拟集508例、真实集25例",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自复旦大学可信具身智能研究院",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "模拟流程的每一阶段均经人工检查；反事实保真度与人类偏好胜率的一致性用Kendall τ与Spearman ρ报告，其中反事实保真度与人类偏好胜率的τ为0.90、ρ为0.96",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "反事实保真度对重编码的目标视频副本得到0.960，对源视频副本得到0.004；改变物理量时还要求测量在重编码副本上可恢复",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文未另述针对模型预训练语料的去污染程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "110段源视频上的533个案例：刚体–刚体249、刚体–弹性164、刚体–流体85、弹性–流体21、弹性–弹性14；编辑类型为移除178、改变物理量334、插入21；其中470例在第一帧执行，63例在更晚的帧执行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "条件视频编辑：输入源视频与语言描述的物理编辑，输出反事实视频，并以目标视频为对照",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "视频、文本编辑指令与物理状态标注",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语指令；官方数据集卡还标注中文",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "论文附录称将按所述格式发布全部110段源视频、533段目标视频及评测代码；2026-11-25已在GitHub与Hugging Face上公开可访问",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "反事实保真度、编辑依从、物理合理性、二者同时达到阈值的联合比例，以及掩膜交并比、峰值信噪比、结构相似性、感知损失与视频特征距离；并报告人类偏好胜率",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "反事实保真度为各物理量分数的均值并裁剪到负1到1，1表示完全再现由源到目标的物理变化，0表示保持源视频行为；模型分数对其视频等权平均",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "论文附录给出各商业与开源模型的查询设置；商业接口查询于2026年11月进行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "官方代码仓库与数据集提供评测代码与资源",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "视觉保真指标与人类偏好的相关较弱；模型主要改变场景外观而很少改变其演化方式，因此仅比较像素指标会误导",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "Hugging Face上的PhyCoVE数据集，与论文v1所述533例一致",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-22提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：即使最好的模型也只再现约七分之一的物理变化，最高反事实保真度为MiniMax H3的0.134",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://phycove.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表2报告七个模型的结果：人类偏好胜率最高为Seedance 2.5的59.4%，反事实保真度最高为MiniMax H3的0.134；Seedance 2.5的反事实保真度为0.126，Wan 3.0为0.113，Kling 4.0为0.107。作者写明即使最好的模型也只再现约七分之一的物理变化。上述数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果为论文作者对七个开源与商业视频编辑模型的评测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "官方主页公布的邮箱：chyue25@m.fudan.edu.cn；通讯作者邮箱待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.29184",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "e37a3a8f2d81ab734e46bd308f0d3025e317271d03bb06339b696e98debacb1a",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "9939837",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29184",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://phycove.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Hammour-steak/PhyCoVE",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.29184",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.29184",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://phycove.github.io/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/Hammour-steak/PhyCoVE",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.29184",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.29184",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://phycove.github.io/",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://github.com/Hammour-steak/PhyCoVE",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ccmoony/PhyCoVE",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}

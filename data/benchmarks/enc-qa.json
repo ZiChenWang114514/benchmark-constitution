@@ -1,0 +1,803 @@
+{
+  "id": "enc-qa",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "ENC-QA",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "ENC-QA：电子航海图上视觉语言模型的诊断基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2611.27858v1；77312道题目，来自6612幅美国国家海洋和大气管理局电子航海图",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2611.27858v1（2026-11-20）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-20",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "section": {
+      "value": "地球与天文",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "电子航海图理解",
+        "空间推理",
+        "航行变更关键性"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可；数据与代码许可证未公布",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.27858",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "明尼苏达大学双城分校与橡树岭国家实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Jiyoon Pyo、Jacob Arndt、Yao-Yi Chiang、Dalton Lunga",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "手稿由UT-Battelle根据美国能源部合同DE-AC05-00OR22725撰写；作者还感谢提供计算服务器的实验室，该服务器部分由美国国家科学基金会CAREER奖2340338（负责人Adam Charles）与美国国立卫生研究院生物医学成像与生物工程研究所项目R01EB037653资助",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "考查视觉语言模型在电子航海图上的细粒度航海要素识别、基于要素的空间推理，以及把感知与空间证据用于判断海图变更航行意义的能力，分为海图感知、空间推理、联合感知与空间推理、应用四类",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，尽管视觉语言模型为海图解释提供了可能，但对细粒度航海要素识别、海图空间推理，以及把航海知识用于评估海图更新的系统评测仍然不足",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "77312道题目由6612幅美国国家海洋和大气管理局电子航海图派生；其中8227道构成递进子集，把选定的海图变更案例分解为从变化检测到关键性评估的一系列相联问题",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者来自明尼苏达大学双城分校与橡树岭国家实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "在8646个需要专家审查的变更关键性案例上，初审与资深审稿人在8118例（93.9%）上一致，Cohen κ为0.862；对99个需语义判断的模型回答，两名人工标注者在93例上一致，κ为0.840，评判模型与人类共识在其中87例上一致（93.5%，κ为0.827）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "离散文本回答先做规范化精确匹配；数值距离题在相对误差10%内视为正确；无法确定性匹配的自由表述由评判模型判定，并与人工共识对照",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文未另述针对模型预训练语料的去污染程序",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "77312道题目，来自6612幅电子航海图；其中8227道为递进子集",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "四类能力下的多项子任务，包括孤立与上下文符号识别、符号–文本关联、拓扑、度量与方向空间推理、基于路径与要素空间关系的联合题，以及航行方向、通行许可与变更关键性等应用题",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "海图栅格图像与英语问答文本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英语",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "孤立与上下文符号识别上模型正确率接近零；多数模型的变更关键性正确率接近50%随机基线",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "论文未给出数据或代码的发布地址",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "各类及子任务正确率；数值题使用平均绝对百分比误差并在10%相对误差内计为正确；变更关键性另在控制证据条件下报告百分点增益",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "先从指定答案标签中抽取回答再匹配；需要语义判断的回答由GPT-5.6 Sol评判；零样本评测温度为0、关闭采样，并使用统一的答案格式说明与输出长度上限",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "评测10个开源权重视觉语言模型的固定检查点，尽量选择总参数约300亿或最大可用变体，全部为零样本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "没有单一模型在所有子任务上持续领先；类别级正确率会掩盖符号识别上接近零的细粒度失败；即使同时提供感知与空间证据，变更关键性仍只有81.0%",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文v1所述版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-11-20提交",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未饱和：孤立符号识别正确率接近零；变更关键性最高仅为62.7%，多数模型接近50%随机水平",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文表1报告十个开源权重模型的零样本结果。符号识别正确率接近零，例如Qwen3.8-27B在孤立符号识别上为0.2%。变更关键性最高为Ovis2.6-30B-A3B的62.7%，多数模型接近50%随机基线。应用类平均正确率最高为LLaVA-OneVision-7B的65.6%，空间推理类平均最高为Qwen3.8-27B的59.4%。在递进子集上，同时提供感知与空间证据使变更关键性正确率提高23.5个百分点至81.0%，无关证据则下降7.8个百分点。上述数字均为作者自测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果为作者对10个开源权重视觉语言模型的零样本评测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文所列邮箱：py000005@umn.edu、yaoyi@umn.edu、arndtjw@ornl.gov、lungadd@ornl.gov",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.27858",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "a706f64f482fd653e81215fd1f3045956b63ca731ed417b338e8011fa0355c85",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "5276045",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.27858",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.27858",
+          "accessed": "2026-11-25"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.27858",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.27858",
+        "accessed": "2026-11-25"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-11-25",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.27858",
+        "accessed": "2026-11-25"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2611.27858",
+        "accessed": "2026-11-25"
+      }
+    ]
+  }
+}
