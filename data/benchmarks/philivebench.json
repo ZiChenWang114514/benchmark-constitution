@@ -1,0 +1,815 @@
+{
+  "id": "philivebench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "PhiLiveBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "PhiLiveBench：在智能体框架中评测地球观测大模型",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.03735v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.03735v1（2026-12-02）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-02",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "地球与天文",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "地球观测",
+        "实时数据源",
+        "工具调用"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.03735",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "欧洲空间局 Φ-lab（ESRIN）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "partners": {
+      "value": "北卡罗来纳州立大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Riccardo D’Ercole、Kaushik Pillalamarri、Eva Gmelich Meijling（三人同等贡献）、Chiara Maria Cocchiara、Ranga Raju Vatsavai、Nicolas Longépé",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "检索异构地球观测数据、协调专门工具、执行多步分析并解释科学输出；结果按答案类型评分，轨迹另行计分",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为既有基准常依赖静态环境，或把执行轨迹与最终答案分开评，因而难以评估在真实地球观测资源上工作的智能体",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "261项人工核验任务",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "单智能体与多智能体地球观测分析，信息源分为实时、依赖快照和固定三类",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "地球观测数据、工具调用与文本答案或生成物",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "实时数据源会随访问时刻变化；论文写明保存的轨迹不能保证精确复现",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.03735v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-12-02 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "论文报告最好总体元分数为0.856（满分2）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "在论文表3中，DeepSeek-V4-Flash-Vision-Exp 的总体元分数为0.856（0–2），其后为 Qwen3.6-27B 的0.790、Mistral-Small-4 的0.717、MiMo-V2.6-Flash 的0.699、MistralLarge 的0.650",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "分数是论文作者在其智能体框架中的结果。论文同时写明外部服务会变化，因此它主要衡量运行可靠性，而不是静止不变的榜",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.03735",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "64bec1b884cdfed52b42e6215bbc35bfbde2ce2057927c3523d4e68ace114da8",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "926735",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.03735",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.03735",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.03735",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.03735",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

@@ -1,5 +1,19 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-11 更新
+
+快照日期：2026-12-11。排名对照日是 2026-11-19。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进三家：MiniMax M4（2026-12-04）、Amazon Ergo-1.0（2026-12-01）、GLM-5.4（2026-11-23）。移出窗口的是 Claude Sonnet 5.5 之前的 GPT-6 Sol、Claude Opus 5.5 和 GPT-6 Astra。Qwen4-35B-A3B（2026-12-04）和 Muse Ember 1.1（2026-12-08）已读官方页，按轻量或效率档排除，不占窗口名额。
+
+仓库里没有 `mentions.json`。2026-11-19 窗口的计分提及是从当时已发布的 `heat.json` 版本标签恢复的，位置记的是快照，不是原始页码或图表坐标。2026-11-19 之后的新提及来自本次打开的官方博客、模型卡和技术报告。GLM-5.4 旗舰没有公开评分表，博客里的 GPQA-Diamond 与 MMLU-Pro 只出现在 30B 对照中，记为不计分。
+
+前 10（2026-12-11）：AutomationBench-AA 17、Terminal-Bench 17、Agents’ Last Exam 15、Terminal-Bench-Science 14、DeepSWE 12、HealthBench 12、OSWorld 12、Humanity’s Last Exam 11、ProgramBench 11、Harvey's Legal Agent Benchmark 10。
+
+未当作已发布模型写入的缺口：OpenAI 没有公开 GPT-6.3；Anthropic 没有公开 Opus 5.6 或 Sonnet 5.6；DeepSeek 更新日志停在 2026-11-13 的应用接口，没有新的旗舰 checkpoint，且有报道称负责人否认 V4.2/V5 即将发布；xAI 文档在本次检索中仍停在 Grok 4.7。这些都不是否定未来发布，只是本次没有可引用的首发页。
+
+## 2026-11-07 快照（历史）
+
 快照日期：2026-11-07。**暂定/可复核下界，不是已证明全球完整的最新20清单。**
 
 20个模型；240个规范化benchmark家族；2456条来源/位置提及（计入2283，排除173）。所有数字为当前缓存证据的统计。

@@ -1,0 +1,1049 @@
+{
+  "id": "roboexam",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "RoboExam",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "RoboExam：视觉语言、世界模型与机器人策略的共享任务基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.15228v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.15228v1（2026-12-09）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-09",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "机器人与具身",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "共享操作任务",
+        "视觉语言",
+        "动作条件世界模型"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.15228",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/roboquiz/roboquiz",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/roboquiz/roboquiz",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://roboquiz.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "RoboExam: A Shared-Task Benchmark for Robotic Components and Systems",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在共享操作任务上分别看视觉语言推理、动作结果预测和机器人控制，以便比较部件强弱并追踪输出如何进入执行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文写明视觉语言模型、动作条件世界模型和机器人策略通常在不同任务和条件下分开评测，因此难以比较，也难以追踪部件输出如何影响执行",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "question_types": {
+      "value": "三条仿真赛道：视觉语言智能体、动作条件世界模型、机器人策略",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "视觉、动作与机器人控制",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.15228v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-12-09 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "本次阅读了论文摘要与所给链接，未逐项抄录分数",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "档案记录赛道设置；分数表本次未抄录",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/roboquiz/roboquiz/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.15228",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "b3eeb67738e9c9995075be81a4ef8a59415fa9290236a6ee0da173cc6cf5378f",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "20792766",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/roboquiz/roboquiz",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/roboquiz/roboquiz",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

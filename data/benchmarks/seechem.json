@@ -1,0 +1,1046 @@
+{
+  "id": "seechem",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "SeeChem",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "SeeChem：面向视觉语言模型三维化学推理的诊断基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.14655v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.14655v1（2026-12-09）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-09",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "化学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "三维分子",
+        "立体化学",
+        "构象与反应几何"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.14655",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "https://seechem.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "SeeChem: A Diagnostic Benchmark for 3D Chemical Reasoning in Vision-Language Models",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "中山大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "partners": {
+      "value": "山东师范大学、南洋理工大学、牛津大学、华为技术有限公司、鹏城实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Mingxian Li、Kun Xiang、Xiao Dong（三人同等贡献；Xiao Dong 为通讯作者之一）、Haoyuan Li、Zhen-Hua Zhao、Jingbin Tan、Terry Jingchen Zhang、Haiyang Hu、Yangle Fang、Kunkun Liu、Changzheng Zhang、Dandan Tu（通讯作者）、Xiaodan Liang（通讯作者）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在共享分子实例上分三阶段考查空间关系识别、化学规则应用和整合化学推理，覆盖立体化学（CIP 优先级与 Re/Si 面）以及构象和反应几何（扭转偏好、E2 反叠几何、Bürgi–Dunitz 进攻角）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文写明既有化学基准主要覆盖分子图、二维结构、谱学和实验流程，三维分子推理仍然不足",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "同一分子母体锚定数道共享结构与几何上下文的题目",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "作者单位包括中山大学、山东师范大学、南洋理工大学、牛津大学、华为与鹏城实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "320个分子母体；1580道空间关系识别题、2241道化学规则应用题、1600道整合化学推理题",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "三阶段诊断题：空间关系识别、化学规则应用、整合化学推理",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "三维分子视觉输入与文本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.14655v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-12-09 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文评测13个视觉语言模型（2个闭源、11个开源），并称观察到碎片化的三维分子推理。本次未逐格抄录各模型分数",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果为作者对13个视觉语言模型的评测描述，不是独立维护的公开排行榜",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.14655",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "c92a8739312f7bf2a26ac5a3c3496b08c87e9974dd7d266a35a5e1991267837d",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "4270346",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://seechem.github.io/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://seechem.github.io/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

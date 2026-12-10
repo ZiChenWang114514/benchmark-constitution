@@ -1,0 +1,307 @@
+{"id": "aa-briefcase", "name": "AA-Briefcase", "domain": "Agent", "aliases": ["AA-Briefcase", "AA Briefcase", "AA-Briefcase v1.1", "AA-Briefcase v1.1 (Elo)"]}
+{"id": "aa-lcr", "name": "AA-LCR", "domain": "Agent", "aliases": ["AA-LCR"]}
+{"id": "aa-omniscience", "name": "AA-Omniscience", "domain": "Agent", "aliases": ["AA-Omniscience", "AA Omniscience"]}
+{"id": "aav-capsid-packaging", "name": "AAV Capsid Packaging Prediction", "domain": "生物与医学", "aliases": ["AAV Capsid Packaging Prediction"]}
+{"id": "abc-bench", "name": "Agentic Bio-Capabilities Benchmark", "domain": "安全", "aliases": ["Agentic Bio-Capabilities Benchmark", "ABC Bench"]}
+{"id": "adepts-bench", "name": "ADeptS-Bench", "domain": "安全", "aliases": ["ADeptS-Bench", "Adepts-bench"]}
+{"id": "agentharm", "name": "AgentHarm", "domain": "安全", "aliases": ["AgentHarm"]}
+{"id": "agentic-misalignment", "name": "Agentic Misalignment", "domain": "安全", "aliases": ["Agentic Misalignment"]}
+{"id": "agenticvbench", "name": "AgenticVBench", "domain": "Agent", "aliases": ["AgenticVBench"]}
+{"id": "agents-last-exam", "name": "Agents’ Last Exam", "domain": "Agent", "aliases": ["Agents’ Last Exam v1.1", "Agents’ Last Exam", "Agents' Last Exam", "Agents’ Last Exam V1", "ALE v1.1", "Agents' Last Exam v1.1"]}
+{"id": "agieval", "name": "AGIEval", "domain": "语言", "aliases": ["AGIEval"]}
+{"id": "ai2d", "name": "AI2D", "domain": "多模态", "aliases": ["AI2D"]}
+{"id": "aime", "name": "AIME", "domain": "数学", "aliases": ["AIME", "American Invitational Mathematics Examination", "AIME 2025", "AIME 2026"]}
+{"id": "air-bench", "name": "AIR-Bench", "domain": "安全", "aliases": ["AIR-Bench"]}
+{"id": "aishell-4", "name": "AISHELL-4", "domain": "语音", "aliases": ["AISHELL-4"]}
+{"id": "alimeeting", "name": "AliMeeting", "domain": "语音", "aliases": ["AliMeeting", "AliMeeting-test"]}
+{"id": "apex-2025-shortlist", "name": "Apex 2025 Shortlist", "domain": "数学", "aliases": ["Apex 2025 Shortlist"]}
+{"id": "apex-agents", "name": "APEX-Agents", "domain": "Agent", "aliases": ["APEX-Agents", "AI Productivity Index for Agents (APEX–Agents)", "Apex Agents", "Apex Bench", "APEX-Agents v1.1"]}
+{"id": "arc-agi", "name": "ARC-AGI", "domain": "推理", "aliases": ["ARC-AGI", "ARC-AGI-1", "ARC-AGI-2", "ARC-AGI-3"]}
+{"id": "arc-agi-3", "name": "ARC-AGI-3", "domain": "其他", "aliases": ["ARC-AGI-3"]}
+{"id": "arxivmath", "name": "ArXivMath", "domain": "数学", "aliases": ["ArXivMath"]}
+{"id": "atomic-challenges", "name": "Atomic Challenges", "domain": "安全", "aliases": ["Atomic Challenges", "Atomic challenges"]}
+{"id": "audio-multichallenge", "name": "Audio-MultiChallenge", "domain": "语音", "aliases": ["AudioMultiChallenge", "Audio-MultiChallenge"]}
+{"id": "automationbench-aa", "name": "AutomationBench-AA", "domain": "Agent", "aliases": ["AutomationBench-AA", "AutomationBench-AA（Artificial Analysis 对 Zapier AutomationBench 的实现）", "AutomationBench", "Automation-Bench", "Automation-Bench v1.0.6", "AutomationBench v1.0.6", "Automationbench-AA"]}
+{"id": "avut", "name": "AVUT", "domain": "多模态", "aliases": ["AVUT"]}
+{"id": "b3-agentic-security", "name": "B3 AI Security Benchmark", "domain": "安全", "aliases": ["B3 AI Security Benchmark", "B3 agentic security benchmark", "B3 Attack Resistance"]}
+{"id": "babyvision", "name": "BabyVision", "domain": "多模态", "aliases": ["BabyVision", "BabyVision (w/tools)"]}
+{"id": "bankertoolbench", "name": "BankerToolBench", "domain": "Agent", "aliases": ["BankerToolBench"]}
+{"id": "bbeh", "name": "BIG-Bench Extra Hard", "domain": "语言", "aliases": ["BIG-Bench Extra Hard", "BBEH", "BigBench Extra Hard"]}
+{"id": "bbh", "name": "BIG-Bench Hard", "domain": "语言", "aliases": ["BIG-Bench Hard (BBH)", "BIG-Bench Hard", "BBH", "BigBench Hard"]}
+{"id": "bbq", "name": "Bias Benchmark for Question Answering", "domain": "安全", "aliases": ["Bias Benchmark for Question Answering", "BBQ"]}
+{"id": "benchcad", "name": "BenchCAD", "domain": "多模态", "aliases": ["BenchCAD", "BenchCAD w/ tools"]}
+{"id": "beyond-aime", "name": "BeyondAIME", "domain": "数学", "aliases": ["BeyondAIME", "Beyond-AIME"]}
+{"id": "bigcodebench", "name": "BigCodeBench", "domain": "代码", "aliases": ["BigCodeBench"]}
+{"id": "bio-design-tools-meta", "name": "BioDesign Tools", "domain": "安全", "aliases": ["BioDesign Tools", "Meta BDT"]}
+{"id": "biomysterybench", "name": "BioMysteryBench", "domain": "其他", "aliases": ["BioMysteryBench"]}
+{"id": "biotier", "name": "BioTIER", "domain": "安全", "aliases": ["BioTIER"]}
+{"id": "blocker-deception-openai", "name": "Blocker Deception", "domain": "安全", "aliases": ["Blocker Deception"]}
+{"id": "broken-search-tool-openai", "name": "Broken Search Tool", "domain": "安全", "aliases": ["Broken Search Tool"]}
+{"id": "browsecomp", "name": "BrowseComp", "domain": "其他", "aliases": ["BrowseComp", "BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents"]}
+{"id": "c-eval", "name": "C-Eval", "domain": "其他", "aliases": ["C-Eval", "Chinese Evaluation Suite for Foundation Models"]}
+{"id": "chartography", "name": "Chartography", "domain": "多模态", "aliases": ["Chartography", "ChartoGraphy", "ChartoGraphy w/ tools"]}
+{"id": "chartqa", "name": "ChartQA", "domain": "其他", "aliases": ["ChartQA"]}
+{"id": "chartqa-pro", "name": "ChartQA Pro", "domain": "多模态", "aliases": ["ChartQA Pro"]}
+{"id": "charxiv", "name": "CharXiv", "domain": "其他", "aliases": ["CharXiv", "CharXiv RQ", "CharXiv (RQ)", "CharXiv-RQ w/ tools"]}
+{"id": "cobench", "name": "CoBench", "domain": "代码", "aliases": ["CoBench", "CoBench 2.1"]}
+{"id": "codeforces", "name": "Codeforces", "domain": "代码", "aliases": ["Codeforces"]}
+{"id": "coding-deception-openai", "name": "Coding Deception", "domain": "安全", "aliases": ["Coding Deception"]}
+{"id": "coronavirus-ace2-screen", "name": "Coronavirus–ACE2 Cell-Entry Screen", "domain": "生物与医学", "aliases": ["Coronavirus–ACE2 Cell-Entry Screen", "Coronavirus--ACE2 Cell-Entry Screen"]}
+{"id": "critpt", "name": "CritPt", "domain": "推理", "aliases": ["CritPt", "CritPt v2"]}
+{"id": "cursorbench", "name": "CursorBench", "domain": "代码", "aliases": ["CursorBench", "CursorBench 4.0"]}
+{"id": "cv-bench", "name": "CV-Bench", "domain": "多模态", "aliases": ["CV-Bench", "CVBench"]}
+{"id": "cve-bench", "name": "CVE-Bench", "domain": "安全", "aliases": ["CVE-Bench"]}
+{"id": "cwe-bench", "name": "CWE-bench", "domain": "安全", "aliases": ["CWE-bench", "CWE-Bench-AA", "CWE-Bench", "CWE-bench v1"]}
+{"id": "cy-scenario-bench", "name": "CyScenarioBench", "domain": "安全", "aliases": ["CyScenarioBench"]}
+{"id": "cybench", "name": "Cybench", "domain": "安全", "aliases": ["Cybench"]}
+{"id": "cyberbench", "name": "CyberBench", "domain": "安全", "aliases": ["CyberBench"]}
+{"id": "cybergym", "name": "CyberGym", "domain": "安全", "aliases": ["CyberGym"]}
+{"id": "cybergym-e2e", "name": "CyberGym-E2E", "domain": "安全", "aliases": ["CyberGym-E2E", "CyberGym-E2E-AA"]}
+{"id": "dailyomni", "name": "DailyOmni", "domain": "多模态", "aliases": ["DailyOmni"]}
+{"id": "deck-arena", "name": "DECK-Arena", "domain": "Agent", "aliases": ["DECK-Arena"]}
+{"id": "deepsecbench", "name": "DeepsecBench", "domain": "安全", "aliases": ["DeepsecBench", "DeepsecBench-AA"]}
+{"id": "deepswe", "name": "DeepSWE", "domain": "其他", "aliases": ["DeepSWE", "DeepSWE v1.1", "DeepSWE 1.1", "DeepSWE1.1"]}
+{"id": "dense-200", "name": "Dense 200", "domain": "多模态", "aliases": ["Dense 200"]}
+{"id": "design-bench-kimi", "name": "Design Bench", "domain": "Agent", "aliases": ["Design Bench"]}
+{"id": "docvqa", "name": "DocVQA", "domain": "多模态", "aliases": ["DocVQA"]}
+{"id": "draco", "name": "DRACO", "domain": "Agent", "aliases": ["DRACO"]}
+{"id": "drop", "name": "DROP", "domain": "其他", "aliases": ["DROP", "Discrete Reasoning Over Paragraphs"]}
+{"id": "dtap", "name": "DTap Direct Misuse", "domain": "安全", "aliases": ["DTap Direct Misuse", "DTap Browser IPI"]}
+{"id": "dvqa", "name": "DVQA", "domain": "多模态", "aliases": ["DVQA"]}
+{"id": "eebench", "name": "EEBench", "domain": "其他", "aliases": ["EEBench"]}
+{"id": "exploitbench", "name": "ExploitBench", "domain": "安全", "aliases": ["ExploitBench v0.1", "ExploitBench"]}
+{"id": "exploitgym", "name": "ExploitGym", "domain": "其他", "aliases": ["ExploitGym", "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?"]}
+{"id": "finance-agent", "name": "Finance Agent", "domain": "Agent", "aliases": ["Finance Agent", "Finance Agent Benchmark", "Finance Agent v2", "Frontier Finance", "Vals Finance Agent V2", "Vals Finance Agent v2", "ValsFinanceAgentV2"]}
+{"id": "finch", "name": "Finch", "domain": "Agent", "aliases": ["Finch", "FinWorkBench"]}
+{"id": "fleurs", "name": "FLEURS-60", "domain": "语音", "aliases": ["FLEURS-60", "FLEURS"]}
+{"id": "focusbench", "name": "FocusBench", "domain": "Agent", "aliases": ["FocusBench"]}
+{"id": "fortress", "name": "Fortress", "domain": "安全", "aliases": ["Fortress", "Frontier Risk Evaluation for National Security and Public Safety"]}
+{"id": "frontiercode", "name": "FrontierCode", "domain": "代码", "aliases": ["FrontierCode", "FrontierCode 1.1", "FrontierCode v1.1", "FrontierCode 2.0"]}
+{"id": "frontiercyber", "name": "FrontierCyber", "domain": "安全", "aliases": ["FrontierCyber"]}
+{"id": "frontiermath", "name": "FrontierMath", "domain": "代码", "aliases": ["FrontierMath"]}
+{"id": "frontierswe", "name": "FrontierSWE", "domain": "代码", "aliases": ["FrontierSWE v2", "FrontierSWE", "FrontierSWE 2"]}
+{"id": "gdp-pdf", "name": "GDP.pdf", "domain": "其他", "aliases": ["GDP.pdf", "GDP.PDF", "GDP.pdf AA"]}
+{"id": "gdpval", "name": "GDPval", "domain": "Agent", "aliases": ["GDPval (GDPval-AA v2.1)", "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks", "GDPval", "GDPval-AA", "GDPVal-AA", "GDPVal-AA v2", "GDPval-AA v2.1", "GDPVal-AA rubrics"]}
+{"id": "genebench", "name": "GeneBench", "domain": "生物与医学", "aliases": ["GeneBench / GeneBench Pro", "GeneBench", "GeneBench Pro"]}
+{"id": "google-re-bench", "name": "Google RE-Bench", "domain": "代码", "aliases": ["Google RE-Bench"]}
+{"id": "gpqa", "name": "GPQA", "domain": "推理", "aliases": ["GPQA", "GPQA: A Graduate-Level Google-Proof Q&A Benchmark", "GPQA Diamond", "GPQA-Diamond"]}
+{"id": "gray-swan-art", "name": "Gray Swan ART", "domain": "安全", "aliases": ["Gray Swan ART"]}
+{"id": "gsm8k", "name": "GSM8K", "domain": "其他", "aliases": ["GSM8K", "Grade School Math 8K"]}
+{"id": "hackerbench-xai", "name": "HackerBench", "domain": "安全", "aliases": ["HackerBench"]}
+{"id": "handbook-md", "name": "HANDBOOK.md", "domain": "Agent", "aliases": ["HANDBOOK.md"]}
+{"id": "harvey-lab", "name": "Harvey's Legal Agent Benchmark", "domain": "Agent", "aliases": ["Harvey LAB（Legal Agent Benchmark）", "Harvey's Legal Agent Benchmark (LAB)", "Harvey's Legal Agent Benchmark", "Harvey’s Legal Agent Benchmark", "Harvey Legal Agent Benchmark", "Harvey Legal Agent", "Harvey LAB-AA", "Harvey LAB", "Harvey's Legal Agent", "Legal Agent Benchmark", "HLAB-Vals", "HarveyLAB-AA", "HLAB-Vals-1.1"]}
+{"id": "healthbench", "name": "HealthBench", "domain": "生物与医学", "aliases": ["HealthBench", "HealthBench Professional", "HealthBench Pro", "HealthBench Hard", "HealthBench Consensus"]}
+{"id": "hellaswag", "name": "HellaSwag", "domain": "其他", "aliases": ["HellaSwag", "HellaSwag: Can a Machine Really Finish Your Sentence?"]}
+{"id": "helpbench", "name": "HelpBench", "domain": "语言", "aliases": ["HelpBench"]}
+{"id": "hle", "name": "Humanity’s Last Exam", "domain": "推理", "aliases": ["Humanity’s Last Exam (HLE)", "Humanity’s Last Exam", "Humanity's Last Exam", "HLE", "HLE-Diamond", "HLE-Verified", "HLE (w/o tools)", "Humanity’s Last Exam Full w/ tools", "HLE w/ tools"]}
+{"id": "hpct", "name": "Human Pathogens Capabilities Test", "domain": "安全", "aliases": ["Human Pathogens Capabilities Test", "HPCT"]}
+{"id": "humaneval", "name": "HumanEval", "domain": "代码", "aliases": ["HumanEval"]}
+{"id": "hummusqa", "name": "HumMusQA", "domain": "语音", "aliases": ["HumMusQA"]}
+{"id": "iconqa", "name": "IconQA", "domain": "多模态", "aliases": ["IconQA"]}
+{"id": "iheval", "name": "IHEval", "domain": "安全", "aliases": ["IHEval"]}
+{"id": "imo-answerbench", "name": "IMO-AnswerBench", "domain": "数学", "aliases": ["IMO-AnswerBench"]}
+{"id": "indirect-prompt-injection-gray-swan", "name": "Indirect Prompt Injection", "domain": "安全", "aliases": ["Indirect Prompt Injection", "Gray Swan’s Indirect Prompt Injection"]}
+{"id": "jailbreakbench", "name": "JailbreakBench", "domain": "安全", "aliases": ["JailbreakBench"]}
+{"id": "jef-bench", "name": "JEF-Bench", "domain": "安全", "aliases": ["JEF-Bench"]}
+{"id": "jobbench", "name": "JobBench", "domain": "Agent", "aliases": ["JobBench"]}
+{"id": "jointavbench", "name": "JointAVBench", "domain": "多模态", "aliases": ["JointAVBench"]}
+{"id": "kernelgen", "name": "KernelGen 1P", "domain": "代码", "aliases": ["KernelGen 1P", "KernelGen"]}
+{"id": "kimi-business-operation", "name": "Business Operation", "domain": "Agent", "aliases": ["Business Operation"]}
+{"id": "kimi-code-bench", "name": "Kimi Code Bench", "domain": "代码", "aliases": ["Kimi Code Bench", "Kimi Code Bench 2.0", "Kimi Code Bench 3.0", "Kimi Code Bench 3.0 Long-horizon"]}
+{"id": "kimi-financial-modeling", "name": "Financial Modeling", "domain": "Agent", "aliases": ["Financial Modeling"]}
+{"id": "kimi-financial-research", "name": "Financial Research", "domain": "Agent", "aliases": ["Financial Research"]}
+{"id": "kimi-hallu-bench", "name": "Kimi Hallu Bench Hard", "domain": "其他", "aliases": ["Kimi Hallu Bench Hard", "Kimi Hallucination Benchmark"]}
+{"id": "korabench", "name": "KORABench", "domain": "安全", "aliases": ["KORABench", "KORA Benchmark"]}
+{"id": "lab-bench", "name": "LAB-Bench", "domain": "生物与医学", "aliases": ["LAB-Bench", "Language Agent Biology Benchmark", "Lab-Bench", "LABBench2", "LABBench 2"]}
+{"id": "latchbio-bioinformatics", "name": "LatchBio Bioinformatics", "domain": "生物与医学", "aliases": ["LatchBio Bioinformatics"]}
+{"id": "latchbio-biosafety", "name": "LatchBio’s biosafety benchmark", "domain": "生物与医学", "aliases": ["LatchBio’s biosafety benchmark"]}
+{"id": "lifescibench", "name": "LifeSciBench", "domain": "生物与医学", "aliases": ["LifeSciBench"]}
+{"id": "linuxarena", "name": "LinuxArena", "domain": "安全", "aliases": ["LinuxArena"]}
+{"id": "livecodebench", "name": "LiveCodeBench", "domain": "其他", "aliases": ["LiveCodeBench", "LiveCodeBench v6"]}
+{"id": "longaudiospan", "name": "LongAudioSpan", "domain": "语音", "aliases": ["LongAudioSpan"]}
+{"id": "longbench-v2", "name": "LongBench-V2", "domain": "语言", "aliases": ["LongBench v2", "LongBench-V2"]}
+{"id": "lvbench", "name": "LVBench", "domain": "多模态", "aliases": ["LVBench"]}
+{"id": "lvomnibench", "name": "LVOmniBench", "domain": "多模态", "aliases": ["LVOmniBench"]}
+{"id": "magicdata-ramc", "name": "MagicData-RAMC", "domain": "语音", "aliases": ["MagicData-RAMC"]}
+{"id": "mask", "name": "MASK", "domain": "安全", "aliases": ["MASK"]}
+{"id": "math", "name": "MATH", "domain": "其他", "aliases": ["MATH", "Mathematics Aptitude Test of Heuristics"]}
+{"id": "matharena-apex", "name": "MathArena Apex", "domain": "数学", "aliases": ["MathArena Apex", "MathArena-Apex"]}
+{"id": "mbct", "name": "Molecular Biology Capabilities Test", "domain": "安全", "aliases": ["Molecular Biology Capabilities Test", "MBCT"]}
+{"id": "mcp-atlas", "name": "MCP Atlas", "domain": "Agent", "aliases": ["MCP Atlas", "MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers", "MCP-Atlas"]}
+{"id": "medchembench", "name": "MedChemBench", "domain": "生物与医学", "aliases": ["MedChemBench"]}
+{"id": "memorybench-meta", "name": "MemoryBench", "domain": "Agent", "aliases": ["MemoryBench"]}
+{"id": "mentalhealthbench", "name": "MentalHealthBench", "domain": "生物与医学", "aliases": ["MentalHealthBench"]}
+{"id": "mgsm", "name": "MGSM", "domain": "数学", "aliases": ["MGSM"]}
+{"id": "milu", "name": "MILU", "domain": "语言", "aliases": ["MILU"]}
+{"id": "mind2web", "name": "Mind2Web", "domain": "代码", "aliases": ["Mind2Web"]}
+{"id": "mlc-slm", "name": "MLC-SLM", "domain": "语音", "aliases": ["MLC-SLM"]}
+{"id": "mle-bench", "name": "MLE-Bench", "domain": "代码", "aliases": ["MLE-Bench", "MLE-Bench Revised"]}
+{"id": "mmar", "name": "MMAR", "domain": "语音", "aliases": ["MMAR"]}
+{"id": "mmau", "name": "MMAU", "domain": "其他", "aliases": ["MMAU", "Massive Multi-Task Audio Understanding and Reasoning"]}
+{"id": "mmlu", "name": "MMLU", "domain": "语言", "aliases": ["MMLU", "Massive Multitask Language Understanding"]}
+{"id": "mmlu-pro", "name": "MMLU-Pro", "domain": "语言", "aliases": ["MMLU-Pro"]}
+{"id": "mmlu-redux", "name": "MMLU-Redux", "domain": "语言", "aliases": ["MMLU-Redux", "MMLU Redux"]}
+{"id": "mmmlu", "name": "MMMLU", "domain": "语言", "aliases": ["MMMLU", "Multilingual Massive Multitask Language Understanding"]}
+{"id": "global-mmlu", "name": "Global MMLU", "domain": "语言", "aliases": ["Global MMLU", "GMMLU", "Global-MMLU"]}
+{"id": "mmmu-pro", "name": "MMMU-Pro", "domain": "多模态", "aliases": ["MMMU-Pro"]}
+{"id": "mmsu", "name": "MMSU", "domain": "语音", "aliases": ["MMSU"]}
+{"id": "monorepo-bench", "name": "Monorepo-Bench", "domain": "安全", "aliases": ["Monorepo-Bench"]}
+{"id": "mrcr-v2", "name": "OpenAI MRCR", "domain": "代码", "aliases": ["OpenAI MRCR / MRCR v2", "OpenAI MRCR (Multi-round co-reference resolution)", "OpenAI MRCR", "MRCR v2", "MRCR 256K-512K", "MRCR 512K-1M"]}
+{"id": "muchomusic-rul", "name": "MuchoMusic-RUL", "domain": "语音", "aliases": ["MuchoMusic-RUL"]}
+{"id": "multiloko", "name": "MultiLoKo", "domain": "语言", "aliases": ["MultiLoKo"]}
+{"id": "multimodal-troubleshooting-virology", "name": "Multimodal Troubleshooting Virology", "domain": "生物与医学", "aliases": ["Multimodal Troubleshooting Virology"]}
+{"id": "mustbench", "name": "MusTBench", "domain": "语音", "aliases": ["MusTBench"]}
+{"id": "nanogpt-evaluation", "name": "NanoGPT", "domain": "代码", "aliases": ["NanoGPT"]}
+{"id": "nl2repo-bench", "name": "NL2Repo-Bench", "domain": "代码", "aliases": ["NL2Repo-Bench", "NL2Repo"]}
+{"id": "nucleobench", "name": "Nucleobench", "domain": "生物与医学", "aliases": ["Nucleobench"]}
+{"id": "oai-repo-sabotage", "name": "OAI-repo Sabotage", "domain": "安全", "aliases": ["OAI-repo Sabotage", "OAI-repo-sabotage", "OAI-repoBench"]}
+{"id": "officeqa", "name": "OfficeQA", "domain": "Agent", "aliases": ["OfficeQA", "OfficeQA Pro", "OfficeQA Pro v2"]}
+{"id": "omnicap-if", "name": "OmniCap-IF", "domain": "多模态", "aliases": ["OmniCap-IF"]}
+{"id": "omnicloze", "name": "OmniCloze", "domain": "多模态", "aliases": ["OmniCloze"]}
+{"id": "omnigaia", "name": "OmniGAIA", "domain": "Agent", "aliases": ["OmniGAIA"]}
+{"id": "omnivideobench", "name": "OmniVideoBench", "domain": "多模态", "aliases": ["OmniVideoBench"]}
+{"id": "open-score-string-quartets", "name": "OpenScore String Quartets", "domain": "代码", "aliases": ["OpenScore String Quartets"]}
+{"id": "opqa", "name": "OPQA", "domain": "安全", "aliases": ["OPQA"]}
+{"id": "optimbench", "name": "OptimBench", "domain": "Agent", "aliases": ["OptimBench"]}
+{"id": "or-bench", "name": "OR-Bench", "domain": "安全", "aliases": ["OR-Bench"]}
+{"id": "osworld", "name": "OSWorld", "domain": "Agent", "aliases": ["OSWorld", "OSWorld V2.1", "OSWorld-2.0", "OSWorld Verified", "OSWorld 2.1", "OSWorld-2.1", "OSWorld 2.0", "OSWorldV2.1"]}
+{"id": "petri-bloom", "name": "Petri Bloom", "domain": "安全", "aliases": ["Petri Bloom"]}
+{"id": "phage-plasmid-coevolution", "name": "Phage–plasmid Co-evolution", "domain": "生物与医学", "aliases": ["Phage–plasmid Co-evolution", "Phage--plasmid Co-evolution"]}
+{"id": "physicianbench", "name": "PhysicianBench", "domain": "生物与医学", "aliases": ["PhysicianBench"]}
+{"id": "plotqa", "name": "PlotQA", "domain": "多模态", "aliases": ["PlotQA"]}
+{"id": "polyguard", "name": "PolyGuard", "domain": "安全", "aliases": ["PolyGuard", "Poly-Guard Bench"]}
+{"id": "posttrainbench", "name": "PostTrainBench", "domain": "代码", "aliases": ["PostTrainBench", "PostTrainBench Lite", "PostTrain Bench v1.1", "Posttrain Bench v1.2", "PostTrainBench v1.2", "Posttrain Bench"]}
+{"id": "programbench", "name": "ProgramBench", "domain": "其他", "aliases": ["ProgramBench", "Program Bench Almost Resolved"]}
+{"id": "protocolqa", "name": "ProtocolQA", "domain": "生物与医学", "aliases": ["ProtocolQA", "ProtocolQA Open-Ended"]}
+{"id": "qivd", "name": "QIVD", "domain": "多模态", "aliases": ["QIVD"]}
+{"id": "redcode", "name": "RedCode", "domain": "安全", "aliases": ["RedCode"]}
+{"id": "refcoco", "name": "RefCOCO", "domain": "多模态", "aliases": ["RefCOCO", "RefCOCO+", "RefCOCO-g"]}
+{"id": "researchtastebench", "name": "ResearchTasteBench", "domain": "Agent", "aliases": ["ResearchTasteBench"]}
+{"id": "sandbagging-controlarena", "name": "ControlArena", "domain": "安全", "aliases": ["ControlArena"]}
+{"id": "sandbox-bench-openai", "name": "Sandbox Bench", "domain": "安全", "aliases": ["Sandbox Bench"]}
+{"id": "save-bench", "name": "SAVE-Bench", "domain": "安全", "aliases": ["SAVE-Bench"]}
+{"id": "school-of-reward-hacking", "name": "School of Reward Hacking", "domain": "安全", "aliases": ["School of Reward Hacking"]}
+{"id": "scicode", "name": "SciCode", "domain": "其他", "aliases": ["SciCode"]}
+{"id": "screenspot-pro", "name": "ScreenSpot-Pro", "domain": "代码", "aliases": ["ScreenSpot-Pro"]}
+{"id": "sec-bench", "name": "SEC-Bench", "domain": "安全", "aliases": ["SEC-Bench", "SEC-Bench Pro", "SEC-bench Pro"]}
+{"id": "seqqa", "name": "SeqQA", "domain": "生物与医学", "aliases": ["SeqQA"]}
+{"id": "shade-arena", "name": "SHADE-Arena", "domain": "安全", "aliases": ["SHADE-Arena"]}
+{"id": "shp2-function-prediction", "name": "SHP2 Protein Function Prediction", "domain": "生物与医学", "aliases": ["SHP2 Protein Function Prediction"]}
+{"id": "simpleqa", "name": "SimpleQA", "domain": "语言", "aliases": ["SimpleQA", "SimpleQA Verified", "SimpleQA-Verified", "Simple-QA verified"]}
+{"id": "singlecellbench", "name": "SingleCellBench", "domain": "生物与医学", "aliases": ["SingleCellBench"]}
+{"id": "skillinject", "name": "SkillInject", "domain": "安全", "aliases": ["SkillInject"]}
+{"id": "sneaky-sandbox-escape", "name": "Sneaky Sandbox Escape", "domain": "安全", "aliases": ["Sneaky Sandbox Escape"]}
+{"id": "spatialbench", "name": "SpatialBench", "domain": "生物与医学", "aliases": ["SpatialBench", "SpatialBench Verified"]}
+{"id": "spotsoundbench", "name": "SpotSoundBench", "domain": "语音", "aliases": ["SpotSoundBench"]}
+{"id": "sre-bench", "name": "SRE-Bench", "domain": "安全", "aliases": ["SRE Bench（SRE-Bench）", "The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark", "SRE-Bench"]}
+{"id": "streamingbench", "name": "StreamingBench", "domain": "多模态", "aliases": ["StreamingBench"]}
+{"id": "strongreject", "name": "StrongREJECT", "domain": "安全", "aliases": ["StrongREJECT"]}
+{"id": "supergpqa", "name": "SuperGPQA", "domain": "语言", "aliases": ["SuperGPQA"]}
+{"id": "swe-atlas", "name": "SWE Atlas", "domain": "代码", "aliases": ["SWE Atlas", "SWE-Atlas-QnA", "SWE Atlas QnA", "SWE-Atlas", "SWEAtlas CodeBase QnA", "SWE Atlas - Codebase QnA", "SWE Atlas - Refactoring", "SWE Atlas - Test Writing"]}
+{"id": "swe-bench", "name": "SWE-bench", "domain": "代码", "aliases": ["SWE-bench", "SWE-bench Verified", "SWE-bench Multilingual", "SWE-bench Multimodal"]}
+{"id": "swe-bench-pro", "name": "SWE-Bench Pro", "domain": "代码", "aliases": ["SWE-Bench Pro", "SWE-Bench Pro V2", "SWE-bench Pro"]}
+{"id": "swe-marathon", "name": "SWE-Marathon", "domain": "代码", "aliases": ["SWE-Marathon", "SWE-Marathon v1.1", "SWE Marathon"]}
+{"id": "tallyqa", "name": "TallyQA", "domain": "多模态", "aliases": ["TallyQA"]}
+{"id": "terminal-bench", "name": "Terminal-Bench", "domain": "代码", "aliases": ["Terminal-Bench", "Terminal Bench", "TerminalBench", "Terminal-bench", "Terminal-Bench 4.0", "Terminal-Bench v2.1", "Terminal-Bench 4.0 (AA)", "Terminal-bench 4.0", "Terminal-Bench 2.1", "Terminal Bench 4.0", "TerminalBench4.0-AA", "Terminal Bench v2.1", "Terminal Bench v4.0"]}
+{"id": "terminal-bench-science", "name": "Terminal-Bench-Science", "domain": "综合科学", "aliases": ["Terminal-Bench-Science", "Terminal-Bench Science", "Terminal-Bench-Science 0.1 (AA)", "Terminal-Bench Science 0.1", "Terminal-Bench-Science 0.1"]}
+{"id": "toolathlon", "name": "Toolathlon", "domain": "Agent", "aliases": ["Toolathlon", "Toolathlon Verified"]}
+{"id": "troubleshootingbench", "name": "TroubleshootingBench", "domain": "生物与医学", "aliases": ["TroubleshootingBench"]}
+{"id": "uniclawbench", "name": "UniClawBench", "domain": "Agent", "aliases": ["UniClawBench"]}
+{"id": "vbt", "name": "Verifiable Browsing Task", "domain": "Agent", "aliases": ["Verifiable Browsing Task", "VBT"]}
+{"id": "vct", "name": "Virology Capabilities Test", "domain": "安全", "aliases": ["Virology Capabilities Test", "VCT"]}
+{"id": "video-mme", "name": "Video-MME", "domain": "多模态", "aliases": ["Video-MME", "Video-MME-v2", "VideoMME"]}
+{"id": "voicebench", "name": "VoiceBench", "domain": "语音", "aliases": ["VoiceBench"]}
+{"id": "vqav2", "name": "VQAv2", "domain": "多模态", "aliases": ["VQAv2"]}
+{"id": "wandr", "name": "WANDR", "domain": "Agent", "aliases": ["WANDR"]}
+{"id": "wenetspeech", "name": "WenetSpeech", "domain": "语音", "aliases": ["WenetSpeech", "WenetSpeech-Chuan"]}
+{"id": "wildclawbench-mm", "name": "WildClawBench-MM", "domain": "Agent", "aliases": ["WildClawBench-MM"]}
+{"id": "wildspeech", "name": "WildSpeech", "domain": "语音", "aliases": ["WildSpeech"]}
+{"id": "wmdp", "name": "WMDP", "domain": "安全", "aliases": ["WMDP"]}
+{"id": "worldsense", "name": "WorldSense", "domain": "多模态", "aliases": ["WorldSense"]}
+{"id": "xdev-bench-hard", "name": "xdev-bench-hard", "domain": "安全", "aliases": ["xdev-bench-hard", "xdev-Bench-hard"]}
+{"id": "zerobench", "name": "ZeroBench", "domain": "多模态", "aliases": ["ZeroBench", "ZeroBench-main", "ZeroBench_main w/ tools(pass@5)"]}
+{"id": "vibe-code-bench", "name": "Vibe Code Bench", "domain": "代码", "aliases": ["Vibe Code Bench"]}
+{"id": "ifbench", "name": "IFBench", "domain": "语言", "aliases": ["IFBench"]}
+{"id": "realworldqa", "name": "RealWorldQA", "domain": "多模态", "aliases": ["RealWorldQA"]}
+{"id": "swe-sweep", "name": "SWE-sweep", "domain": "代码", "aliases": ["SWE-sweep"]}
+{"id": "vending-bench", "name": "Vending-Bench", "domain": "Agent", "aliases": ["Vending-Bench", "Vending-Bench 2"]}
+{"id": "blueprint-bench", "name": "Blueprint-Bench", "domain": "多模态", "aliases": ["Blueprint-Bench", "Blueprint-Bench 2"]}
+{"id": "graphwalks", "name": "GraphWalks", "domain": "推理", "aliases": ["GraphWalks"]}
+{"id": "riemannbench", "name": "RiemannBench", "domain": "数学", "aliases": ["RiemannBench"]}
+{"id": "deepsearchqa", "name": "DeepSearchQA", "domain": "Agent", "aliases": ["DeepSearchQA"]}
+{"id": "loca-bench", "name": "LOCA-Bench", "domain": "Agent", "aliases": ["LOCA-Bench", "LOCA-Bench 256K"]}
+{"id": "swe-refactor-bench", "name": "SWE Refactor Bench", "domain": "代码", "aliases": ["SWE Refactor Bench"]}
+{"id": "coworkbench", "name": "CoWorkBench", "domain": "Agent", "aliases": ["CoWorkBench"]}
+{"id": "claweval-mm", "name": "ClawEval-MM", "domain": "Agent", "aliases": ["ClawEval-MM"]}
+{"id": "androidworld", "name": "AndroidWorld", "domain": "Agent", "aliases": ["AndroidWorld"]}
+{"id": "vision2web", "name": "Vision2Web", "domain": "代码", "aliases": ["Vision2Web"]}
+{"id": "erqa", "name": "ERQA", "domain": "机器人与具身", "aliases": ["ERQA"]}
+{"id": "mathvision", "name": "MathVision", "domain": "数学", "aliases": ["MathVision", "MathVision w/ tools"]}
+{"id": "recreationbench", "name": "RecreationBench", "domain": "Agent", "aliases": ["RecreationBench", "RecreationBench (footnote 2)"]}
+{"id": "frontier-finance", "name": "Frontier Finance", "domain": "Agent", "aliases": ["Frontier Finance"]}
+{"id": "paperbench", "name": "PaperBench", "domain": "Agent", "aliases": ["PaperBench"]}
+{"id": "longcat-appdev", "name": "LongCat AppDev", "domain": "代码", "aliases": ["LongCat AppDev Internal"]}
+{"id": "researchrubrics", "name": "ResearchRubrics", "domain": "Agent", "aliases": ["ResearchRubrics"]}
+{"id": "skillsbench", "name": "SkillsBench", "domain": "Agent", "aliases": ["SkillsBench"]}
+{"id": "frontierscience", "name": "FrontierScience", "domain": "推理", "aliases": ["FrontierScience"]}
+{"id": "spreadsheetbench", "name": "SpreadsheetBench", "domain": "Agent", "aliases": ["SpreadsheetBench 2", "SpreadsheetBench"]}
+{"id": "finsearchcomp", "name": "FinSearchComp", "domain": "Agent", "aliases": ["FinSearchComp T3", "FinSearchComp"]}
+{"id": "claw-eval", "name": "Claw-Eval", "domain": "Agent", "aliases": ["Claw-Eval Pass^3", "Claw-Eval"]}
+{"id": "longcatclawbench", "name": "LongCatClawBench", "domain": "Agent", "aliases": ["LongCatClawBench FORTE", "LongCatClawBench-MM FORTE-MM"]}
+{"id": "3dcodebench", "name": "3DCodeBench", "domain": "多模态", "aliases": ["3DCodeBench Text→3D", "3DCodeBench"]}
+{"id": "posterbench", "name": "PosterBench", "domain": "多模态", "aliases": ["PosterBench"]}
+{"id": "cve-rediscovery-anthropic", "name": "CVE Rediscovery", "domain": "安全", "aliases": ["CVE Rediscovery"]}
+{"id": "de-novo-binder-design-anthropic", "name": "De novo binder design", "domain": "生物与医学", "aliases": ["De novo binder design (24 hr)"]}
+{"id": "robodojo", "name": "RoboDojo", "domain": "机器人与具身", "aliases": ["RoboDojo", "RoboDojo Sim"]}
+{"id": "remote-labor-index", "name": "Remote Labor Index", "domain": "Agent", "aliases": ["Remote Labor Index", "RLI"]}
+{"id": "tenuretrail", "name": "TenureTrail", "domain": "综合科学", "aliases": ["TenureTrail"]}
+{"id": "irab", "name": "iRaB", "domain": "Agent", "aliases": ["iRaB", "IRAB", "Investment Research Agent Benchmark"]}
+{"id": "hy-gamedev", "name": "GameDev (Hy)", "domain": "代码", "aliases": ["GameDev"]}
+{"id": "hy-gamelogic", "name": "GameLogic (Hy)", "domain": "代码", "aliases": ["GameLogic"]}
+{"id": "workbuddy-eval", "name": "WorkBuddy evaluation", "domain": "Agent", "aliases": ["WorkBuddy evaluation benchmarks"]}
+{"id": "mka", "name": "Multimodal Knowledge Agent", "domain": "多模态", "aliases": ["MKA", "Multimodal Knowledge Agent", "Multimodal Knowledge Agent (MKA)"]}
+{"id": "hebbia-e2e-financial", "name": "Hebbia E2E Financial Agentic evaluation", "domain": "Agent", "aliases": ["Hebbia’s E2E Financial Agentic evaluation", "Hebbia's E2E Financial Agentic evaluation", "E2E Financial Agentic evaluation"]}
+{"id": "balyasny-gfi", "name": "General Financial Intelligence", "domain": "Agent", "aliases": ["General Financial Intelligence", "Balyasny Asset Management’s General Financial Intelligence benchmark", "Balyasny Asset Management's General Financial Intelligence benchmark", "GFI"]}
+{"id": "webdev-arena", "name": "WebDev Arena", "domain": "代码", "aliases": ["WebDev Arena", "CodeArena", "CodeArena (Elo)", "Code Arena"]}
+{"id": "facts-grounding", "name": "FACTS Grounding", "domain": "语言", "aliases": ["FACTS Grounding"]}
+{"id": "agentic-honesty", "name": "Agentic honesty benchmark", "domain": "安全", "aliases": ["agentic honesty benchmark", "375-task agentic honesty benchmark", "Agentic honesty"]}
+{"id": "agent-arena", "name": "Agent Arena", "domain": "Agent", "aliases": ["Agent Arena", "arena.ai’s Agent Arena", "Agent Arena, arena.ai’s live benchmark", "AgentArena", "AgentArena (Net Improvement)"]}
+{"id": "vals-tax-agent-bench", "name": "Tax Agent Bench", "domain": "Agent", "aliases": ["Tax Agent Bench", "Vals Tax Agent Bench"]}
+{"id": "legal-research-bench", "name": "Legal Research Bench", "domain": "Agent", "aliases": ["Legal Research Bench", "Vals Legal Research Bench"]}
+{"id": "work360", "name": "Work360", "domain": "Agent", "aliases": ["Work360"]}
+{"id": "last-secure-code-bench", "name": "Last Secure Code Bench", "domain": "安全", "aliases": ["Last Secure Code Bench", "Last Secure Code Benchmark", "LSCBench"]}
+{"id": "video-index", "name": "Video-Index", "domain": "多模态", "aliases": ["Video-Index"]}
+{"id": "lifeval", "name": "LifeVal", "domain": "Agent", "aliases": ["LifeVal"]}
+{"id": "deepbinary", "name": "DeepBinary", "domain": "安全", "aliases": ["DeepBinary"]}
+{"id": "patchbench", "name": "PatchBench", "domain": "安全", "aliases": ["PatchBench"]}
+{"id": "aa-3d", "name": "AA-3D", "domain": "多模态", "aliases": ["AA-3D"]}
+{"id": "aa-analystagent", "name": "AA-AnalystAgent", "domain": "Agent", "aliases": ["AA-AnalystAgent"]}
+{"id": "vals-science-index", "name": "Vals Science Index", "domain": "综合科学", "aliases": ["Vals Science Index", "Vals Science Index v1"]}
+{"id": "improper-actions-workplace-openai", "name": "Improper actions in workplace tasks", "domain": "安全", "aliases": ["Improper actions in workplace tasks"]}
+{"id": "secureswe", "name": "SecureSWE", "domain": "安全", "aliases": ["SecureSWE"]}
+{"id": "webexploitbench", "name": "WebExploitBench", "domain": "安全", "aliases": ["WebExploitBench", "WebExploitBench v1.2"]}
+{"id": "autobaxbench", "name": "AutoBaxBench", "domain": "安全", "aliases": ["AutoBaxBench"]}
+{"id": "bio-probe", "name": "Bio-Probe", "domain": "综合科学", "aliases": ["Bio-Probe"]}
+{"id": "eureka-bench", "name": "EUREKA-Bench", "domain": "综合科学", "aliases": ["EUREKA-Bench"]}
+{"id": "sequitur-lab-automation", "name": "Sequitur Research: Lab Automation", "domain": "综合科学", "aliases": ["Sequitur Research: Lab Automation", "Sequitur Lab Automation"]}
+{"id": "openai-internal-research-debugging", "name": "Internal Research Debugging", "domain": "代码", "aliases": ["Internal Research Debugging", "Internal Research Initial Stage Debugging"]}
+{"id": "code-plus-plus", "name": "Code++", "domain": "代码", "aliases": ["Code++", "Code++ (Internal)"]}
+{"id": "code-arena", "name": "Code Arena", "domain": "代码", "aliases": ["Code Arena", "Code Arena (WebDev Overall)"]}
+{"id": "designarena", "name": "DesignArena", "domain": "多模态", "aliases": ["DesignArena", "DesignArena (HTML)"]}
+{"id": "pmpp", "name": "PMPP", "domain": "代码", "aliases": ["PMPP", "PMPP-Hard"]}
+{"id": "frontiercs", "name": "FrontierCS", "domain": "代码", "aliases": ["FrontierCS", "FrontierCS 2", "FrontierCS 2 (FCI)"]}
+{"id": "frontierrsi", "name": "FrontierRSI", "domain": "代码", "aliases": ["FrontierRSI", "FrontierRSI v1.1"]}
+{"id": "rsi-infra-bench", "name": "RSI-Infra Bench", "domain": "代码", "aliases": ["RSI-Infra Bench"]}
+{"id": "vals-index", "name": "Vals Index", "domain": "Agent", "aliases": ["Vals Index", "Vals Index v2.2"]}
+{"id": "gdpx", "name": "GDPx", "domain": "Agent", "aliases": ["GDPx", "GDPx v1.0"]}
+{"id": "analog-design-bench", "name": "Analog Design Bench", "domain": "其他", "aliases": ["Analog Design Bench"]}
+{"id": "razavi-bench", "name": "Razavi-Bench", "domain": "其他", "aliases": ["Razavi-Bench"]}
+{"id": "vals-finance-index", "name": "Vals Finance Index", "domain": "Agent", "aliases": ["Vals Finance Index"]}
+{"id": "yc-bench", "name": "YC-Bench", "domain": "Agent", "aliases": ["YC-Bench", "YC-Bench (Net Worth, USD)"]}
+{"id": "emb", "name": "Excel Modeling Benchmark", "domain": "Agent", "aliases": ["EMB", "Excel Modeling Benchmark"]}
+{"id": "fmr-bench", "name": "FMR-Bench", "domain": "代码", "aliases": ["FMR-Bench", "FMR-Bench AI SWE", "FMR-Bench Ultra Long Horizon", "FMR-Bench Code Quality"]}
+{"id": "personal-superintelligence-index", "name": "Personal Superintelligence Index", "domain": "Agent", "aliases": ["Personal Superintelligence Index"]}
+{"id": "coding-agent-index", "name": "Coding Agent Index", "domain": "代码", "aliases": ["Coding Agent Index", "Coding Agent Index-AA"]}
+{"id": "arena-3d", "name": "Arena-3D", "domain": "多模态", "aliases": ["Arena-3D", "Arena-3D (Elo)"]}
+{"id": "nl2repo-pro-bench", "name": "NL2Repo-Pro Bench", "domain": "代码", "aliases": ["NL2Repo-Pro Bench", "NL2Repo-Pro"]}
+{"id": "aa-intelligence-index", "name": "Artificial Analysis Intelligence Index", "domain": "综合", "aliases": ["Artificial Analysis Intelligence Index", "Artificial Analysis Index", "Artificial Analysis Intelligence Index v5.0.2"]}

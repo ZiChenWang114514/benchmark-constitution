@@ -1,0 +1,1049 @@
+{
+  "id": "mics-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "MICS-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "MICS-Bench：医学图像上下文分割的基础模型基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.13165v2",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.13165v2（2026-12-09）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-09",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "医学图像分割",
+        "上下文学习",
+        "冻结视觉编码器"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.13165",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/hilab-git/MICS-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "https://github.com/hilab-git/MICS-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "MICS-Bench: A Benchmark of Foundation Models for Medical In-Context Segmentation",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "不更新参数，只靠上下文示例完成医学图像分割",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文写明基础模型不做参数更新而适应新任务的能力，在医学图像分割上仍然缺少系统比较",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "九种成像模态、38个分割目标；评测19个模型",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "基于支持样本与查询样本的训练无关分割",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "医学图像",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.13165v2",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v2：2026-12-09 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告上下文分割能力随目标和模型家族明显变化。本次未逐项抄录分数表",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果为论文中的作者实验，不是独立第三方榜",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/hilab-git/MICS-Bench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.13165",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "14709e9eb0ba138937c46a71968e1bd0ec55de3b60892776ea3d7a33d01cebe8",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "9025896",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/hilab-git/MICS-Bench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/hilab-git/MICS-Bench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

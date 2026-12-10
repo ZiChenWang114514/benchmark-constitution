@@ -1,0 +1,1052 @@
+{
+  "id": "autoresearch-arena",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "AutoResearch Arena",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "AutoResearch Arena：面向自动研究智能体的证据链接基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.10395v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.10395v1（2026-12-07）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-07",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "自动研究",
+        "证据链",
+        "过程评价"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY-NC-SA 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.10395",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_title": {
+      "value": "AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在保留各框架原生工作流的前提下，同时看任务结果和证据是否支持结论：计划、实验轨迹、报告、日志，以及证据–结论闭合与状态一致性",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为只看终点分数会漏掉对观察的误读、缺少支持的主张，以及从未复测的最终实现；许多套件又把框架锁进统一循环，去掉了它们自己的搜索、记忆和技能",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "5项任务、7个框架、4种骨干模型配置；140个评测条件中保留125个可评结果",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "从零开始的计算研究任务，涵盖白盒估计、连续控制、语言建模、文本分类和分子性质预测",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "研究计划、实验轨迹、报告与执行日志",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.10395v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-12-07 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告没有单一框架在所有任务–模型条件上领先，终点分数更高或运行更久也不保证实验闭合。本次未逐项抄录各框架分数",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "结果为论文对7个框架的比较，不是独立第三方榜",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.10395",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "ed92016f2bec720ab3c25b9ef9e5d13a4481d4704ea8482a046c55bbea86efb7",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "799207",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10395",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.10395",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/html/2612.10395",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10395",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.10395",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/html/2612.10395",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

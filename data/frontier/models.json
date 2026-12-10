@@ -1975,5 +1975,304 @@
     ],
     "benchmarks": [],
     "note": "腾讯官方新闻稿署日期2026-11-16，与上次窗口快照同日，快照中未收录。官方定位为迄今性价比最高、面向日常工作流的Hy模型（224B总参数/12B激活，另含64B Engram参数），并与Claude Haiku 5.5对照用户满意度；官方建议复杂长程软件工程仍使用更强的Hy4。按轻量级/高性价比日常型号规则，建议不计入窗口，并非漏掉的旗舰checkpoint。官方研究页与评测图在本次未能抄录绝对分数（研究页抓取为空，图在新闻稿中），如需归档提及需用浏览器打开官方页。"
+  },
+  {
+    "id": "glm-5.4",
+    "name": "GLM-5.4",
+    "organization": "Z.ai",
+    "release_date": "2026-11-23",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://z.ai/blog/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "benchmarks": [],
+    "note": "首发日以 Z.ai 研究博客所署 2026-11-23 为准。博客当时写 API 即将推出；2026-12-11 查阅的开发者文档已列出模型代码 glm-5.4，阿里云 Model Studio 的新模型页把该服务标在 2026-12-04，这两处都不是首发日。博客没有给出 750B 旗舰本身的评分表；文中 GPQA-Diamond 与 MMLU-Pro 出现在 30B 同架构对照里，本次只归档为不计分提及。",
+    "facts": [
+      {
+        "key": "architecture",
+        "value": "Loop Transformer: 28 layers of the GLM-5 base looped for two iterations, at 750B scale",
+        "url": "https://z.ai/blog/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "context_window",
+        "value": "1M",
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "max_output",
+        "value": "128K",
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "api_model_id",
+        "value": "glm-5.4",
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "input_modalities_on_vendor_docs",
+        "value": "video, image, text, file",
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "parameters",
+        "value": "about 750B; Alibaba Model Studio listing says approximately 750B and 2–3T-parameter-level intelligence",
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "amazon-ergo-1-0",
+    "name": "Amazon Ergo-1.0",
+    "organization": "Amazon",
+    "release_date": "2026-12-01",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/products/ergo/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "benchmarks": [],
+    "note": "模型卡写明 Model launch date 为 December 1, 2026，与同日的 What's New 和 Matt Wood 的新闻博客一致。开放权重的通用编码与智能体模型，不是轻量或同智力加速 SKU。产品页点名的内部 FMR-Bench 三项计入具名提及；博客中的 holdback evaluations 没有单独的公开基准名，不另建家族。",
+    "facts": [
+      {
+        "key": "parameters",
+        "value": "1.1T total, 55B active per token, mixture-of-experts",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "max_output",
+        "value": "128K tokens (131,072)",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "knowledge_cutoff",
+        "value": "May 2026",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "modalities",
+        "value": "input text; output text",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "api_model_id",
+        "value": "amazon.ergo-1.0; geo us.amazon.ergo-1.0; global global.amazon.ergo-1.0",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "Global CRIS standard: input $1.00 / output $3.00 / cache read $0.03 / cache write 30 min $1.25",
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "throughput",
+        "value": "over 400 output tokens per second on Amazon Bedrock; Turbo mode 2,200 tokens per second in limited preview",
+        "url": "https://aws.amazon.com/products/ergo/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "organization": "MiniMax",
+    "release_date": "2026-12-04",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://www.minimax.io/blog/m4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方博客 JSON-LD 的 datePublished 为 2026-12-04T12:00:00.000Z。技术报告表2给出旗舰本身的分数，与博客里作为演示的 Acid3（那是生成浏览器的兼容性分数，不是模型评测）分开；Acid3 未计入。README 写权重即将发布，本次不把权重发布日当作首发日。",
+    "facts": [
+      {
+        "key": "parameters",
+        "value": "2.74T total, 66B active per token",
+        "url": "https://www.minimax.io/blog/m4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://www.minimax.io/blog/m4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "modalities",
+        "value": "natively multimodal (blog and technical report); a separate input/output modality table was not transcribed",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "input $0.80 / output $3.10 / cached input $0.05",
+        "url": "https://www.minimax.io/blog/m4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "weights",
+        "value": "not yet released; blog says open-sourcing is planned within a few weeks after safety evaluations, README says weights will be released soon",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "open_weight_sota_claim",
+        "value": "highest reported score among the compared open-weight models on 27 of 30 benchmarks in Table 2",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "name": "Qwen4-35B-A3B",
+    "organization": "Alibaba Qwen",
+    "release_date": "2026-12-04",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://huggingface.co/blog/qwen4",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "benchmarks": [],
+    "note": "阿里云 Model Studio 新模型页把 qwen4-35b-a3b 的服务部署标在 2026-12-04；Hugging Face 模型卡的引用月份是 2026 年 12 月，并注明 2026-12-07 更新了 MTP 模块、主权重不变。约 3B 激活、面向端侧与高效推理，模型卡自己把它和旗舰 Qwen4-Max 分开。按轻量级开放型号处理，不进入热度窗口。模型卡 Benchmark Results 中的具名评测已归档，但因不在窗口内不参与计数。Hugging Face 页面下方由社区运行的评测小部件没有当作 Qwen 官方表计入。",
+    "facts": [
+      {
+        "key": "parameters",
+        "value": "35B with 3B activated, plus 20B n-gram embedding and 2B MTP",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "context_window",
+        "value": "1,048,576 tokens natively",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "api_model_id",
+        "value": "qwen4-35b-a3b",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "modalities",
+        "value": "causal language model with a vision encoder; the model card quickstart shows text, image, and video inputs and text generation",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "muse-ember-1-1",
+    "name": "Muse Ember 1.1",
+    "organization": "Meta",
+    "release_date": "2026-12-08",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方博客署日期 December 8, 2026。前作 Muse Ember（2026-11-09）已按最小、最高效型号排除在窗口外。1.1 仍与 Claude Haiku 5.5、GPT-6 Luna 对照，定位是效率档而不是新的旗舰 checkpoint，因此不进入窗口。官方评测表已归档。",
+    "facts": [
+      {
+        "key": "api_model_id",
+        "value": "muse-ember-1.1",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "after 2026-12-15: input $0.07 / output $0.35 / cached input $0.002; free through 2026-12-15; no long-prompt premium",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "max_output",
+        "value": "512K tokens",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "key": "parameters",
+        "value": "not stated on the launch post",
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      }
+    ]
   }
 ]

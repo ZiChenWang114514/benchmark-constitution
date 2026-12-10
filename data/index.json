@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-25",
-  "count": 294,
+  "generated_at": "2026-12-11",
+  "count": 310,
   "per_section": {
     "物理": 26,
-    "化学": 20,
-    "生物与医学": 43,
-    "地球与天文": 18,
+    "化学": 21,
+    "生物与医学": 45,
+    "地球与天文": 19,
     "材料": 11,
     "语言": 19,
     "推理": 18,
     "数学": 11,
-    "代码": 25,
-    "多模态": 26,
-    "Agent": 45,
-    "安全": 15,
-    "综合科学": 11,
+    "代码": 26,
+    "多模态": 30,
+    "Agent": 46,
+    "安全": 16,
+    "综合科学": 12,
     "语音": 2,
-    "机器人与具身": 4
+    "机器人与具身": 8
   },
   "citation_window": {
     "from": "2026-07-01",
@@ -10130,6 +10130,482 @@
         }
       ],
       "last_checked": "2026-11-25"
+    },
+    {
+      "id": "ai4sci-bench",
+      "name": "AI4Sci-Bench",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "端到端科学分析",
+        "可核验实验结果",
+        "多智能体科学工作流"
+      ],
+      "summary": "由科研人员按其自身研究构建的100项端到端分析任务，覆盖生命科学、化学与材料、临床与人群健康、物理、数学与神经科学。七个前沿模型中最好的单次通过率为24.3%，有31项任务无人通过。",
+      "json": "data/benchmarks/ai4sci-bench.json",
+      "content": "content/benchmarks/ai4sci-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13502",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "seechem",
+      "name": "SeeChem",
+      "section": "化学",
+      "tags": [
+        "化学",
+        "三维分子",
+        "立体化学",
+        "构象与反应几何"
+      ],
+      "summary": "用同一批三维分子检查视觉语言模型能否识别空间关系、应用化学规则并完成整合推理。320个分子母体上含1580道空间关系题、2241道规则应用题和1600道整合推理题；论文评测了13个视觉语言模型。",
+      "json": "data/benchmarks/seechem.json",
+      "content": "content/benchmarks/seechem.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "vem-bench",
+      "name": "vEM-Bench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "体积电子显微镜",
+        "细胞超微结构",
+        "证据链"
+      ],
+      "summary": "235项任务来自16个数据源、五类结构（包括神经元、线粒体与突触）。智能体需要自行完成重建、测量并给出有证据支持的结论；论文比较了12种配置。",
+      "json": "data/benchmarks/vem-bench.json",
+      "content": "content/benchmarks/vem-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/fenglingbai/vEM-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "philivebench",
+      "name": "PhiLiveBench",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "地球观测",
+        "实时数据源",
+        "工具调用"
+      ],
+      "summary": "261道经人工核验的地球观测任务，经模型上下文协议连接实时、快照依赖和固定信息源。论文报告 DeepSeek-V4-Flash-Vision-Exp 的总体元分数最高，为0.856（0–2分制）。",
+      "json": "data/benchmarks/philivebench.json",
+      "content": "content/benchmarks/philivebench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "mics-bench",
+      "name": "MICS-Bench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "医学图像分割",
+        "上下文学习",
+        "冻结视觉编码器"
+      ],
+      "summary": "在统一的支持–查询原型框架下，用冻结视觉编码器比较19个通用、医学专用和多模态模型，覆盖九种成像模态、38个目标。",
+      "json": "data/benchmarks/mics-bench.json",
+      "content": "content/benchmarks/mics-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "autoresearch-arena",
+      "name": "AutoResearch Arena",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "自动研究",
+        "证据链",
+        "过程评价"
+      ],
+      "summary": "用共同任务合同和原生入口适配器评测研究智能体，把计划、实验轨迹、最终报告和执行日志收成可核对的证据。论文在7个框架、5项任务、4种骨干配置中保留了140个条件里的125个可评结果。",
+      "json": "data/benchmarks/autoresearch-arena.json",
+      "content": "content/benchmarks/autoresearch-arena.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "spec2repo",
+      "name": "Spec2Repo",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "仓库级代码生成",
+        "行为规格",
+        "功能完成率"
+      ],
+      "summary": "从行为规格和空工作区生成跨五种编程语言的软件仓库，共150项任务、16597个测试、1962项能力。指标是功能完成率，即全部测试都通过的能力所占比例。",
+      "json": "data/benchmarks/spec2repo.json",
+      "content": "content/benchmarks/spec2repo.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13254",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13254",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://openenvision.github.io/Spec2Repo",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "robot-daily-exam",
+      "name": "Robot Daily Exam",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "机器人使用",
+        "跨日持续",
+        "人机协作"
+      ],
+      "summary": "智能体在家庭、办公室、医院、图书馆、餐厅和超市六个工作场所各连续工作10个工作日，并与有日常日程的用户模拟器协作。论文把它用来补上只评孤立任务、不管持续物理状态和跨日改进的缺口。",
+      "json": "data/benchmarks/robot-daily-exam.json",
+      "content": "content/benchmarks/robot-daily-exam.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/tapeo-ai/robot-daily-exam",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "roboexam",
+      "name": "RoboExam",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "共享操作任务",
+        "视觉语言",
+        "动作条件世界模型"
+      ],
+      "summary": "三条仿真赛道分别评视觉语言智能体、动作条件世界模型和机器人策略，任务与评测条件共享，输入和指标仍按赛道区分。论文给出的代码、数据和主页在 roboquiz 域名下。",
+      "json": "data/benchmarks/roboexam.json",
+      "content": "content/benchmarks/roboexam.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "agentreconarena",
+      "name": "AgentReconArena",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "结构化三维重建",
+        "ScanNet++",
+        "可编辑物体"
+      ],
+      "summary": "在真实 ScanNet++ 采集上评测视觉语言智能体的结构化三维重建，分数覆盖几何、物体匹配、布局、视觉保真和物理稳定性五个方面，并辅以人类与模型研究。",
+      "json": "data/benchmarks/agentreconarena.json",
+      "content": "content/benchmarks/agentreconarena.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15179",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15179",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "roboescape",
+      "name": "RoboEscape",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "密室谜题",
+        "移动操作",
+        "规划与执行分离"
+      ],
+      "summary": "在 Isaac Sim 中用串联密室谜题评测移动操作机器人：必须在执行中发现线索和前提，再付诸物理动作。失败被拆开看是规划器选错子目标，还是执行器没能完成正确子目标。",
+      "json": "data/benchmarks/roboescape.json",
+      "content": "content/benchmarks/roboescape.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14646",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14646",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "duplexworld-omni",
+      "name": "DuplexWorld-Omni",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "全双工",
+        "音视频",
+        "日常环境"
+      ],
+      "summary": "360项三阶段任务，分布在计算机使用、智能家居、Minecraft、行人导航和车内助手五个仿真环境。智能体的动作会改变后续事件，同时还要维持和用户的对话。",
+      "json": "data/benchmarks/duplexworld-omni.json",
+      "content": "content/benchmarks/duplexworld-omni.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14354",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14354",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://duplexworld.github.io/omni",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "twmi-bench",
+      "name": "TWMI-Bench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "主动视觉",
+        "多图像",
+        "工具改图"
+      ],
+      "summary": "评测不再把第一眼当成最终观察、而会用工具或代码改图并重新检查证据的多模态模型，并且场景不限于单张焦点图像。代码仓库为 lxysl/TWMI-Bench。",
+      "json": "data/benchmarks/twmi-bench.json",
+      "content": "content/benchmarks/twmi-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13699",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13699",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/lxysl/TWMI-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "cap-safe",
+      "name": "CaP-Safe",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "机器人程序",
+        "对抗稳健性",
+        "任务完成后的安全缺陷"
+      ],
+      "summary": "编码智能体在仿真里写完机器人程序后，程序会脱离智能体独立运行。该基准看的是：针对临时编程智能体的攻击，能否在程序已经完成指定任务的同时，留下持久的安全缺陷。",
+      "json": "data/benchmarks/cap-safe.json",
+      "content": "content/benchmarks/cap-safe.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13899",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13899",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/SIDCLab/CaP-Safe",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "alibi-bench",
+      "name": "ALiBi-Bench",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "城市视频",
+        "地理时间组合",
+        "活动区间"
+      ],
+      "summary": "要求模型把跨地点的地理证据和由事件定义的时间约束组合起来，找回城市尺度视频里全部符合条件的活动出现。论文把这项任务称为组合式地理–时间定位。",
+      "json": "data/benchmarks/alibi-bench.json",
+      "content": "content/benchmarks/alibi-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13455",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13455",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "covl-bench",
+      "name": "CoVL-Bench",
+      "section": "机器人与具身",
+      "tags": [
+        "机器人与具身",
+        "车路协同",
+        "轨迹规划",
+        "跨视角"
+      ],
+      "summary": "面向车路协同，而不是单车智能：把跨视角理解与轨迹生成放在同一个视觉语言推理与规划基准里。代码仓库为 buaa-linx/CoVL-Bench。",
+      "json": "data/benchmarks/covl-bench.json",
+      "content": "content/benchmarks/covl-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
     }
   ]
 }

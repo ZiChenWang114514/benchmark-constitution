@@ -1,0 +1,1048 @@
+{
+  "id": "covl-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "CoVL-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "CoVL-Bench：协同自动驾驶的视觉语言推理与规划基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2612.14725v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.14725v1（2026-12-09）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-09",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "机器人与具身",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "车路协同",
+        "轨迹规划",
+        "跨视角"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.14725",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/buaa-linx/CoVL-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "https://github.com/buaa-linx/CoVL-Bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "北京航空航天大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "partners": {
+      "value": "南洋理工大学、清华大学、北京工业大学、长安大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Ying Yuan、Wenze Zhang（同等贡献）、Chunmian Lin（通讯）、Lei Yang、Chuang Zhang、Kan Guo、Zhanwen Liu",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "跨视角理解与轨迹生成，服务于车路协同驾驶",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文写明多模态大模型在单车智能上已有进展，但车路协同仍缺少同时考查跨视角理解与轨迹生成的基准",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "question_types": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "modalities": {
+      "value": "多视角视觉与轨迹",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "arXiv:2612.14725v1",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "v1：2026-12-09 的 arXiv 版本",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "本次确认了任务定位，未抄录场景数量与模型分数",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "场景数量与分数表本次未抄录",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/buaa-linx/CoVL-Bench/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.14725",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "bba3809853212514fd6a0533fd069bd0849d3e353d50b0f19b1798200e7c200b",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "pdf_bytes": {
+      "value": "1526609",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/buaa-linx/CoVL-Bench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/buaa-linx/CoVL-Bench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

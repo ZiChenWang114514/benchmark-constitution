@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-19",
+  "as_of": "2026-12-11",
   "status": "provisional_lower_bound",
   "latest20_verified_globally": false,
   "models": 20,
-  "benchmark_families": 179,
-  "mentions": 2916,
-  "counted_mentions": 2573,
-  "excluded_mentions": 343,
+  "benchmark_families": 175,
+  "mentions": 725,
+  "counted_mentions": 723,
+  "excluded_mentions": 2,
   "source_failures": [
     {
       "url": "https://openai.com/index/introducing-gpt-6-cyber/",
@@ -148,6 +148,8 @@
     "合并有版本变体的评测家族，但MMLU-Pro和SWE-bench Pro等独立数据集保留独立ID。",
     "计数是文档提及的去重模型数，包含上下文提及；不是成绩、实际采用率或质量排名。",
     "registry原始论文/仓库/独立官网多数待补核，homepage为已读厂商报告信息页并显式标注。",
-    "未部署每日定时任务；update_heat.py为可复跑的人工审核输入更新器。"
-  ]
+    "未部署每日定时任务；update_heat.py为可复跑的人工审核输入更新器。",
+    "2026-12-11：窗口加入 GLM-5.4（2026-11-23）、Amazon Ergo-1.0（2026-12-01）和 MiniMax M4（2026-12-04）。Qwen4-35B-A3B 与 Muse Ember 1.1 已审核并排除在窗口外。GLM-5.4 旗舰没有公开评分表，计分提及为 0。"
+  ],
+  "mentions_note_zh": "仓库里原先没有 mentions.json。2026-11-19 窗口内的计分提及是从已发布的 heat.json 版本标签恢复的，位置写的是快照而不是原始页码。2026-11-19 之后的新提及来自本次打开的官方页面。恢复行不代表当时的逐页坐标仍然保存在仓库中。"
 }

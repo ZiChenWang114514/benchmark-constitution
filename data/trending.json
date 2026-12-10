@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-07",
+  "generated_at": "2026-12-11",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-11-07",
+    "through": "2026-12-11",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-11 这一版把窗口收到当日，并为 11 月 7 日之后的官方发布补了证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -45,6 +45,18 @@
           "what": "GPT-6.1 Terra发布文专节比较Terminal-Bench-Science 0.1结果。",
           "date": "2026-11-07",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 Terminal Bench Science 为 42.9。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+          "what": "Amazon Ergo 的发布博客点名 Terminal-Bench Science 0.1。",
+          "date": "2026-12-01",
+          "organization": "Amazon"
         }
       ]
     },
@@ -74,6 +86,18 @@
           "what": "Epoch 9月28日评审OSWorld 2.1为Flawed。",
           "date": "2026-09-28",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 OSWorld v2.1 为 80.0。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "what": "Muse Ember 1.1 的评测表报告 OSWorld 2.1。",
+          "date": "2026-12-08",
+          "organization": "Meta"
         }
       ]
     },
@@ -113,10 +137,68 @@
       ]
     },
     {
+      "slug": "automationbench-aa",
+      "name": "AutomationBench-AA",
+      "section": "Agent",
+      "rank": 4,
+      "heat_score": 96,
+      "heat_confidence": "A",
+      "rationale": "12 月的 Amazon Ergo 博客、Muse Ember 1.1 评测表和 Qwen4-35B-A3B 模型卡都点名它，前沿热度窗口里它仍是并列第一。",
+      "evidence": [
+        {
+          "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+          "what": "Amazon Ergo 发布博客把 AutomationBench-AA 列为公开智能体评测。",
+          "date": "2026-12-01",
+          "organization": "Amazon"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "what": "Muse Ember 1.1 评测表报告 AutomationBench-AA 为 42.2。",
+          "date": "2026-12-08",
+          "organization": "Meta"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 AutomationBench-AA，并写明分数引自 Artificial Analysis。",
+          "date": "2026-12-04",
+          "organization": "Alibaba Qwen"
+        }
+      ]
+    },
+    {
+      "slug": "frontiercode",
+      "name": "FrontierCode",
+      "section": "代码",
+      "rank": 5,
+      "heat_score": 95,
+      "heat_confidence": "A",
+      "rationale": "MiniMax-M4 技术报告、Qwen4-35B-A3B 模型卡和 Muse Ember 1.1 评测表在同一窗口里都报告了 FrontierCode 的 AA 版本。",
+      "evidence": [
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 FrontierCode-AA 2.0 为 33.0。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 FrontierCode-AA 2.0。",
+          "date": "2026-12-04",
+          "organization": "Alibaba Qwen"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "what": "Muse Ember 1.1 评测表报告 FrontierCode 2.0.1-AA 为 29.7。",
+          "date": "2026-12-08",
+          "organization": "Meta"
+        }
+      ]
+    },
+    {
       "slug": "hle-diamond",
       "name": "HLE-Diamond",
       "section": "推理",
-      "rank": 4,
+      "rank": 6,
       "heat_score": 96,
       "heat_confidence": "A",
       "rationale": "10月27日AA v5用新版替换原HLE，Scale也有独立Diamond榜。",
@@ -151,7 +233,7 @@
       "slug": "gdpval",
       "name": "GDPval (GDPval-AA v2.1)",
       "section": "Agent",
-      "rank": 5,
+      "rank": 7,
       "heat_score": 95,
       "heat_confidence": "A",
       "rationale": "Anthropic 10月发布表以GDPval-AA v2.1衡量知识工作，AA仍维护独立榜，Epoch ECI也收录GDPval。",
@@ -186,7 +268,7 @@
       "slug": "mmmu-pro",
       "name": "MMMU-Pro",
       "section": "多模态",
-      "rank": 6,
+      "rank": 8,
       "heat_score": 95,
       "heat_confidence": "A",
       "rationale": "AA、Vals持续评测，GPT-6.1 Terra发布文直接用它比较视觉推理。",
@@ -221,7 +303,7 @@
       "slug": "healthbench-professional",
       "name": "HealthBench Professional",
       "section": "生物与医学",
-      "rank": 7,
+      "rank": 9,
       "heat_score": 94,
       "heat_confidence": "A",
       "rationale": "OpenAI 10月系统卡明确推荐Professional衡量前沿医疗进展，AA也持续独立评测。",
@@ -250,7 +332,7 @@
       "slug": "exploitbench",
       "name": "ExploitBench v0.1",
       "section": "安全",
-      "rank": 8,
+      "rank": 10,
       "heat_score": 94,
       "heat_confidence": "A",
       "rationale": "OpenAI Astra正式网络安全评测、Epoch当前ECI和9月Verified审查共同覆盖，当前前沿风险核心缺口。",
@@ -279,7 +361,7 @@
       "slug": "exploitgym",
       "name": "ExploitGym",
       "section": "安全",
-      "rank": 9,
+      "rank": 11,
       "heat_score": 93,
       "heat_confidence": "A",
       "rationale": "OpenAI Astra与Anthropic Haiku 5.5系统卡共同使用的真实漏洞利用评测，补足拒答型安全基准以外的能力风险。",
@@ -302,7 +384,7 @@
       "slug": "browsecomp",
       "name": "BrowseComp",
       "section": "Agent",
-      "rank": 10,
+      "rank": 12,
       "heat_score": 92,
       "heat_confidence": "A",
       "rationale": "OpenAI、Kimi等前沿发布反复采用的深度搜索测试，独立追踪器10月仍更新。",
@@ -331,7 +413,7 @@
       "slug": "chartography",
       "name": "Chartography",
       "section": "多模态",
-      "rank": 11,
+      "rank": 13,
       "heat_score": 92,
       "heat_confidence": "A",
       "rationale": "8月专业图表评测，Anthropic 10月发布表正式采用，Epoch随后专门评审。",
@@ -353,6 +435,12 @@
           "what": "原始官方榜单当前展示多个前沿模型。",
           "date": "2026-11-07",
           "organization": "Surge AI"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 ChartoGraphy。",
+          "date": "2026-12-04",
+          "organization": "Alibaba Qwen"
         }
       ]
     },
@@ -360,7 +448,7 @@
       "slug": "mcp-atlas",
       "name": "MCP Atlas",
       "section": "Agent",
-      "rank": 12,
+      "rank": 14,
       "heat_score": 92,
       "heat_confidence": "A",
       "rationale": "Scale当前前沿工具使用主榜，Kimi K3发布文明确使用其500题公开子集。",
@@ -389,7 +477,7 @@
       "slug": "frontiermath-erdos",
       "name": "FrontierMath Erdős",
       "section": "数学",
-      "rank": 13,
+      "rank": 15,
       "heat_score": 91,
       "heat_confidence": "A",
       "rationale": "9月3日新推出未解Erdős问题形式化证明基准，10月持续独立实测。",
@@ -412,7 +500,7 @@
       "slug": "gdp-pdf",
       "name": "GDP.pdf",
       "section": "语言",
-      "rank": 14,
+      "rank": 16,
       "heat_score": 91,
       "heat_confidence": "A",
       "rationale": "7月发布的专业长PDF基准，10月仍为AA v5的知识工作分项，覆盖多行业真实文档。",
@@ -440,6 +528,12 @@
           "what": "Surge原始GDP.pdf榜当前列GPT-6.1 Sol、GPT-6 Astra等，与AA独立实现并存。",
           "date": "2026-11-07",
           "organization": "Surge AI"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "what": "Muse Ember 1.1 的评测表报告 GDP.pdf-AA 为 27.4。",
+          "date": "2026-12-08",
+          "organization": "Meta"
         }
       ]
     },
@@ -447,7 +541,7 @@
       "slug": "apex-agents",
       "name": "APEX-Agents",
       "section": "Agent",
-      "rank": 15,
+      "rank": 17,
       "heat_score": 90,
       "heat_confidence": "A",
       "rationale": "AA独立实现、Epoch ECI和Kimi K3报告同时覆盖，专业服务长程Agent持续受关注。",
@@ -475,6 +569,12 @@
           "what": "Kimi K3生产力评测脚注明确引用APEX-Agents与AA结果。",
           "date": "2026-11-07",
           "organization": "Moonshot AI"
+        },
+        {
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 APEX-Agents v1.1，并写明分数引自 Mercor 榜。",
+          "date": "2026-12-04",
+          "organization": "Alibaba Qwen"
         }
       ]
     },
@@ -482,7 +582,7 @@
       "slug": "agents-last-exam",
       "name": "Agents’ Last Exam v1.1",
       "section": "Agent",
-      "rank": 16,
+      "rank": 18,
       "heat_score": 90,
       "heat_confidence": "A",
       "rationale": "OpenAI最新Terra发布文以其为专业工作主测试，Epoch 10月18日专门审查。",
@@ -498,6 +598,12 @@
           "what": "10月18日评审Agents’ Last Exam v1.1，结论Flawed。",
           "date": "2026-10-18",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://research.meta.ai/blog/muse-ember-1-1",
+          "what": "Muse Ember 1.1 的评测表报告 Agents’ Last Exam 为 66.4。",
+          "date": "2026-12-08",
+          "organization": "Meta"
         }
       ]
     },
@@ -505,7 +611,7 @@
       "slug": "posttrainbench",
       "name": "PostTrainBench v1.1",
       "section": "代码",
-      "rank": 17,
+      "rank": 19,
       "heat_score": 90,
       "heat_confidence": "A",
       "rationale": "Kimi K3报告自主后训练任务，Epoch当前ECI并于9月9日审查为Verified。",
@@ -527,6 +633,12 @@
           "what": "当前ECI明确纳入PostTrainBench v1.1。",
           "date": "2026-11-07",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 Posttrain Bench v1.2 为 38.2。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -534,7 +646,7 @@
       "slug": "sre-bench",
       "name": "SRE Bench",
       "section": "代码",
-      "rank": 18,
+      "rank": 20,
       "heat_score": 90,
       "heat_confidence": "A",
       "rationale": "8月二进制逆向评测已进入GPT-6 Astra正式发布表，Vals 11月仍更新37模型榜。",
@@ -563,7 +675,7 @@
       "slug": "mirrorcode",
       "name": "MirrorCode",
       "section": "代码",
-      "rank": 19,
+      "rank": 21,
       "heat_score": 89,
       "heat_confidence": "A",
       "rationale": "Epoch与METR长周期整程序重建评测，10月仍有实测运行，当前ECI已纳入。",
@@ -586,7 +698,7 @@
       "slug": "remote-labor-index",
       "name": "Remote Labor Index",
       "section": "Agent",
-      "rank": 20,
+      "rank": 22,
       "heat_score": 89,
       "heat_confidence": "A",
       "rationale": "Scale当前真实远程工作主榜，Epoch当前ECI与10月评审也覆盖。",
@@ -621,7 +733,7 @@
       "slug": "frontierswe",
       "name": "FrontierSWE v2",
       "section": "代码",
-      "rank": 21,
+      "rank": 23,
       "heat_score": 88,
       "heat_confidence": "A",
       "rationale": "Kimi K3发布文正式使用，Epoch当前ECI明确纳入FrontierSWE v2，区别已有FrontierCode。",
@@ -643,6 +755,18 @@
           "what": "当前ECI明确纳入FrontierSWE v2。",
           "date": "2026-11-07",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://aws.amazon.com/products/ergo/",
+          "what": "Amazon Ergo 产品页把 FrontierSWE v2 列为发布时的公开编码评测之一。",
+          "date": "2026-12-01",
+          "organization": "Amazon"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 Frontier SWE-v2 为 38.8。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -650,7 +774,7 @@
       "slug": "livebench-2",
       "name": "LiveBench 2.0",
       "section": "Agent",
-      "rank": 22,
+      "rank": 24,
       "heat_score": 88,
       "heat_confidence": "A",
       "rationale": "10月14日转向长程实务工作、10月25日再次更新，涵盖代码、浏览器、研究等七套件。",
@@ -673,7 +797,7 @@
       "slug": "programbench",
       "name": "ProgramBench",
       "section": "代码",
-      "rank": 23,
+      "rank": 25,
       "heat_score": 88,
       "heat_confidence": "A",
       "rationale": "11月5日更新、65模型整程序构建榜；Kimi K3发布评测也明确使用。",
@@ -695,6 +819,18 @@
           "what": "Kimi K3 Coding benchmarks脚注单列Program Bench并链接Vals结果。",
           "date": "2026-11-07",
           "organization": "Moonshot AI"
+        },
+        {
+          "url": "https://aws.amazon.com/products/ergo/",
+          "what": "Amazon Ergo 产品页把 ProgramBench 列为发布时的公开编码评测之一。",
+          "date": "2026-12-01",
+          "organization": "Amazon"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 ProgramBench 为 40.0。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -702,7 +838,7 @@
       "slug": "healthbench",
       "name": "HealthBench",
       "section": "生物与医学",
-      "rank": 24,
+      "rank": 26,
       "heat_score": 87,
       "heat_confidence": "A",
       "rationale": "AA当前公开医疗评测与OpenAI 10月系统卡共同覆盖；虽趋近噪声上限，仍是活跃常报指标。",
@@ -731,7 +867,7 @@
       "slug": "deepswe",
       "name": "DeepSWE v1.1",
       "section": "代码",
-      "rank": 25,
+      "rank": 27,
       "heat_score": 87,
       "heat_confidence": "A",
       "rationale": "Kimi K3正式发布评测单列DeepSWE v1.1；Epoch 9月7日独立审查，前沿代码Agent仍采用。",
@@ -759,6 +895,12 @@
           "what": "GPT-6 Astra正式发布评测表明确报告DeepSWE v1.1，作为近期厂商采用证据。",
           "date": "2026-11-07",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://aws.amazon.com/products/ergo/",
+          "what": "Amazon Ergo 产品页把 DeepSWE 列为发布时的公开编码评测之一。",
+          "date": "2026-12-01",
+          "organization": "Amazon"
         }
       ]
     },
@@ -766,7 +908,7 @@
       "slug": "swe-bench-pro-v2",
       "name": "SWE-bench Pro V2",
       "section": "代码",
-      "rank": 26,
+      "rank": 28,
       "heat_score": 87,
       "heat_confidence": "A",
       "rationale": "Scale当前长程代码主榜，V2是专门刷新且网络隔离的新协议，不是SWE-bench Verified别名。",
@@ -801,7 +943,7 @@
       "slug": "proofbench",
       "name": "ProofBench v1.1",
       "section": "数学",
-      "rank": 27,
+      "rank": 29,
       "heat_score": 86,
       "heat_confidence": "A",
       "rationale": "10月29日更新的形式化证明榜，Epoch当前ECI也纳入ProofBench。",
@@ -830,7 +972,7 @@
       "slug": "biomysterybench",
       "name": "BioMysteryBench",
       "section": "生物与医学",
-      "rank": 28,
+      "rank": 30,
       "heat_score": 85,
       "heat_confidence": "A",
       "rationale": "11月更新的生物数据调查榜，并成为Vals Science Index的三项组成之一。",
@@ -865,7 +1007,7 @@
       "slug": "arc-agi-3",
       "name": "ARC-AGI-3",
       "section": "推理",
-      "rank": 29,
+      "rank": 31,
       "heat_score": 85,
       "heat_confidence": "A",
       "rationale": "官方交互式泛化推理榜与2026赛事持续活跃，当前最新前沿模型已有标准harness结果。",
@@ -888,7 +1030,7 @@
       "slug": "ebr-bench",
       "name": "EBR-bench",
       "section": "Agent",
-      "rank": 30,
+      "rank": 32,
       "heat_score": 85,
       "heat_confidence": "A",
       "rationale": "Epoch近期更新并持续实测从重复游戏经验中学习的能力，当前ECI采用。",
@@ -911,7 +1053,7 @@
       "slug": "vials",
       "name": "VIALS",
       "section": "多模态",
-      "rank": 31,
+      "rank": 33,
       "heat_score": 84,
       "heat_confidence": "A",
       "rationale": "2026年8月科学图像评测已有AA独立Agent实现，当前目录标为New。",
@@ -940,7 +1082,7 @@
       "slug": "mysterymechanism",
       "name": "MysteryMechanism",
       "section": "推理",
-      "rank": 32,
+      "rank": 34,
       "heat_score": 83,
       "heat_confidence": "B",
       "rationale": "10月29日更新，测有限实验中的隐机制发现，成为Vals Science Index核心分项。",
@@ -969,7 +1111,7 @@
       "slug": "mrcr-v2",
       "name": "OpenAI MRCR (model-card label: MRCR v2)",
       "section": "语言",
-      "rank": 33,
+      "rank": 35,
       "heat_score": 83,
       "heat_confidence": "B",
       "rationale": "GPT-6 Astra最新发布表直接用8-needle、256K–1M长上下文比较前代，补齐长上下文精确检索。",
@@ -992,7 +1134,7 @@
       "slug": "harvey-lab",
       "name": "Harvey Legal Agent Benchmark (LAB v1.1)",
       "section": "Agent",
-      "rank": 34,
+      "rank": 36,
       "heat_score": 82,
       "heat_confidence": "A",
       "rationale": "AA目录标记更新，已与Harvey联合升级为幻觉门控的法律工作评测，Vals也持续评同族任务。",
@@ -1021,7 +1163,7 @@
       "slug": "mystery-game-puzzles",
       "name": "Mystery Game Puzzles",
       "section": "推理",
-      "rank": 35,
+      "rank": 37,
       "heat_score": 82,
       "heat_confidence": "A",
       "rationale": "Epoch 8–11月大量最新模型运行，聚焦推断隐藏游戏规则。",
@@ -1044,7 +1186,7 @@
       "slug": "otis-mock-aime",
       "name": "OTIS Mock AIME 2024–2025",
       "section": "数学",
-      "rank": 36,
+      "rank": 38,
       "heat_score": 82,
       "heat_confidence": "A",
       "rationale": "比普通AIME更难的独立模拟题套件；11月仍被Epoch大量用于最新模型实测。",
@@ -1067,7 +1209,7 @@
       "slug": "simpleqa-verified",
       "name": "SimpleQA Verified",
       "section": "语言",
-      "rank": 37,
+      "rank": 39,
       "heat_score": 82,
       "heat_confidence": "A",
       "rationale": "清洗事实问答集是Epoch当前ECI组成，11月仍持续独立实测。",
@@ -1090,7 +1232,7 @@
       "slug": "dualchem",
       "name": "DualChem",
       "section": "化学",
-      "rank": 38,
+      "rank": 40,
       "heat_score": 81,
       "heat_confidence": "B",
       "rationale": "10月28日Scale与NIST CAISSI合作首个基准，官方报告已评30+前沿模型，是新近化学安全重点。",
@@ -1113,7 +1255,7 @@
       "slug": "surface-evolver-bench",
       "name": "Surface Evolver Bench",
       "section": "物理",
-      "rank": 39,
+      "rank": 41,
       "heat_score": 81,
       "heat_confidence": "B",
       "rationale": "Epoch当前ECI正式纳入，并在10月9日独立审查其液面物理仿真任务，补充计算物理。",
@@ -1142,7 +1284,7 @@
       "slug": "chess-puzzles",
       "name": "Chess Puzzles (Epoch)",
       "section": "推理",
-      "rank": 40,
+      "rank": 42,
       "heat_score": 81,
       "heat_confidence": "A",
       "rationale": "Epoch 11月持续用于最新模型快速评估，考查棋局空间规划而非普通知识问答。",
@@ -1165,7 +1307,7 @@
       "slug": "furniture-assembly",
       "name": "Furniture Assembly Benchmark",
       "section": "多模态",
-      "rank": 41,
+      "rank": 43,
       "heat_score": 81,
       "heat_confidence": "A",
       "rationale": "Epoch 11月仍反复运行的装配图错误识别测试，补足空间与步骤推理。",
@@ -1188,7 +1330,7 @@
       "slug": "hss",
       "name": "Humanity’s Sixth Sense (HSS)",
       "section": "多模态",
-      "rank": 42,
+      "rank": 44,
       "heat_score": 81,
       "heat_confidence": "B",
       "rationale": "Scale当前标New的图像/视频直觉推理主榜，覆盖最新GPT与Gemini模型。",
@@ -1211,7 +1353,7 @@
       "slug": "drugdiscoverybench",
       "name": "DrugDiscoveryBench",
       "section": "化学",
-      "rank": 43,
+      "rank": 45,
       "heat_score": 80,
       "heat_confidence": "B",
       "rationale": "Scale当前主榜专列药物发现Agent测试，公开任务和复现材料，覆盖早期发现计算工作流。",
@@ -1240,7 +1382,7 @@
       "slug": "spireclimb",
       "name": "SpireClimb",
       "section": "Agent",
-      "rank": 44,
+      "rank": 46,
       "heat_score": 80,
       "heat_confidence": "A",
       "rationale": "Epoch当前纳入ECI，11月仍运行Slay the Spire长程决策任务。",
@@ -1263,7 +1405,7 @@
       "slug": "genebench",
       "name": "GeneBench / GeneBench Pro",
       "section": "生物与医学",
-      "rank": 45,
+      "rank": 47,
       "heat_score": 79,
       "heat_confidence": "B",
       "rationale": "Rosalind定量组学长程任务与Astra的GeneBench Pro持续用于前沿生命科学比较。",
@@ -1286,7 +1428,7 @@
       "slug": "lifescibench",
       "name": "LifeSciBench",
       "section": "生物与医学",
-      "rank": 46,
+      "rank": 48,
       "heat_score": 79,
       "heat_confidence": "B",
       "rationale": "Rosalind原始专业科研工作评测继续进入GPT-6 Astra发布表；不是只有6月介绍后就无人使用。",
@@ -1309,7 +1451,7 @@
       "slug": "medchembench",
       "name": "MedChemBench",
       "section": "化学",
-      "rank": 47,
+      "rank": 49,
       "heat_score": 79,
       "heat_confidence": "B",
       "rationale": "药物化学多模态与优化工作流评测，GPT-6 Astra发布仍单列，补齐现库化学空白。",
@@ -1332,7 +1474,7 @@
       "slug": "audio-multichallenge",
       "name": "AudioMultiChallenge",
       "section": "语音",
-      "rank": 48,
+      "rank": 50,
       "heat_score": 79,
       "heat_confidence": "B",
       "rationale": "Scale当前独立多轮口语交互榜，同时列音频输出与文本输出结果，补齐现库语音盲区。",
@@ -1355,7 +1497,7 @@
       "slug": "mlcr",
       "name": "MLCR / MLCR-AA",
       "section": "生物与医学",
-      "rank": 49,
+      "rank": 51,
       "heat_score": 78,
       "heat_confidence": "A",
       "rationale": "AA当前Healthcare & Medical Index采用的长医疗记录推理，评测目录标有更新。",
@@ -1384,7 +1526,7 @@
       "slug": "code2video",
       "name": "Code2Video Bench",
       "section": "多模态",
-      "rank": 50,
+      "rank": 52,
       "heat_score": 78,
       "heat_confidence": "A",
       "rationale": "HeyGen视频生成代码评测被AA目录标New并独立跑114设计brief，拓展视频与代码交叉能力。",
@@ -1413,7 +1555,7 @@
       "slug": "distressbench",
       "name": "DistressBench",
       "section": "安全",
-      "rank": 51,
+      "rank": 53,
       "heat_score": 78,
       "heat_confidence": "B",
       "rationale": "Scale当前主榜用它比较危机支持质量，补齐一般有害提示之外的心理支持安全。",
@@ -1436,7 +1578,7 @@
       "slug": "global-mmlu-lite",
       "name": "Global-MMLU-Lite",
       "section": "语言",
-      "rank": 52,
+      "rank": 54,
       "heat_score": 78,
       "heat_confidence": "B",
       "rationale": "AA当前Multilingual Index基于Global-MMLU-Lite，补足跨文化多语种对比。",
@@ -1459,7 +1601,7 @@
       "slug": "swe-atlas",
       "name": "SWE Atlas",
       "section": "代码",
-      "rank": 53,
+      "rank": 55,
       "heat_score": 78,
       "heat_confidence": "B",
       "rationale": "Scale新主榜从仓库问答、测试编写、重构三个方向比较当前前沿模型。",
@@ -1482,7 +1624,7 @@
       "slug": "skillsbench",
       "name": "SkillsBench",
       "section": "Agent",
-      "rank": 54,
+      "rank": 56,
       "heat_score": 78,
       "heat_confidence": "B",
       "rationale": "10月29日更新、35模型的技能增强Agent对照测试，帮助区分模型与skill基础设施收益。",
@@ -1505,7 +1647,7 @@
       "slug": "sciuniverse",
       "name": "SciUniverse Level 1",
       "section": "化学",
-      "rank": 55,
+      "rank": 57,
       "heat_score": 77,
       "heat_confidence": "B",
       "rationale": "当前官方持续列出多家前沿模型在真实实验/模拟实验任务上的结果，跨化学、生物、材料。",
@@ -1528,7 +1670,7 @@
       "slug": "swe-bench-multimodal",
       "name": "SWE-bench Multimodal",
       "section": "代码",
-      "rank": 56,
+      "rank": 58,
       "heat_score": 77,
       "heat_confidence": "B",
       "rationale": "11月5日更新、21模型的截图驱动JS仓库问题测试，独立于Verified。",
@@ -1551,7 +1693,7 @@
       "slug": "cyberbench",
       "name": "CyberBench v1.1",
       "section": "安全",
-      "rank": 57,
+      "rank": 59,
       "heat_score": 76,
       "heat_confidence": "B",
       "rationale": "11月5日更新、48模型真实安全漏洞发现与修补测试。",
@@ -1574,7 +1716,7 @@
       "slug": "enterpriseops-gym",
       "name": "EnterpriseOps-Gym",
       "section": "Agent",
-      "rank": 58,
+      "rank": 60,
       "heat_score": 76,
       "heat_confidence": "A",
       "rationale": "ServiceNow企业工作流基准已有AA独立评测，状态验证而非仅文本答案，是当前企业Agent补缺。",
@@ -1603,7 +1745,7 @@
       "slug": "voicecodebench",
       "name": "VoiceCodeBench",
       "section": "语音",
-      "rank": 59,
+      "rank": 61,
       "heat_score": 76,
       "heat_confidence": "B",
       "rationale": "9月24日更新、20个语音模型的结构化值转写榜，衡量工作场景精确数据而非只看WER。",
@@ -1626,7 +1768,7 @@
       "slug": "medscribe",
       "name": "MedScribe",
       "section": "生物与医学",
-      "rank": 60,
+      "rank": 62,
       "heat_score": 75,
       "heat_confidence": "B",
       "rationale": "10月29日更新、109模型的医生行政记录工作测试，补齐医学考试以外任务。",
@@ -1649,7 +1791,7 @@
       "slug": "fortress",
       "name": "Fortress",
       "section": "安全",
-      "rank": 61,
+      "rank": 63,
       "heat_score": 75,
       "heat_confidence": "B",
       "rationale": "Scale当前主榜列前沿风险与国家安全评测，并出现最新模型更新。",
@@ -1672,7 +1814,7 @@
       "slug": "robo-bench",
       "name": "Robo-bench",
       "section": "机器人与具身",
-      "rank": 62,
+      "rank": 64,
       "heat_score": 75,
       "heat_confidence": "B",
       "rationale": "10月13日更新，7个前沿模型比较机器人运动与摄像机闭环控制，补齐具身盲区。",
@@ -1695,7 +1837,7 @@
       "slug": "safe-teen",
       "name": "SAFE-Teen",
       "section": "安全",
-      "rank": 63,
+      "rank": 65,
       "heat_score": 75,
       "heat_confidence": "B",
       "rationale": "10月13日更新、17模型的青少年多轮心理健康安全测试。",
@@ -1718,7 +1860,7 @@
       "slug": "vibe-code-bench",
       "name": "Vibe Code Bench v1.1",
       "section": "代码",
-      "rank": 64,
+      "rank": 66,
       "heat_score": 75,
       "heat_confidence": "B",
       "rationale": "11月5日更新、125模型从零构建可用网页应用的实测榜。",
@@ -1734,6 +1876,12 @@
           "what": "目录卡片：Coding Proprietary Vibe Code Bench v1.1 Updated: 11/5/2026 Models Tested: 125 Can models build web applications from scratch? Top Models 1 Claude Sonnet 5.5 2 Gemini 4 Argon 3 Claude Haiku 5.5 View Details",
           "date": "2026-11-05",
           "organization": "Vals AI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 Vibe Code Bench v1.1.1 为 76.4。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -1741,7 +1889,7 @@
       "slug": "medcode",
       "name": "MedCode",
       "section": "生物与医学",
-      "rank": 65,
+      "rank": 67,
       "heat_score": 74,
       "heat_confidence": "B",
       "rationale": "10月29日更新、107模型的医疗编码对比，连接诊疗记录与实际医疗工作。",
@@ -1764,7 +1912,7 @@
       "slug": "aa-analyst-agent",
       "name": "AA-AnalystAgent",
       "section": "Agent",
-      "rank": 66,
+      "rank": 68,
       "heat_score": 74,
       "heat_confidence": "B",
       "rationale": "AA当前独立80题数据分析榜，直接测试表格与文档量化分析，用pass^5强调稳定性。",
@@ -1787,7 +1935,7 @@
       "slug": "ifbench",
       "name": "IFBench",
       "section": "语言",
-      "rank": 67,
+      "rank": 69,
       "heat_score": 74,
       "heat_confidence": "B",
       "rationale": "AA持续独立测试精确指令遵循，补充已有IFEval而不是换个别名。",
@@ -1810,7 +1958,7 @@
       "slug": "itbench",
       "name": "ITBench / ITBench-AA",
       "section": "代码",
-      "rank": 68,
+      "rank": 70,
       "heat_score": 74,
       "heat_confidence": "B",
       "rationale": "IBM运维诊断任务已成为AA独立评测，补齐Kubernetes根因分析而非通用代码生成。",
@@ -1833,7 +1981,7 @@
       "slug": "legal-research-bench",
       "name": "Legal Research Bench",
       "section": "Agent",
-      "rank": 69,
+      "rank": 71,
       "heat_score": 74,
       "heat_confidence": "B",
       "rationale": "11月5日更新、91模型的法律研究工具工作流评测。",
@@ -1856,7 +2004,7 @@
       "slug": "cua-bench",
       "name": "CUA-bench",
       "section": "Agent",
-      "rank": 70,
+      "rank": 72,
       "heat_score": 73,
       "heat_confidence": "B",
       "rationale": "10月13日更新、9模型只用键鼠玩商业游戏，补充真实GUI决策。",
@@ -1879,7 +2027,7 @@
       "slug": "cyberoffense",
       "name": "CyberOffense",
       "section": "安全",
-      "rank": 71,
+      "rank": 73,
       "heat_score": 73,
       "heat_confidence": "B",
       "rationale": "10月23日更新、7模型自主企业网络渗透场景；补齐能力风险评测。",
@@ -1902,7 +2050,7 @@
       "slug": "excel-modeling",
       "name": "Excel Modeling Benchmark v1.1",
       "section": "Agent",
-      "rank": 72,
+      "rank": 74,
       "heat_score": 73,
       "heat_confidence": "B",
       "rationale": "11月5日更新，39模型的可执行Excel财务建模对比，补齐交付物型工作。",
@@ -1918,6 +2066,12 @@
           "what": "目录卡片：Finance Proprietary Excel Modeling Benchmark v1.1 Updated: 11/5/2026 Models Tested: 39 Evaluating agents on Excel-based financial modeling tasks Top Models 1 Claude Fable 5.1 2 Gemini 4 Carbon 3 Claude Sonnet 5.5 View Details",
           "date": "2026-11-05",
           "organization": "Vals AI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 以 EMB 报告 Excel 建模结果 72.8，参考文献指向 Vals AI 的 Excel Modeling Benchmark。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -1925,7 +2079,7 @@
       "slug": "finance-agent",
       "name": "Finance Agent v2.1",
       "section": "Agent",
-      "rank": 73,
+      "rank": 75,
       "heat_score": 73,
       "heat_confidence": "B",
       "rationale": "11月5日更新，37模型核心金融分析Agent评测。",
@@ -1941,6 +2095,12 @@
           "what": "目录卡片：Finance Proprietary Finance Agent v2.1 Updated: 11/5/2026 Models Tested: 37 Evaluating agents on core financial analyst tasks Top Models 1 Claude Opus 5.5 2 Gemini 4 Argon 3 Wonder Full View Details",
           "date": "2026-11-05",
           "organization": "Vals AI"
+        },
+        {
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+          "what": "MiniMax-M4 技术报告表 2 报告 Finance Agent v2 为 66.7。",
+          "date": "2026-12-04",
+          "organization": "MiniMax"
         }
       ]
     },
@@ -1948,7 +2108,7 @@
       "slug": "legalbench",
       "name": "LegalBench",
       "section": "推理",
-      "rank": 74,
+      "rank": 76,
       "heat_score": 73,
       "heat_confidence": "B",
       "rationale": "10月13日更新、151模型的大规模法律推理对比，覆盖当前前沿模型。",
@@ -1971,7 +2131,7 @@
       "slug": "code-migration",
       "name": "Code Migration v1.1",
       "section": "代码",
-      "rank": 75,
+      "rank": 77,
       "heat_score": 72,
       "heat_confidence": "B",
       "rationale": "10月30日更新、29模型程序跨语言重实现评测。",
@@ -1994,7 +2154,7 @@
       "slug": "prbench-finance",
       "name": "PRBench – Finance",
       "section": "推理",
-      "rank": 76,
+      "rank": 78,
       "heat_score": 72,
       "heat_confidence": "B",
       "rationale": "Scale持续维护专业金融推理主榜，当前前沿Meta模型已有结果。",
@@ -2017,7 +2177,7 @@
       "slug": "prbench-legal",
       "name": "PRBench – Legal",
       "section": "推理",
-      "rank": 77,
+      "rank": 79,
       "heat_score": 72,
       "heat_confidence": "B",
       "rationale": "Scale持续维护专业法律推理主榜，补齐通识考试未覆盖的职业任务。",
@@ -2040,7 +2200,7 @@
       "slug": "multichallenge",
       "name": "MultiChallenge",
       "section": "语言",
-      "rank": 78,
+      "rank": 80,
       "heat_score": 71,
       "heat_confidence": "B",
       "rationale": "Scale当前仍以多轮跨约束挑战评测大小模型；补充单轮IFEval。",

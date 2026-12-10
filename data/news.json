@@ -1,5 +1,481 @@
 [
   {
+    "id": "muse-ember-1-1-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "Meta 发布 Muse Ember 1.1：效率档模型，12 月 15 日前免费，其后每百万 token 输入 0.07 美元、输出 0.35 美元。",
+    "body": "官方博客署日期 2026 年 12 月 8 日。Muse Ember 1.1 在 Muse Code 和 Meta Model API 上以 muse-ember-1.1 提供，上下文 100 万 token，最大输出 51.2 万 token，缓存输入每百万 token 0.002 美元，长提示不加价。博客把它和 Claude Haiku 5.5、GPT-6 Luna 放在一起比较，并给出 AutomationBench-AA、Agents’ Last Exam、Terminal-Bench 4.1-AA 等结果。它延续 11 月 9 日 Muse Ember 的效率档定位，这次没有放进前沿热度窗口。",
+    "sources": [
+      {
+        "url": "https://research.meta.ai/blog/muse-ember-1-1",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "minimax-m4-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-04",
+    "title": "MiniMax 发布 M4：2.74 万亿参数、每 token 激活 660 亿，上下文 100 万；技术报告表 2 称在所比较的开源模型里 30 项中有 27 项最高。",
+    "body": "官方博客的发布时间为 2026-12-04。API 价格为每百万 token 输入 0.80 美元、输出 3.10 美元、缓存输入 0.05 美元。技术报告表 2 报告了 FrontierCode-AA 2.0、Terminal Bench 4.1、OSWorld v2.1、Posttrain Bench v1.2 等 30 项；其中 Posttrain Bench v1.2 为 38.2，OSWorld v2.1 为 80.0，Frontier Finance 为 64.1。README 写明权重尚未发布。博客里的 Acid3 满分是所生成浏览器的兼容性分数，不是模型评测。",
+    "sources": [
+      {
+        "url": "https://www.minimax.io/blog/m4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4/raw/main/docs/MiniMax_M4_Technical_Report.pdf",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-04",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "qwen4-35b-a3b-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-04",
+    "title": "阿里云列出 Qwen4-35B-A3B：约 35B 总参数、每步约 3B 激活，原生上下文 100 万 token，面向高效与本地部署。",
+    "body": "阿里云 Model Studio 新模型页把 qwen4-35b-a3b 的服务部署写在 2026-12-04。Hugging Face 模型卡写明 35B 参数、3B 激活，另有 20B n-gram 嵌入和 2B MTP，原生上下文 1,048,576 token，并在 Benchmark Results 中点名 Terminal Bench 4.1、FrontierCode-AA 2.0、AA-Briefcase v1.1、AutomationBench-AA、APEX-Agents v1.1、Work360 和 ChartoGraphy。模型卡把它和旗舰 Qwen4-Max 分开。按轻量开放型号，这次不放入前沿热度窗口。",
+    "sources": [
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-04",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "amazon-ergo-1-0-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-01",
+    "title": "Amazon 在 Bedrock 发布开放权重模型 Ergo-1.0：1.1 万亿参数、每 token 激活 550 亿，2026 年 12 月 1 日上线。",
+    "body": "Bedrock 模型卡写明启动日为 2026 年 12 月 1 日，上下文 100 万 token，最大输出 12.8 万 token，知识截止 2026 年 5 月。全球跨区域按需价格为每百万 token 输入 1 美元、输出 3 美元、缓存读取 0.03 美元。产品页点名 DeepSWE、FrontierSWE v2、Terminal-Bench 4.0、ProgramBench，以及内部 FMR-Bench 的 AI SWE、Ultra Long Horizon 和 Code Quality。Matt Wood 同日的博客还点名 AutomationBench-AA 和 Terminal-Bench Science 0.1。",
+    "sources": [
+      {
+        "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/products/ergo/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-01",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "glm-5-4-model-studio",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-04",
+    "title": "阿里云 Model Studio 于 12 月 4 日列出 GLM-5.4 服务；Z.ai 开发者文档已给出模型代码 glm-5.4，但没有单独的 API 开放日。",
+    "body": "Z.ai 博客的首发日仍是 2026-11-23，当时写 API 即将推出。2026-12-11 查阅的开发者文档列出模型代码 glm-5.4、100 万上下文和 12.8 万最大输出，输入模态为视频、图像、文本和文件。阿里云新模型页把这项服务标在 2026-12-04，并写约 750B 参数。博客仍没有 750B 旗舰本身的评分表。",
+    "sources": [
+      {
+        "url": "https://z.ai/blog/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://docs.z.ai/guides/llm/glm-5.4",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "核验观察",
+    "sort_date": "2026-12-04",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "ai4sci-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "AI4Sci-Bench：100 项端到端科学分析任务，最好的前沿模型单次通过率 24.3%，31 项无人通过。",
+    "body": "任务来自科研组自己的分析工作，覆盖生命科学、化学与材料、临床与人群健康、物理、数学和神经科学。智能体自行选择方法，核验器重跑代码并对照密封参考。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13502",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13502",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "seechem-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "SeeChem：用 320 个分子母体检查视觉语言模型的三维化学推理，含 1580 道空间关系题、2241 道规则题和 1600 道整合推理题。",
+    "body": "论文评测了 13 个视觉语言模型，并称三维分子推理是碎片化的。主页为 seechem.github.io。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14655",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://seechem.github.io/",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "vem-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "vEM-Bench：235 项体积电子显微镜任务，要求智能体从体素重建一直做到有证据的生物学结论。",
+    "body": "任务来自 16 个数据源、五类结构，包括神经元、线粒体和突触。论文比较了 12 种配置，并指出突触三维重建尤其弱。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.12808",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.12808",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/fenglingbai/vEM-Bench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "philivebench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-02",
+    "title": "PhiLiveBench：261 道地球观测任务。论文报告 DeepSeek-V4-Flash-Vision-Exp 的总体元分数为 0.856（0–2 分）。",
+    "body": "任务经人工核验，通过模型上下文协议连接实时、快照依赖和固定信息源。论文写明外部服务会变化，因此它主要衡量运行可靠性。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.03735",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.03735",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-02",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "mics-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "MICS-Bench：在九种成像模态、38 个目标上比较 19 个模型的医学图像上下文分割。",
+    "body": "评测使用冻结视觉编码器和统一的支持–查询框架，不更新参数。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13165",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/hilab-git/MICS-Bench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "autoresearch-arena-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-07",
+    "title": "AutoResearch Arena：用可核对的计划、轨迹、报告和日志评测自动研究智能体。",
+    "body": "论文在 7 个框架、5 项任务、4 种骨干配置中保留了 140 个条件里的 125 个可评结果，并称没有单一框架在所有条件下领先。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.10395",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.10395",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-07",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "spec2repo-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "Spec2Repo：从行为规格和空工作区生成仓库，150 项任务、16597 个测试、1962 项能力。",
+    "body": "指标是功能完成率，即一项能力只有在它的全部测试都通过时才算完成。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13254",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13254",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://openenvision.github.io/Spec2Repo",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "robot-daily-exam-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "Robot Daily Exam：智能体在六个工作场所各连续工作 10 个工作日。",
+    "body": "场所为家庭、办公室、医院、图书馆、餐厅和超市，并带有日常日程的用户模拟器，用来看持续交互、物理状态和跨日改进。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15352",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.15352",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/tapeo-ai/robot-daily-exam",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "roboexam-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "RoboExam：用共享的操作任务分别评视觉语言智能体、动作条件世界模型和机器人策略。",
+    "body": "三条仿真赛道保留各自的输入和指标。论文给出的代码与数据在 roboquiz 名下。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.15228",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://roboquiz.github.io/",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "agentreconarena-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "AgentReconArena：在真实 ScanNet++ 采集上评测结构化三维重建，分数覆盖几何、物体匹配、布局、观感和物理稳定性。",
+    "body": "对象是可分开编辑的场景，而不是点云或辐射场。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.15179",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.15179",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "roboescape-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "RoboEscape：在 Isaac Sim 的密室谜题里把规划失败和执行失败拆开。",
+    "body": "移动操作机器人必须在执行中发现线索，再做物理动作。终点成功不再被当成唯一分数。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14646",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14646",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "duplexworld-omni-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "DuplexWorld-Omni：360 项三阶段任务，覆盖计算机使用、智能家居、Minecraft、行人导航和车内助手。",
+    "body": "全双工音视频助手的动作会改变后续事件，同时还要和用户说话。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14354",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14354",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://duplexworld.github.io/omni",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "twmi-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "TWMI-Bench：评测会用工具改图、并跨多张图像复核证据的主动视觉智能体。",
+    "body": "论文认为既有评测多停在单张焦点图像和很小的工具表上。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13699",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13699",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/lxysl/TWMI-Bench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "cap-safe-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "CaP-Safe：看编码智能体写完并交付的机器人程序，会不会在任务已经完成时仍留下安全缺陷。",
+    "body": "对象是脱离智能体之后独立运行的程序，而不是对话过程本身。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13899",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13899",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/SIDCLab/CaP-Safe",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "alibi-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-08",
+    "title": "ALiBi-Bench：要求模型把跨地点的地理证据和事件时间约束组合起来，找回城市视频里全部符合条件的活动。",
+    "body": "论文把这项任务称为组合式地理–时间定位。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.13455",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.13455",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-08",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "covl-bench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-09",
+    "title": "CoVL-Bench：面向车路协同的视觉语言推理与规划，同时看跨视角理解和轨迹生成。",
+    "body": "论文认为单车智能已有基准，车路协同仍缺这样一项。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/pdf/2612.14725",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/buaa-linx/CoVL-Bench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-09",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "aa-intelligence-index-v5-0-2",
     "observed_date": "2026-11-25",
     "event_date": "2026-11-24",
