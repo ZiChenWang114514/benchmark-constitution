@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (访问 2026-12-11)
 
-**官方代码**：待核实
+**官方代码**：https://github.com/scaleapi/ai4sci-benchmark-public
 
-来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (访问 2026-12-11)
 
-**数据地址**：待核实
+**数据地址**：https://huggingface.co/datasets/ScaleAI/AI4SCI-bench
 
-来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (访问 2026-12-11)
 
-**官方主页**：待核实
+**官方主页**：https://github.com/scaleapi/ai4sci-benchmark-public
 
-来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (访问 2026-12-11)
 
 **论文题名**：AI4Sci-Bench: End-To-End Science Tasks for AI Agents
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录。同日补上 Data Availability 中的 GitHub 与 Hugging Face 地址。

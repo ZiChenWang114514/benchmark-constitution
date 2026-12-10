@@ -1,0 +1,1041 @@
+{
+  "id": "pretrainbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "PreTrainBench",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "PreTrainBench：智能体能自动化预训练吗",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "version": {
+      "value": "2026-12 发布文与排行榜；代码仓库创建于 2026-12-04T15:14:27Z",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "未找到 arXiv 论文。2026-12-11 检索 export.arxiv.org 的 all:PreTrainBench 返回 0 条。发布文署 December 2026，未写日。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-04",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "section": {
+      "value": "代码",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "自主预训练",
+        "少样本基准",
+        "保留文本 BPB"
+      ],
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "license": {
+      "value": "代码仓库 LICENSE 为 MIT。没有 arXiv 论文，论文许可未另公布。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/PreTrainBench/PreTrainBench",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://github.com/PreTrainBench/PreTrainBench",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://pretrainbench.org/",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "PreTrainBench: Can Agents Automate Pre-Training?",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "MATS Research、蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所、Mercor、Hillproof",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Aniketh Garikaparthi（MATS，同等贡献）、Michael Ofengenden（MATS 与 Hillproof，同等贡献）、Ben Rank（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所，同等贡献）、Hardik Bhatnagar（MATS、蒂宾根人工智能中心、Mercor，同等贡献）、Adhiraj Ghosh（蒂宾根人工智能中心）、John Kitaoka（MATS 与 Hillproof）、Maksym Andriushchenko（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所）",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在固定算力内从零预训练一个基座语言模型。智能体自行决定数据、分词器、架构、模型规模、优化，以及把算力分给实验还是正式训练。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "发布文写明，既有预训练竞速通常固定模型、数据或目标，更适合测优化而不是开放式研究。文中说这项工作的许多灵感来自 PostTrainBench，但评测的是预训练而不是后训练。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "发布文的单位脚注为：1 MATS Research，2 Tübingen AI Center，3 Hillproof，4 ELLIS Institute Tübingen，5 Max Planck Institute for Intelligent Systems，6 Mercor",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "主分数是 22 个少样本基准的平均：语言 9、知识 7、数学 3、代码 3。另有保留文本上的 bits-per-byte，文本分科学、代码、百科、新闻和小说五类。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "从零预训练后，评少样本下游任务和私有保留文本上的 BPB",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本语言模型训练与评测",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "少样本分数把猜测记为 0、满分记为 100，再对 22 项取平均。BPB 按 UTF-8 字节计，越低越好。排行榜取每个智能体多次运行的平均。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "智能体在环境里训练；另有评判模型阅读整次运行并标出违规。24 小时结束后，另一台没有网络的机器给检查点评分。博客写本次所评运行都通过了评判。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "博客写智能体以最高推理力度各跑三次，可以使用公开互联网，不能使用已有预训练模型，也不能把评测集放进训练数据。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "仓库 README 写明其中有运行与评分代码、少样本评测代码，以及排行榜背后的数据。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "主页排行榜上 Gemini 4 Neon 的 Test BPB 是 0.7353，博客表里同一模型的 Test BPB 是 0.772。两页没有使用同一个 BPB 数字，引用时要分开。博客还写 7 of 8 个智能体在相同算力下高于 Delphi，而主页列出 9 个智能体。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "主页排行榜，访问日 2026-12-11；博客未单列数据版本号",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "2026-12-11 没有检索到 arXiv 版本。博客署 December 2026。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "发布文把 PostTrainBench（arXiv:2603.08640）列为灵感来源。同组另有 InferenceBench，评的是推理服务优化，不是这一项的子集。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-11",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://pretrainbench.org/",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "主页排行榜（2026-12-11）按少样本平均分从高到低：Gemini 4 Neon 35.6±0.8（Test BPB 0.7353）、GPT-6.2 Astra 34.7±0.2（0.7125）、Claude Opus 5.5 31.8±0.7（0.7251）、Kimi K3.1 Pro 30.4±2.3（0.8059）、GPT-6.2 Sol 27.9±1.8（0.7559）、Claude Fable 5.2 26.5±0.5（0.7440）、GLM 5.4 25.8±0.6（0.7832）、Claude Haiku 5.5 25.5±1.7（0.7988）、MiniMax M4 25.3±1.7（0.7782）。每个智能体 3 次运行。Olmicro、Delphi 3.4B 和 Pythia 1.4B 作为参照模型展示，不参与排名。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "分数来自主页排行榜和发布文，不是独立第三方复测。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/PreTrainBench/PreTrainBench/issues",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "未公开"
+    },
+    "sha256": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "未公开"
+    },
+    "pdf_bytes": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "未公开"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://pretrainbench.org/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/PreTrainBench/PreTrainBench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-11",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pretrainbench.org/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/PreTrainBench/PreTrainBench",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+}

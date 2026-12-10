@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (访问 2026-12-11)
 
-**官方代码**：待核实
+**官方代码**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (访问 2026-12-11)
 
-**数据地址**：待核实
+**数据地址**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (访问 2026-12-11)
 
-**官方主页**：待核实
+**官方主页**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (访问 2026-12-11)
 
 **论文题名**：PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录。同日补上论文里换行断开的仓库地址。

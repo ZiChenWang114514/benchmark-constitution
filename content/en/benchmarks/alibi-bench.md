@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) (accessed 2026-12-11)
 
-**Homepage**：Unverified
+**Homepage**：https://alibibenchprojectpage.vercel.app/
 
-Sources: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) [3](https://alibibenchprojectpage.vercel.app/) (accessed 2026-12-11)
 
 **Paper title**：ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing. The same day, the project-page URL that was split across lines in the paper was filled in.

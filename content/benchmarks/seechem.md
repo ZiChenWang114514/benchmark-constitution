@@ -40,13 +40,13 @@
 
 来源: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (访问 2026-12-11)
 
-**官方代码**：待核实
+**官方代码**：https://github.com/seechem/SeeChem
 
-来源: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) [4](https://github.com/seechem/SeeChem) [5](https://huggingface.co/datasets/AI4Chem-Research/SeeChem) [6](https://github.com/seechem/SeeChem/releases/tag/evaluation-data) (访问 2026-12-11)
 
-**数据地址**：待核实
+**数据地址**：https://huggingface.co/datasets/AI4Chem-Research/SeeChem
 
-来源: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) [4](https://github.com/seechem/SeeChem) [5](https://huggingface.co/datasets/AI4Chem-Research/SeeChem) [6](https://github.com/seechem/SeeChem/releases/tag/evaluation-data) (访问 2026-12-11)
 
 **官方主页**：https://seechem.github.io/
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录。同日按官方主页补上 GitHub 与 Hugging Face 地址。

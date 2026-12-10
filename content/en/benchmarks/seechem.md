@@ -40,13 +40,13 @@ Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14
 
 Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (accessed 2026-12-11)
 
-**Code**：Unverified
+**Code**：https://github.com/seechem/SeeChem
 
-Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) [4](https://github.com/seechem/SeeChem) [5](https://huggingface.co/datasets/AI4Chem-Research/SeeChem) [6](https://github.com/seechem/SeeChem/releases/tag/evaluation-data) (accessed 2026-12-11)
 
-**Dataset**：Unverified
+**Dataset**：https://huggingface.co/datasets/AI4Chem-Research/SeeChem
 
-Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14655) [3](https://seechem.github.io/) [4](https://github.com/seechem/SeeChem) [5](https://huggingface.co/datasets/AI4Chem-Research/SeeChem) [6](https://github.com/seechem/SeeChem/releases/tag/evaluation-data) (accessed 2026-12-11)
 
 **Homepage**：https://seechem.github.io/
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2612.14655) [2](https://arxiv.org/pdf/2612.14
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing. The same day, the GitHub and Hugging Face URLs from the official homepage were filled in.

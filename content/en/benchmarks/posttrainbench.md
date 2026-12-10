@@ -310,11 +310,9 @@ Sources: [1](https://arxiv.org/pdf/2603.08640) (accessed 2026-11-08); [2](https:
 
 ### 衍生与后续使用
 
-Unverified
+The PreTrainBench launch post says much of the inspiration for that autonomous pre-training evaluation comes from PostTrainBench. It is not a data subset or a new version of PostTrainBench.
 
-Note: Still not precisely verified after the listed materials were opened; this does not mean the official source has not made it public.
-
-Sources: [1](https://posttrainbench.com/) (accessed 2026-11-08)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) (accessed 2026-12-11); [2](https://posttrainbench.com/) (accessed 2026-11-08); [3](https://arxiv.org/abs/2603.08640) (accessed 2026-11-08)
 
 ## Leaderboard snapshot
 

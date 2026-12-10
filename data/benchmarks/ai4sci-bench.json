@@ -125,7 +125,7 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "https://github.com/scaleapi/ai4sci-benchmark-public",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
@@ -134,12 +134,19 @@
         {
           "url": "https://arxiv.org/pdf/2612.13502",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
@@ -148,12 +155,19 @@
         {
           "url": "https://arxiv.org/pdf/2612.13502",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "https://github.com/scaleapi/ai4sci-benchmark-public",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
@@ -162,9 +176,17 @@
         {
           "url": "https://arxiv.org/pdf/2612.13502",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "论文 Data Availability 没有另给独立网站，代码与任务环境放在该 GitHub 仓库。"
     },
     "paper_title": {
       "value": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
@@ -670,7 +692,7 @@
       "status": "待核实"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "https://github.com/scaleapi/ai4sci-benchmark-public/issues",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
@@ -679,9 +701,16 @@
         {
           "url": "https://arxiv.org/pdf/2612.13502",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
       "value": "待核实",
@@ -799,6 +828,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "补上论文 Data Availability 中的 GitHub 与 Hugging Face 地址"
       }
     ],
     "sources": [
@@ -808,6 +841,14 @@
       },
       {
         "url": "https://arxiv.org/pdf/2612.13502",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
         "accessed": "2026-12-11"
       }
     ]

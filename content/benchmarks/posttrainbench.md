@@ -310,11 +310,9 @@ v1.1与v1.2维度、HumanEval评分和裁判均变化；Kimi发布文H20和不�
 
 ### 衍生与后续使用
 
-待核实
+PreTrainBench（pretrainbench.org，代码仓库创建于 2026-12-04）的发布文写明，其自主预训练评测的许多灵感来自 PostTrainBench。它不是 PostTrainBench 的数据子集或新版本。
 
-说明：打开所列材料后仍未精确核实；不代表官方没有公开。
-
-来源：[1](https://posttrainbench.com/)（访问 2026-11-08）
+来源：[1](https://pretrainbench.org/blog/can-agents-automate-pretraining/)（访问 2026-12-11）；[2](https://posttrainbench.com/)（访问 2026-11-08）；[3](https://arxiv.org/abs/2603.08640)（访问 2026-11-08）
 
 ## 榜单快照
 

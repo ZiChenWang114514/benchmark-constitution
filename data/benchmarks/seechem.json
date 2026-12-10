@@ -161,7 +161,7 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "https://github.com/seechem/SeeChem",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.14655",
@@ -174,12 +174,24 @@
         {
           "url": "https://seechem.github.io/",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "代码地址来自官方主页，不是从 PDF 正文直接读出的完整链接。"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.14655",
@@ -192,9 +204,21 @@
         {
           "url": "https://seechem.github.io/",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "官方主页同时链接评测数据发布 https://github.com/seechem/SeeChem/releases/tag/evaluation-data 。"
     },
     "official_homepage": {
       "value": "https://seechem.github.io/",
@@ -861,7 +885,7 @@
       "status": "待核实"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "https://github.com/seechem/SeeChem/issues",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.14655",
@@ -874,9 +898,20 @@
         {
           "url": "https://seechem.github.io/",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
       "value": "待核实",
@@ -1026,6 +1061,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "按官方主页补上 GitHub 与 Hugging Face 数据地址"
       }
     ],
     "sources": [
@@ -1039,6 +1078,18 @@
       },
       {
         "url": "https://seechem.github.io/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/seechem/SeeChem",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
         "accessed": "2026-12-11"
       }
     ]

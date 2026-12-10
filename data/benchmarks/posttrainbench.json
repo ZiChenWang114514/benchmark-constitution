@@ -477,15 +477,21 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "PreTrainBench（pretrainbench.org，代码仓库创建于 2026-12-04）的发布文写明，其自主预训练评测的许多灵感来自 PostTrainBench。它不是 PostTrainBench 的数据子集或新版本。",
       "sources": [
         {
           "url": "https://posttrainbench.com/",
           "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.08640",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -960,12 +966,24 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "记下 PreTrainBench 发布文把它列为灵感来源，而不是新版本"
       }
     ],
     "sources": [
       {
         "url": "https://arxiv.org/abs/2603.08640",
         "accessed": "2026-11-08"
+      },
+      {
+        "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://posttrainbench.com/",
+        "accessed": "2026-12-11"
       }
     ]
   }

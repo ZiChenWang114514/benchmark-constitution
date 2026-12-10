@@ -1,5 +1,53 @@
 [
   {
+    "id": "pretrainbench-release",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-12-04",
+    "title": "PreTrainBench：给智能体 16 张 H100 和 24 小时，从零预训练语言模型，并同时报告 22 项少样本分数和保留文本 BPB。",
+    "body": "发布文署 December 2026，代码仓库创建于 2026-12-04T15:14:27Z。2026-12-11 检索 arXiv 没有找到同名论文。主页排行榜上 Gemini 4 Neon 的少样本平均分为 35.6±0.8，Test BPB 为 0.7353；博客表里同一模型的 Test BPB 写成 0.772，两页不能当成同一个数字。发布文写明许多灵感来自 PostTrainBench，但评的是预训练。",
+    "sources": [
+      {
+        "url": "https://pretrainbench.org/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/PreTrainBench/PreTrainBench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-04",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "inferencebench-added",
+    "observed_date": "2026-12-11",
+    "event_date": "2026-05-20",
+    "title": "InferenceBench 补入名录：让智能体在约两小时内优化大模型推理服务，论文为 2026-05-20 的 arXiv:2607.20468。",
+    "body": "名录里原先没有这项基准。官方网站现为 v1.0.8（2026 年 11 月），四个场景是预填充、解码、吞吐和三者兼顾。网站写 Claude Opus 5.5（Max）以 12.08 倍领先。论文摘要里的最高加速比约 8.08 倍，属于 2026 年 5 月的版本，不能和现在的榜混用。代码在 github.com/aisa-group/InferenceBench。",
+    "sources": [
+      {
+        "url": "https://inferencebench.ai/",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://arxiv.org/abs/2607.20468",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/aisa-group/InferenceBench",
+        "accessed": "2026-12-11"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-05-20",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "muse-ember-1-1-release",
     "observed_date": "2026-12-11",
     "event_date": "2026-12-08",

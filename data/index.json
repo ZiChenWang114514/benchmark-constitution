@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-11",
-  "count": 310,
+  "count": 312,
   "per_section": {
     "物理": 26,
     "化学": 21,
@@ -10,7 +10,7 @@
     "语言": 19,
     "推理": 18,
     "数学": 11,
-    "代码": 26,
+    "代码": 28,
     "多模态": 30,
     "Agent": 46,
     "安全": 16,
@@ -10154,6 +10154,14 @@
         {
           "url": "https://arxiv.org/pdf/2612.13502",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
         }
       ],
       "last_checked": "2026-12-11"
@@ -10184,6 +10192,18 @@
         },
         {
           "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
           "accessed": "2026-12-11"
         }
       ],
@@ -10242,6 +10262,10 @@
         },
         {
           "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
           "accessed": "2026-12-11"
         }
       ],
@@ -10572,6 +10596,10 @@
         {
           "url": "https://arxiv.org/pdf/2612.13455",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-11"
         }
       ],
       "last_checked": "2026-12-11"
@@ -10602,6 +10630,67 @@
         },
         {
           "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "pretrainbench",
+      "name": "PreTrainBench",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "自主预训练",
+        "少样本基准",
+        "保留文本 BPB"
+      ],
+      "summary": "给智能体 16 张 H100、24 小时，从零预训练语言模型。主分数是 22 个少样本基准的平均，另报私有保留文本上的 BPB。发布文写明许多灵感来自 PostTrainBench。",
+      "json": "data/benchmarks/pretrainbench.json",
+      "content": "content/benchmarks/pretrainbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "last_checked": "2026-12-11"
+    },
+    {
+      "id": "inferencebench",
+      "name": "InferenceBench",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "推理服务",
+        "开放式优化"
+      ],
+      "summary": "让编码智能体在约两小时内优化大模型推理服务。四个场景分别看预填充、解码、吞吐和三者兼顾。论文是 2026-05-20 的 arXiv:2607.20468，网站排行榜已更新到 2026 年 11 月的 v1.0.8。",
+      "json": "data/benchmarks/inferencebench.json",
+      "content": "content/benchmarks/inferencebench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://inferencebench.ai/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2607.20468",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/aisa-group/InferenceBench",
           "accessed": "2026-12-11"
         }
       ],

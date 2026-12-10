@@ -153,7 +153,7 @@
       "status": "待核实"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "https://alibibenchprojectpage.vercel.app/",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
@@ -162,9 +162,13 @@
         {
           "url": "https://arxiv.org/pdf/2612.13455",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "论文写 Our project page is available at 该地址。页面没有给出代码仓库链接，代码仍待核实。"
     },
     "paper_title": {
       "value": "ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes",
@@ -802,6 +806,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "补上论文中换行断开的项目页地址"
       }
     ],
     "sources": [
@@ -811,6 +819,10 @@
       },
       {
         "url": "https://arxiv.org/pdf/2612.13455",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://alibibenchprojectpage.vercel.app/",
         "accessed": "2026-12-11"
       }
     ]

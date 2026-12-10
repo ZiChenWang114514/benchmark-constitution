@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03
 
 Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (accessed 2026-12-11)
 
-**Code**：Unverified
+**Code**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (accessed 2026-12-11)
 
-**Dataset**：Unverified
+**Dataset**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (accessed 2026-12-11)
 
-**Homepage**：Unverified
+**Homepage**：https://github.com/Riccardo7-DS/agenticeoecosystem
 
-Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03735) [3](https://github.com/Riccardo7-DS/agenticeoecosystem) (accessed 2026-12-11)
 
 **Paper title**：PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2612.03735) [2](https://arxiv.org/pdf/2612.03
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing. The same day, the repository URL that was split across lines in the paper was filled in.

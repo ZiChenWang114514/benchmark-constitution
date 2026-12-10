@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-11",
-  "count": 1824,
+  "count": 1826,
   "items": [
     {
       "id": "3-bench",
@@ -787656,9 +787656,9 @@
       "paper_url": "https://arxiv.org/abs/2612.13502",
       "arxiv_id": "2612.13502",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
+      "github_url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "hf_dataset": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+      "homepage": "https://github.com/scaleapi/ai4sci-benchmark-public",
       "leaderboard_url": null,
       "task_format": "端到端科学分析：给定输入、领域软件与时限，由核验器对照密封参考检查结果",
       "size": "100项端到端分析任务",
@@ -787670,6 +787670,14 @@
         },
         {
           "url": "https://arxiv.org/pdf/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
           "accessed": "2026-12-11"
         }
       ],
@@ -787684,7 +787692,11 @@
         "paper_eligible": true,
         "collected_at": "2026-12-11"
       },
-      "audit_history": []
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"
+      ]
     },
     {
       "id": "seechem",
@@ -787700,8 +787712,8 @@
       "paper_url": "https://arxiv.org/abs/2612.14655",
       "arxiv_id": "2612.14655",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/seechem/SeeChem",
+      "hf_dataset": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
       "homepage": "https://seechem.github.io/",
       "leaderboard_url": "https://seechem.github.io/",
       "task_format": "三阶段诊断题：空间关系识别、化学规则应用、整合化学推理",
@@ -787719,6 +787731,18 @@
         {
           "url": "https://seechem.github.io/",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
+          "accessed": "2026-12-11"
         }
       ],
       "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
@@ -787732,7 +787756,12 @@
         "paper_eligible": true,
         "collected_at": "2026-12-11"
       },
-      "audit_history": []
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/seechem/SeeChem",
+        "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+        "https://github.com/seechem/SeeChem/releases/tag/evaluation-data"
+      ]
     },
     {
       "id": "vem-bench",
@@ -787796,9 +787825,9 @@
       "paper_url": "https://arxiv.org/abs/2612.03735",
       "arxiv_id": "2612.03735",
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
       "hf_dataset": null,
-      "homepage": null,
+      "homepage": "https://github.com/Riccardo7-DS/agenticeoecosystem",
       "leaderboard_url": null,
       "task_format": "单智能体与多智能体地球观测分析，信息源分为实时、依赖快照和固定三类",
       "size": "261项人工核验任务",
@@ -787810,6 +787839,10 @@
         },
         {
           "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
           "accessed": "2026-12-11"
         }
       ],
@@ -787824,7 +787857,10 @@
         "paper_eligible": true,
         "collected_at": "2026-12-11"
       },
-      "audit_history": []
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/Riccardo7-DS/agenticeoecosystem"
+      ]
     },
     {
       "id": "mics-bench",
@@ -788314,7 +788350,7 @@
       "doi": null,
       "github_url": null,
       "hf_dataset": null,
-      "homepage": null,
+      "homepage": "https://alibibenchprojectpage.vercel.app/",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
@@ -788326,6 +788362,10 @@
         },
         {
           "url": "https://arxiv.org/pdf/2612.13455",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
           "accessed": "2026-12-11"
         }
       ],
@@ -788340,7 +788380,10 @@
         "paper_eligible": true,
         "collected_at": "2026-12-11"
       },
-      "audit_history": []
+      "audit_history": [],
+      "sources_add": [
+        "https://alibibenchprojectpage.vercel.app/"
+      ]
     },
     {
       "id": "covl-bench",
@@ -788378,6 +788421,102 @@
         }
       ],
       "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
+      "id": "pretrainbench",
+      "name": "PreTrainBench",
+      "aliases": [
+        "PreTrainBench"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "description_zh": "给智能体 16 张 H100、24 小时，从零预训练语言模型。主分数是 22 个少样本基准的平均，另报私有保留文本上的 BPB。发布文写明许多灵感来自 PostTrainBench。",
+      "organization": "MATS Research; Tübingen AI Center; ELLIS Institute Tübingen; MPI-IS; Mercor; Hillproof",
+      "release_date": "2026-12-04",
+      "paper_url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": "https://github.com/PreTrainBench/PreTrainBench",
+      "hf_dataset": null,
+      "homepage": "https://pretrainbench.org/",
+      "leaderboard_url": "https://pretrainbench.org/",
+      "task_format": "从零预训练后的少样本基准与保留文本 BPB",
+      "size": "22 few-shot benchmarks plus held-out BPB",
+      "license": "代码仓库 LICENSE 为 MIT。没有 arXiv 论文，论文许可未另公布。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "https://pretrainbench.org/",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
+      "id": "inferencebench",
+      "name": "InferenceBench",
+      "aliases": [
+        "InferenceBench"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "description_zh": "让编码智能体在约两小时内优化大模型推理服务。四个场景分别看预填充、解码、吞吐和三者兼顾。论文是 2026-05-20 的 arXiv:2607.20468，网站排行榜已更新到 2026 年 11 月的 v1.0.8。",
+      "organization": "ELLIS Institute Tübingen; MPI-IS; Tübingen AI Center",
+      "release_date": "2026-05-20",
+      "paper_url": "https://arxiv.org/abs/2607.20468",
+      "arxiv_id": "2607.20468",
+      "doi": null,
+      "github_url": "https://github.com/aisa-group/InferenceBench",
+      "hf_dataset": null,
+      "homepage": "https://inferencebench.ai/",
+      "leaderboard_url": "https://inferencebench.ai/",
+      "task_format": "OpenAI-compatible inference server speedup over PyTorch",
+      "size": "paper: 15 configurations; site leaderboard: 635 scored runs",
+      "license": "arXiv 论文为 CC BY 4.0。代码仓库 LICENSE 为 Apache-2.0。",
+      "sources": [
+        {
+          "url": "https://inferencebench.ai/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2607.20468",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/aisa-group/InferenceBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "https://inferencebench.ai/",
       "homepage_note_zh": null,
       "metrics": {
         "citations": null,

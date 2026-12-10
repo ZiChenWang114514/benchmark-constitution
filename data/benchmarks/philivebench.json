@@ -125,7 +125,7 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "https://github.com/Riccardo7-DS/agenticeoecosystem",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.03735",
@@ -134,12 +134,16 @@
         {
           "url": "https://arxiv.org/pdf/2612.03735",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "论文写明数据与代码都在此仓库。仓库 README 题为 Agentic EO Ecosystems，并写由 Pi School 与 ESA 合作开发。"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "https://github.com/Riccardo7-DS/agenticeoecosystem",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.03735",
@@ -148,12 +152,16 @@
         {
           "url": "https://arxiv.org/pdf/2612.03735",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "论文写明数据与代码都在此仓库。仓库 README 题为 Agentic EO Ecosystems，并写由 Pi School 与 ESA 合作开发。"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "https://github.com/Riccardo7-DS/agenticeoecosystem",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.03735",
@@ -162,9 +170,13 @@
         {
           "url": "https://arxiv.org/pdf/2612.03735",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+          "accessed": "2026-12-11"
         }
       ],
-      "status": "待核实"
+      "note": "论文没有另给独立主页。"
     },
     "paper_title": {
       "value": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
@@ -670,7 +682,7 @@
       "status": "待核实"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "https://github.com/Riccardo7-DS/agenticeoecosystem/issues",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.03735",
@@ -679,9 +691,12 @@
         {
           "url": "https://arxiv.org/pdf/2612.03735",
           "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+          "accessed": "2026-12-11"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
       "value": "待核实",
@@ -799,6 +814,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-11",
+        "change": "补上论文中换行断开的代码与数据仓库地址"
       }
     ],
     "sources": [
@@ -808,6 +827,10 @@
       },
       {
         "url": "https://arxiv.org/pdf/2612.03735",
+        "accessed": "2026-12-11"
+      },
+      {
+        "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
         "accessed": "2026-12-11"
       }
     ]

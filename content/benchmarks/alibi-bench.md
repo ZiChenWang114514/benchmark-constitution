@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) (访问 2026-12-11)
 
-**官方主页**：待核实
+**官方主页**：https://alibibenchprojectpage.vercel.app/
 
-来源: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.13455) [2](https://arxiv.org/pdf/2612.13455) [3](https://alibibenchprojectpage.vercel.app/) (访问 2026-12-11)
 
 **论文题名**：ALiBi-Bench: Activity-Linked Inter-location Benchmark for Compositional Geo-Temporal Grounding in Urban Scenes
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录。同日补上论文里换行断开的项目页。

@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
 
-**Code**：Unverified
+**Code**：https://github.com/scaleapi/ai4sci-benchmark-public
 
-Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (accessed 2026-12-11)
 
-**Dataset**：Unverified
+**Dataset**：https://huggingface.co/datasets/ScaleAI/AI4SCI-bench
 
-Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (accessed 2026-12-11)
 
-**Homepage**：Unverified
+**Homepage**：https://github.com/scaleapi/ai4sci-benchmark-public
 
-Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) [3](https://github.com/scaleapi/ai4sci-benchmark-public) [4](https://huggingface.co/datasets/ScaleAI/AI4SCI-bench) (accessed 2026-12-11)
 
 **Paper title**：AI4Sci-Bench: End-To-End Science Tasks for AI Agents
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing. The same day, the GitHub and Hugging Face URLs from Data Availability were filled in.
