@@ -1,5 +1,29 @@
 [
   {
+    "id": "gpt-6-3-astra-release",
+    "observed_date": "2026-12-13",
+    "event_date": "2026-12-11",
+    "title": "OpenAI 发布 GPT-6.3 Astra：2026 年 12 月 11 日上线，API 价格与 GPT-6.2 Astra 相同。",
+    "body": "产品新闻和系统卡封面都写 2026 年 12 月 11 日，没有精确到小时的时刻。系统卡写 Preparedness 为网络安全 Critical，生物与化学 High，AI 自我改进 High。发布文写 API 价格与 GPT-6.2 Astra 相同：每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。比较表里 Terminal-Bench 4.1 为 67.3%，Terminal-Bench-Science 0.1 为 78.9%。系统卡表 2 的 GPQA Diamond（无工具）为 96.6%。同日的 Healthcare 配置和博客里的 25% 服务提速不另计为新的基础模型。",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://openai.com/news/product-releases/",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-11",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "pretrainbench-release",
     "observed_date": "2026-12-11",
     "event_date": "2026-12-04",

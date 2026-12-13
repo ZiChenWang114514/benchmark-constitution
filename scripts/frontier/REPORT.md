@@ -1,5 +1,21 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-13 更新
+
+快照日期：2026-12-13。排名对照日是 2026-12-11。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进一家：GPT-6.3 Astra（2026-12-11）。移出窗口的是 Claude Sonnet 5.5。官方首发日同时写在产品新闻、系统卡封面 “Published December 11, 2026” 和 API changelog 的 Dec 11。三处都没有精确到小时的时刻。2026-12-11 的上一份快照当时还没有这篇发布页。同日 changelog 里的 Healthcare 配置是 `gpt-6.3-astra` 的垂直配置，博客里的 25% 提速是同一模型的服务速度，都不另占窗口名额。
+
+发布文比较表计入 Vals Index v2.3、AA Intelligence Index v5.0.2、Terminal-Bench 4.1、FrontierCode-AA 2.0、Vals Code Migration v1.1、Terminal-Bench-Science 0.1、Harvey Legal Agent Benchmark-AA v1.1、Julius DeepFinance、Data Science (internal)。系统卡计入自然科学与生物相关的 GPQA Diamond（无工具）、Multi-select Virology Troubleshooting、AAV Capsid Packaging Prediction、SHP2 Protein Function Prediction、Coronavirus–ACE2 Cell-Entry Screen、Phage–Plasmid Co-evolution。EUREKA-Bench 和 Sequitur Research: Lab Automation 写明评的是尚未发布的更强内部模型，记为不计分。
+
+前 10（2026-12-13）：Terminal-Bench 17、AutomationBench-AA 16、Agents’ Last Exam 15、Terminal-Bench-Science 14、HealthBench 12、DeepSWE 11、Humanity’s Last Exam 11、OSWorld 11、Harvey's Legal Agent Benchmark 10、ProgramBench 10。
+
+对照 2026-12-11：AutomationBench-AA 从 17 降到 16，名次从 1 到 2；Terminal-Bench 仍是 17，名次从 2 到 1。DeepSWE 和 OSWorld 从 12 降到 11。HealthBench 仍是 12，名次从 6 到 5。Terminal-Bench-Science 仍是 14，名次仍是 4。ProgramBench 从 11 降到 10。
+
+未当作已发布模型写入的缺口：Anthropic 公告最新模型文仍是 2026-11-09 的 Claude Fable 5.2；2026-12-10 的条目是风险报告更新，不是新模型。xAI 新闻列表的模型仍停在 2026-09-21 的 Grok 4.7。DeepSeek 2026-10-17 的 V4.1-Flash-1017 发布页仍能打开，新闻索引路径返回 404，没有读到更新的旗舰发布页。Z.ai 的 GLM-5.4 文仍署 2026-11-23，并说下一款更大的模型还没发布。OpenAI 产品新闻在 GPT-6.3 Astra 之后没有更新的模型条目。这些都不是否定未来发布，只是本次没有可引用的首发页。
+
+Vals Code Migration 榜页写 Updated 12/9/2026，并写截至 2026-12-09 GPT-6.3 Astra 为 91.83%。OpenAI 发布文写的是 89.6%、每次任务 46.77 美元。两个数字都已记录，不合并。模型首发日仍按 OpenAI 自己的 2026-12-11，不用榜页上的 “as of” 句子提前首发日。
+
 ## 2026-12-11 更新
 
 快照日期：2026-12-11。排名对照日是 2026-11-19。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**

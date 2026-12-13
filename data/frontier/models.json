@@ -2274,5 +2274,116 @@
         "accessed": "2026-12-11"
       }
     ]
+  },
+  {
+    "id": "gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "organization": "OpenAI",
+    "release_date": "2026-12-11",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://openai.com/news/product-releases/",
+        "accessed": "2026-12-13"
+      },
+      {
+        "url": "https://developers.openai.com/api/docs/changelog",
+        "accessed": "2026-12-13"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方首发日以产品新闻、系统卡封面 Published December 11, 2026，以及 API changelog 的 Dec 11 为准。这三处都写的是发布当天，没有精确到小时的时刻。2026-12-11 的上一次热度快照当时还没有这篇发布页。同日 changelog 里的 Healthcare 配置是 gpt-6.3-astra 的垂直配置，不另计 checkpoint。博客所说的标准与快速模式提速 25% 是同一模型的服务速度，不是另一个同智力加速 SKU。",
+    "facts": [
+      {
+        "key": "api_model_id",
+        "value": "gpt-6.3-astra",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "context_window",
+        "value": "1,050,000 tokens",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "max_input",
+        "value": "922,000 tokens",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "max_output",
+        "value": "128,000 tokens",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "modalities",
+        "value": "input: text, image, audio; output: text. Video understanding is the Responses API tool video_read, not listed as an input modality.",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "audio_video_perception",
+        "value": "The launch post says the model processes sound directly as tokens and can encode video frames together.",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "knowledge_cutoff",
+        "value": "May 18, 2026",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "short context, standard: input $8 / cached input $0.40 / 30-minute cache write $10 / 12-hour cache write $20 / output $40",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "long_context_pricing",
+        "value": "prompts above 272,000 input tokens: input $16 / cached input $0.80 / output $60 per million tokens; 30-minute cache write $20 / 12-hour cache write $40",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "parameters",
+        "value": "not stated",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "preparedness",
+        "value": "Cybersecurity Critical; Biological and Chemical High; AI Self-Improvement High",
+        "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "serving_modes",
+        "value": "Fast mode supported; Ultrafast mode not supported",
+        "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+        "accessed": "2026-12-13"
+      },
+      {
+        "key": "serving_speed",
+        "value": "The launch post says the speeds of both standard and fast modes are 25% higher, and API token prices are unchanged from GPT-6.2 Astra.",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "accessed": "2026-12-13"
+      }
+    ]
   }
 ]

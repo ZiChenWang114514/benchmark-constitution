@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-13",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-11",
+    "through": "2026-12-13",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-11 这一版把窗口收到当日，并为 11 月 7 日之后的官方发布补了证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-13 这一版把窗口收到当日，并补上 GPT-6.3 Astra 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -57,6 +57,12 @@
           "what": "Amazon Ergo 的发布博客点名 Terminal-Bench Science 0.1。",
           "date": "2026-12-01",
           "organization": "Amazon"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 发布文的比较表报告 Terminal-Bench-Science 0.1 为 78.9%。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -191,6 +197,12 @@
           "what": "Muse Ember 1.1 评测表报告 FrontierCode 2.0.1-AA 为 29.7。",
           "date": "2026-12-08",
           "organization": "Meta"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 发布文的比较表报告 FrontierCode-AA 2.0 为 48.4%。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -325,6 +337,12 @@
           "what": "GPT-6 Astra正式发布评测表明确报告HealthBench Professional，作为近期厂商采用证据。",
           "date": "2026-11-07",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 系统卡表 22 报告 HealthBench Professional 的长度调整分为 65.3（未调整 68.2）。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -354,6 +372,12 @@
           "what": "9月12日独立审查ExploitBench v0.1为Verified。",
           "date": "2026-09-12",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 系统卡表 4 报告 ExploitBench V8 能力积分为 100%，ExploitBench Internal Port（2026 年 6–8 月）Chrome 渲染器 pass@1 为 90.0%。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -639,6 +663,12 @@
           "what": "MiniMax-M4 技术报告表 2 报告 Posttrain Bench v1.2 为 38.2。",
           "date": "2026-12-04",
           "organization": "MiniMax"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 系统卡表 5 报告 PostTrainBench Lite 平均补上 73.22% 的性能差距。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -1156,6 +1186,12 @@
           "what": "Vals 11月5日更新HLAB-Vals-1.1专业法律交付物榜；与AA设置分开记录。",
           "date": "2026-11-05",
           "organization": "Vals AI"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 发布文的比较表报告 Harvey Legal Agent Benchmark-AA v1.1 为 17.5%。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -2146,6 +2182,18 @@
           "url": "https://www.vals.ai/benchmarks",
           "what": "目录卡片：Coding Proprietary Code Migration v1.1 Updated: 10/30/2026 Models Tested: 29 Can language models reimplement working programs in another language? Top Models 1 Claude Sonnet 5.5 2 Claude Opus 5.5 3 GPT-6 Astra View Details",
           "date": "2026-10-30",
+          "organization": "Vals AI"
+        },
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "what": "GPT-6.3 Astra 发布文的比较表报告 Vals Code Migration v1.1 为 89.6%，每次任务成本 46.77 美元。",
+          "date": "2026-12-11",
+          "organization": "OpenAI"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
+          "what": "Vals 榜页写 Updated 12/9/2026，并写截至 2026-12-09 GPT-6.3 Astra 以 91.83% 居首。这和 OpenAI 发布文里的 89.6% 不是同一个数字。",
+          "date": "2026-12-09",
           "organization": "Vals AI"
         }
       ]

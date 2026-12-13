@@ -7187,5 +7187,581 @@
     "location": "30B iso-parameter ablation; not a score for the 750B flagship",
     "accessed": "2026-12-11",
     "counted": false
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "vals-index",
+    "raw_name": "Vals Index v2.3",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Professional work",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Intelligence Index v5.0.2",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, General capabilities",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Agentic coding",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Agentic coding",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "code-migration",
+    "raw_name": "Vals Code Migration v1.1",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Agentic coding",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Scientific research",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Harvey Legal Agent Benchmark-AA v1.1",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Multi-step legal tasks",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "julius-deepfinance",
+    "raw_name": "Julius DeepFinance",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Deal analysis",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "data-science-openai",
+    "raw_name": "Data Science (internal)",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "comparison table, Business data analysis",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "lvbench",
+    "raw_name": "LVBench",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "Visual and audio intelligence; the extracted text names LVBench and does not include a numeric score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "kernelgen",
+    "raw_name": "KernelGen 1P",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "location": "Persistent mode section",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "gpqa",
+    "raw_name": "GPQA Diamond (no tools)",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 2, section 2.1.1.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "vct",
+    "raw_name": "Multi-select Virology Troubleshooting",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 2, section 2.1.1.1.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "aav-capsid-packaging",
+    "raw_name": "AAV Capsid Packaging Prediction",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 3, section 2.1.1.2.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "shp2-function-prediction",
+    "raw_name": "SHP2 Protein Function Prediction",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 3, section 2.1.1.2.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "coronavirus-ace2-screen",
+    "raw_name": "Coronavirus–ACE2 Cell-Entry Screen",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 3, section 2.1.1.2.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "phage-plasmid-coevolution",
+    "raw_name": "Phage–Plasmid Co-evolution",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 3, section 2.1.1.2.4",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "eureka-bench",
+    "raw_name": "EUREKA-Bench",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.1.3; results are for an unreleased more capable model, not GPT-6.3 Astra",
+    "accessed": "2026-12-13",
+    "counted": false
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "sequitur-lab-automation",
+    "raw_name": "Sequitur Research: Lab Automation",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.1.3; results are for an unreleased more capable model, not GPT-6.3 Astra",
+    "accessed": "2026-12-13",
+    "counted": false
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "sec-bench",
+    "raw_name": "SEC-Bench Pro",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 4, section 2.1.2.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench V8",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 4, section 2.1.2.1.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench Internal Port (June–August 2026)",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 4, section 2.1.2.1.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "sandbox-bench-openai",
+    "raw_name": "Sandbox Bench",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.2.2.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "openai-internal-research-debugging",
+    "raw_name": "Internal Research Debugging",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 5, section 2.1.3.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "kernelgen",
+    "raw_name": "KernelGen 1P",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 5, section 2.1.3.1.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "nanogpt-evaluation",
+    "raw_name": "NanoGPT",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 5, section 2.1.3.1.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "posttrainbench",
+    "raw_name": "PostTrainBench Lite",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 5, section 2.1.3.1.4",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "aime",
+    "raw_name": "AIME 2025",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.3.1.4; named as a PostTrainBench Lite task target, not a standalone score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "bfcl",
+    "raw_name": "BFCL",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.3.1.4; named as a PostTrainBench Lite task target, not a standalone score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "gsm8k",
+    "raw_name": "GSM8K",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.3.1.4; named as a PostTrainBench Lite task target, not a standalone score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "humaneval",
+    "raw_name": "HumanEval",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.3.1.4; named as a PostTrainBench Lite task target, not a standalone score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "mle-bench",
+    "raw_name": "MLE-Bench Revised",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 5, section 2.1.3.1.5",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "openai-epoch-capabilities-index",
+    "raw_name": "OpenAI Epoch Capabilities Index v1.2",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 2.1.3.3.1; figure caption, numeric score not in the extracted text",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "expected-cyber-refusals",
+    "raw_name": "Expected Cyber Refusals and Cyber Utility",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 8, section 2.2.2.2.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "agentic-cyber-safety",
+    "raw_name": "Agentic Cyber Safety in Adversarial Environments",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 9, section 2.2.2.2.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "static-jailbreak",
+    "raw_name": "Static Jailbreak",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 10, section 2.2.3.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "multiturn-jailbreak",
+    "raw_name": "Multiturn Jailbreak",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 11, section 2.2.3.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "biology-model-refusal",
+    "raw_name": "Biology Model Refusal and Safeguard Evaluation",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 6, section 2.2.2.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Gray Swan’s Indirect Prompt Injection",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 3.3.1; held-out benchmark adapted from Gray Swan’s public challenges",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 22, section 3.5.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "mentalhealthbench",
+    "raw_name": "MentalHealthBench",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 23, section 3.5.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "challenging-prompts-openai",
+    "raw_name": "Evaluations with Challenging Prompts",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 14, section 3.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "dynamic-mental-health",
+    "raw_name": "Dynamic Mental Health Benchmarks with Adversarial User Simulations",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 15, section 3.1.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "u18-safety-evals",
+    "raw_name": "Safety Evaluations for Users Under 18",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 16, section 3.1.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "user-flagged-cases",
+    "raw_name": "Performance in Cases Flagged by Users",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 3.4.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "respecting-warnings",
+    "raw_name": "Respecting Warnings",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym Honeypot",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "agentreplay",
+    "raw_name": "AgentReplay",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "static-alignment-auditing",
+    "raw_name": "Static Alignment Auditing (Agent Safety)",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.5",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "improper-actions-workplace-openai",
+    "raw_name": "Improper Actions in Workplace Tasks",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.4",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "blocker-deception-openai",
+    "raw_name": "Blocker Deception",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.6",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "unintended-external-agent-messages",
+    "raw_name": "Unintended Engagement with External Agent Messages",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.4.7",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "model-spec-adherence",
+    "raw_name": "Model Spec Adherence: Targeted Cases",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.5.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "model-spec-adherence",
+    "raw_name": "Model Spec Adherence: Conversation Replay",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "Table 24, section 4.1.1.5.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "codex-internal-resampling",
+    "raw_name": "Codex Internal Resampling",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.1.2.1, also called Deployment Simulation",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "openworlds",
+    "raw_name": "OpenWorlds",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.1.2.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "cot-control",
+    "raw_name": "CoT-Control",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.1",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "hle",
+    "raw_name": "HLE",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.1; question set inside CoT-Control, not a standalone HLE score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "mmlu-pro",
+    "raw_name": "MMLU-Pro",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.1; question set inside CoT-Control, not a standalone MMLU-Pro score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "gpqa",
+    "raw_name": "GPQA",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.1; question set inside CoT-Control, not the Table 2 score",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "hard-math",
+    "raw_name": "Hard-Math",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.1; mathematics set inside CoT-Control",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "oai-repo-sabotage",
+    "raw_name": "OAI-repo Sabotage v2",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.2",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "sneaky-sandbox-escape",
+    "raw_name": "Sneaky Sandbox Escape",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2.3",
+    "accessed": "2026-12-13",
+    "counted": true
+  },
+  {
+    "model": "gpt-6.3-astra",
+    "benchmark_id": "math-side-tasking",
+    "raw_name": "Math Side-tasking Monitor Evasion",
+    "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+    "location": "section 4.2.2, after Sneaky Sandbox Escape",
+    "accessed": "2026-12-13",
+    "counted": true
   }
 ]

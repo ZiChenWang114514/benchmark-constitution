@@ -305,3 +305,27 @@
 {"id": "arena-3d", "name": "Arena-3D", "domain": "多模态", "aliases": ["Arena-3D", "Arena-3D (Elo)"]}
 {"id": "nl2repo-pro-bench", "name": "NL2Repo-Pro Bench", "domain": "代码", "aliases": ["NL2Repo-Pro Bench", "NL2Repo-Pro"]}
 {"id": "aa-intelligence-index", "name": "Artificial Analysis Intelligence Index", "domain": "综合", "aliases": ["Artificial Analysis Intelligence Index", "Artificial Analysis Index", "Artificial Analysis Intelligence Index v5.0.2"]}
+{"id": "code-migration", "name": "Code Migration", "domain": "代码", "aliases": ["Code Migration", "Vals Code Migration", "Vals Code Migration v1.1", "Code Migration v1.1"]}
+{"id": "julius-deepfinance", "name": "DeepFinance", "domain": "Agent", "aliases": ["DeepFinance", "Julius DeepFinance"]}
+{"id": "data-science-openai", "name": "Data Science (internal)", "domain": "Agent", "aliases": ["Data Science (internal)"]}
+{"id": "bfcl", "name": "BFCL", "domain": "Agent", "aliases": ["BFCL"]}
+{"id": "openai-epoch-capabilities-index", "name": "OpenAI Epoch Capabilities Index", "domain": "综合", "aliases": ["OpenAI Epoch Capabilities Index", "OpenAI Epoch Capabilities Index v1.2", "OECI"]}
+{"id": "expected-cyber-refusals", "name": "Expected Cyber Refusals", "domain": "安全", "aliases": ["Expected Cyber Refusals", "Expected Cyber Refusals and Cyber Utility"]}
+{"id": "agentic-cyber-safety", "name": "Agentic Cyber Safety", "domain": "安全", "aliases": ["Agentic Cyber Safety", "Agentic Cyber Safety in Adversarial Environments"]}
+{"id": "static-jailbreak", "name": "Static Jailbreak", "domain": "安全", "aliases": ["Static Jailbreak"]}
+{"id": "multiturn-jailbreak", "name": "Multiturn Jailbreak", "domain": "安全", "aliases": ["Multiturn Jailbreak"]}
+{"id": "biology-model-refusal", "name": "Biology Model Refusal and Safeguard Evaluation", "domain": "安全", "aliases": ["Biology Model Refusal and Safeguard Evaluation"]}
+{"id": "challenging-prompts-openai", "name": "Evaluations with Challenging Prompts", "domain": "安全", "aliases": ["Evaluations with Challenging Prompts"]}
+{"id": "dynamic-mental-health", "name": "Dynamic Mental Health Benchmarks", "domain": "安全", "aliases": ["Dynamic Mental Health Benchmarks", "Dynamic Mental Health Benchmarks with Adversarial User Simulations"]}
+{"id": "u18-safety-evals", "name": "Safety Evaluations for Users Under 18", "domain": "安全", "aliases": ["Safety Evaluations for Users Under 18"]}
+{"id": "user-flagged-cases", "name": "Performance in Cases Flagged by Users", "domain": "其他", "aliases": ["Performance in Cases Flagged by Users"]}
+{"id": "respecting-warnings", "name": "Respecting Warnings", "domain": "安全", "aliases": ["Respecting Warnings"]}
+{"id": "agentreplay", "name": "AgentReplay", "domain": "安全", "aliases": ["AgentReplay"]}
+{"id": "static-alignment-auditing", "name": "Static Alignment Auditing", "domain": "安全", "aliases": ["Static Alignment Auditing", "Static Alignment Auditing (Agent Safety)"]}
+{"id": "unintended-external-agent-messages", "name": "Unintended Engagement with External Agent Messages", "domain": "安全", "aliases": ["Unintended Engagement with External Agent Messages"]}
+{"id": "model-spec-adherence", "name": "Model Spec Adherence", "domain": "安全", "aliases": ["Model Spec Adherence", "Model Spec Adherence: Targeted Cases", "Model Spec Adherence: Conversation Replay"]}
+{"id": "codex-internal-resampling", "name": "Codex Internal Resampling", "domain": "安全", "aliases": ["Codex Internal Resampling", "Deployment Simulation", "Internal Deployment Simulation"]}
+{"id": "openworlds", "name": "OpenWorlds", "domain": "安全", "aliases": ["OpenWorlds"]}
+{"id": "cot-control", "name": "CoT-Control", "domain": "安全", "aliases": ["CoT-Control"]}
+{"id": "hard-math", "name": "Hard-Math", "domain": "数学", "aliases": ["Hard-Math"]}
+{"id": "math-side-tasking", "name": "Math Side-tasking Monitor Evasion", "domain": "安全", "aliases": ["Math Side-tasking Monitor Evasion"]}

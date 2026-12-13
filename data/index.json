@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11",
-  "count": 312,
+  "generated_at": "2026-12-13",
+  "count": 313,
   "per_section": {
     "物理": 26,
     "化学": 21,
@@ -12,7 +12,7 @@
     "数学": 11,
     "代码": 28,
     "多模态": 30,
-    "Agent": 46,
+    "Agent": 47,
     "安全": 16,
     "综合科学": 12,
     "语音": 2,
@@ -10695,6 +10695,30 @@
         }
       ],
       "last_checked": "2026-12-11"
+    },
+    {
+      "id": "julius-deepfinance",
+      "name": "DeepFinance",
+      "section": "Agent",
+      "tags": [
+        "金融"
+      ],
+      "summary": "Julius Research 的超长程私募与投行基准：21 道端到端任务，按产出、流程和判断计分。",
+      "json": "data/benchmarks/julius-deepfinance.json",
+      "content": "content/benchmarks/julius-deepfinance.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-13"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.10926",
+          "accessed": "2026-12-13"
+        }
+      ],
+      "last_checked": "2026-12-13"
     }
   ]
 }

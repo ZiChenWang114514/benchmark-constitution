@@ -38,6 +38,7 @@ const FRONTIER_EXACT: Record<string, ThemeSpec> = {
   'gpt-6-1-sol': { id: 'gpt-6-1-sol', family: 'OpenAI', logo: 'openai.svg', logoKind: 'mask', cellMask: 'openai.svg', light: '#0d7a63', dark: '#2dd4bf' },
   'gpt-6-sol': { id: 'gpt-6-sol', family: 'OpenAI', logo: 'openai.svg', logoKind: 'mask', cellMask: 'openai.svg', light: '#166534', dark: '#6ee7b7' },
   'gpt-6-astra': { id: 'gpt-6-astra', family: 'OpenAI', logo: 'openai.svg', logoKind: 'mask', cellMask: 'openai.svg', light: '#0f6e78', dark: '#67e8f9' },
+  'gpt-6-3-astra': { id: 'gpt-6-3-astra', family: 'OpenAI', logo: 'openai.svg', logoKind: 'mask', cellMask: 'openai.svg', light: '#14532d', dark: '#86efac' },
   'gpt-6-luna': { id: 'gpt-6-luna', family: 'OpenAI', logo: 'openai.svg', logoKind: 'mask', cellMask: 'openai.svg', light: '#047857', dark: '#5eead4' },
 
   // Anthropic / Claude
@@ -92,6 +93,7 @@ const FAMILY_RULES: (ThemeSpec & { match: RegExp })[] = [
   { ...FRONTIER_EXACT['gpt-6-1-terra'], match: /\bgpt[- ]?6[._-]?1[- ]?(?:\(terra\)|terra)\b/i },
   { ...FRONTIER_EXACT['gpt-6-1-sol'], match: /\bgpt[- ]?6[._-]?1[- ]?(?:\(sol\)|sol)\b/i },
   { ...FRONTIER_EXACT['gpt-6-sol'], match: /\bgpt[- ]?(?:6|5[._-]?6)[- ]?(?:\(sol\)|sol)\b/i },
+  { ...FRONTIER_EXACT['gpt-6-3-astra'], match: /\bgpt[- ]?6[._-]3[- ]?(?:\(astra\)|astra)\b/i },
   { ...FRONTIER_EXACT['gpt-6-astra'], match: /\bgpt[- ]?6[- ]?(?:\(astra\)|astra)\b/i },
   { ...FRONTIER_EXACT['gpt-6-luna'], match: /\bgpt[- ]?(?:6|5[._-]?6)[- ]?(?:\(luna\)|luna)\b/i },
 
