@@ -2,7 +2,8 @@
 import { currentLocale, t } from '../i18n';
 const locale = currentLocale();
 ---
-<p class="heat-legend">
-  <span><span class="badge badge-heat-a">A</span> {t(locale, 'heat.a')}</span>
-  <span><span class="badge badge-heat-b">B</span> {t(locale, 'heat.b')}</span>
+<p class="heat-legend" role="note" aria-label={t(locale, 'heat.legend_title')}>
+  <strong>{t(locale, 'heat.legend_title')}</strong>
+  <span><span class="badge badge-heat-a" aria-hidden="true">A</span> {t(locale, 'heat.a')}</span>
+  <span><span class="badge badge-heat-b" aria-hidden="true">B</span> {t(locale, 'heat.b')}</span>
 </p>

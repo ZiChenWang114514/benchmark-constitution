@@ -166,8 +166,51 @@ if (existsSync(join(dist, 'benchmarks/terminal-bench-science/index.html'))) {
 }
 
 const news = JSON.parse(readData('data/news.json') || '[]');
+// Every item is listed on /news/ (both languages); the home page shows only the lead and a few more.
+const HOME_NEWS_MAX = 6;
+const newsPage = read('news/index.html');
+const zhNewsPage = read('zh/news/index.html');
 for (const item of news) {
-  if (!zhHome.includes(item.title)) fail(`中文首页缺少动态：${item.title}`);
+  if (!zhNewsPage.includes(item.title)) fail(`中文新闻页缺少动态：${item.title}`);
+  if (!newsPage.includes(`/benchmark-constitution/news/${item.id}/`)) fail(`英文新闻页缺少动态链接：${item.id}`);
+  if (!existsSync(join(dist, 'news', item.id, 'index.html'))) fail(`缺少单条新闻页：news/${item.id}/`);
+}
+for (const [html, label, prefix] of [[home, '英文首页', '/benchmark-constitution/'], [zhHome, '中文首页', '/benchmark-constitution/zh/']]) {
+  const cards = (html.match(/data-news[\s>]/g) || []).length;
+  if (cards > HOME_NEWS_MAX) fail(`${label}新闻卡片 ${cards} 张，超过 ${HOME_NEWS_MAX}`);
+  if (!html.includes(`href="${prefix}news/"`)) fail(`${label}没有链到新闻页`);
+  const nav = html.match(/<nav class="nav"[\s\S]*?<\/nav>/)?.[0] ?? '';
+  if (!nav.includes(`href="${prefix}news/"`)) fail(`${label}顶部导航缺少新闻入口`);
+  const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? '';
+  if (!footer.includes(`href="${prefix}news/"`)) fail(`${label}页脚缺少新闻入口`);
+}
+
+// Dates on news surfaces are YYYY-MM-DD; a raw ISO timestamp must not reach the reader.
+const visibleText = (html) => html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
+for (const [html, label] of [[home, '英文首页'], [zhHome, '中文首页'], [newsPage, '英文新闻页'], [zhNewsPage, '中文新闻页']]) {
+  const raw = visibleText(html).match(/\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z/);
+  if (raw) fail(`${label}出现原始时间戳 ${raw[0]}`);
+}
+
+// Board rows link to the benchmark's own dossier, or to nothing. A row that links back to a board page
+// hides a missing dossier; the home top-10 rows must all have one.
+const dossierIds = new Set((index.benchmarks ?? []).map((item) => item.id));
+const heatData = existsSync(join(repoRoot, 'data/frontier/heat.json')) ? JSON.parse(readData('data/frontier/heat.json')) : null;
+const impactData = existsSync(join(repoRoot, 'data/impact/index.json')) ? JSON.parse(readData('data/impact/index.json')) : null;
+for (const row of (heatData?.ranking ?? []).slice(0, 10)) {
+  if (!dossierIds.has(row.benchmark_id)) fail(`业界热度前 10 的 ${row.name}（${row.benchmark_id}）没有档案页`);
+}
+for (const row of (impactData?.ranking ?? []).filter((entry) => entry.score != null).slice(0, 10)) {
+  if (!dossierIds.has(row.id)) fail(`学术影响力前 10 的 ${row.name}（${row.id}）没有档案页`);
+}
+for (const rel of ['index.html', 'zh/index.html', 'frontier-heat/index.html', 'zh/frontier-heat/index.html', 'impact/index.html', 'zh/impact/index.html']) {
+  const html = read(rel);
+  for (const match of html.matchAll(/<a class="bar-row" href="([^"]+)"/g)) {
+    const path = match[1].split('?')[0].split('#')[0];
+    const id = /\/benchmarks\/([a-z0-9-]+)\/$/.exec(path)?.[1];
+    if (!id) fail(`${rel} 的榜单条目没有链到档案页：${match[1]}`);
+    else if (!dossierIds.has(id)) fail(`${rel} 的榜单条目指向不存在的档案：${id}`);
+  }
 }
 
 const apiPagePath = join(dist, 'api/index.html');
@@ -300,7 +343,7 @@ function verifyHomeHrefs(html, label) {
   for (const href of cardHrefs) {
     if (!existsInDist(href)) fail(`${label} 卡片链接无效：${href}`);
     const path = href.split('?')[0].split('#')[0];
-    if (!/\/(benchmarks|news)\/[a-z0-9-]+\/$/.test(path) && !/\/(frontier-heat|impact|trending)\/$/.test(path)) {
+    if (!/\/(benchmarks|news)\/[a-z0-9-]+\/$/.test(path)) {
       fail(`${label} 卡片未指向档案、动态或榜单页：${href}`);
     }
   }

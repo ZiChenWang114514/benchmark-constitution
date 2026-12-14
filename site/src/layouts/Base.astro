@@ -8,7 +8,7 @@ import { currentLocale, hrefForLocale, t } from '../i18n';
 interface Props {
   title: string;
   description: string;
-  active?: 'home' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
+  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
   readingProgress?: boolean;
 }
 const { title, description, active, readingProgress = false } = Astro.props;
@@ -92,38 +92,59 @@ const zhHref = new URL(hrefForLocale(Astro.url.pathname, '', 'zh'), Astro.site).
           }).catch(function () {});
         });
       })();
+      // Fade-in is an enhancement only. Content is visible without JS, with reduced motion,
+      // when the page opens at an anchor (/#news), after a reload mid-page, and after fast scrolling:
+      // only blocks that start fully below the viewport, with nothing linked inside, are ever faded,
+      // and any check that finds one at or above the viewport shows it at once.
       (function () {
         var reduce = false;
         try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (error) { reduce = false; }
+        if (reduce || !('IntersectionObserver' in window) || location.hash) return;
         var nodes = Array.prototype.slice.call(document.querySelectorAll('.reveal, .grow-root'));
-        function arm(node) { node.classList.add('inview'); }
-        if (reduce || !nodes.length) {
-          for (var i = 0; i < nodes.length; i += 1) arm(nodes[i]);
-          return;
-        }
-        var below = [];
+        var pending = [];
         for (var j = 0; j < nodes.length; j += 1) {
-          var rect = nodes[j].getBoundingClientRect();
-          var seen = rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight;
-          if (seen || reduce) arm(nodes[j]);
-          else {
+          if (nodes[j].getBoundingClientRect().top > window.innerHeight) {
             nodes[j].classList.add('pending');
-            below.push(nodes[j]);
+            pending.push(nodes[j]);
           }
         }
-        if (!below.length || !('IntersectionObserver' in window)) {
-          for (var n = 0; n < below.length; n += 1) arm(below[n]);
-          return;
+        if (!pending.length) return;
+        function arm(node) { node.classList.add('inview'); }
+        function armAll() {
+          for (var n = 0; n < pending.length; n += 1) arm(pending[n]);
+          pending = [];
+          window.removeEventListener('scroll', onScroll);
+        }
+        function sweep() {
+          // Anything that is in view or already scrolled past is shown, whatever the observer did.
+          var keep = [];
+          for (var n = 0; n < pending.length; n += 1) {
+            if (pending[n].getBoundingClientRect().top < window.innerHeight + 80) arm(pending[n]);
+            else keep.push(pending[n]);
+          }
+          pending = keep;
+          if (!pending.length) window.removeEventListener('scroll', onScroll);
+        }
+        var queued = false;
+        function onScroll() {
+          if (queued) return;
+          queued = true;
+          requestAnimationFrame(function () { queued = false; sweep(); });
         }
         document.documentElement.classList.add('motion');
         var observer = new IntersectionObserver(function (entries) {
           for (var n = 0; n < entries.length; n += 1) {
-            if (!entries[n].isIntersecting) continue;
-            arm(entries[n].target);
-            observer.unobserve(entries[n].target);
+            if (entries[n].isIntersecting || entries[n].boundingClientRect.top < 0) {
+              arm(entries[n].target);
+              observer.unobserve(entries[n].target);
+            }
           }
         }, { rootMargin: '80px 0px', threshold: 0 });
-        for (var k = 0; k < below.length; k += 1) observer.observe(below[k]);
+        for (var k = 0; k < pending.length; k += 1) observer.observe(pending[k]);
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('hashchange', armAll);
+        window.addEventListener('pageshow', sweep);
+        document.addEventListener('keydown', function (event) { if (event.key === 'End' || event.key === 'PageDown') sweep(); });
       })();
     </script>
   </body>

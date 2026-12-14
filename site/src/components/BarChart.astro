@@ -1,5 +1,5 @@
 ---
-import { currentLocale } from '../i18n';
+import { currentLocale, t } from '../i18n';
 import type { ColorTheme } from '../lib/models';
 import BrandLogo from './BrandLogo.astro';
 import { rankArrow } from '../lib/boards';
@@ -24,6 +24,7 @@ interface Props {
 }
 const { items, strong = false, zero = false } = Astro.props;
 const locale = currentLocale();
+const beadsLabel = (names: string[]) => t(locale, 'chart.beads_aria', { models: names.join(t(locale, 'value.join')) });
 
 function chooseStep(span: number): number {
   for (const step of [0.5, 1, 2, 5, 10, 20, 50]) {
@@ -78,9 +79,11 @@ function label(value: number): string {
 ---
 <div class:list={['chart-figure', strong && 'bars-strong']}>
   <ol class="bar-chart">
-    {items.map((item) => (
+    {items.map((item) => {
+      const Row = item.href ? 'a' : 'div';
+      return (
       <li>
-        <a class="bar-row" href={item.href}>
+        <Row class="bar-row" href={item.href || undefined}>
           <span class:list={['rank-no', item.rank <= 3 && `podium-${item.rank}`]}>{item.rank}</span>
           <span class="bar-label-wrap">
             <span class="bar-name-line">
@@ -92,9 +95,9 @@ function label(value: number): string {
               })()}
             </span>
             {item.models && item.models.length > 0 && (
-              <span class="model-beads" aria-hidden="true">
+              <span class="model-beads" role="img" aria-label={beadsLabel(item.models.map((model) => model.name))}>
                 {item.models.slice(0, 12).map((model) => (
-                  <span class="model-bead" style={model.theme.style} title={model.name}>
+                  <span class="model-bead" style={model.theme.style} title={model.name} aria-hidden="true">
                     <BrandLogo theme={model.theme} size={12} />
                   </span>
                 ))}
@@ -105,9 +108,10 @@ function label(value: number): string {
             <span class:list={[tier(item.value), 'grow']} style={`width:${widthOf(item.value)}%`}></span>
           </span>
           <span class="bar-val num">{label(item.value)}</span>
-        </a>
+        </Row>
       </li>
-    ))}
+      );
+    })}
   </ol>
   <div class="bar-axis" aria-hidden="true">
     <span class="bar-axis-pad"></span>

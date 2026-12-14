@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+import { currentLocale, t } from '../../i18n';
+import { visualCopy } from '../../i18n/visual';
+import { benchmarksMentioned, loadNews, loadRecords } from '../../lib/data';
+import { page, publicText, safeUrl, sectionStyle } from '../../lib/format';
+import { bodyWithoutTitle, isoDate, newsDates, newsFacets, readableTimestamps } from '../../lib/news';
+
+const locale = currentLocale();
+const ui = visualCopy(locale);
+const news = loadNews();
+const catalog = loadRecords().map((record) => record.index);
+const PAGE_SIZE = 20;
+
+const rows = news.map((item) => {
+  const facets = newsFacets(item, catalog);
+  return {
+    item,
+    facets,
+    dates: newsDates(item),
+    body: readableTimestamps(publicText(bodyWithoutTitle(item.title, item.body))),
+    related: benchmarksMentioned(`${item.title}\n${item.body}`, catalog),
+  };
+});
+const byCount = <T extends string>(values: T[]) =>
+  [...values.reduce((map, value) => map.set(value, (map.get(value) ?? 0) + 1), new Map<T, number>())].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+const types = byCount(rows.map((row) => row.facets.type));
+const sectionNames = new Map(rows.flatMap((row) => row.facets.sections.map((section) => [section.slug, section.label] as const)));
+const sections = byCount(rows.flatMap((row) => row.facets.sections.map((section) => section.slug)));
+const orgs = byCount(rows.flatMap((row) => row.facets.orgs));
+
+function hostOf(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return t(locale, 'home.source');
+  }
+}
+---
+<Base title={t(locale, 'news.page_title')} description={t(locale, 'news.page_description')} active="news">
+  <div class="wrap page-hero">
+    <p class="kicker">{t(locale, 'news.page_kicker')}</p>
+    <h1>{t(locale, 'news.page_title')}</h1>
+    <p class="lede">{t(locale, 'news.page_lede')}</p>
+  </div>
+  <div class="wrap news-archive">
+    <form id="news-filter" class="browse-form news-filter" data-page-size={PAGE_SIZE} data-count-template={t(locale, 'news.count', { shown: '{shown}', total: '{total}' })}>
+      <div class="controls">
+        <label class="sel" for="news-type">{t(locale, 'news.filter_type')}
+          <select id="news-type" name="type">
+            <option value="">{t(locale, 'news.filter_all')}</option>
+            {types.map(([value, count]) => <option value={value}>{value} ({count})</option>)}
+          </select>
+        </label>
+        <label class="sel" for="news-section">{t(locale, 'news.filter_section')}
+          <select id="news-section" name="section">
+            <option value="">{t(locale, 'news.filter_all')}</option>
+            {sections.map(([value, count]) => <option value={value}>{sectionNames.get(value)} ({count})</option>)}
+          </select>
+        </label>
+        <label class="sel" for="news-org">{t(locale, 'news.filter_org')}
+          <select id="news-org" name="org">
+            <option value="">{t(locale, 'news.filter_all')}</option>
+            {orgs.map(([value, count]) => <option value={value}>{value} ({count})</option>)}
+          </select>
+        </label>
+        <button type="reset" class="ghost" id="news-reset">{t(locale, 'home.reset')}</button>
+      </div>
+      <p class="result-count" id="news-count" aria-live="polite">{t(locale, 'news.count', { shown: rows.length, total: rows.length })}</p>
+    </form>
+    <p class="note">{t(locale, 'news.org_note')}</p>
+
+    <ol class="news-list" id="news-list">
+      {rows.map(({ item, facets, dates, body, related }) => (
+        <li
+          class="news-row"
+          data-news-row
+          data-type={facets.type}
+          data-sections={facets.sections.map((section) => section.slug).join('|')}
+          data-orgs={facets.orgs.join('|')}
+        >
+          <p class="news-row-meta">
+            <time datetime={item.observed_date}>{isoDate(item.observed_date)}</time>
+            {item.type && <span class="wire-kind">{item.type}</span>}
+            {facets.orgs.map((org) => <span class="org-tag">{org}</span>)}
+          </p>
+          <h2 class="news-row-title"><a href={page(`news/${item.id}`)}>{item.title}</a></h2>
+          {body && <p class="news-row-body">{body}</p>}
+          <p class="when">
+            <span>{dates.added}</span>
+            <span>{dates.happened}</span>
+          </p>
+          <p class="news-links">
+            {item.sources.map((source) => safeUrl(source.url) && (
+              <a href={source.url} target="_blank" rel="noopener noreferrer">{hostOf(source.url)}</a>
+            ))}
+            {related.map((entry) => (
+              <a class="dossier-link" href={page(`benchmarks/${entry.id}`)} style={sectionStyle(entry.section)}><span>{ui.dossierLink}</span><span>{entry.name}</span></a>
+            ))}
+          </p>
+        </li>
+      ))}
+    </ol>
+    <p id="news-empty" class="empty" hidden>{t(locale, 'news.empty')}</p>
+    <p class="more-link"><button type="button" class="button-link" id="news-more" hidden>{t(locale, 'news.load_more')}</button></p>
+  </div>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('#news-filter');
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-news-row]'));
+    const more = document.querySelector<HTMLButtonElement>('#news-more');
+    const count = document.querySelector<HTMLElement>('#news-count');
+    const empty = document.querySelector<HTMLElement>('#news-empty');
+    if (form && more && count && empty) {
+      const pageSize = Number(form.dataset.pageSize) || 20;
+      const template = form.dataset.countTemplate || '{shown} / {total}';
+      const type = form.querySelector<HTMLSelectElement>('#news-type');
+      const section = form.querySelector<HTMLSelectElement>('#news-section');
+      const org = form.querySelector<HTMLSelectElement>('#news-org');
+      let limit = pageSize;
+
+      // Filters live in the address bar so a filtered list can be shared or reloaded.
+      const params = new URLSearchParams(location.search);
+      if (type) type.value = params.get('type') || '';
+      if (section) section.value = params.get('section') || '';
+      if (org) org.value = params.get('org') || '';
+
+      const matches = (row: HTMLElement) =>
+        (!type?.value || row.dataset.type === type.value) &&
+        (!section?.value || (row.dataset.sections || '').split('|').includes(section.value)) &&
+        (!org?.value || (row.dataset.orgs || '').split('|').includes(org.value));
+
+      const render = () => {
+        const hits = rows.filter(matches);
+        rows.forEach((row) => { row.hidden = true; });
+        hits.slice(0, limit).forEach((row) => { row.hidden = false; });
+        const shown = Math.min(limit, hits.length);
+        count.textContent = template.replace('{shown}', String(shown)).replace('{total}', String(hits.length));
+        empty.hidden = hits.length > 0;
+        more.hidden = hits.length <= limit;
+      };
+      const sync = () => {
+        const next = new URLSearchParams();
+        if (type?.value) next.set('type', type.value);
+        if (section?.value) next.set('section', section.value);
+        if (org?.value) next.set('org', org.value);
+        const query = next.toString();
+        history.replaceState(null, '', query ? `?${query}` : location.pathname);
+      };
+      form.addEventListener('change', () => { limit = pageSize; sync(); render(); });
+      form.addEventListener('reset', () => { setTimeout(() => { limit = pageSize; sync(); render(); }); });
+      form.addEventListener('submit', (event) => event.preventDefault());
+      more.addEventListener('click', () => {
+        const firstNew = rows.filter(matches)[limit];
+        limit += pageSize;
+        render();
+        firstNew?.querySelector<HTMLAnchorElement>('.news-row-title a')?.focus();
+      });
+      render();
+    }
+  </script>
+</Base>

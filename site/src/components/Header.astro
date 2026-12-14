@@ -4,13 +4,14 @@ import { visualCopy } from '../i18n/visual';
 import { page } from '../lib/format';
 
 interface Props {
-  active?: 'home' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
+  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
 }
 const { active } = Astro.props;
 const locale = currentLocale();
 const ui = visualCopy(locale);
 const items = [
   { id: 'home', href: page(), label: t(locale, 'nav.home') },
+  { id: 'news', href: page('news'), label: t(locale, 'nav.news') },
   { id: 'trending', href: page('trending'), label: t(locale, 'nav.trending') },
   { id: 'heat', href: page('frontier-heat'), label: t(locale, 'nav.heat') },
   { id: 'impact', href: page('impact'), label: t(locale, 'nav.impact') },

@@ -6,7 +6,7 @@ import { t } from '../i18n';
 import { localizeData, translateContent } from '../i18n/content';
 import { sectionBlurb, sectionLabel } from './sections';
 import { SECTIONS } from './chapters';
-import { countPending, sortDate, textValue, type Field, type Source } from './format';
+import { countPending, page, sortDate, textValue, type Field, type Source } from './format';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
 
@@ -293,6 +293,22 @@ export function loadTrending(): TrendingFile {
   };
 }
 
+let dossierIds: Set<string> | null = null;
+
+/** True when a benchmark id has its own dossier page. */
+export function hasDossier(id: string): boolean {
+  if (!dossierIds) dossierIds = new Set(loadIndex().benchmarks.map((item) => item.id));
+  return dossierIds.has(id);
+}
+
+/**
+ * Link to a benchmark's dossier page, or '' when it has none.
+ * Board rows never fall back to the board page itself: without a dossier the row shows the name only.
+ */
+export function dossierHref(id: string): string {
+  return hasDossier(id) ? page(`benchmarks/${id}`) : '';
+}
+
 export function trendingViews(): TrendingView[] {
   const known = new Set(loadIndex().benchmarks.map((item) => item.id));
   return loadTrending().items.map((item) => ({ ...item, linked: known.has(item.slug) }));
@@ -304,10 +320,11 @@ export function trendingFor(id: string): TrendingView | undefined {
 
 export function newsWhen(item: NewsItem): string {
   const locale = currentLocale();
-  const observed = t(locale, 'news.observed', { date: item.observed_date });
+  const day = (value: string) => /^(\d{4}-\d{2}-\d{2})/.exec(value.trim())?.[1] ?? value;
+  const added = t(locale, 'news.added', { date: day(item.observed_date) });
   const sep = locale === 'zh' ? '，' : ', ';
   if (!item.event_date || item.event_date === '待核实' || item.event_date === 'Unverified') {
-    return `${observed}${sep}${t(locale, 'news.event_unverified')}`;
+    return `${added}${sep}${t(locale, 'news.happened_unverified')}`;
   }
-  return `${observed}${sep}${t(locale, 'news.event', { date: item.event_date })}`;
+  return `${added}${sep}${t(locale, 'news.happened', { date: day(item.event_date) })}`;
 }

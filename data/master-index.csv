@@ -232,3 +232,7 @@ ALiBi-Bench,多模态,城市视频 / 地理时间组合 / 活动区间,要求模
 CoVL-Bench,机器人与具身,车路协同 / 轨迹规划 / 跨视角,面向车路协同，而不是单车智能：把跨视角理解与轨迹生成放在同一个视觉语言推理与规划基准里。代码仓库为 buaa-linx/CoVL-Bench。,https://arxiv.org/abs/2612.14725,
 PreTrainBench,代码,自主预训练 / 少样本基准 / 保留文本 BPB,给智能体 16 张 H100、24 小时，从零预训练语言模型。主分数是 22 个少样本基准的平均，另报私有保留文本上的 BPB。发布文写明许多灵感来自 PostTrainBench。,https://pretrainbench.org/blog/can-agents-automate-pretraining/,
 InferenceBench,代码,推理服务 / 开放式优化 / 延迟与吞吐,让编码智能体在约两小时内优化大模型推理服务。四个场景分别看预填充、解码、吞吐和三者兼顾。论文是 2026-05-20 的 arXiv:2607.20468，网站排行榜已更新到 2026 年 11 月的 v1.0.8。,https://arxiv.org/abs/2607.20468,
+OSWorld,Agent,Agent / 计算机使用 / 多模态,真实电脑环境中的多模态智能体任务，跨网页、桌面应用、文件读写和多应用流程。,https://arxiv.org/abs/2404.07972,
+MME,多模态,多模态 / 感知 / 认知,多模态大模型的感知与认知综合评测，指令与答案为人工设计。,https://arxiv.org/abs/2306.13394,
+HumanEval,代码,代码 / 代码生成 / Python,根据函数说明文字生成 Python 程序，并按功能正确性判分。,https://arxiv.org/abs/2107.03374,
+SWE-bench,Agent,Agent / 代码 / 软件工程,根据真实 GitHub issue 修改代码库来解决问题，题目来自 12 个 Python 仓库。,https://arxiv.org/abs/2310.06770,

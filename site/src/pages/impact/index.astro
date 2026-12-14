@@ -5,7 +5,7 @@ import { translateContent } from '../../i18n/content';
 import { visualCopy } from '../../i18n/visual';
 import { sectionLabel } from '../../lib/sections';
 import { loadImpact, type ImpactRow } from '../../lib/boards';
-import { loadIndex, loadRecords } from '../../lib/data';
+import { dossierHref, loadIndex, loadRecords } from '../../lib/data';
 import { dateStamp, displayName, page, sectionPalette, sectionStyle, textValue } from '../../lib/format';
 import { isQualityPrior, profileHtml, profileParts, scoreTier } from '../../lib/profile';
 import BarChart from '../../components/BarChart.astro';
@@ -75,7 +75,7 @@ const topChart = (impact?.ranking ?? [])
     rank: row.rank,
     name: displayName(row.name),
     value: row.score,
-    href: known.has(row.id) ? page(`benchmarks/${row.id}`) : page('impact'),
+    href: dossierHref(row.id),
   }));
 const yearById = new Map<string, number>();
 for (const record of loadRecords()) {
@@ -90,7 +90,7 @@ const scatterPoints = (impact?.ranking ?? []).flatMap((row) => {
   const palette = sectionPalette(row.domain || '');
   return [{
     name: displayName(row.name),
-    href: known.has(row.id) ? page(`benchmarks/${row.id}`) : page('impact'),
+    href: dossierHref(row.id),
     year,
     score: row.score,
     citations,

@@ -12344,5 +12344,55 @@
   "Vals 榜页写 Updated 12/9/2026，并写截至 2026-12-09 GPT-6.3 Astra 以 91.83% 居首。这和 OpenAI 发布文里的 89.6% 不是同一个数字。": "The Vals leaderboard page says Updated 12/9/2026 and says that as of 2026-12-09 GPT-6.3 Astra leads at 91.83%. That is not the same number as the 89.6% in OpenAI's launch post.",
   "GPT-6.3 Astra 系统卡表 4 报告 ExploitBench V8 能力积分为 100%，ExploitBench Internal Port（2026 年 6–8 月）Chrome 渲染器 pass@1 为 90.0%。": "Table 4 of the GPT-6.3 Astra system card reports 100% capability credit on ExploitBench V8 and 90.0% Chrome-renderer pass@1 on ExploitBench Internal Port (June–August 2026).",
   "GPT-6.3 Astra 系统卡表 5 报告 PostTrainBench Lite 平均补上 73.22% 的性能差距。": "Table 5 of the GPT-6.3 Astra system card reports that PostTrainBench Lite closed 73.22% of the performance gap on average.",
-  "产品新闻和系统卡封面都写 2026 年 12 月 11 日，没有精确到小时的时刻。系统卡写 Preparedness 为网络安全 Critical，生物与化学 High，AI 自我改进 High。发布文写 API 价格与 GPT-6.2 Astra 相同：每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。比较表里 Terminal-Bench 4.1 为 67.3%，Terminal-Bench-Science 0.1 为 78.9%。系统卡表 2 的 GPQA Diamond（无工具）为 96.6%。同日的 Healthcare 配置和博客里的 25% 服务提速不另计为新的基础模型。": "The product news and the system-card cover both say December 11, 2026, with no clock time. The system card places preparedness at Critical for cybersecurity and High for biological and chemical capabilities and for AI self-improvement. The launch post says API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 for cached input, and $40 for output. The comparison table reports 67.3% on Terminal-Bench 4.1 and 78.9% on Terminal-Bench-Science 0.1. Table 2 of the system card reports 96.6% on GPQA Diamond with no tools. The same-day healthcare configuration and the 25% serving-speed increase are not counted as separate base models."
+  "产品新闻和系统卡封面都写 2026 年 12 月 11 日，没有精确到小时的时刻。系统卡写 Preparedness 为网络安全 Critical，生物与化学 High，AI 自我改进 High。发布文写 API 价格与 GPT-6.2 Astra 相同：每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。比较表里 Terminal-Bench 4.1 为 67.3%，Terminal-Bench-Science 0.1 为 78.9%。系统卡表 2 的 GPQA Diamond（无工具）为 96.6%。同日的 Healthcare 配置和博客里的 25% 服务提速不另计为新的基础模型。": "The product news and the system-card cover both say December 11, 2026, with no clock time. The system card places preparedness at Critical for cybersecurity and High for biological and chemical capabilities and for AI self-improvement. The launch post says API prices are unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 for cached input, and $40 for output. The comparison table reports 67.3% on Terminal-Bench 4.1 and 78.9% on Terminal-Bench-Science 0.1. Table 2 of the system card reports 96.6% on GPQA Diamond with no tools. The same-day healthcare configuration and the 25% serving-speed increase are not counted as separate base models.",
+  "真实电脑环境中的多模态智能体任务，跨网页、桌面应用、文件读写和多应用流程。": "Multimodal agent tasks in real computer environments, across web and desktop apps, file I/O and multi-app workflows.",
+  "v2，2024-05-30；v1 于 2024-04-11 提交": "v2, 2024-05-30; v1 submitted 2024-04-11",
+  "Agent；计算机使用；多模态": [
+    "Agent",
+    "computer use",
+    "multimodal"
+  ],
+  "Tianbao Xie、Danyang Zhang、Jixuan Chen、Xiaochuan Li、Siheng Zhao 等 17 人": "Tianbao Xie, Danyang Zhang, Jixuan Chen, Xiaochuan Li, Siheng Zhao and 12 others (17 in all)",
+  "在 Ubuntu、Windows、macOS 真实电脑环境中，完成涉及网页与桌面应用、文件读写和多应用流程的开放式任务。": "Open-ended tasks in real Ubuntu, Windows and macOS computers, covering web and desktop apps, file I/O and multi-app workflows.",
+  "369 个电脑任务": "369 computer tasks",
+  "每个任务带基于执行的评测脚本": "Each task has an execution-based evaluation script",
+  "论文报告人类完成率超过 72.36%，最好的模型成功率为 12.24%。": "The paper reports humans complete over 72.36% of tasks; the best model reaches 12.24%.",
+  "多模态大模型的感知与认知综合评测，指令与答案为人工设计。": "A broad evaluation of perception and cognition in multimodal large language models, with hand-written instruction-answer pairs.",
+  "v5，2025-10-24；v1 于 2023-06-23 提交": "v5, 2025-10-24; v1 submitted 2023-06-23",
+  "多模态；感知；认知": [
+    "multimodal",
+    "perception",
+    "cognition"
+  ],
+  "感知": "perception",
+  "认知": "cognition",
+  "多模态大模型的感知与认知能力。": "Perception and cognition in multimodal large language models.",
+  "论文称指令与答案均为人工设计，以避免直接使用公开数据集造成泄漏。": "The paper says all instruction-answer pairs were written by hand to avoid leakage from public datasets.",
+  "14 个子任务": "14 subtasks",
+  "论文评测了 30 个多模态大模型。": "The paper evaluates 30 multimodal large language models.",
+  "根据函数说明文字生成 Python 程序，并按功能正确性判分。": "Python programs written from docstrings and scored by functional correctness.",
+  "HumanEval（随论文 Evaluating Large Language Models Trained on Code 发布）": "HumanEval (released with the paper Evaluating Large Language Models Trained on Code)",
+  "v2，2021-07-14；v1 于 2021-07-07 提交": "v2, 2021-07-14; v1 submitted 2021-07-07",
+  "代码；代码生成；Python": [
+    "code",
+    "code generation",
+    "Python"
+  ],
+  "Mark Chen、Jerry Tworek、Heewoo Jun、Qiming Yuan、Henrique Ponde de Oliveira Pinto 等 58 人": "Mark Chen, Jerry Tworek, Heewoo Jun, Qiming Yuan, Henrique Ponde de Oliveira Pinto and others (58 in all)",
+  "根据 docstring 合成程序的功能正确性。": "Functional correctness of programs synthesized from docstrings.",
+  "功能正确性；论文同时报告每题多次采样的结果": "Functional correctness; the paper also reports repeated sampling per problem",
+  "论文报告 Codex 解出 28.8%，GPT-3 为 0%，GPT-J 为 11.4%；每题采样 100 次时解出 70.2%。": "The paper reports Codex solves 28.8%, GPT-3 0% and GPT-J 11.4%; with 100 samples per problem it solves 70.2%.",
+  "根据真实 GitHub issue 修改代码库来解决问题，题目来自 12 个 Python 仓库。": "Edit a real codebase to resolve a GitHub issue; tasks come from 12 Python repositories.",
+  "v3，2024-11-11；v1 于 2023-10-10 提交；ICLR 2024": "v3, 2024-11-11; v1 submitted 2023-10-10; ICLR 2024",
+  "Agent；代码；软件工程": [
+    "Agent",
+    "code",
+    "software engineering"
+  ],
+  "软件工程": "software engineering",
+  "给定代码库和 issue 描述，修改代码解决问题，常需跨多个函数、类和文件协调修改。": "Given a codebase and an issue, edit the code to resolve it, often coordinating changes across functions, classes and files.",
+  "真实 GitHub issue 及其对应的 pull request": "Real GitHub issues and their matching pull requests",
+  "2,294 个软件工程问题，来自 12 个流行 Python 仓库": "2,294 software engineering problems from 12 popular Python repositories",
+  "SWE-bench Verified（本站另有档案）": "SWE-bench Verified (separate dossier on this site)",
+  "论文报告表现最好的 Claude 2 解决了 1.96% 的问题。": "The paper reports the best model, Claude 2, resolved 1.96% of issues."
 }

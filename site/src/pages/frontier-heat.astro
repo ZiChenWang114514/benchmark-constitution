@@ -5,7 +5,7 @@ import { translateContent } from '../i18n/content';
 import { visualCopy } from '../i18n/visual';
 import { sectionLabel, sectionSlug } from '../lib/sections';
 import { loadHeat, rankArrow } from '../lib/boards';
-import { loadIndex } from '../lib/data';
+import { dossierHref, loadIndex } from '../lib/data';
 import { asset, dateStamp, displayName, page, safeUrl, sectionStyle } from '../lib/format';
 import { resolveModelTheme, resolveOrgTheme } from '../lib/models';
 import BarChart from '../components/BarChart.astro';
@@ -42,7 +42,7 @@ const heatChart = (heat?.ranking ?? []).slice(0, 12).map((row) => ({
   rank: row.rank,
   name: displayName(row.name),
   value: row.count,
-  href: known.has(row.benchmark_id) ? page('benchmarks/' + row.benchmark_id) : page('frontier-heat'),
+  href: dossierHref(row.benchmark_id),
   models: (row.models ?? []).map((id) => {
     const label = modelName.get(id) ?? id;
     const theme = resolveModelTheme(id);
@@ -268,6 +268,7 @@ const matrixRows = (heat?.ranking ?? []).filter((row) => row.count >= matrixMin)
         {heatChart.length > 0 && (
           <section class="chart-block heat-top-board" aria-labelledby="heat-top">
             <h2 id="heat-top">{ui.topChart}</h2>
+            <p class="hero-board-note beads-legend"><span class="model-bead legend-bead" aria-hidden="true"></span>{t(locale, 'chart.beads_legend')}</p>
             <BarChart items={heatChart} strong />
           </section>
         )}

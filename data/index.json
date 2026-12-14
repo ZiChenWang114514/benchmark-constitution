@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-13",
-  "count": 313,
+  "count": 317,
   "per_section": {
     "物理": 26,
     "化学": 21,
@@ -10,9 +10,9 @@
     "语言": 19,
     "推理": 18,
     "数学": 11,
-    "代码": 28,
-    "多模态": 30,
-    "Agent": 47,
+    "代码": 29,
+    "多模态": 31,
+    "Agent": 49,
     "安全": 16,
     "综合科学": 12,
     "语音": 2,
@@ -10719,6 +10719,98 @@
         }
       ],
       "last_checked": "2026-12-13"
+    },
+    {
+      "id": "osworld",
+      "name": "OSWorld",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "计算机使用",
+        "多模态"
+      ],
+      "summary": "真实电脑环境中的多模态智能体任务，跨网页、桌面应用、文件读写和多应用流程。",
+      "json": "data/benchmarks/osworld.json",
+      "content": "content/benchmarks/osworld.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2404.07972",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "mme",
+      "name": "MME",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "感知",
+        "认知"
+      ],
+      "summary": "多模态大模型的感知与认知综合评测，指令与答案为人工设计。",
+      "json": "data/benchmarks/mme.json",
+      "content": "content/benchmarks/mme.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2306.13394",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "humaneval",
+      "name": "HumanEval",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "代码生成",
+        "Python"
+      ],
+      "summary": "根据函数说明文字生成 Python 程序，并按功能正确性判分。",
+      "json": "data/benchmarks/humaneval.json",
+      "content": "content/benchmarks/humaneval.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2107.03374",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "last_checked": "2026-12-15"
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "代码",
+        "软件工程"
+      ],
+      "summary": "根据真实 GitHub issue 修改代码库来解决问题，题目来自 12 个 Python 仓库。",
+      "json": "data/benchmarks/swe-bench.json",
+      "content": "content/benchmarks/swe-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "last_checked": "2026-12-15"
     }
   ]
 }

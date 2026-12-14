@@ -4,23 +4,23 @@ import BarChart from '../components/BarChart.astro';
 import DomainChart from '../components/DomainChart.astro';
 import HeatLegend from '../components/HeatLegend.astro';
 import TrendItem from '../components/TrendItem.astro';
-import { newsCover } from '../lib/covers';
+import NewsCard from '../components/NewsCard.astro';
+import { isoDate } from '../lib/news';
 import { currentLocale, t } from '../i18n';
 import { visualCopy } from '../i18n/visual';
 import { sectionLabel, sectionSlug } from '../lib/sections';
 import {
   allTags,
-  benchmarksMentioned,
+  dossierHref,
   loadIndex,
   loadNews,
   loadRecords,
   loadTrending,
-  newsWhen,
   sectionGroups,
   trendingViews,
 } from '../lib/data';
 import { loadHeat, loadImpact } from '../lib/boards';
-import { dateStamp, displayName, page, publicText, safeUrl, sectionPalette, sectionStyle, textValue, tone } from '../lib/format';
+import { dateStamp, displayName, page, publicText, sectionStyle, textValue, tone } from '../lib/format';
 import { resolveModelTheme } from '../lib/models';
 
 const locale = currentLocale();
@@ -31,15 +31,11 @@ const news = loadNews();
 const { groups } = sectionGroups(records);
 const tags = allTags(records);
 const chips = [{ id: 'all', label: t(locale, 'home.all_sections') }, ...groups.map((group) => ({ id: sectionSlug(group.id), label: sectionLabel(group.id, locale) }))];
+// The home page shows the lead story and five more; the full archive is on /news/.
+const HOME_NEWS = 6;
 const [lead, ...rest] = news;
-const tiles = rest.slice(0, 6);
-const wire = rest.slice(6);
+const tiles = rest.slice(0, HOME_NEWS - 1);
 const latest = news.slice(0, 4);
-function shortDate(value: string): string {
-  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value || '');
-  if (!match) return value || '';
-  return locale === 'zh' ? `${Number(match[2])}月${Number(match[3])}日` : `${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(match[2]) - 1]} ${Number(match[3])}`;
-}
 const catalog = records.map((record) => record.index);
 const trending = loadTrending();
 const hotList = trendingViews();
@@ -47,12 +43,9 @@ const hotBySlug = new Map(hotList.map((item) => [item.slug, item]));
 const hotPreview = hotList.slice(0, 6);
 const heat = loadHeat();
 const impact = loadImpact();
-const known = new Set(records.map((record) => record.index.id));
 const heatModelName = new Map((heat?.models ?? []).map((model) => [model.id, model.name]));
 const heatTop = (heat?.ranking ?? []).slice(0, 10);
 const impactTop = (impact?.ranking ?? []).filter((row) => row.score != null).slice(0, 10);
-const scoreById = new Map((impact?.ranking ?? []).filter((row) => row.score != null).map((row) => [row.id, row.score as number]));
-const heatById = new Map((heat?.ranking ?? []).map((row) => [row.benchmark_id, row.count]));
 const heatMax = Math.max(1, ...(heat?.ranking ?? []).map((row) => row.count));
 const newsDates = [...news.reduce((map, item) => {
   const key = item.observed_date || '';
@@ -73,42 +66,18 @@ const domainItems = groups.map((group) => ({
 }));
 const windowText = trending.window?.from && trending.window?.through ? t(locale, 'home.window', { from: trending.window.from, through: trending.window.through }) : '';
 const stats = [
-  { href: '#browse', label: ui.statDossiers, value: records.length },
-  { href: '#news', label: ui.statNews, value: news.length },
-  impact ? { href: page('impact'), label: ui.statRanked, value: impact.ranking.length } : null,
-  heat ? { href: page('frontier-heat'), label: ui.statHeat, value: heat.ranking.length } : null,
-].filter((item): item is { href: string; label: string; value: number } => !!item);
+  { kind: 'dossiers', href: '#browse', label: ui.statDossiers, value: records.length, viz: t(locale, 'home.stat_viz_dossiers') },
+  { kind: 'news', href: page('news'), label: ui.statNews, value: news.length, viz: t(locale, 'home.stat_viz_news', { days: newsDates.length }) },
+  impact ? { kind: 'impact', href: page('impact'), label: ui.statRanked, value: impact.ranking.length, viz: t(locale, 'home.stat_viz_impact', { n: impact.ranking.length, total: impact.ranking.length + (impact.unscored?.length ?? 0) }) } : null,
+  heat ? { kind: 'heat', href: page('frontier-heat'), label: ui.statHeat, value: heat.ranking.length, viz: t(locale, 'home.stat_viz_heat') } : null,
+].filter((item): item is { kind: string; href: string; label: string; value: number; viz: string } => !!item);
 
-function newsHref(item: (typeof news)[number]): string {
-  const hits = benchmarksMentioned(`${item.title}\n${item.body}`, catalog);
-  if (hits.length === 1) return page(`benchmarks/${hits[0].id}`);
-  return page(`news/${item.id}`);
-}
-function hostOf(url: string): string {
-  try {
-    return new URL(url).hostname.replace(/^www\./, '');
-  } catch {
-    return t(locale, 'home.source');
-  }
-}
-function coverFor(item: (typeof news)[number], wide = false): string {
-  const hit = benchmarksMentioned(`${item.title}\n${item.body}`, catalog)[0];
-  return newsCover({
-    name: hit?.name || t(locale, 'home.news'),
-    tone: hit ? tone(hit.section) : '#a87408',
-    toneDark: hit ? sectionPalette(hit.section).dark : '#e8b423',
-    score: hit ? scoreById.get(hit.id) ?? null : null,
-    heat: hit ? heatById.get(hit.id) ?? null : null,
-    heatMax,
-    wide,
-  });
-}
 const heroBars = heatTop.map((row) => ({
   rank: row.rank,
   name: displayName(row.name),
   value: row.count,
   move: row.rank_change ?? null,
-  href: known.has(row.benchmark_id) ? page(`benchmarks/${row.benchmark_id}`) : page('frontier-heat'),
+  href: dossierHref(row.benchmark_id),
   models: (row.models ?? []).map((id) => {
     const theme = resolveModelTheme(id);
     return { name: heatModelName.get(id) ?? id, theme };
@@ -118,7 +87,7 @@ const impactBars = impactTop.map((row) => ({
   rank: row.rank ?? 0,
   name: displayName(row.name),
   value: row.score ?? 0,
-  href: known.has(row.id) ? page(`benchmarks/${row.id}`) : page('impact'),
+  href: dossierHref(row.id),
 }));
 ---
 <Base
@@ -142,28 +111,30 @@ const impactBars = impactTop.map((row) => ({
             <a class="stat" href={item.href}>
               <span>{item.label}</span>
               <strong>{nf.format(item.value)}</strong>
-              <svg class="stat-viz" viewBox="0 0 120 22" preserveAspectRatio="none" aria-hidden="true">
-                {item.href === '#browse' && groups.map((group, groupIndex) => {
+              <svg class="stat-viz" viewBox="0 0 120 22" preserveAspectRatio="none" role="img" aria-label={item.viz}>
+                <title>{item.viz}</title>
+                {item.kind === 'dossiers' && groups.map((group, groupIndex) => {
                   const previous = groups.slice(0, groupIndex).reduce((sum, entry) => sum + entry.items.length, 0);
                   const width = records.length ? (group.items.length / records.length) * 120 : 0;
                   return <rect x={(previous / Math.max(records.length, 1)) * 120} y="7" width={Math.max(width - 1, 1)} height="8" rx="1.5" fill={tone(group.id)} />;
                 })}
-                {item.href === '#news' && newsDates.length > 0 && newsDates.map((count, point) => {
+                {item.kind === 'news' && newsDates.length > 0 && newsDates.map((count, point) => {
                   const peak = Math.max(...newsDates);
                   const slot = 120 / newsDates.length;
                   const bar = Math.max(3, (count / peak) * 18);
                   return <rect x={point * slot + 1} y={21 - bar} width={Math.max(2, slot - 2)} height={bar} rx="1" fill="var(--amber, #c4962a)" />;
                 })}
-                {item.href === page('impact') && (
+                {item.kind === 'impact' && (
                   <>
                     <rect x="0" y="8" width="120" height="6" rx="3" fill="var(--amber-tint, #efe4cc)" />
                     <rect x="0" y="8" width={Math.max(6, rankedShare * 120)} height="6" rx="3" fill="var(--amber, #e8b423)" />
                   </>
                 )}
-                {item.href === page('frontier-heat') && heatTop.map((row, bar) => (
+                {item.kind === 'heat' && heatTop.map((row, bar) => (
                   <rect x={bar * 12 + 1} y={21 - (row.count / heatMax) * 18} width="9" height={(row.count / heatMax) * 18} rx="1.5" fill="var(--amber, #c4962a)" opacity={1 - bar * 0.06} />
                 ))}
               </svg>
+              <small class="stat-note">{item.viz}</small>
             </a>
           ))}
         </div>
@@ -173,7 +144,7 @@ const impactBars = impactTop.map((row) => ({
             <ul>
               {latest.map((item) => (
                 <li>
-                  <time datetime={item.observed_date}>{shortDate(item.observed_date)}</time>
+                  <time datetime={item.observed_date}>{isoDate(item.observed_date)}</time>
                   <a href={page(`news/${item.id}`)}>{item.title}</a>
                 </li>
               ))}
@@ -189,6 +160,7 @@ const impactBars = impactTop.map((row) => ({
               <a href={page('frontier-heat')}>{t(locale, 'home.board_link')}</a>
             </span>
             <span class="hero-board-note">{t(locale, 'home.hero_chart_note', { n: heat?.models.length ?? 20 })}</span>
+            <span class="hero-board-note beads-legend"><span class="model-bead legend-bead" aria-hidden="true"></span>{t(locale, 'chart.beads_legend')}</span>
           </figcaption>
           <BarChart items={heroBars} strong zero />
         </figure>
@@ -212,77 +184,21 @@ const impactBars = impactTop.map((row) => ({
     <section class="section reveal" id="news" aria-labelledby="news-title">
       <header class="flag">
         <h2 id="news-title">{t(locale, 'home.news')}</h2>
-        <p>{t(locale, 'home.news_note')}</p>
+        <p class="inline-meta">
+          <span>{t(locale, 'home.news_note')}</span>
+          <a href={page('news')}>{t(locale, 'home.all_news', { n: news.length })}</a>
+        </p>
       </header>
       {news.length === 0 ? (
         <p>{t(locale, 'home.news_empty')}</p>
       ) : (
         <div class="news-grid">
-          {lead && (
-            <article class="news-feature is-linked" data-news>
-              <a class="card-cover" href={newsHref(lead)}><span class="sr-only">{lead.title}</span></a>
-              <div class="news-visual" set:html={coverFor(lead, true)} />
-              <div>
-                {lead.type && <p class="kicker">{lead.type}</p>}
-                <h3>{lead.title}</h3>
-                <p class="when">{newsWhen(lead)}</p>
-                <p class="news-body">{publicText(lead.body)}</p>
-                <p class="news-links">
-                  {lead.sources.map((source) => safeUrl(source.url) && (
-                    <a href={source.url} target="_blank" rel="noopener noreferrer">{hostOf(source.url)}</a>
-                  ))}
-                  {benchmarksMentioned(`${lead.title}\n${lead.body}`, catalog).map((item) => (
-                    <a class="dossier-link" href={page(`benchmarks/${item.id}`)}><span>{ui.dossierLink}</span><span>{item.name}</span></a>
-                  ))}
-                </p>
-              </div>
-            </article>
-          )}
-          {tiles.map((item) => (
-            <article class="news-tile is-linked" data-news>
-              <a class="card-cover" href={newsHref(item)}><span class="sr-only">{item.title}</span></a>
-              <div class="news-visual" set:html={coverFor(item)} />
-              <div>
-                {item.type && <p class="kicker">{item.type}</p>}
-                <h3>{item.title}</h3>
-                <p class="when">{newsWhen(item)}</p>
-                <p class="news-body">{publicText(item.body)}</p>
-                <p class="news-links">
-                  {item.sources.map((source) => safeUrl(source.url) && (
-                    <a href={source.url} target="_blank" rel="noopener noreferrer">{hostOf(source.url)}</a>
-                  ))}
-                  {benchmarksMentioned(`${item.title}\n${item.body}`, catalog).map((match) => (
-                    <a class="dossier-link" href={page(`benchmarks/${match.id}`)}><span>{ui.dossierLink}</span><span>{match.name}</span></a>
-                  ))}
-                </p>
-              </div>
-            </article>
-          ))}
+          {lead && <NewsCard item={lead} catalog={catalog} variant="feature" />}
+          {tiles.map((item) => <NewsCard item={item} catalog={catalog} />)}
         </div>
       )}
-      {wire.length > 0 && (
-        <div class="news-wire">
-          <header class="news-wire-head">
-            <h3>{t(locale, 'home.wire')}</h3>
-            <p>{t(locale, 'home.wire_note', { n: wire.length })}</p>
-          </header>
-          <ol class="wire-list">
-            {wire.map((item) => {
-              const hits = benchmarksMentioned(`${item.title}\n${item.body}`, catalog);
-              const hit = hits[0];
-              return (
-                <li style={hit ? sectionStyle(hit.section) : undefined}>
-                  <time datetime={item.observed_date}>{shortDate(item.observed_date)}</time>
-                  <span class="wire-main">
-                    {item.type && <span class="wire-kind">{item.type}</span>}
-                    <a href={page(`news/${item.id}`)}>{item.title}</a>
-                  </span>
-                  {hit && <a class="domain-tag wire-tag" href={page(`benchmarks/${hit.id}`)}>{hit.name}</a>}
-                </li>
-              );
-            })}
-          </ol>
-        </div>
+      {news.length > HOME_NEWS && (
+        <p class="more-link"><a class="button-link" href={page('news')}>{t(locale, 'home.all_news', { n: news.length })}</a></p>
       )}
     </section>
 

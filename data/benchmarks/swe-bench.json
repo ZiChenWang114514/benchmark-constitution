@@ -1,0 +1,825 @@
+{
+  "id": "swe-bench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "SWE-bench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "version": {
+      "value": "arXiv:2310.06770 v3，2024-11-11",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "v3，2024-11-11；v1 于 2023-10-10 提交；ICLR 2024",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2023-10-10",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "Agent",
+        "代码",
+        "软件工程"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "license": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2310.06770",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "dataset_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_homepage": {
+      "value": "https://www.swebench.com/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Carlos E. Jimenez、John Yang、Alexander Wettig、Shunyu Yao、Kexin Pei、Ofir Press、Karthik Narasimhan",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "给定代码库和 issue 描述，修改代码解决问题，常需跨多个函数、类和文件协调修改。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "真实 GitHub issue 及其对应的 pull request",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "2,294 个软件工程问题，来自 12 个流行 Python 仓库",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "modalities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-15",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "SWE-bench Verified（本站另有档案）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_url": {
+      "value": "https://www.swebench.com/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告表现最好的 Claude 2 解决了 1.96% 的问题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2310.06770",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2310.06770",
+        "accessed": "2026-12-15"
+      },
+      {
+        "url": "https://www.swebench.com/",
+        "accessed": "2026-12-15"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-15",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2310.06770",
+        "accessed": "2026-12-15"
+      },
+      {
+        "url": "https://www.swebench.com/",
+        "accessed": "2026-12-15"
+      }
+    ]
+  }
+}

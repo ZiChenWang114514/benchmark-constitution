@@ -1,0 +1,78 @@
+---
+import { currentLocale, t } from '../i18n';
+import { visualCopy } from '../i18n/visual';
+import { benchmarksMentioned, type IndexBenchmark, type NewsItem } from '../lib/data';
+import { loadHeat, impactById } from '../lib/boards';
+import { newsCover } from '../lib/covers';
+import { page, publicText, safeUrl, sectionPalette, tone } from '../lib/format';
+import { bodyWithoutTitle, coverSubject, newsDates, readableTimestamps } from '../lib/news';
+
+interface Props {
+  item: NewsItem;
+  catalog: IndexBenchmark[];
+  variant?: 'feature' | 'tile';
+}
+const { item, catalog, variant = 'tile' } = Astro.props;
+const locale = currentLocale();
+const ui = visualCopy(locale);
+const wide = variant === 'feature';
+const href = page(`news/${item.id}`);
+const titleId = `news-card-${item.id}`;
+const dates = newsDates(item);
+const body = readableTimestamps(publicText(bodyWithoutTitle(item.title, item.body)));
+const related = benchmarksMentioned(`${item.title}\n${item.body}`, catalog);
+
+const heat = loadHeat();
+const heatMax = Math.max(1, ...(heat?.ranking ?? []).map((row) => row.count));
+const heatModels = heat?.models.length ?? 0;
+const { hit, inTitle } = coverSubject(item, catalog);
+const score = hit ? impactById(hit.id)?.score ?? null : null;
+const heatCount = hit ? heat?.ranking.find((row) => row.benchmark_id === hit.id)?.count ?? null : null;
+const kicker = hit ? t(locale, inTitle ? 'news.cover_subject' : 'news.cover_mentioned') : '';
+const metricLabel = score != null
+  ? t(locale, 'news.cover_impact', { score: score.toFixed(1) })
+  : heatCount != null
+    ? t(locale, 'news.cover_heat', { n: heatCount, total: heatModels })
+    : '';
+const cover = newsCover({
+  name: hit?.name || t(locale, 'home.news'),
+  tone: hit ? tone(hit.section) : '#a87408',
+  toneDark: hit ? sectionPalette(hit.section).dark : '#e8b423',
+  score,
+  heat: score == null ? heatCount : null,
+  heatMax,
+  wide,
+  kicker,
+  metricLabel,
+  aria: hit ? [kicker, hit.name, metricLabel].filter(Boolean).join(t(locale, 'news.cover_join')) : t(locale, 'home.news'),
+});
+
+function hostOf(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '');
+  } catch {
+    return t(locale, 'home.source');
+  }
+}
+---
+<article class:list={[wide ? 'news-feature' : 'news-tile', 'is-linked']} data-news aria-labelledby={titleId}>
+  <a class="card-cover" href={href} tabindex="-1" aria-hidden="true"></a>
+  <div class="news-visual" set:html={cover} />
+  <div>
+    {item.type && <p class="kicker">{item.type}</p>}
+    <h3 id={titleId}><a class="news-title-link" href={href}>{item.title}</a></h3>
+    <p class="when">
+      <time datetime={item.observed_date}>{dates.added}</time>
+      <span>{dates.happened}</span>
+    </p>
+    {body && <p class="news-body">{body}</p>}
+    <p class="news-links">
+      {item.sources.map((source) => safeUrl(source.url) && (
+        <a href={source.url} target="_blank" rel="noopener noreferrer">{hostOf(source.url)}</a>
+      ))}
+      {related.map((entry) => (
+        <a class="dossier-link" href={page(`benchmarks/${entry.id}`)}><span>{ui.dossierLink}</span><span>{entry.name}</span></a>
+      ))}
+    </p>
+  </div>
+</article>

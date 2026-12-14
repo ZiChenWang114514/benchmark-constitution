@@ -79,10 +79,17 @@ function tipText(point: Point): string {
         const r = radius(point.citations);
         const label = tipText(point);
         return (
-          <a href={point.href} aria-label={label}>
-            <circle class="scatter-dot" style={point.style} cx={cx} cy={cy} r={r} fill={point.color} fill-opacity="0.88" stroke="var(--paper-2, #fffdf8)" stroke-width="1.2" />
-            <title>{label}</title>
-          </a>
+          point.href ? (
+            <a href={point.href} aria-label={label}>
+              <circle class="scatter-dot" style={point.style} cx={cx} cy={cy} r={r} fill={point.color} fill-opacity="0.88" stroke="var(--paper-2, #fffdf8)" stroke-width="1.2" />
+              <title>{label}</title>
+            </a>
+          ) : (
+            <g role="img" aria-label={label}>
+              <circle class="scatter-dot" style={point.style} cx={cx} cy={cy} r={r} fill={point.color} fill-opacity="0.88" stroke="var(--paper-2, #fffdf8)" stroke-width="1.2" />
+              <title>{label}</title>
+            </g>
+          )
         );
       })}
     </svg>

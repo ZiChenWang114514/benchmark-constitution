@@ -6,6 +6,7 @@ import { currentLocale, t } from '../../i18n';
 import { visualCopy } from '../../i18n/visual';
 import { benchmarksMentioned, loadNews, loadRecords, newsWhen, repoRoot, type NewsItem } from '../../lib/data';
 import { page, publicText, safeUrl, sectionStyle } from '../../lib/format';
+import { isoDate, readableTimestamps } from '../../lib/news';
 import { sectionLabel } from '../../lib/sections';
 
 export function getStaticPaths() {
@@ -32,9 +33,9 @@ function hostOf(url: string): string {
   }
 }
 ---
-<Base title={item.title} description={publicText(item.body).slice(0, 180)} active="home">
+<Base title={item.title} description={readableTimestamps(publicText(item.body)).slice(0, 180)} active="news">
   <div class="wrap page-hero">
-    <p class="kicker">{t(locale, 'home.news')}</p>
+    <p class="kicker"><a href={page('news')}>{t(locale, 'home.news')}</a></p>
     <h1>{item.title}</h1>
     <p class="meta-row">
       <span>{newsWhen(item)}</span>
@@ -42,7 +43,7 @@ function hostOf(url: string): string {
     </p>
   </div>
   <div class="wrap news-detail">
-    <p class="lede">{publicText(item.body)}</p>
+    <p class="lede">{readableTimestamps(publicText(item.body))}</p>
     {item.sources.length > 0 && (
       <p class="news-links">
         {item.sources.map((source) => safeUrl(source.url) && (
@@ -71,11 +72,12 @@ function hostOf(url: string): string {
       <section class="section news-wire" aria-labelledby="news-more">
         <header class="news-wire-head">
           <h2 id="news-more">{t(locale, 'news.more')}</h2>
+          <p><a href={page('news')}>{t(locale, 'home.all_news', { n: news.length })}</a></p>
         </header>
         <ol class="wire-list">
           {more.map((entry) => (
             <li>
-              <time datetime={entry.observed_date}>{entry.observed_date}</time>
+              <time datetime={entry.observed_date}>{isoDate(entry.observed_date)}</time>
               <span class="wire-main">
                 {entry.type && <span class="wire-kind">{entry.type}</span>}
                 <a href={page(`news/${entry.id}`)}>{entry.title}</a>

@@ -14,6 +14,7 @@ function zhRoutes() {
     ['/zh/constitution', './src/pages/constitution.astro'],
     ['/zh/search', './src/pages/search.astro'],
     ['/zh/search.json', './src/pages/search.json.ts'],
+    ['/zh/news', './src/pages/news/index.astro'],
     ['/zh/news/[id]', './src/pages/news/[id].astro'],
     ['/zh/benchmarks/[id]', './src/pages/benchmarks/[id].astro'],
   ];
