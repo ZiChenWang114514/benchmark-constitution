@@ -4,7 +4,7 @@ import { visualCopy } from '../i18n/visual';
 import { page } from '../lib/format';
 
 interface Props {
-  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
+  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'categories' | 'constitution' | 'api' | 'search';
 }
 const { active } = Astro.props;
 const locale = currentLocale();
@@ -15,6 +15,7 @@ const items = [
   { id: 'trending', href: page('trending'), label: t(locale, 'nav.trending') },
   { id: 'heat', href: page('frontier-heat'), label: t(locale, 'nav.heat') },
   { id: 'impact', href: page('impact'), label: t(locale, 'nav.impact') },
+  { id: 'categories', href: page('categories'), label: t(locale, 'nav.categories') },
   { id: 'registry', href: page('registry'), label: t(locale, 'nav.registry') },
   { id: 'constitution', href: page('constitution'), label: t(locale, 'nav.constitution') },
 ];

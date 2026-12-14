@@ -8,7 +8,7 @@ import { currentLocale, hrefForLocale, t } from '../i18n';
 interface Props {
   title: string;
   description: string;
-  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'constitution' | 'api' | 'search';
+  active?: 'home' | 'news' | 'trending' | 'heat' | 'impact' | 'registry' | 'categories' | 'constitution' | 'api' | 'search';
   readingProgress?: boolean;
 }
 const { title, description, active, readingProgress = false } = Astro.props;

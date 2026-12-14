@@ -11,6 +11,8 @@ function zhRoutes() {
     ['/zh/impact', './src/pages/impact/index.astro'],
     ['/zh/impact/method', './src/pages/impact/method.astro'],
     ['/zh/registry', './src/pages/registry.astro'],
+    ['/zh/categories', './src/pages/categories/index.astro'],
+    ['/zh/categories/[domain]', './src/pages/categories/[domain].astro'],
     ['/zh/constitution', './src/pages/constitution.astro'],
     ['/zh/search', './src/pages/search.astro'],
     ['/zh/search.json', './src/pages/search.json.ts'],

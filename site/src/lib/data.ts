@@ -6,6 +6,7 @@ import { t } from '../i18n';
 import { localizeData, translateContent } from '../i18n/content';
 import { sectionBlurb, sectionLabel } from './sections';
 import { SECTIONS } from './chapters';
+import { isInCollection } from './scope';
 import { countPending, page, sortDate, textValue, type Field, type Source } from './format';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
@@ -285,6 +286,7 @@ export function loadTrending(): TrendingFile {
           }
         : item,
     )
+    .filter((item) => isInCollection(item.slug))
     .sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name, locale === 'zh' ? 'zh' : 'en'));
   return {
     ...file,

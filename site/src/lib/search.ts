@@ -3,6 +3,8 @@ import { loadRegistry } from './boards';
 import { loadRecords } from './data';
 import { isStatusWord, page, statusOf, type Field } from './format';
 import { sectionLabel } from './sections';
+import { isInCollection } from './scope';
+import { categoryLabel, dossierCategory } from './categories';
 import { normalizeQuery, type SearchHit } from './search-match';
 
 export type { SearchHit };
@@ -46,7 +48,9 @@ function collect(locale: Locale): SearchEntry[] {
   for (const item of registry?.items ?? []) {
     if (item.id && item.aliases?.length) aliasesById.set(item.id, item.aliases);
   }
-  return records.map((record) => {
+  return records.filter((record) => isInCollection(record.index.id)).map((record) => {
+    const filed = dossierCategory(record.index.id);
+    const category = filed ? categoryLabel(filed.category, locale) : '';
     const domain = sectionLabel(record.index.section, locale);
     const fullName = publicFieldText(record.file.basic_info.full_name);
     const aliases = unique([
@@ -66,6 +70,7 @@ function collect(locale: Locale): SearchEntry[] {
         record.index.name,
         ...aliases,
         domain,
+        category,
         record.index.section,
         organization,
         tags.join(' '),

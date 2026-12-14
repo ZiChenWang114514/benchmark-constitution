@@ -1,0 +1,60 @@
+---
+import Base from '../../layouts/Base.astro';
+import { currentLocale, t } from '../../i18n';
+import { categoryLabel, domainCatalogs, type DomainCatalog } from '../../lib/categories';
+import { page, safeUrl, sectionStyle } from '../../lib/format';
+import { SECTION_SLUG, sectionBlurb, sectionLabel } from '../../lib/sections';
+
+export function getStaticPaths() {
+  return Object.values(SECTION_SLUG).map((domain) => ({ params: { domain } }));
+}
+
+const locale = currentLocale();
+const slug = Astro.params.domain;
+const domain: DomainCatalog | undefined = domainCatalogs().find((item) => item.slug === slug);
+const canonical = Object.entries(SECTION_SLUG).find(([, value]) => value === slug)?.[0] ?? '';
+const title = domain ? sectionLabel(domain.id, locale) : sectionLabel(canonical, locale);
+if (!title) throw new Error(`未知分类 ${slug}`);
+---
+<Base title={title} description={t(locale, 'categories.description')} active="categories">
+  <div class="wrap page-hero">
+    <p class="crumbs inline-meta">
+      <a href={page('categories')}>{t(locale, 'categories.back')}</a>
+    </p>
+    <h1>{title}</h1>
+    <p class="lede">{sectionBlurb(domain?.id || canonical, locale)}</p>
+    {domain && <p class="meta-row"><span>{t(locale, 'categories.count', { n: domain.count })}</span></p>}
+  </div>
+  <div class="wrap">
+    {domain ? domain.groups.map((group) => (
+      <section class="cat-block" id={group.slug} style={sectionStyle(domain.id)} aria-labelledby={`cat-${group.slug}`}>
+        <header class="group-head">
+          <h2 id={`cat-${group.slug}`}>{categoryLabel(group.category, locale)}</h2>
+          <p>{t(locale, 'categories.group_count', { n: group.items.length })}</p>
+        </header>
+        <ul class="cat-entries">
+          {group.items.map((item) => {
+            const paper = safeUrl(item.paper);
+            return (
+              <li>
+                {item.dossier ? (
+                  <a href={item.dossier}>{item.name}</a>
+                ) : paper ? (
+                  <a href={paper} target="_blank" rel="noopener noreferrer">{item.name}</a>
+                ) : (
+                  <span>{item.name}</span>
+                )}
+                {locale === 'zh' && item.description && <span class="cat-desc">{item.description}</span>}
+                {item.dossier && paper && (
+                  <a class="cat-paper" href={paper} target="_blank" rel="noopener noreferrer">{t(locale, 'categories.paper')}</a>
+                )}
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    )) : (
+      <p>{t(locale, 'categories.empty')}</p>
+    )}
+  </div>
+</Base>

@@ -169,7 +169,15 @@ def version_labels(mentions,reg,norm):
         out[(bid,mid)]=sorted(labs,key=lambda l:(l.casefold(),l))
     return out
 
-def compute(models,mentions,registry,old,state,day,n=20,allow_short=False,norm=None):
+def non_llm_ids(path):
+    """Benchmark ids marked non_llm in the main registry. Unknown files exclude nothing."""
+    p=pathlib.Path(path)
+    if not p.exists():return set()
+    data=json.loads(p.read_text(encoding='utf-8'))
+    items=data.get('items',data if isinstance(data,list) else [])
+    return {it['id'] for it in items if it.get('llm_scope')=='non_llm' and it.get('id')}
+
+def compute(models,mentions,registry,old,state,day,n=20,allow_short=False,norm=None,skip_ids=None):
     datetime.date.fromisoformat(day)
     by_id={m['id']:m for m in models};reg={b['id']:b for b in registry}
     eligible=[];excluded=[]
@@ -184,6 +192,7 @@ def compute(models,mentions,registry,old,state,day,n=20,allow_short=False,norm=N
     window=eligible[:n]
     if len(window)<n and not allow_short:raise ValueError(f'Only {len(window)} eligible released models; need {n}')
     ids={m['id'] for m in window};counts=collections.defaultdict(set);model_bench=collections.defaultdict(set);used=[]
+    skip_ids=set(skip_ids or ())
     first=state.get('first_seen',{}).copy()
     for r in old.get('ranking',[]):first.setdefault(r['benchmark_id'],r.get('first_seen',day))
     for x in mentions:
@@ -191,6 +200,7 @@ def compute(models,mentions,registry,old,state,day,n=20,allow_short=False,norm=N
         if x.get('counted',True) is False:continue
         bid=x['benchmark_id']
         if bid not in reg:raise ValueError('unknown canonical benchmark: '+bid)
+        if bid in skip_ids:continue
         accessed=x.get('accessed',day)
         if accessed>day:continue
         first[bid]=min(first.get(bid,accessed),accessed);used.append(x)
@@ -227,6 +237,8 @@ def main():
     p.add_argument('--append-models',type=pathlib.Path)
     p.add_argument('--append-mentions',type=pathlib.Path)
     p.add_argument('--allow-short-window',action='store_true')
+    p.add_argument('--scope-registry',type=pathlib.Path,default=ROOT.parent.parent/'data'/'registry'/'registry.json',
+                   help='main registry; llm_scope=non_llm ids are left out of the ranking')
     a=p.parse_args()
     models=merge_models(read_rows(a.models),read_rows(a.append_models) if a.append_models else [])
     mentions=merge_mentions(read_rows(a.mentions),read_rows(a.append_mentions) if a.append_mentions else [])
@@ -235,13 +247,14 @@ def main():
     if old.get('history') and max(h['date'] for h in old['history'])>a.date:
         p.error('Refusing to overwrite later history with a backdated run; use a separate --output/--state')
     norm=json.loads(a.normalization.read_text()) if a.normalization.exists() else {}
-    try:result,newstate=compute(models,mentions,read_rows(a.registry),old,state,a.date,allow_short=a.allow_short_window,norm=norm)
+    excluded=non_llm_ids(a.scope_registry)
+    try:result,newstate=compute(models,mentions,read_rows(a.registry),old,state,a.date,allow_short=a.allow_short_window,norm=norm,skip_ids=excluded)
     except (ValueError,KeyError,TypeError) as e:p.error(str(e))
     if a.generated_at:result['generated_at']=newstate['updated_at']=a.generated_at
     # Validation precedes every write. Same-day reruns are idempotent except timestamps.
     if a.append_models:atomic_json(a.models,models)
     if a.append_mentions:atomic_json(a.mentions,mentions)
     atomic_json(a.output,result);atomic_json(a.state,newstate)
-    print(f"{a.date} UTC: {len(result['models'])} models, {len(result['ranking'])} benchmark families -> {a.output}")
+    print(f"{a.date} UTC: {len(result['models'])} models, {len(result['ranking'])} benchmark families, {len(excluded)} non-LLM ids excluded -> {a.output}")
 
 if __name__=='__main__':main()

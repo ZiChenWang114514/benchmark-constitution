@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { currentLocale, t } from '../i18n';
 import { repoRoot } from './data';
+import { isInCollection } from './scope';
 
 export type HeatModel = {
   id: string;
@@ -80,6 +81,8 @@ export type RegistryItem = {
   aliases?: string[];
   domain?: string | null;
   subdomain?: string | null;
+  category?: string | null;
+  llm_scope?: 'llm' | 'non_llm' | null;
   description_zh?: string | null;
   organization?: string | null;
   release_date?: string | null;
@@ -115,11 +118,30 @@ function readOptional<T>(relative: string): T | null {
 }
 
 export function loadHeat(): HeatFile | null {
-  return readOptional<HeatFile>('data/frontier/heat.json');
+  const file = readOptional<HeatFile>('data/frontier/heat.json');
+  if (!file) return null;
+  const ranking = file.ranking
+    .filter((row) => isInCollection(row.benchmark_id))
+    .map((row, index) => ({ ...row, rank: index + 1 }));
+  const allowed = new Set(ranking.map((row) => row.benchmark_id));
+  return {
+    ...file,
+    ranking,
+    models: file.models.map((model) => ({
+      ...model,
+      benchmarks: (model.benchmarks ?? []).filter((id) => allowed.has(id) || isInCollection(id)),
+    })),
+  };
 }
 
 export function loadImpact(): ImpactFile | null {
-  return readOptional<ImpactFile>('data/impact/index.json');
+  const file = readOptional<ImpactFile>('data/impact/index.json');
+  if (!file) return null;
+  const ranking = file.ranking
+    .filter((row) => isInCollection(row.id))
+    .map((row, index) => ({ ...row, rank: index + 1 }));
+  const unscored = (file.unscored ?? []).filter((row) => isInCollection(row.id));
+  return { ...file, ranking, unscored };
 }
 
 let impactIndex: Map<string, ImpactRow> | null = null;

@@ -1,8 +1,8 @@
-# Benchmark Constitution, v0.1
+# Benchmark Constitution, v0.2
 
 ## Chapter 1. Purpose and scope
-1. This collection follows AI evaluation benchmarks over time. The core sections are the natural sciences (physics, chemistry, biology and medicine, Earth and astronomy, and materials). Language, reasoning, mathematics, code, multimodal tasks, Agent, and safety are secondary sections.
-2. A benchmark is included when it has a public dataset or evaluation protocol, and a paper, technical report, or official page that can be checked.
+1. This collection follows large language model evaluations over time. The core sections are the natural sciences (physics, chemistry, biology and medicine, Earth and astronomy, and materials). Language, reasoning, mathematics, code, multimodal tasks, Agent, and safety are secondary sections. The current scope covers benchmarks of large language models, multimodal models, agents built on a language model, and audio language models. Benchmarks of other systems, and entries whose subject still cannot be determined, are outside the current scope. Those entries and dossiers stay available so existing links keep working, and the page says they are outside the current scope. A further limit proposed by the project owner, keeping only evaluations whose input is text, is not in force.
+2. A benchmark is included when it has a public dataset or evaluation protocol, and a paper, technical report, or official page that can be checked, and its subject is inside the current scope in item 1.
 
 ## Chapter 2. Accuracy, the highest rule
 3. Every fact and every number must carry a source link and the date it was collected.
@@ -43,3 +43,4 @@
 
 ## Chapter 8. Revision
 17. Amendments to this constitution record a version number and a date.
+18. v0.2, 2026-12-15. The scope changes from AI evaluation benchmarks to items 1 and 2 of Chapter 1. Reason: the project owner decided to narrow the scope, and entries whose subject cannot be determined are left out under a strict reading. Keeping only text-input evaluations is not yet in force.

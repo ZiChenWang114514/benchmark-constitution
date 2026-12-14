@@ -20,13 +20,15 @@ import {
   trendingViews,
 } from '../lib/data';
 import { loadHeat, loadImpact } from '../lib/boards';
+import { isInCollection } from '../lib/scope';
 import { dateStamp, displayName, page, publicText, sectionStyle, textValue, tone } from '../lib/format';
 import { resolveModelTheme } from '../lib/models';
 
 const locale = currentLocale();
 const ui = visualCopy(locale);
 const index = loadIndex();
-const records = loadRecords();
+const allRecords = loadRecords();
+const records = allRecords.filter((record) => isInCollection(record.index.id));
 const news = loadNews();
 const { groups } = sectionGroups(records);
 const tags = allTags(records);
@@ -36,7 +38,7 @@ const HOME_NEWS = 6;
 const [lead, ...rest] = news;
 const tiles = rest.slice(0, HOME_NEWS - 1);
 const latest = news.slice(0, 4);
-const catalog = records.map((record) => record.index);
+const catalog = allRecords.map((record) => record.index);
 const trending = loadTrending();
 const hotList = trendingViews();
 const hotBySlug = new Map(hotList.map((item) => [item.slug, item]));
@@ -60,7 +62,7 @@ const nf = new Intl.NumberFormat(locale === 'zh' ? 'zh-Hans' : 'en');
 const domainItems = groups.map((group) => ({
   label: sectionLabel(group.id, locale),
   count: group.items.length,
-  href: `#sec-${sectionSlug(group.id)}`,
+  href: page(`categories/${sectionSlug(group.id)}`),
   slug: sectionSlug(group.id),
   section: group.id,
 }));
@@ -223,7 +225,7 @@ const impactBars = impactTop.map((row) => ({
       </header>
       <nav class="section-index" aria-label={t(locale, 'home.sections_aria')}>
         {groups.map((group) => (
-          <a href={`#sec-${sectionSlug(group.id)}`} style={sectionStyle(group.id)}>
+          <a href={page(`categories/${sectionSlug(group.id)}`)} style={sectionStyle(group.id)}>
             <span>{sectionLabel(group.id, locale)}</span>
             <strong>{group.items.length}</strong>
             <small>{group.blurb}</small>

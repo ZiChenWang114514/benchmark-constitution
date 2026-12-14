@@ -2101,6 +2101,24 @@ details[open] > .score-summary .score-wrap::after { transform: rotate(225deg) tr
   gap: 0.45rem;
   flex-wrap: wrap;
 }
+a.domain-tag { text-decoration: none; }
+.cat-block { margin: 1.8rem 0 0; }
+.cat-index { display: flex; flex-wrap: wrap; gap: 0.4rem 0.9rem; margin: 0.7rem 0 0; padding: 0; list-style: none; }
+.cat-index a { color: inherit; }
+.cat-entries { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.cat-entries li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.85rem;
+  align-items: baseline;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--line);
+}
+.cat-desc { color: var(--muted); font-size: 0.92rem; }
+.cat-paper { color: var(--muted); font-size: 0.85rem; }
+.crumb-cat { color: var(--muted); font-size: 0.92rem; }
+.scope-callout strong { display: block; margin-bottom: 0.25rem; }
+.scope-callout p { margin: 0.2rem 0 0; }
 .group:nth-of-type(n + 4),
 .chapter:nth-of-type(n + 4) {
   content-visibility: auto;

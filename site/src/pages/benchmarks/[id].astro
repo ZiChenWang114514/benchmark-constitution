@@ -8,6 +8,8 @@ import { impactById, loadHeat, loadImpact } from '../../lib/boards';
 import { profileHtml, profileParts } from '../../lib/profile';
 import { CHAPTERS } from '../../lib/chapters';
 import { sectionLabel, sectionSlug } from '../../lib/sections';
+import { categoryHref, categoryLabel, dossierCategory } from '../../lib/categories';
+import { isInCollection, scopeById } from '../../lib/scope';
 import { loadNews, loadRecords, newsForBenchmark, trendingFor, type BenchmarkFile } from '../../lib/data';
 import {
   badgeClass,
@@ -39,7 +41,10 @@ const record = records.find((item) => item.index.id === id);
 if (!record || !id) throw new Error(`缺少基准 ${id}`);
 const file: BenchmarkFile = record.file;
 const news = newsForBenchmark(record, loadNews(), records.map((item) => item.index));
-const siblings = records.filter((item) => item.index.section === record.index.section);
+const inScope = isInCollection(record.index.id);
+const scopeReason = scopeById(record.index.id)?.scope_reason || '';
+const filed = dossierCategory(record.index.id);
+const siblings = records.filter((item) => item.index.section === record.index.section && isInCollection(item.index.id) === inScope);
 const place = siblings.findIndex((item) => item.index.id === record.index.id);
 const previous = siblings[place - 1];
 const following = siblings[place + 1];
@@ -178,10 +183,24 @@ const timeline = [
       <header class="dossier-hero">
         <p class="crumbs inline-meta">
           <a href={page()}>{t(locale, 'detail.contents')}</a>
-          <a href={`${page()}#sec-${sectionSlug(record.index.section)}`}>{sectionLabel(record.index.section, locale)}</a>
+          <a href={page('categories')}>{t(locale, 'nav.categories')}</a>
+          <a href={page(`categories/${sectionSlug(record.index.section)}`)}>{sectionLabel(record.index.section, locale)}</a>
+          {filed && filed.domain !== record.index.section && (
+            <a href={categoryHref(filed.domain, filed.category)}>{categoryLabel(filed.category, locale)}</a>
+          )}
         </p>
+        {!inScope && (
+          <aside class="callout scope-callout">
+            <strong>{t(locale, 'detail.out_of_scope')}</strong>
+            <p>{t(locale, 'detail.out_of_scope_note')}</p>
+            {locale === 'zh' && scopeReason && <p>{scopeReason}</p>}
+          </aside>
+        )}
         <div class="dossier-kicker">
-          <span class="domain-tag" style={sectionStyle(record.index.section)}>{sectionLabel(record.index.section, locale)}</span>
+          <a class="domain-tag" href={page(`categories/${sectionSlug(record.index.section)}`)} style={sectionStyle(record.index.section)}>{sectionLabel(record.index.section, locale)}</a>
+          {inScope && filed && filed.domain === record.index.section && (
+            <a class="crumb-cat" href={categoryHref(filed.domain, filed.category)}>{categoryLabel(filed.category, locale)}</a>
+          )}
           {record.index.cited_2026h2 && <span class="badge badge-cite">{t(locale, 'home.cited')}</span>}
           {hot && <span class="badge badge-hot">🔥 {t(locale, 'home.hot', { grade: hot.heat_confidence })}</span>}
         </div>

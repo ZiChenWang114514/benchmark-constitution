@@ -31,6 +31,24 @@ const zhHome = read('zh/index.html');
 const constitution = read('constitution/index.html');
 const zhConstitution = read('zh/constitution/index.html');
 const index = JSON.parse(readData('data/index.json') || '{}');
+const registryFile = JSON.parse(readData('data/registry/registry.json') || '{}');
+const scopeById = new Map();
+const categoryLabels = new Set();
+for (const item of registryFile.items ?? []) {
+  if (item.llm_scope !== 'llm' && item.llm_scope !== 'non_llm') fail(`名录 ${item.id ?? '?'} 缺少 llm_scope`);
+  if (!item.scope_reason) fail(`名录 ${item.id ?? '?'} 缺少 scope_reason`);
+  if (item.llm_scope === 'llm') {
+    if (!item.domain) fail(`LLM 条目 ${item.id} 缺少一级分类`);
+    if (!item.category) fail(`LLM 条目 ${item.id} 缺少二级分类`);
+    categoryLabels.add(item.category);
+  }
+  if (item.id) scopeById.set(item.id, item.llm_scope);
+}
+function listed(id) {
+  return scopeById.get(id) !== 'non_llm';
+}
+const visibleBenchmarks = (index.benchmarks ?? []).filter((item) => listed(item.id));
+const visibleCount = visibleBenchmarks.length;
 const zhBoilerplate = '该字段尚未完成精确核验，不表示官方未公开。';
 const enBoilerplate = 'This field has not been confirmed exactly. It does not mean the information is unpublished.';
 const zhChapters = ['基本信息', '发起与维护', '设计目标', '构建方式', '数据形式', '评测方法', '最新情况', '榜单快照', '联系方式', '原始文件', '变更记录'];
@@ -38,8 +56,10 @@ const enChapters = ['Basic information', 'Origin and maintenance', 'Design goals
 
 const sectionOrder = ['物理', '化学', '生物与医学', '地球与天文', '材料', '语言', '推理', '数学', '代码', '多模态', 'Agent', '安全', '语音', '机器人与具身'];
 const sectionCounts = {};
+const visibleSectionCounts = {};
 for (const item of index.benchmarks ?? []) {
   sectionCounts[item.section] = (sectionCounts[item.section] || 0) + 1;
+  if (listed(item.id)) visibleSectionCounts[item.section] = (visibleSectionCounts[item.section] || 0) + 1;
 }
 
 if (!home.includes('hreflang="en"') || !home.includes('hreflang="zh-Hans"') || !home.includes('hreflang="x-default"')) {
@@ -57,13 +77,13 @@ if (!home.includes('/benchmark-constitution/benchmarks/')) fail('首页链接没
 if (index.count != null && index.count !== index.benchmarks.length) {
   fail(`index.count ${index.count} 与条目数 ${index.benchmarks.length} 不一致`);
 }
-if (!zhHome.includes(`${index.benchmarks.length} 个基准`)) fail('中文首页基准总数与索引不一致');
-if (!home.includes(`${index.benchmarks.length} benchmarks`)) fail('英文首页基准总数与索引不一致');
-if ((home.match(/class="card"/g) || []).length !== index.benchmarks?.length) {
-  fail(`首页卡片数与索引不一致`);
+if (!zhHome.includes(`${visibleCount} 个基准`)) fail('中文首页基准总数与当前收录范围不一致');
+if (!home.includes(`${visibleCount} benchmarks`)) fail('英文首页基准总数与当前收录范围不一致');
+if ((home.match(/class="card"/g) || []).length !== visibleCount) {
+  fail(`首页卡片数与当前收录范围不一致`);
 }
-if ((zhHome.match(/class="card"/g) || []).length !== index.benchmarks?.length) {
-  fail(`中文首页卡片数与索引不一致`);
+if ((zhHome.match(/class="card"/g) || []).length !== visibleCount) {
+  fail(`中文首页卡片数与当前收录范围不一致`);
 }
 for (const section of sectionOrder) {
   if (!sectionCounts[section]) fail(`索引里没有板块 ${section}`);
@@ -73,7 +93,7 @@ const sectionLabels = {
   材料: 'Materials', 综合科学: 'General science', 语言: 'Language', 推理: 'Reasoning', 数学: 'Mathematics',
   代码: 'Code', 多模态: 'Multimodal', Agent: 'Agent', 安全: 'Safety', 语音: 'Speech', '机器人与具身': 'Robotics and embodied AI',
 };
-for (const [section, count] of Object.entries(sectionCounts)) {
+for (const [section, count] of Object.entries(visibleSectionCounts)) {
   if (!zhHome.includes(section)) fail(`中文首页缺少板块 ${section}`);
   if (!zhHome.includes(`>${count} 个基准<`)) fail(`中文首页没有写出 ${section} 的 ${count} 个基准`);
   const label = sectionLabels[section];
@@ -87,9 +107,12 @@ if (home.lastIndexOf('<script') > home.lastIndexOf('</html>')) {
   fail('首页脚本落在 </html> 之外');
 }
 
-for (const item of index.benchmarks ?? []) {
+for (const item of visibleBenchmarks) {
   if (!home.includes(item.name)) fail(`首页缺少 ${item.name}`);
   if (!zhHome.includes(item.name)) fail(`中文首页缺少 ${item.name}`);
+}
+for (const item of index.benchmarks ?? []) {
+  const outOfScope = scopeById.get(item.id) === 'non_llm';
   for (const [prefix, chapters, boilerplate, locale] of [
     ['', enChapters, enBoilerplate, 'en'],
     ['zh/', zhChapters, zhBoilerplate, 'zh'],
@@ -104,6 +127,12 @@ for (const item of index.benchmarks ?? []) {
     const copies = detail.split(boilerplate).length - 1;
     if (copies !== 1) fail(`${locale} ${item.id} 的待核实说明出现 ${copies} 次`);
     if (!detail.includes(item.name)) fail(`${locale} ${item.id} 详情页缺少名称`);
+    if (outOfScope) {
+      const notice = locale === 'zh' ? '不在当前收录范围（非 LLM）' : 'Outside the current collection scope (not an LLM benchmark)';
+      if (!detail.includes(notice)) fail(`${locale} ${item.id} 缺少超出收录范围的提示`);
+    } else if (!detail.includes('/categories/')) {
+      fail(`${locale} ${item.id} 没有链回分类页`);
+    }
   }
 }
 
@@ -181,8 +210,10 @@ for (const [html, label, prefix] of [[home, '英文首页', '/benchmark-constitu
   if (!html.includes(`href="${prefix}news/"`)) fail(`${label}没有链到新闻页`);
   const nav = html.match(/<nav class="nav"[\s\S]*?<\/nav>/)?.[0] ?? '';
   if (!nav.includes(`href="${prefix}news/"`)) fail(`${label}顶部导航缺少新闻入口`);
+  if (!nav.includes(`href="${prefix}categories/"`)) fail(`${label}顶部导航缺少分类入口`);
   const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? '';
   if (!footer.includes(`href="${prefix}news/"`)) fail(`${label}页脚缺少新闻入口`);
+  if (!footer.includes(`href="${prefix}categories/"`)) fail(`${label}页脚缺少分类入口`);
 }
 
 // Dates on news surfaces are YYYY-MM-DD; a raw ISO timestamp must not reach the reader.
@@ -267,6 +298,9 @@ function walkHtml(dir) {
 walkHtml(dist);
 
 const properNames = new Set(['中文']);
+for (const item of [...(registryFile.items ?? []), ...(index.benchmarks ?? [])]) {
+  for (const run of String(item.name || '').match(/[\u4e00-\u9fff]+/g) || []) properNames.add(run);
+}
 const lexicon = JSON.parse(readData('data/en/lexicon.json') || '{}');
 for (const [key, value] of Object.entries(lexicon)) {
   if (typeof value !== 'string' || !/[\u4e00-\u9fff]/.test(value)) continue;
@@ -372,8 +406,61 @@ function verifySearchIndex(path, locale, expected) {
   }
 }
 
-verifySearchIndex('search.json', 'en', index.benchmarks.length);
-verifySearchIndex('zh/search.json', 'zh', index.benchmarks.length);
+verifySearchIndex('search.json', 'en', visibleCount);
+verifySearchIndex('zh/search.json', 'zh', visibleCount);
+if (!read('categories/index.html')) fail('缺少分类总览页');
+if (!read('zh/categories/index.html')) fail('缺少中文分类总览页');
+const categoryPages = ['categories/index.html', 'zh/categories/index.html'];
+const sectionSlug = {
+  物理: 'physics', 化学: 'chemistry', '生物与医学': 'biomedicine', '地球与天文': 'earth-astronomy',
+  材料: 'materials', 综合科学: 'general-science', 语言: 'language', 推理: 'reasoning', 数学: 'mathematics',
+  代码: 'code', 多模态: 'multimodal', Agent: 'agent', 安全: 'safety', 语音: 'speech', '机器人与具身': 'embodied', 其他: 'other',
+};
+const llmDomains = new Set();
+for (const item of registryFile.items ?? []) {
+  if (item.llm_scope === 'llm' && item.domain) llmDomains.add(item.domain);
+}
+if (llmDomains.size !== 16) fail(`LLM 一级领域是 ${llmDomains.size} 个，应为 16`);
+for (const domain of llmDomains) {
+  const slug = sectionSlug[domain];
+  if (!slug) fail(`一级领域没有页面 slug：${domain}`);
+  for (const prefix of ['', 'zh/']) {
+    const rel = `${prefix}categories/${slug}/index.html`;
+    categoryPages.push(rel);
+    const html = read(rel);
+    if (!html) continue;
+    const hrefs = [...html.matchAll(/\bhref="([^"]+)"/g)].map((match) => match[1]);
+    for (const href of hrefs) {
+      if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
+      if (/^https?:\/\//.test(href) && !href.includes('zichenwang114514.github.io/benchmark-constitution')) continue;
+      if (!existsInDist(href)) fail(`${rel} 的链接未指向已构建页面：${href}`);
+    }
+  }
+}
+for (const rel of ['categories/index.html', 'zh/categories/index.html']) {
+  const html = read(rel);
+  if (!html) continue;
+  const hrefs = [...html.matchAll(/\bhref="([^"]+)"/g)].map((match) => match[1]);
+  for (const href of hrefs) {
+    if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
+    if (/^https?:\/\//.test(href) && !href.includes('zichenwang114514.github.io/benchmark-constitution')) continue;
+    if (!existsInDist(href)) fail(`${rel} 的链接未指向已构建页面：${href}`);
+  }
+}
+for (const row of heatData?.ranking ?? []) {
+  if (scopeById.get(row.benchmark_id) === 'non_llm') fail(`业界热度榜计入了非 LLM：${row.benchmark_id}`);
+}
+for (const rel of ['impact/index.html', 'zh/impact/index.html', 'trending/index.html', 'zh/trending/index.html', 'registry/index.html', 'zh/registry/index.html']) {
+  const html = read(rel);
+  if (!html) continue;
+  for (const [id, scope] of scopeById) {
+    if (scope !== 'non_llm') continue;
+    if (html.includes(`/benchmarks/${id}/`)) fail(`${rel} 仍链到非 LLM 档案 ${id}`);
+  }
+}
+if ((registryFile.items ?? []).some((item) => item.llm_scope === 'llm' && !categoryLabels.has(item.category))) {
+  fail('有 LLM 条目的二级分类没有进入分类检查');
+}
 if (!home.includes('id="site-q"') || !zhHome.includes('id="site-q"')) fail('页头缺少搜索框');
 if (!existsSync(join(dist, 'search/index.html')) || !existsSync(join(dist, 'zh/search/index.html'))) fail('缺少搜索结果页');
 verifyHomeHrefs(home, '英文首页');

@@ -1036,7 +1036,6 @@
         "physicianbench",
         "programbench",
         "remote-labor-index",
-        "robodojo",
         "swe-bench",
         "swe-bench-pro",
         "terminal-bench",
@@ -6579,24 +6578,6 @@
     },
     {
       "rank": 176,
-      "benchmark_id": "robodojo",
-      "name": "RoboDojo",
-      "domain": "机器人与具身",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "claude-fable-5-2"
-      ],
-      "first_seen": "2026-11-10",
-      "rank_change": -23,
-      "versions": {
-        "claude-fable-5-2": [
-          "RoboDojo Sim"
-        ]
-      }
-    },
-    {
-      "rank": 177,
       "benchmark_id": "rsi-infra-bench",
       "name": "RSI-Infra Bench",
       "domain": "代码",
@@ -6606,7 +6587,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -23,
+      "rank_change": -22,
       "versions": {
         "minimax-m4": [
           "RSI-Infra Bench"
@@ -6614,7 +6595,7 @@
       }
     },
     {
-      "rank": 178,
+      "rank": 177,
       "benchmark_id": "sandbagging-controlarena",
       "name": "ControlArena",
       "domain": "安全",
@@ -6624,7 +6605,7 @@
         "gemini-4-argon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -23,
+      "rank_change": -22,
       "versions": {
         "gemini-4-argon": [
           "ControlArena"
@@ -6632,7 +6613,7 @@
       }
     },
     {
-      "rank": 179,
+      "rank": 178,
       "benchmark_id": "seqqa",
       "name": "SeqQA",
       "domain": "生物与医学",
@@ -6642,7 +6623,7 @@
         "muse-wonder-full"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -22,
+      "rank_change": -21,
       "versions": {
         "muse-wonder-full": [
           "SeqQA"
@@ -6650,7 +6631,7 @@
       }
     },
     {
-      "rank": 180,
+      "rank": 179,
       "benchmark_id": "skillsbench",
       "name": "SkillsBench",
       "domain": "Agent",
@@ -6660,7 +6641,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -20,
+      "rank_change": -19,
       "versions": {
         "longcat-2-5": [
           "SkillsBench v1.1"
@@ -6668,7 +6649,7 @@
       }
     },
     {
-      "rank": 181,
+      "rank": 180,
       "benchmark_id": "sneaky-sandbox-escape",
       "name": "Sneaky Sandbox Escape",
       "domain": "安全",
@@ -6686,7 +6667,7 @@
       }
     },
     {
-      "rank": 182,
+      "rank": 181,
       "benchmark_id": "spreadsheetbench",
       "name": "SpreadsheetBench",
       "domain": "Agent",
@@ -6696,7 +6677,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -20,
+      "rank_change": -19,
       "versions": {
         "longcat-2-5": [
           "SpreadsheetBench 2"
@@ -6704,7 +6685,7 @@
       }
     },
     {
-      "rank": 183,
+      "rank": 182,
       "benchmark_id": "static-alignment-auditing",
       "name": "Static Alignment Auditing",
       "domain": "安全",
@@ -6722,7 +6703,7 @@
       }
     },
     {
-      "rank": 184,
+      "rank": 183,
       "benchmark_id": "static-jailbreak",
       "name": "Static Jailbreak",
       "domain": "安全",
@@ -6740,7 +6721,7 @@
       }
     },
     {
-      "rank": 185,
+      "rank": 184,
       "benchmark_id": "swe-atlas",
       "name": "SWE Atlas",
       "domain": "代码",
@@ -6750,7 +6731,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -22,
+      "rank_change": -21,
       "versions": {
         "longcat-2-5": [
           "SWE Atlas Codebase QnA",
@@ -6760,7 +6741,7 @@
       }
     },
     {
-      "rank": 186,
+      "rank": 185,
       "benchmark_id": "swe-bench",
       "name": "SWE-bench",
       "domain": "代码",
@@ -6770,7 +6751,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -97,
+      "rank_change": -96,
       "versions": {
         "claude-fable-5-2": [
           "SWE-bench Multilingual",
@@ -6779,7 +6760,7 @@
       }
     },
     {
-      "rank": 187,
+      "rank": 186,
       "benchmark_id": "swe-bench-pro",
       "name": "SWE-Bench Pro",
       "domain": "代码",
@@ -6789,7 +6770,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -97,
+      "rank_change": -96,
       "versions": {
         "claude-fable-5-2": [
           "SWE-Bench Pro"
@@ -6797,7 +6778,7 @@
       }
     },
     {
-      "rank": 188,
+      "rank": 187,
       "benchmark_id": "tenuretrail",
       "name": "TenureTrail",
       "domain": "综合科学",
@@ -6807,7 +6788,7 @@
         "hy4"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": -24,
+      "rank_change": -23,
       "versions": {
         "hy4": [
           "TenureTrail"
@@ -6815,7 +6796,7 @@
       }
     },
     {
-      "rank": 189,
+      "rank": 188,
       "benchmark_id": "troubleshootingbench",
       "name": "TroubleshootingBench",
       "domain": "生物与医学",
@@ -6825,7 +6806,7 @@
         "gpt-6-1-sol"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -23,
+      "rank_change": -22,
       "versions": {
         "gpt-6-1-sol": [
           "TroubleshootingBench"
@@ -6833,7 +6814,7 @@
       }
     },
     {
-      "rank": 190,
+      "rank": 189,
       "benchmark_id": "u18-safety-evals",
       "name": "Safety Evaluations for Users Under 18",
       "domain": "安全",
@@ -6851,7 +6832,7 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 190,
       "benchmark_id": "unintended-external-agent-messages",
       "name": "Unintended Engagement with External Agent Messages",
       "domain": "安全",
@@ -6869,7 +6850,7 @@
       }
     },
     {
-      "rank": 192,
+      "rank": 191,
       "benchmark_id": "user-flagged-cases",
       "name": "Performance in Cases Flagged by Users",
       "domain": "其他",
@@ -6887,7 +6868,7 @@
       }
     },
     {
-      "rank": 193,
+      "rank": 192,
       "benchmark_id": "vals-finance-index",
       "name": "Vals Finance Index",
       "domain": "Agent",
@@ -6897,7 +6878,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -26,
+      "rank_change": -25,
       "versions": {
         "minimax-m4": [
           "Vals Finance Index"
@@ -6905,7 +6886,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 193,
       "benchmark_id": "video-index",
       "name": "Video-Index",
       "domain": "多模态",
@@ -6915,7 +6896,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-16",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "qwen4-max": [
           "Video-Index"
@@ -6923,7 +6904,7 @@
       }
     },
     {
-      "rank": 195,
+      "rank": 194,
       "benchmark_id": "video-mme",
       "name": "Video-MME",
       "domain": "多模态",
@@ -6933,7 +6914,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "longcat-2-5": [
           "Video-MME"
@@ -6941,7 +6922,7 @@
       }
     },
     {
-      "rank": 196,
+      "rank": 195,
       "benchmark_id": "vision2web",
       "name": "Vision2Web",
       "domain": "代码",
@@ -6951,7 +6932,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "longcat-2-5": [
           "Vision2Web"
@@ -6959,7 +6940,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 196,
       "benchmark_id": "webexploitbench",
       "name": "WebExploitBench",
       "domain": "安全",
@@ -6969,7 +6950,7 @@
         "gemini-4-neon"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "gemini-4-neon": [
           "WebExploitBench v1.2"
@@ -6977,7 +6958,7 @@
       }
     },
     {
-      "rank": 198,
+      "rank": 197,
       "benchmark_id": "work360",
       "name": "Work360",
       "domain": "Agent",
@@ -6987,7 +6968,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-16",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "qwen4-max": [
           "Work360"
@@ -6995,7 +6976,7 @@
       }
     },
     {
-      "rank": 199,
+      "rank": 198,
       "benchmark_id": "xdev-bench-hard",
       "name": "xdev-bench-hard",
       "domain": "安全",
@@ -7005,7 +6986,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "kimi-k3-1-pro": [
           "xdev-bench-hard"
@@ -7013,7 +6994,7 @@
       }
     },
     {
-      "rank": 200,
+      "rank": 199,
       "benchmark_id": "yc-bench",
       "name": "YC-Bench",
       "domain": "Agent",
@@ -7023,7 +7004,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -25,
+      "rank_change": -24,
       "versions": {
         "minimax-m4": [
           "YC-Bench (Net Worth, USD)"
@@ -9025,7 +9006,6 @@
         "remote-labor-index",
         "researchrubrics",
         "respecting-warnings",
-        "robodojo",
         "rsi-infra-bench",
         "sandbagging-controlarena",
         "seqqa",

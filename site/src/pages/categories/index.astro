@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import { currentLocale, t } from '../../i18n';
+import { categoryHref, categoryLabel, domainCatalogs } from '../../lib/categories';
+import { page, sectionStyle } from '../../lib/format';
+import { sectionLabel } from '../../lib/sections';
+
+const locale = currentLocale();
+const domains = domainCatalogs();
+const total = domains.reduce((sum, domain) => sum + domain.count, 0);
+---
+<Base title={t(locale, 'categories.title')} description={t(locale, 'categories.description')} active="categories">
+  <div class="wrap page-hero">
+    <h1>{t(locale, 'categories.title')}</h1>
+    <p class="lede">{t(locale, 'categories.lede')}</p>
+    <p class="meta-row">
+      <span>{t(locale, 'categories.domains', { n: domains.length })}</span>
+      <span>{t(locale, 'categories.count', { n: total })}</span>
+    </p>
+  </div>
+  <div class="wrap">
+    {domains.map((domain) => (
+      <section class="cat-block" id={domain.slug} style={sectionStyle(domain.id)} aria-labelledby={`domain-${domain.slug}`}>
+        <header class="group-head">
+          <div>
+            <h2 id={`domain-${domain.slug}`}>
+              <a href={page(`categories/${domain.slug}`)}>{sectionLabel(domain.id, locale)}</a>
+            </h2>
+          </div>
+          <p>{t(locale, 'categories.count', { n: domain.count })}</p>
+        </header>
+        <ul class="cat-index">
+          {domain.groups.map((group) => (
+            <li>
+              <a href={categoryHref(domain.id, group.category)}>{categoryLabel(group.category, locale)}</a>
+              <span class="num">{group.items.length}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
