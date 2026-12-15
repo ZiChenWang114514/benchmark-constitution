@@ -8,17 +8,17 @@ A cryo-EM benchmark from OpenAI and Ligo Biosciences in which agents start from 
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Full name**：Unverified
+**Full name**：CryoAnalysisBench. Neither the preprint nor the homepage gives a longer full name.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Version**：Unverified
+**Version**：Neither the preprint nor the homepage gives a version number. This record follows the first release of 2026-12-10.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Paper version**：Unverified
+**Paper version**：The preprint PDF is dated 2026-12-10 on its title page. Its metadata shows it was created on 2026-12-10 and last modified on 2026-12-14.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Release date**：2026-12-10
 
@@ -32,29 +32,29 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**License**：Unverified
+**License**：Not disclosed
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Paper or report**：The official page links https://cdn.openai.com/pdf/cryoanalysisbench.pdf as the preprint.
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Dataset**：Unverified
+**Dataset**：The task data is not public. The homepage links only the preprint, and BenchLM also states that OpenAI has not released the tasks.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [3](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-12-16)
 
 **Homepage**：https://openai.com/index/reconstructing-molecular-structures-with-ai
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Paper title**：Unverified
+**Paper title**：CryoAnalysisBench
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 ## Origin and maintenance
 
@@ -66,17 +66,17 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Authors**：Unverified
+**Authors**：Oliver Cort, Matthew Buckley, Emily Egerton-Warburton, Arda Göreci and Edward Harris (Ligo Biosciences); Masatoshi Uehara, Yu Tin Lin and Joy Jiao (OpenAI). The corresponding authors are Masatoshi Uehara and Joy Jiao, and a Ligo Biosciences research contact address is also listed.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Maintainer**：The official homepage is credited to OpenAI, and the page names no separate maintainer.
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 ## Design goals
 
@@ -84,9 +84,9 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Gap in prior benchmarks**：Unverified
+**Gap in prior benchmarks**：The preprint says that how well AI agents perform cryo-EM analysis had not yet been assessed. Individual single-particle analysis steps are automated in software such as RELION and cryoSPARC, but combining them into a complete pipeline still needs expert intervention and judgment, and fully processing one dataset can take an expert months.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 ## Construction
 
@@ -94,21 +94,21 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Author background**：Unverified
+**Author background**：The research was led by Oliver Cort and Matthew Buckley at Ligo Biosciences, in close partnership with Yu Tin Lin and Masatoshi Uehara at OpenAI. The acknowledgments thank Andrew Borst of the Institute for Protein Design, University of Washington, for guidance throughout the project.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Review process**：Unverified
+**Review process**：The preprint does not describe a human review process for the tasks. The reference for each task is the density map or atomic model that experts deposited in EMPIAR and EMDB.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Quality control**：Unverified
+**Quality control**：Appendix A.1 says the complexes were chosen to represent the diversity of cryo-EM projects, and most have reference structures with reported resolutions of 2 to 4 Å, representative of existing reconstructions. Grading is deterministic: the agent output is first superimposed on the reference by rigid alignment and then scored on a suite of complementary metrics, with one fixed trusted reference map per task.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Decontamination**：Unverified
+**Decontamination**：The preprint does not discuss data contamination. The reference structures come from public EMPIAR and EMDB entries. Agents run without network access, and the reference data used for grading is kept outside the agent environment, except where it is explicitly provided as a task input.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 ## Data format
 
@@ -124,17 +124,17 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Languages**：Unverified
+**Languages**：English. The task instructions and the preprint are in English.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Difficulty**：Difficulty varies with complex size, symmetry and conformational heterogeneity. Complexes range in mass from 40 kDa to 3.4 MDa, plus one entire adenovirus particle, and the benchmark spans every class of point-group symmetry. By symmetry, there are 49 C1 tasks, 30 Cn tasks (C2 to C11), 6 Dn tasks (D2 to D7), 7 T, O and I tasks and 8 helical tasks. By complex type, there are 40 membrane proteins, 8 filaments, 6 protein cages, 4 viruses, 4 ribosomes and 38 other complexes.
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：The tasks have not been released, and neither the preprint nor the homepage defines public and hidden splits.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [3](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-12-16)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Comparability note**：The homepage gives no separate comparability warning. It says only that the listed results come from the standard Codex harness, without internet access and without specialized tools.
 
@@ -164,25 +164,25 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Latest data version**：Unverified
+**Latest data version**：The first release of 2026-12-10. No update was found when this record was checked.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Paper revisions**：Unverified
+**Paper revisions**：There is only the preprint PDF of 2026-12-10. Its metadata shows a last modification on 2026-12-14, and the homepage lists no revision history.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Saturation**：Unverified
+**Saturation**：Not saturated. On map reconstruction without RELION, the mean reward is 0.47 for GPT-6.2 Astra and 0.40 for GPT-6.2 Sol. In over 60% of the tasks, the map Astra submits shows little to no resemblance to the reference, and every sample below 100 kDa has a reward under 0.5.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The preprint notes that agents often optimize the FSC between their own half maps without producing an interpretable structure, and often keep particles from junk classes in the final reconstruction; complexes with substantial heterogeneity have not been tested yet. BenchLM notes that the tasks are not public, so third parties cannot reproduce the scores.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [2](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-12-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：No derived benchmark or adaptation was found when this record was checked.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-12-16)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-12-16)
 
-**Official board**：Unverified
+**Official board**：There is no official leaderboard. The homepage and the preprint report results for GPT-6.2 Astra and GPT-6.2 Sol only in charts.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Third-party board**：BenchLM third-party aggregation page: https://benchlm.ai/benchmarks/cryo-analysis-bench.
 
@@ -208,13 +208,13 @@ Sources: [1](https://benchlm.ai/benchmarks/cryo-analysis-bench) (accessed 2026-1
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Corresponding addresses on page 1 of the preprint: research@ligo.bio, masatoshiuehara@openai.com, yjiao@openai.com.
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
 **Official social accounts**：The homepage footer lists OpenAI's general social accounts, namely X, YouTube, LinkedIn, GitHub, Instagram, TikTok and Discord. The page has no account specific to this benchmark.
 
@@ -230,17 +230,17 @@ Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-a
 
 Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
 
-**Checksum**：Unverified
+**Checksum**：0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**File size**：Unverified
+**File size**：187216563
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (accessed 2026-12-16)
 
-**Folder**：Unverified
+**Folder**：{}
 
-Sources: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (accessed 2026-12-16)
+Sources: [1](urn:benchmark-constitution:record) (accessed 2026-12-16)
 
 **Other documents**：The homepage links only to the preprint PDF, and no other downloadable files appear.
 

@@ -13,14 +13,13 @@
       ]
     },
     "full_name": {
-      "value": "待核实",
+      "value": "MedBench RWE 临床智能体真实世界证据应用评测基准",
       "sources": [
         {
           "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
           "accessed": "2026-12-16"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "version": {
       "value": "待核实",
@@ -43,14 +42,13 @@
       "status": "待核实"
     },
     "release_date": {
-      "value": "待核实",
+      "value": "2026-10-24",
       "sources": [
         {
           "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
           "accessed": "2026-12-16"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "section": {
       "value": "生物与医学",
@@ -188,14 +186,13 @@
   },
   "design_goals": {
     "capabilities": {
-      "value": "待核实",
+      "value": "评估医疗人工智能应用在循证医学和证据应用上的能力，分临床决策质量和循证合规性两个维度。",
       "sources": [
         {
           "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
           "accessed": "2026-12-16"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "gap_in_prior_benchmarks": {
       "value": "待核实",
@@ -210,14 +207,13 @@
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "首期评测聚焦上消化道出血场景，题目结合典型临床病例与权威指南文献。报道称同步开源 KPS-Evidence 循证医学数据集，但没有给出下载地址，按名称在 Hugging Face、GitHub 和 ModelScope 检索也没有找到。",
       "sources": [
         {
           "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
           "accessed": "2026-12-16"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "author_background": {
       "value": "待核实",
@@ -334,14 +330,13 @@
       "status": "待核实"
     },
     "scoring": {
-      "value": "待核实",
+      "value": "依托 MedBench 长程临床智能体评测框架，把循证医学证据分级规范与全链路溯源校验结合起来评估。报道没有说明具体的打分方法和分值。",
       "sources": [
         {
           "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
           "accessed": "2026-12-16"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
       "value": "待核实",

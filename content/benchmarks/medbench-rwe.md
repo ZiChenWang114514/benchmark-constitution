@@ -8,7 +8,7 @@
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
-**全称**：待核实
+**全称**：MedBench RWE 临床智能体真实世界证据应用评测基准
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
@@ -20,7 +20,7 @@
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
-**发布日期**：待核实
+**发布日期**：2026-10-24
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
@@ -80,7 +80,7 @@
 
 ## 设计目标
 
-**要测的能力**：待核实
+**要测的能力**：评估医疗人工智能应用在循证医学和证据应用上的能力，分临床决策质量和循证合规性两个维度。
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
@@ -90,7 +90,7 @@
 
 ## 构建方式
 
-**题目来源**：待核实
+**题目来源**：首期评测聚焦上消化道出血场景，题目结合典型临床病例与权威指南文献。报道称同步开源 KPS-Evidence 循证医学数据集，但没有给出下载地址，按名称在 Hugging Face、GitHub 和 ModelScope 检索也没有找到。
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
@@ -142,7 +142,7 @@
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 
-**评分方式**：待核实
+**评分方式**：依托 MedBench 长程临床智能体评测框架，把循证医学证据分级规范与全链路溯源校验结合起来评估。报道没有说明具体的打分方法和分值。
 
 来源: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (访问 2026-12-16)
 

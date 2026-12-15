@@ -8,17 +8,17 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**全称**：待核实
+**全称**：CryoAnalysisBench。预印本和主页都没有给出更长的全称。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**基准版本**：待核实
+**基准版本**：预印本和主页都没有标注版本号，本档案以 2026-12-10 发布的首个版本为准。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**论文版本**：待核实
+**论文版本**：预印本 PDF 封面日期为 2026-12-10，PDF 元数据显示创建于 2026-12-10，最后修改于 2026-12-14。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **发布日期**：2026-12-10
 
@@ -32,29 +32,29 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**许可证**：待核实
+**许可证**：未公开
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **论文或技术报告**：官方主页把 https://cdn.openai.com/pdf/cryoanalysisbench.pdf 标为预印本的链接。
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**数据地址**：待核实
+**数据地址**：任务数据没有公开。主页只链接了预印本，BenchLM 也称 OpenAI 没有发布任务。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [3](https://benchlm.ai/benchmarks/cryo-analysis-bench) (访问 2026-12-16)
 
 **官方主页**：https://openai.com/index/reconstructing-molecular-structures-with-ai
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**论文题名**：待核实
+**论文题名**：CryoAnalysisBench
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 ## 发起与维护
 
@@ -66,17 +66,17 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**作者**：待核实
+**作者**：Oliver Cort、Matthew Buckley、Emily Egerton-Warburton、Arda Göreci、Edward Harris（Ligo Biosciences）；Masatoshi Uehara、Yu Tin Lin、Joy Jiao（OpenAI）。通讯作者为 Masatoshi Uehara 和 Joy Jiao，另列 Ligo Biosciences 的研究联系邮箱。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **当前维护方**：官方主页署名为 OpenAI，页面未另行列出维护方。
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 ## 设计目标
 
@@ -84,9 +84,9 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**现有基准的缺口**：待核实
+**现有基准的缺口**：预印本称，AI 智能体完成冷冻电镜分析的能力此前尚未被评估。单颗粒分析的各个步骤已有 RELION、cryoSPARC 等自动化软件，但把这些步骤串成完整流程仍要靠专家的人工干预和判断，处理一个数据集可能要专家花上数月。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 ## 构建方式
 
@@ -94,21 +94,21 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**出题人背景**：待核实
+**出题人背景**：研究由 Ligo Biosciences 的 Oliver Cort 和 Matthew Buckley 牵头，与 OpenAI 的 Yu Tin Lin、Masatoshi Uehara 密切合作。致谢称华盛顿大学蛋白质设计研究所的 Andrew Borst 在整个项目中给予了指导。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**审核流程**：待核实
+**审核流程**：预印本没有描述题目的人工审核流程。每道题的参照答案是专家存入 EMPIAR 与 EMDB 的密度图或原子模型。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**质量控制**：待核实
+**质量控制**：附录 A.1 称，复合物按冷冻电镜项目的多样性挑选，多数参照结构报告的分辨率在 2 到 4 Å 之间，以代表现有重建的分布。评分是确定性的：先用刚性对齐把智能体的输出叠合到参照上，再用一组互补指标打分，每道题固定一张可信参照图。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**去污染**：待核实
+**去污染**：预印本没有讨论数据污染。参照结构来自公开的 EMPIAR 与 EMDB 条目。智能体运行时不能联网，评分用的参照数据放在智能体环境之外，作为任务输入明确提供的除外。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 ## 数据形式
 
@@ -124,17 +124,17 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**语言**：待核实
+**语言**：英文。任务说明和预印本都用英文。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **难度**：难度随复合物大小、对称性和构象异质性而变化。复合物质量从 40 kDa 到 3.4 MDa，另含一个完整腺病毒颗粒，题目覆盖所有点群对称类别。按对称性统计，C1 有 49 个，Cn（C2 到 C11）30 个，Dn（D2 到 D7）6 个，T、O、I 群 7 个，螺旋对称 8 个。按复合物类型统计，膜蛋白 40 个，细丝 8 个，蛋白笼 6 个，病毒 4 个，核糖体 4 个，其他 38 个。
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：任务没有公开发布，预印本和主页都没有划分公开集和隐藏集。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [3](https://benchlm.ai/benchmarks/cryo-analysis-bench) (访问 2026-12-16)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **可比性说明**：主页没有给出专门的可比性警示，只说明所列结果在标准 Codex 框架中产生，不联网，也不使用专门工具。
 
@@ -164,25 +164,25 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**最新数据版本**：待核实
+**最新数据版本**：2026-12-10 发布的首个版本，检索时未见更新。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**论文修订**：待核实
+**论文修订**：只有 2026-12-10 的预印本 PDF。PDF 元数据显示最后修改于 2026-12-14，主页没有列出修订记录。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**饱和情况**：待核实
+**饱和情况**：未饱和。在不使用 RELION 的地图重建任务上，GPT-6.2 Astra 的平均奖励为 0.47，GPT-6.2 Sol 为 0.40；超过 60% 的任务里，Astra 提交的密度图与参照图几乎没有相似之处，质量低于 100 kDa 的样品奖励都低于 0.5。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**污染与争议**：待核实
+**污染与争议**：预印本指出，智能体常常只优化自己两张半图之间的 FSC，却得不到可解释的结构，还常把分类后识别出的垃圾类颗粒留在最终重建里；构象异质性明显的复合物尚未测试。BenchLM 指出任务没有公开，第三方无法复现分数。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) [2](https://benchlm.ai/benchmarks/cryo-analysis-bench) (访问 2026-12-16)
 
-**衍生基准**：待核实
+**衍生基准**：检索时未见衍生基准或改编版本。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://benchlm.ai/benchmarks/cryo-analysis-bench) (访问 2026-12-16)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://benchlm.ai/benchmarks/cryo-analysis-bench) (访问 2026-12-16)
 
-**官方榜**：待核实
+**官方榜**：没有官方排行榜。主页和预印本只用图表报告 GPT-6.2 Astra 与 GPT-6.2 Sol 的结果。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **第三方榜**：BenchLM 第三方聚合页：https://benchlm.ai/benchmarks/cryo-analysis-bench。
 
@@ -208,13 +208,13 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：预印本第 1 页列出的通讯邮箱：research@ligo.bio、masatoshiuehara@openai.com、yjiao@openai.com。
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) [2](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
 **官方社交账号**：主页页脚列出的是 OpenAI 的通用社交账号，包括 X、YouTube、LinkedIn、GitHub、Instagram、TikTok 和 Discord，页面上没有该基准单独的账号。
 
@@ -230,17 +230,17 @@ OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始�
 
 来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
 
-**文件校验**：待核实
+**文件校验**：0eb07bc4402b116321e074af930ff6686bc90fed0afff5d8a0ab84e7110cce3c
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**文件大小**：待核实
+**文件大小**：187216563
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](https://cdn.openai.com/pdf/cryoanalysisbench.pdf) (访问 2026-12-16)
 
-**文件夹**：待核实
+**文件夹**：{}
 
-来源: [1](https://openai.com/index/reconstructing-molecular-structures-with-ai) (访问 2026-12-16)
+来源: [1](urn:benchmark-constitution:record) (访问 2026-12-16)
 
 **其他文件**：主页只链接了预印本 PDF，未见其他下载文件。
 

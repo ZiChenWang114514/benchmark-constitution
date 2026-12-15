@@ -8,7 +8,7 @@ Evaluates how well clinical agents use evidence-based medicine, scoring clinical
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
-**Full name**：Unverified
+**Full name**：MedBench RWE, a benchmark for the use of real-world evidence by clinical agents
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
@@ -20,7 +20,7 @@ Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.sht
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
-**Release date**：Unverified
+**Release date**：2026-10-24
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
@@ -80,7 +80,7 @@ Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.sht
 
 ## Design goals
 
-**Capabilities tested**：Unverified
+**Capabilities tested**：It assesses how well medical AI applications use evidence-based medicine and evidence, along two dimensions: clinical decision quality and evidence compliance.
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
@@ -90,7 +90,7 @@ Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.sht
 
 ## Construction
 
-**Question sources**：Unverified
+**Question sources**：The first round focuses on upper gastrointestinal bleeding and combines typical clinical cases with authoritative guideline literature. The report says the KPS-Evidence evidence-based medicine dataset was open-sourced at the same time, but gives no download address, and searching Hugging Face, GitHub and ModelScope by name found nothing.
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
@@ -142,7 +142,7 @@ Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.sht
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
-**Scoring**：Unverified
+**Scoring**：Evaluation builds on the MedBench long-horizon clinical agent framework and combines evidence-grading norms from evidence-based medicine with full-chain provenance checks. The report does not describe the exact scoring method or scores.
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
@@ -160,7 +160,7 @@ Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.sht
 
 ## Current status
 
-**Checked on**：Unverified
+**Checked on**：2026-12-16
 
 Sources: [1](https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml) (accessed 2026-12-16)
 
