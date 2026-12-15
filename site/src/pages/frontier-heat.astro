@@ -277,8 +277,8 @@ const matrixRows = (heat?.ranking ?? []).filter((row) => row.count >= matrixMin)
             <h2 id="heat-models">{t(locale, 'heat.models')}</h2>
             <p>{t(locale, 'heat.model_count', { n: heat.models.length })}</p>
           </header>
-          <div class="table-wrap" role="region" tabindex="0" aria-label={t(locale, 'table.scroll_label')}>
-            <table class="board heat-models-table">
+          <div class="table-wrap" role="region" tabindex="0" aria-labelledby="heat-models">
+            <table class="board heat-models-table" aria-labelledby="heat-models">
               <thead>
                 <tr>
                   <th scope="col">{ui.models}</th>

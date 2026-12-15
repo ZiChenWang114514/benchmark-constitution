@@ -44,6 +44,7 @@ const windowText = trending.window?.from && trending.window?.through ? t(locale,
       ))}
     </div>
     <p id="trend-count" class="result-count">{t(locale, 'trend.count', { n: items.length })}</p>
+    <h2 class="sr-only">{t(locale, 'trend.list')}</h2>
     <div class="trend-list" id="trend-list">
       {items.map((item) => <TrendItem item={item} />)}
     </div>

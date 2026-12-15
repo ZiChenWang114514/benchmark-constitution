@@ -31,18 +31,32 @@ body { font-feature-settings: "cv11", "ss01"; }
 .search-toggle .icon-close, .nav-toggle .icon-close { display: none; }
 .search-toggle[aria-expanded="true"] .icon-search, .nav-toggle[aria-expanded="true"] .icon-menu { display: none; }
 .search-toggle[aria-expanded="true"] .icon-close, .nav-toggle[aria-expanded="true"] .icon-close { display: block; }
-@media (max-width: 1180px) and (min-width: 861px) {
+@media (max-width: 1259px) {
+  .wordmark { margin-right: auto; }
+  .search-toggle { padding: 0; width: 44px; justify-content: center; color: var(--ink-soft); }
+}
+@media (max-width: 1120px) {
+  .nav-toggle { padding: 0; width: 44px; justify-content: center; color: var(--ink-soft); }
+}
+@media (max-width: 1180px) and (min-width: 1121px) {
   .nav a { padding: 0.2rem 0.5rem; font-size: 0.9rem; }
   .header-inner { gap: 0.6rem; }
 }
 @media (max-width: 860px) {
   .header-inner { gap: 0.4rem; width: calc(100% - 1.5rem); }
   .wordmark { font-size: 1.08rem; margin-right: auto; }
-  .search-toggle, .nav-toggle { padding: 0; width: 44px; justify-content: center; color: var(--ink-soft); }
+
   .lang-switch { padding: 0 0.35rem; font-size: 0.88rem; white-space: nowrap; }
 }
 @media (max-width: 380px) {
   .wordmark { font-size: 0.98rem; }
+  .header-inner { gap: 0.2rem; width: calc(100% - 1rem); }
+  .lang-switch { padding: 0 0.2rem; }
+  .search-toggle, .nav-toggle, .theme-toggle { width: 40px; min-width: 40px; }
+}
+@media (max-width: 340px) {
+  .lang-switch { font-size: 0.78rem; }
+  .wordmark { font-size: 0.92rem; }
 }
 
 /* Eyebrow + hero */

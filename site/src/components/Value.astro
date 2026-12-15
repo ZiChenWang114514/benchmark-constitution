@@ -2,7 +2,7 @@
 import Value from './Value.astro';
 import BrandLogo from './BrandLogo.astro';
 import { currentLocale, t } from '../i18n';
-import { badgeClass, dateStamp, formatBytes, isEmail, isStatusWord, labelFor, publicText, safeUrl } from '../lib/format';
+import { badgeClass, dateStamp, formatBytes, isEmail, isStatusWord, labelFor, linkParts, publicText, safeUrl } from '../lib/format';
 import { resolveModelTheme } from '../lib/models';
 
 interface Props {
@@ -134,7 +134,7 @@ function tight(cell: unknown): boolean {
     <span class="model-name">{publicText(value)}</span>
   </span>
 ) : typeof value === 'string' ? (
-  <span>{publicText(value)}</span>
+  <span>{linkParts(publicText(value)).map((part) => part.href ? <a href={part.href} target="_blank" rel="noopener noreferrer">{part.text}</a> : part.text)}</span>
 ) : typeof value === 'number' && (name === 'pdf_bytes' || name === 'bytes') ? (
   <span class="num">{formatBytes(value)}</span>
 ) : typeof value === 'number' ? (

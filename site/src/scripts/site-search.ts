@@ -208,7 +208,7 @@ function initHeaderSearch(root: HTMLElement) {
     if (!slash && !chord) return;
     if (slash && isTypingTarget(event.target)) return;
     event.preventDefault();
-    if (window.matchMedia('(max-width: 860px)').matches) setSheet(true);
+    if (window.matchMedia('(max-width: 1259px)').matches) setSheet(true);
     input.focus();
     input.select();
     void ensure();

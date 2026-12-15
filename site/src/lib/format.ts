@@ -181,6 +181,26 @@ export function notableNote(field: Field | undefined): string | null {
   return publicText(note);
 }
 
+export type TextPart = { text: string; href?: string };
+
+// Split prose into plain text and http(s) links so a URL quoted inside a sentence stays clickable.
+// Trailing sentence punctuation is kept out of the link.
+export function linkParts(text: string): TextPart[] {
+  const parts: TextPart[] = [];
+  let last = 0;
+  for (const match of text.matchAll(/https?:\/\/[^\s，。；、：（）()<>“”"'\[\]]+/g)) {
+    const raw = match[0].replace(/[.,;:!?]+$/, '');
+    const href = safeUrl(raw);
+    if (!href) continue;
+    const start = match.index ?? 0;
+    if (start > last) parts.push({ text: text.slice(last, start) });
+    parts.push({ text: raw, href });
+    last = start + raw.length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) });
+  return parts;
+}
+
 export function safeUrl(url: string): string | null {
   try {
     const parsed = new URL(url);

@@ -24,7 +24,25 @@ export function translateContent(text: string, locale: Locale): string {
   if (locale !== 'en' || !text) return text;
   if (STATUS[text]) return STATUS[text];
   const mapped = loadLexicon()[text];
-  return mapped ?? text;
+  if (mapped) return mapped;
+  // A value with no Chinese words (version strings, counts, dates) has no lexicon entry;
+  // only its fullwidth punctuation needs converting for the English page.
+  return /[\u4e00-\u9fff]/.test(text) ? text : asciiPunctuation(text);
+}
+
+const FULLWIDTH: Record<string, string> = {
+  '（': ' (', '）': ') ', '，': ', ', '；': '; ', '：': ': ', '、': ', ',
+  '。': '. ', '！': '! ', '？': '? ', '／': '/', '“': '"', '”': '"', '‘': "'", '’': "'",
+};
+
+function asciiPunctuation(text: string): string {
+  if (!/[（），；：、。！？／“”‘’]/.test(text)) return text;
+  return text
+    .replace(/[（），；：、。！？／“”‘’]/g, (ch) => FULLWIDTH[ch])
+    .replace(/\(\s+/g, '(')
+    .replace(/\s+([),;:.!?])/g, '$1')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 }
 
 const KEEP_VALUE_KEYS = new Set(['section', 'domain']);

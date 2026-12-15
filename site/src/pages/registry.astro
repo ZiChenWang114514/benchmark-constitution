@@ -68,6 +68,7 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
         <p id="reg-count" class="result-count"></p>
         <div class="board-scroll" role="region" tabindex="0" aria-label={t(locale, 'table.scroll_label')}>
           <table class="board" id="reg-table" data-null-tip={ui.nullTip} data-paper={t(locale, 'registry.paper')} data-code={t(locale, 'registry.code')} data-dataset={t(locale, 'registry.dataset')} data-home={t(locale, 'registry.home')} data-name={t(locale, 'registry.col.name')} data-domain={t(locale, 'registry.col.domain')} data-category={t(locale, 'registry.col.category')} data-released={t(locale, 'registry.col.released')} data-citations={t(locale, 'registry.col.citations')} data-stars={t(locale, 'registry.col.stars')} data-links={t(locale, 'registry.col.links')} data-count-unit={t(locale, 'visual.rows')}>
+            <caption class="sr-only">{t(locale, 'registry.title')}</caption>
             <thead>
               <tr>
                 <th class="name-col" scope="col">{t(locale, 'registry.col.name')}</th>

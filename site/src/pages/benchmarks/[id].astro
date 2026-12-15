@@ -184,7 +184,6 @@ const timeline = [
         <p class="crumbs inline-meta">
           <a href={page()}>{t(locale, 'detail.contents')}</a>
           <a href={page('categories')}>{t(locale, 'nav.categories')}</a>
-          <a href={page(`categories/${sectionSlug(record.index.section)}`)}>{sectionLabel(record.index.section, locale)}</a>
           {filed && filed.domain !== record.index.section && (
             <a href={categoryHref(filed.domain, filed.category)}>{categoryLabel(filed.category, locale)}</a>
           )}

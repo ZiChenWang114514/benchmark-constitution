@@ -1152,7 +1152,8 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
   .card-grid, .trend-grid { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 860px) {
+/* Measured: the 8 nav links stop fitting beside the wordmark below about 1120px (English is the wider locale). */
+@media (max-width: 1120px) {
   .nav-toggle { display: inline-flex; align-items: center; justify-content: center; }
   .header-inner { position: relative; }
   .nav {
@@ -1173,6 +1174,8 @@ summary { min-height: 44px; display: flex; align-items: center; cursor: pointer;
   }
   .site-header.nav-open .nav { display: flex; }
   .nav a { min-height: 44px; border-radius: 10px; }
+}
+@media (max-width: 860px) {
   .home-split, .detail-layout, .doc-layout, .api-layout { grid-template-columns: minmax(0, 1fr); }
   .toc {
     position: sticky;
@@ -1927,7 +1930,17 @@ details[open] > .score-summary .score-wrap::after { transform: rotate(225deg) tr
   text-decoration: none;
 }
 .site-search-hit strong { font-size: 0.98rem; font-weight: 600; }
-.site-search-hit span { color: var(--muted); font-size: 0.8rem; line-height: 1.4; }
+.site-search-hit span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  /* The organization field is often a full sentence; two lines are enough to tell results apart. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
 .site-search-empty { margin: 0; padding: 0.7rem 0.9rem; color: var(--muted); }
 .site-search-more {
   display: block;
@@ -1967,8 +1980,14 @@ details[open] > .score-summary .score-wrap::after { transform: rotate(225deg) tr
 
 @media (max-width: 860px) {
   .theme-toggle { min-width: 44px; min-height: 44px; }
+}
+/* The header stops growing at --content (76rem) plus its margins, about 1256px. Below that the 8 nav links leave the
+   search field less than 8rem (it was squeezed to about 30px at 1024), so it becomes an icon that opens a sheet. */
+@media (max-width: 1259px) {
+  .header-inner { position: relative; }
   .search-toggle { display: inline-flex; align-items: center; justify-content: center; }
-  .site-search { flex: 0 0 auto; max-width: none; margin-left: 0; }
+  /* static, so the sheet and its results span the header row instead of the 44px icon */
+  .site-search { position: static; flex: 0 0 auto; max-width: none; margin-left: 0; }
   .site-search-form, .site-search-kbd { display: none; }
   .site-header.search-open .site-search-form {
     display: block;
