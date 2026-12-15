@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-16",
   "method_version": "bci-0.3-documentary-evidence",
   "dimensions": [
     {
@@ -763743,6 +763743,822 @@
         "nearest_benchmarks": [
           "posttrainbench",
           "pretrainbench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "atlas-finance",
+      "name": "ATLAS-Finance",
+      "domain": "Agent",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "co-design-bench",
+      "name": "Co-Design Bench",
+      "domain": "代码",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "crucible",
+      "name": "Crucible",
+      "domain": "化学",
+      "release_date": "2026-11-25",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "cryoanalysisbench",
+      "name": "CryoAnalysisBench",
+      "domain": "生物与医学",
+      "release_date": "2026-12-10",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "dayjob-tax",
+      "name": "DAYJOB: Tax",
+      "domain": "Agent",
+      "release_date": "2026-10-27",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "drbench-pro",
+      "name": "DRBench Pro",
+      "domain": "Agent",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "humanitys-first-exam",
+      "name": "Humanity's First Exam",
+      "domain": "多模态",
+      "release_date": "2026-11-24",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "into-the-unknown",
+      "name": "Into the Unknown",
+      "domain": "综合科学",
+      "release_date": "2026-10-13",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "lifeval",
+      "name": "LifeVal",
+      "domain": "Agent",
+      "release_date": "2026-11-02",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "medbench-rwe",
+      "name": "MedBench RWE",
+      "domain": "生物与医学",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "mini-frontier-lab",
+      "name": "Mini-Frontier-Lab",
+      "domain": "Agent",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "mmm-bench",
+      "name": "Make Me a Million-Bench",
+      "domain": "Agent",
+      "release_date": "2026-12-04",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": false,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "multiverse",
+      "name": "MultiVerse",
+      "domain": "Agent",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench",
+      "domain": "物理",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "openproblembench",
+      "name": "OpenProblemBench",
+      "domain": "综合科学",
+      "release_date": "2026-10-08",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "physdesignbench",
+      "name": "PhysDesignBench",
+      "domain": "物理",
+      "release_date": "2026-11-29",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
         ]
       },
       "flags": [

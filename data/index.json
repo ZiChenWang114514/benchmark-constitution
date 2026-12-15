@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-13",
-  "count": 317,
+  "generated_at": "2026-12-16",
+  "count": 335,
   "per_section": {
-    "物理": 26,
-    "化学": 21,
-    "生物与医学": 45,
-    "地球与天文": 19,
+    "物理": 28,
+    "化学": 22,
+    "生物与医学": 47,
+    "地球与天文": 20,
     "材料": 11,
     "语言": 19,
     "推理": 18,
     "数学": 11,
-    "代码": 29,
-    "多模态": 31,
-    "Agent": 49,
+    "代码": 30,
+    "多模态": 32,
+    "Agent": 57,
     "安全": 16,
-    "综合科学": 12,
+    "综合科学": 14,
     "语音": 2,
     "机器人与具身": 8
   },
@@ -10811,6 +10811,422 @@
         }
       ],
       "last_checked": "2026-12-15"
+    },
+    {
+      "id": "astro2method",
+      "name": "Astro2Method",
+      "section": "地球与天文",
+      "tags": [
+        "地球与天文",
+        "天文",
+        "方法选择"
+      ],
+      "summary": "根据天文论文里的研究问题，测大模型能不能选出合适的机器学习方法。",
+      "json": "data/benchmarks/astro2method.json",
+      "content": "content/benchmarks/astro2method.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.30282",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "atlas-finance",
+      "name": "ATLAS-Finance",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "金融",
+        "专业工作"
+      ],
+      "summary": "在模拟投行环境中测智能体完成端到端投行业务的能力，任务由业内人士设计。",
+      "json": "data/benchmarks/atlas-finance.json",
+      "content": "content/benchmarks/atlas-finance.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.22085",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "co-design-bench",
+      "name": "Co-Design Bench",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "编码智能体",
+        "多模态"
+      ],
+      "summary": "从真实开发会话中提炼的编码任务，要求智能体按用户的多模态需求修改界面或代码库，检查是否整件交付完成。",
+      "json": "data/benchmarks/co-design-bench.json",
+      "content": "content/benchmarks/co-design-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.35138",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "crucible",
+      "name": "Crucible",
+      "section": "化学",
+      "tags": [
+        "化学",
+        "科学智能体",
+        "化学软件"
+      ],
+      "summary": "在可执行的化学研究环境里测智能体使用专业化学软件的能力，覆盖设计、合成、测试、分析的完整循环。",
+      "json": "data/benchmarks/crucible.json",
+      "content": "content/benchmarks/crucible.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "cryoanalysisbench",
+      "name": "CryoAnalysisBench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "冷冻电镜",
+        "结构生物学",
+        "科学智能体"
+      ],
+      "summary": "OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始数据出发重建分子结构并搭建原子模型。",
+      "json": "data/benchmarks/cryoanalysisbench.json",
+      "content": "content/benchmarks/cryoanalysisbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "dayjob-tax",
+      "name": "DAYJOB: Tax",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "税务",
+        "专业工作"
+      ],
+      "summary": "Surge AI 的税务工作基准，智能体拿到完整的客户委托和资料，要交出可以直接用的成果。",
+      "json": "data/benchmarks/dayjob-tax.json",
+      "content": "content/benchmarks/dayjob-tax.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://surgehq.ai/blog/dayjob-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-tax",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "drbench-pro",
+      "name": "DRBench Pro",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "深度研究"
+      ],
+      "summary": "用知识树衡量深度研究智能体的报告覆盖了多少相关知识，分别看广度和深度。",
+      "json": "data/benchmarks/drbench-pro.json",
+      "content": "content/benchmarks/drbench-pro.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34852",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "humanitys-first-exam",
+      "name": "Humanity's First Exam",
+      "section": "多模态",
+      "tags": [
+        "多模态",
+        "推理",
+        "可靠性"
+      ],
+      "summary": "Google DeepMind 用一组日常简单题测模型的可靠性：同一道题的几个变体要全部答对才算通过。",
+      "json": "data/benchmarks/humanitys-first-exam.json",
+      "content": "content/benchmarks/humanitys-first-exam.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "into-the-unknown",
+      "name": "Into the Unknown",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "开放问题",
+        "科研智能体"
+      ],
+      "summary": "让智能体针对领域科学家给出的开放科学问题写出后续论文，由科学家设定的条件评分，覆盖量子计算、等离子体物理、计算化学和材料科学。",
+      "json": "data/benchmarks/into-the-unknown.json",
+      "content": "content/benchmarks/into-the-unknown.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.19159",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "lifeval",
+      "name": "LifeVal",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "日常任务"
+      ],
+      "summary": "OpenAI 的日常事务基准，测模型能不能真正帮人办成生活里的事，而不只是知道答案。",
+      "json": "data/benchmarks/lifeval.json",
+      "content": "content/benchmarks/lifeval.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://openai.com/index/lifeval",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "medbench-rwe",
+      "name": "MedBench RWE",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "临床智能体",
+        "循证医学"
+      ],
+      "summary": "评测临床智能体使用循证医学证据的能力，从临床决策质量和循证合规两方面打分，首期聚焦上消化道出血。",
+      "json": "data/benchmarks/medbench-rwe.json",
+      "content": "content/benchmarks/medbench-rwe.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "mini-frontier-lab",
+      "name": "Mini-Frontier-Lab",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "AI 研究自动化",
+        "长程智能体"
+      ],
+      "summary": "测智能体能不能自动做 AI 研究：在一台 8 卡节点上完成从预训练到强化学习的一整套语言模型训练任务。",
+      "json": "data/benchmarks/mini-frontier-lab.json",
+      "content": "content/benchmarks/mini-frontier-lab.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17333",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/facebookresearch/mini-frontier-lab",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "mka",
+      "name": "MKA",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "多模态",
+        "知识工作"
+      ],
+      "summary": "Google DeepMind 与 Artificial Analysis 发布的知识工作基准，智能体要读懂图纸、临床影像等复杂文件来完成各行业的专业任务。",
+      "json": "data/benchmarks/mka.json",
+      "content": "content/benchmarks/mka.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "mmm-bench",
+      "name": "Make Me a Million-Bench",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "长程智能体",
+        "经营"
+      ],
+      "summary": "Andon Labs 让前沿模型各自从 1000 美元起步，独立经营真实生意，看能赚多少钱。",
+      "json": "data/benchmarks/mmm-bench.json",
+      "content": "content/benchmarks/mmm-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "multiverse",
+      "name": "MultiVerse",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "工具调用",
+        "智能体框架"
+      ],
+      "summary": "在模拟 35 种常用应用的沙箱里测智能体调用工具、替用户办事的能力，同时比较不同外层框架对结果的影响。",
+      "json": "data/benchmarks/multiverse.json",
+      "content": "content/benchmarks/multiverse.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench",
+      "section": "物理",
+      "tags": [
+        "物理",
+        "开放问题",
+        "编码智能体"
+      ],
+      "summary": "让长程编码智能体攻物理和量子信息里的开放问题，看能不能做出可验证的进展。",
+      "json": "data/benchmarks/openphysics-bench.json",
+      "content": "content/benchmarks/openphysics-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18501",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "openproblembench",
+      "name": "OpenProblemBench",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "数学",
+        "物理",
+        "开放问题"
+      ],
+      "summary": "收集数学和理论物理里尚未解决的问题，没有标准答案，由多个评审模型独立判断提交的解答是否正确、完整、有进展。",
+      "json": "data/benchmarks/openproblembench.json",
+      "content": "content/benchmarks/openproblembench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.11118",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
+    },
+    {
+      "id": "physdesignbench",
+      "name": "PhysDesignBench",
+      "section": "物理",
+      "tags": [
+        "物理",
+        "工程设计",
+        "科学智能体"
+      ],
+      "summary": "测智能体能不能把工程指标变成真正可用的物理器件设计，在有限的时间和仿真预算下按物理有效性和性能评分。",
+      "json": "data/benchmarks/physdesignbench.json",
+      "content": "content/benchmarks/physdesignbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.40007",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://physdesignbench.com/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "last_checked": "2026-12-16"
     }
   ]
 }

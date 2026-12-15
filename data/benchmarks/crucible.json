@@ -1,0 +1,768 @@
+{
+  "id": "crucible",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "Crucible",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "version": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "paper_version": {
+      "value": "论文在 arXiv 上只有 v1 一个版本，提交于 2026 年 11 月 25 日 12:18:29（UTC）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-11-25",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "section": {
+      "value": "化学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "化学",
+        "科学智能体",
+        "化学软件"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文在 arXiv 上以 CC BY 4.0 许可发布。页面未说明基准数据与代码的许可证。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.34254",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "dataset_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_homepage": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "paper_title": {
+      "value": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "partners": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "authors": {
+      "value": "论文共 7 位作者：Yinjun Liu、Xinye Li、Ruisen Peng、Lang Gao、Zixiang Xu、Zirui Song、Xiuying Chen。页面明确对应单位的只有 Lang Gao（Mohamed bin Zayed University of Artificial Intelligence）和 Zixiang Xu（University of Southern California）。页面标有共同贡献、项目负责人和通讯作者标记，但未明确对应到具体作者。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "funders": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "该基准测试大语言模型智能体能否借助专业化学工具完成真实研究任务，并正确解读工具输出。任务覆盖设计、制造、测试、分析（DMTA）循环的四个阶段，分为 DES、SYN、EXE、OPT、SIM、ANA 六个领域，包括分子设计、合成规划、实验执行、闭环优化、模拟计算和分析表征。提交结果还须具有化学有效性，论文指出，智能体有时即便工具运行正常，也会提交化学上无效的结果。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文指出，大语言模型在化学知识基准上表现较好，但这些基准多测试问答和孤立任务，而真实化学研究需要专业工具并正确解读其输出。作者称，据其所知，Crucible 是第一个跨越 DMTA 四个阶段评测化学智能体的基准。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "题目取自 18 个已发表的数据集，约 180 万条源记录经确定性流程处理为 1,078 道测试题。数据集版本固定，保留已发表的参考答案，仅做格式和单位转换，例如 SMILES 规范化。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "review_process": {
+      "value": "论文未描述人工专家审核。发布前由自动检查确认文件可解析、题面不泄露答案，且验证器对参考答案给满分。作者在 LLM 使用声明中称，已检查全部文字、代码和结果。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "删除缺字段、指代不清或答案已在输入中出现的记录，例如 52,940 条条件冲突的 ORD 反应和 24,536 条输入中已含答案分子的反应。存在多个有效答案时，要求候选题有一个被验证器接受的具体示例，SIM-4 的 50 道 MDArena 候选题中只有 33 道符合。候选题按重原子数、参考路线长度等难度指标分层，抽样顺序由哈希标识符固定，选取过程可复现。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "对 SIM 任务，智能体代码在离线沙箱中运行，参考答案存放在沙箱之外，以防智能体查到答案。开发集与测试集互不相交。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "测试集共 1,078 题，分为 12 个任务族：DES-1 163 题；SYN-1 100 题、SYN-2 150 题、SYN-3 50 题；EXE-1 100 题；OPT-1 50 题；SIM-1 70 题、SIM-2 70 题、SIM-3 35 题、SIM-4 20 题；ANA-1 150 题、ANA-2 120 题。开发集 125 题。论文称构建时共得到 1,232 题，经算力剪枝删去其中 154 题，剪枝涉及 SIM-1 至 SIM-4 与 DES-1。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "题目按六个领域划分：DES（分子设计）、SYN（合成规划）、EXE（实验执行）、OPT（闭环优化）、SIM（模拟计算）和 ANA（分析表征）。各题的输出是可验证的提交物，例如合成路线、实验方案和其他结果。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "输入包括自然语言目标、SMILES 分子表示和输入文件。数据形式包括 NMR、IR 和 MS 光谱，粉末 XRD 图谱，色谱保留数据和速率测量数据。此外还有书面实验步骤和结构化的实验方案输出。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "languages": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "difficulty": {
+      "value": "难度在各任务族内分级，依据各族的指标，例如重原子数、后处理步骤数和搜索空间大小，具体标准见论文表 6。工具调用预算为 10 到 100 次。SIM-1 至 SIM-3 按简单、中等、困难分别给出 5、10、30 分钟的计算时限。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "论文描述了 125 题的开发集和 1,078 题的测试集，两者互不相交。论文未说明测试集是否隐藏，也未说明发布方式。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "每题得分在 0 到 1 之间。论文报告总分和各领域分数，二者都是对任务取平均，因此各任务族按任务数加权。同时报告 token 用量和平均工具调用次数。每个模型每题运行三次取平均，所有模型的标准差都不超过 0.015。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "多数验证器通过得 1 分、否则得 0 分，没有可评分提交的题记 0 分。EXE-1 与 SIM-4 允许部分得分，OPT-1 为连续分，按 (y − y_rand) / (y_max − y_rand) 计算并截断到 0 到 1 之间，其中 y 为测试过的最佳产率，y_max 为搜索空间内的最佳产率，y_rand 为同样预算下随机搜索的最佳产率期望值，未测试的条件记 0 分。SIM-1 的绝对误差不超过 1.0 kcal/mol，SIM-2 为 1.0 kcal/mol 或每个 pKa 误差在 1.0 个单位内，SIM-3 为 2.0 kcal/mol；SYN-2 要求所有角色匹配且温度在 ±10 °C 内，SYN-3 为 10 个百分点以内，ANA-1 要求第一个 InChIKey 块一致。验证器为确定性的任务专用程序，不用大语言模型做裁判。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "每个模型作为单一的 ReAct 式智能体运行，没有单独的规划器、其他智能体或自我反思模块，并以推理模式运行，解码参数采用开发者推荐的设置。每题提供目标、输入文件、领域工具和五个通用工具，工具调用预算为 10 到 100 次，预算用完后只保留提交工具。工具经七个相互隔离的 MCP 服务器提供，共 75 个领域工具。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "comparability_warning": {
+      "value": "论文没有单独的可比性说明。论文结果基于上述单一智能体设置、10 到 100 次的工具调用预算，以及 SIM-1 至 SIM-3 的计算时限。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "paper_revision_history": {
+      "value": "论文只有 arXiv v1 一个版本，页面未列出后续修订。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "contamination_and_issues": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "derivatives": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文的总分表列出 14 个大模型的总分：GLM-5.3 为 0.545，DeepSeek-V4.1-Flash 为 0.540，GLM-5.3-Flash 为 0.531，DeepSeek-V4-Pro 为 0.527，MiMo-V2.6-Flash 为 0.509，Qwen3.8-Flash-Next 为 0.469，Hy3-295B-A21B 为 0.458，Gemma-4-31B 为 0.450，Gemma-4-26B-A4B 为 0.404，Qwen3.8-27B 为 0.401，GPT-oss-120b 为 0.389，Ling-3.0-Flash 为 0.380，GPT-oss-20b 为 0.306，Nemotron-3.5-Lightning 为 0.302。不带工具时，总分在 0.129（Gemma-4-26B-A4B）到 0.242（GLM-5.3-Flash）之间。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "论文评测了 14 个大模型作为智能体，并报告了不带工具时的总分。每个模型每题运行三次取平均，标准差不超过 0.015。论文未说明这些模型的评测日期。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文作者信息栏列出 4 个电子邮箱：Yinjun.Liu@mbzuai.ac.ae、Zirui.Song@mbzuai.ac.ae、Xiuying.Chen@mbzuai.ac.ae 和 lixinxinye@gmail.com。页面中邮箱与作者的对应关系不清，此处只列地址。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_social": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "privacy_policy": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254v1",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "论文 PDF 地址为 https://arxiv.org/pdf/2611.34254。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "arXiv 页面另提供实验性 HTML 版、TeX 源文件、音频摘要，以及 DOI https://doi.org/10.48550/arXiv.2611.34254。页面未列出补充数据或评测脚本。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34254",
+        "accessed": "2026-12-16"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-16",
+        "change": "初次收录"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "按官方发布页补全 43 个字段"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "按官方发布页补全 2 个字段"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.34254",
+        "accessed": "2026-12-16"
+      }
+    ]
+  }
+}

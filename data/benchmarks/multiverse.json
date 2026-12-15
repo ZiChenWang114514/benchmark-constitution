@@ -1,0 +1,663 @@
+{
+  "id": "multiverse",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "MultiVerse",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "version": {
+      "value": "所读的论文正文与项目主页文字中未给出基准版本号。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv 页面只列出 v1，提交于 2026 年 11 月 27 日。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "论文于 2026 年 11 月 27 日提交至 arXiv（v1）。基准代码与数据的单独发布日期未见说明。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "Agent",
+        "工具调用",
+        "智能体框架"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面将论文标注为 CC BY 4.0。论文正文未说明基准数据与评测代码的许可证。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2611.37957",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "论文称发布基准与评测代码，但正文未给出代码仓库地址。项目主页的说明提到可以查看模拟服务的源代码，页面上没有仓库链接。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "未给出单独的数据下载地址。项目主页提供验证集任务的浏览入口，可查看金标准轨迹、评判标准，以及各模型在每个任务上的结果与轨迹。隐藏测试集不随基准公开。",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://multiverse-benchmark.com",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "论文未单独说明发起方。作者单位包括 Google DeepMind、Google、MLCommons、UCL 和 Tel Aviv University。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "partners": {
+      "value": "正文称一家供应商的工程团队构建了服务，另有第二家供应商的约 60 人质检团队，但正文未点名这些供应商。致谢部分点名 Pillar AI、Turing 和 Mercor。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "authors": {
+      "value": "共 28 位作者，依次为 Sohee Yang、Selcuk Gun、Nora Kassner、Rafael Mosquera-Gómez、Minsuk Chang、Yennie Jun、Yuan Shangguan、Julie Liu、Idan Heimlich Shtacher、Michele Bevilacqua、Yang Song、Abhijit Rao、Sun Jae Lee、Eric Zhu、Chenmei Li、Palak Jain、Abhirut Gupta、Jifan Zhu、Shashi Narayan、Stephan Lee、Prateek Kolhar、Anirudha Rayasam、Xiaowei Li、Kurt Bollacker、Peter Mattson、Mor Geva、Max Bartolo 和 Sebastian Riedel。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "论文称隐藏测试集和基于模型提交的榜单将由一家专门从事 AI 基准评测的非营利组织维护，论文未点名该组织。项目主页未说明维护方。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "funders": {
+      "value": "致谢部分感谢 Google（经 Slav Petrov）支持该工作，正文未单列资助方。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "论文要测的是智能体在复杂、多服务且常有缺失或约束的任务中的表现，包括是否在需要时向用户提问、是否遵守会改变常规工具使用的行为指令，以及经终端用户 harness 访问时的表现（论文举例为 Hermes 和 OpenClaw）。论文还强调要把智能体失败与基础设施、harness、模拟器和验证器的错误区分开。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文的出发点是，用户越来越多地把复杂的多服务任务交给智能体，这些任务常不完整或有约束；用户还常通过终端用户 harness 使用模型，而 harness 会改变模型行为。项目主页的设计维度页面称，MultiVerse 与其他智能体基准做了比较，所读文字中未给出具体比较内容。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "服务与工具依据 API 或实现文档构建，共 35 个真实世界服务、809 个工具，由一家供应商的工程团队借助编程智能体实现。任务由约 300 名经过培训并通过质量控制筛选的标注员编写。每个任务选取两到七个服务并指定初始服务状态，初始状态由 LLM 生成并校验。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "正文提到约 300 名标注员经培训后通过质量控制筛选，但未描述他们的专业背景。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "每个任务都需要有一个成功的金标准解答，且随机选取的一个参考模型在没有标注员指导时必须失败。标注供应商对任务做三轮结合自动与人工的质检，检查任务有效性、验证器正确性及二者的一致性。第二家独立供应商对每个交付任务做质检，方法是比较多个模型的尝试结果。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "服务实现通过 33K 个单元测试，全部通过，覆盖 88% 的可执行语句。第二家供应商约 60 人的质检团队参与质检，作者也对部分子集做了质检。在 100 段被审核的用户模拟器对话中，有 97 段未发现违反指引的情况。在 200 条被审核的轨迹上，人工审核与自动判定的一致率为：DB 差异 97.5%，最终回复 92%，指令遵循 100%。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "测试集的开发与访问仅限主要作者（lead author）和供应商，论文称这些供应商不接触基础模型的训练。隐藏测试集不随基准公开。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "共 796 个任务，其中验证集 396 个、隐藏测试集 400 个。验证集中单轮执行（ST）100 个、指令遵循（IF）97 个、多轮澄清（MT）100 个、多轮加指令（MTIF）99 个；隐藏测试集每种设定各 100 个。基准包含 35 个服务、809 个工具。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "四种设定：单轮执行（ST）、指令遵循（IF）、多轮澄清（MT）和多轮加指令（MTIF）。每个任务包含初始服务状态、一条自然语言请求、可选的开发者或用户指令，以及一个金标准解答。金标准解答的工具调用中位数为 17 次。指令约束分为九类。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "任务通过对模拟服务的工具调用完成。论文另提供桌面图形界面，用于检查运行过程。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "languages": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "difficulty": {
+      "value": "任务设计要求对强参考模型可解但有一定难度。验证集 396 个任务中有 394 个（99.5%）在实验中至少被解出一次。验证集任务给出的候选工具中位数为 148.5 个（最多 324 个），涉及的服务中位数为 6 个（最多 9 个）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "验证集 396 个任务公开，可在项目主页浏览。隐藏测试集 400 个任务不公开，论文称将由一家非营利组织维护。",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主要指标为平均成功率（mean success rate）。任务完成与指令遵循分开计分。总体平均值对四个设定等权平均，置信区间用 bootstrap 方法计算，重复 10,000 次。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "共四类验证器：确定性的断言代码、数据库差异（DB-diff）的 LLM 评判、最终回复的 LLM 评判和指令遵循的 LLM 评判。一次尝试需要通过所有适用的验证器才算成功。默认评判模型为 Gemini 3.1 Pro，每次生成三份独立判断后多数投票。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "每组设置包括一个裸 harness（裸工具调用循环）和四个终端用户 harness：Hermes、OpenCode、OpenHands 和 OpenClaw。参评模型 12 个（专有 9 个，开放权重 3 个，后者通过 OpenRouter 调用），每组设置运行三次，每次尝试最多 320 次模型调用。用户模拟器为 Gemini 3.5 Flash，依据一个用户目标和隐藏信息项作答，并刻意保持寡言。瞬时的提供方、容器和验证器故障不计入评分，会被标记重试。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "论文称发布基准与用于跨 harness 比较模型的评测代码，但正文未给出代码仓库地址。项目主页说明可以查看模拟服务的源代码，未列出评测脚本的下载地址。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "论文称 harness 之间的对比属于探索性质，因为各 harness 对模型的指令，以及工具调用的呈现与执行方式并不相同。附录 A 的小节标题列出以下局限：模拟服务的保真度、工具缺陷、用户模拟器范围较窄、断言代码的严格程度、以人工审核辅助判定、判断与模拟器模型的选择、终端用户 harness 能力受限、终端用户 harness 被修改，以及用参考模型筛选任务。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-16",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "所读的论文和主页文字中未给出数据版本号。项目主页提到可以查看基准各次发布之间的变化，但页面文字未列出具体版本。",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "arXiv 页面只列出 v1，提交于 2026 年 11 月 27 日，未见 v2 的记录。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "所读内容中未见关于饱和的专门判断。已报告的数据为：验证集 396 个任务中有 394 个至少被解出一次，表现最好的模型与 harness 组合平均成功率为 70.0%。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "所读内容中未见污染或争议事件的记录。论文说明隐藏测试集不随基准公开，访问仅限主要作者和供应商。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_url": {
+      "value": "项目主页 https://multiverse-benchmark.com 上的链接文字写作“项目主页和榜单”，指向主页本身。论文称模型提交式榜单将由非营利组织维护，提交流程未作说明。",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com/deep-dive.html",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "论文报告 12 个模型（专有 9 个、开放权重 3 个）在裸 harness 及四个终端用户 harness 下的结果。表现最好的组合是 GPT 6 Astra 配 OpenHands，平均成功率 70.0%；最好的开放权重组合是 Kimi K3 配 OpenClaw，为 52.4%。多轮设定中，有 29.5% 的尝试在没有询问用户所需信息的情况下结束。论文称没有哪个 harness 始终最好。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "覆盖 12 个模型，每个模型在裸 harness 与四个终端用户 harness 下各运行三次，共计 71,280 次计分尝试。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.37957v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "github_issues": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_social": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    },
+    "privacy_policy": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://multiverse-benchmark.com",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2611.37957",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "论文 HTML 版（https://arxiv.org/html/2611.37957v1）、TeX 源码（https://arxiv.org/src/2611.37957）、DOI（https://doi.org/10.48550/arXiv.2611.37957）和音频摘要（https://arxiv.org/audio/2611.37957）。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37957",
+        "accessed": "2026-12-16"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-16",
+        "change": "初次收录"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "按官方发布页补全 45 个字段"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2611.37957",
+        "accessed": "2026-12-16"
+      }
+    ]
+  }
+}
