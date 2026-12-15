@@ -126,46 +126,58 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/GuoCheng12/STAR",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/GuoCheng12/STAR",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/KUOCHENG/STAR",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "STAR++: A Physical-Aware Benchmark and Framework for Astronomical Super-Resolution across Multiple Filters",
@@ -222,18 +234,18 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
       "value": "由香港赛马会慈善信托基金资助的 JC STEM Lab of AI for Science and Engineering，以及香港研究资助局项目 CUHK14213224；第一作者部分工作完成于在上海人工智能实验室的实习期间",
@@ -398,32 +410,27 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "论文给出了四个划分：训练集含29个滤光片、1,008幅图像、922,586对；验证集含29个滤光片、237幅图像、162,593对；未见插值测试集含F435W、F555W、F606W、F625W四个滤光片、606幅图像、523,137对；未见外推测试集含F218W、F225W、F850LP三个滤光片、168幅图像、89,500对。划分按天区进行。论文未说明测试集标签是否公开或隐藏。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -467,18 +474,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/GuoCheng12/STAR",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "论文未提供已解析的官方代码或数据发布地址；摘要写作“约170万”对，正文统计表给出精确总数1,697,816",
@@ -496,15 +507,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/GuoCheng12/STAR",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -548,32 +563,31 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文未讨论与预训练语料或其他公开基准的污染问题。作者称划分按天区进行，并验证各划分之间没有天区重叠或共享原始曝光。论文 v1 中未记录争议或更正。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -591,32 +605,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告：作者提出的 FISR++ 在 STAR++ 上的 PSNR 为35.42、通量误差为0.4341，相对会议版 FISR 提升1.1分贝的 PSNR，并在未见插值与外推滤光片上保持更小的恒星质心偏移。结果为作者自测",
@@ -660,46 +674,50 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/GuoCheng12/STAR",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24023v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -757,18 +775,13 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 页面提供论文的 PDF、HTML（实验版）与 TeX 源文件下载。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24023",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.24023",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -789,6 +802,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 15 个字段"
       }
     ],
     "sources": [

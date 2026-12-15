@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Paper version**：arXiv:2610.41162v1 (2026-10-30)
+**Paper version**：arXiv:2610.41162v1（2026-10-30）
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 **Paper title**：FrontierMat: Benchmarking Language Models at the Frontier of Materials R&D
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v1) [2](https://arxiv.org/abs/2610.41162v2) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v1) [2](https://arxiv.org/abs/2610.41162v2) (accessed 2026-12-15)
 
 **Comparability note**：The scores below are author-reported in the paper. No official evaluation scripts or public problem release were found, so the results should not be treated as third-party reproductions. The two Qwen rows are means over 16 samples; the cross-scale and single-scale columns differ in answer format and construction channel, and the controlled comparison is in Section 5.2 of the paper.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 ## Current status
 
-**Checked on**：2026-11-14
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted on 2026-10-30.
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v1) [2](https://arxiv.org/abs/2610.41162v2) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 2 (scoring rule in §4.1; scores in percent; the Reasoning column is the highest reasoning setting each model offers). General-purpose models: GPT-6-Astra (xhigh) overall 53.7, micro 51.1, meso 47.9, macro 39.2, cross-scale 66.3, structural 55.1, functional 52.3; GPT-6-Sol (xhigh) overall 51.4, micro 48.3, meso 50.0, macro 34.1, cross-scale 65.4, structural 50.0, functional 52.6; Claude Opus 5.5 (max) overall 47.3, micro 43.2, meso 35.4, macro 27.3, cross-scale 65.8, structural 47.8, functional 46.8; DeepSeek V4 Pro (thinking) overall 47.6, micro 52.3, meso 27.1, macro 27.8, cross-scale 61.5, structural 49.1, functional 46.2; GLM-5.3 (thinking) overall 45.0, micro 43.8, meso 31.2, macro 23.9, cross-scale 62.7, structural 45.3, functional 44.7. Official post-trained Qwen3.5-35B-A3B (thinking; mean over 16 samples) overall 36.7, micro 30.3, meso 22.0, macro 23.8, cross-scale 52.4, structural 35.7, functional 37.6; the authors' domain-adapted FrontierMat-Model overall 55.4, micro 57.5, meso 35.3, macro 41.6, cross-scale 67.1, structural 57.3, functional 53.7, a gain of 18.7 points overall versus the official release. The paper states that the strongest general-purpose model, GPT-6-Astra, scores 53.7% (95% CI 48.9–58.4), significantly ahead of DeepSeek V4 Pro (47.6%) and GLM-5.3 (45.0%); on matched problems, the cross-scale score is 8.7 points below single-scale problems (stratified permutation test, one-sided p = 0.008). Per-domain scores are in Table 8. All of these scores are author-reported in the paper.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v1) [2](https://arxiv.org/abs/2610.41162v2) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41
 
 Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv page also offers an experimental HTML version (v2) and a TeX source download. The paper mentions no supplementary material, problem package, or other attachments.
 
-Sources: [1](https://arxiv.org/abs/2610.41162) [2](https://arxiv.org/pdf/2610.41162.pdf) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2610.41162v2) [2](https://arxiv.org/html/2610.41162v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-14: Initial filing.
+2026-11-14: Latest review; 2026-12-15: Filled 13 fields from the official release pages.

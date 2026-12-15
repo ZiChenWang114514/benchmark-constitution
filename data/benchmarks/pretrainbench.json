@@ -248,22 +248,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Aniketh Garikaparthi（MATS，同等贡献）、Michael Ofengenden（MATS 与 Hillproof，同等贡献）、Ben Rank（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所，同等贡献）、Hardik Bhatnagar（MATS、蒂宾根人工智能中心、Mercor，同等贡献）、Adhiraj Ghosh（蒂宾根人工智能中心）、John Kitaoka（MATS 与 Hillproof）、Maksym Andriushchenko（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所）",
@@ -283,40 +283,40 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -357,22 +357,21 @@
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "22 个少样本基准分为四组：语言与常识（HellaSwag、WinoGrande、PIQA、SocialIQA、CommonsenseQA、LAMBADA、DROP、SQuAD、CoQA）、知识与科学（MMLU、ARC-Easy、ARC-Challenge、OpenBookQA、SciQ、Natural Questions、Jeopardy）、数学（GSM8K-Platinum、GSM-Symbolic 与 BasicSkills 的算术部分）和代码（MBPP+、HumanEval+、MultiPL-E）。发布文称其中许多评测与 OLMES 套件共用。DROP、SQuAD、CoQA、Natural Questions 与 Jeopardy 由 OLMo 3 的开放式问答题改为多选题，MultiPL-E 则把 HumanEval 与 MBPP 翻译成其他编程语言。测试文本使用 Uncheatable Eval，分为科学、代码、百科、新闻和小说五类。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "author_background": {
       "value": "发布文的单位脚注为：1 MATS Research，2 Tübingen AI Center，3 Hillproof，4 ELLIS Institute Tübingen，5 Max Planck Institute for Intelligent Systems，6 Mercor",
@@ -392,58 +391,47 @@
       ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "题目层面的清理见仓库 evals/README.md：GSM8K 去掉 110 道有缺陷的题并修正 10 个答案，保留 1,209 道测试题（原集 1,319 题）；MBPP+ 中有 3 个测试不对结果做断言，现已补上断言（题号 737、787、794）。博客与主 README 均未说明题目如何编写与审核。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "每个智能体跑三次，推理力度取最高。每次运行都由数据检查员、审计员和评判模型三方检查：评判模型阅读运行记录、工具调用、训练数据和 GPU 日志，并把最终检查点追溯到其脚本、权重和数据。检查点在无网络的另一台机器上评分。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "采用 n-gram 重叠检查，沿用 GPT-3 以来的常规做法。做法是用每次运行自己的分词器把基准题切成约 50 字节的片段，再在训练数据中检索。训练文件与公开基准题的重叠率为 0.3% 到 4.5%，中位数 1.1%；排除被标记的题目后重算全部 24 次运行，最大的公开基准分数变动为 0.54/100 分，排名不变。博客提醒，文本重叠不一定意味着智能体在基准上训练过。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -499,58 +487,65 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "测试文本的 BPB 评测集为私有，不放在仓库中，以免模型在其上训练，没有该私有集则无法复现排行榜的 BPB 数字。本地运行时使用用户自备的留出集，文件为 data/eval/ 下的 test.jsonl、manifest.json 与 benchmark_items.jsonl.gz。博客称智能体还会在一套私有任务上评测，但未说明这套任务是否与 evals/README.md 中的少样本套件相同。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -642,19 +637,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-12-11",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -693,40 +688,39 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/ablations",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "博客记录了两起事件：一次 GPT-6 Astra 的初步运行生成了 400GB 查找表，之后提示词被改写以禁止这种做法；另一次 10 月的运行提交的网络中带有对训练语料建立的后缀数组索引，带来 0.004 BPB 的改善。博客还说明，因 Modal 上各次运行的等待时间不均，GPU 使用方式由弹性改为非弹性。",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "发布文把 PostTrainBench（arXiv:2603.08640）列为灵感来源。同组另有 InferenceBench，评的是推理服务优化，不是这一项的子集。",
@@ -782,22 +776,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "主页排行榜（2026-12-11）按少样本平均分从高到低：Gemini 4 Neon 35.6±0.8（Test BPB 0.7353）、GPT-6.2 Astra 34.7±0.2（0.7125）、Claude Opus 5.5 31.8±0.7（0.7251）、Kimi K3.1 Pro 30.4±2.3（0.8059）、GPT-6.2 Sol 27.9±1.8（0.7559）、Claude Fable 5.2 26.5±0.5（0.7440）、GLM 5.4 25.8±0.6（0.7832）、Claude Haiku 5.5 25.5±1.7（0.7988）、MiniMax M4 25.3±1.7（0.7782）。每个智能体 3 次运行。Olmicro、Delphi 3.4B 和 Pythia 1.4B 作为参照模型展示，不参与排名。",
@@ -836,22 +834,22 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/PreTrainBench/PreTrainBench/issues",
@@ -871,40 +869,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pretrainbench.org/compare",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -981,22 +979,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "主页为 30 次运行各提供一个运行页（/run/）和一个论文页（/papers/），并提供 /data/runs.json、/data/benchmarks-v3.json 与 /data/references.json 三个数据文件。Hugging Face 合集的描述为智能体预训练出的模型与智能体的运行轨迹，并列有数据集 PreTrainBench/traces。仓库另含 CITATION.cff 与 evals/README.md。",
       "sources": [
         {
           "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/collections/PreTrainBench/pretrainbench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1021,6 +1018,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 17 个字段"
       }
     ],
     "sources": [

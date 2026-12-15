@@ -22,15 +22,22 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.19501v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v2；最近论文日期 2025-06-02",
@@ -181,15 +188,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.19501v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2025.06.02.657538v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -368,11 +386,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://github.com/mingyin0312/RL4GenomeBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.19501v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -439,15 +465,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.19501v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -470,15 +503,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.19501v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -586,26 +626,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.19501",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -648,11 +694,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 摘要页列出论文的 HTML 全文、PDF 与 TeX 源文件三种形式。Hugging Face 数据集页面显示数据为 Parquet 格式，default 配置含 train 与 test 两个划分，合计 3.33k 行。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2505.19501",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -683,6 +733,10 @@
       {
         "date": "2026-11-09",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

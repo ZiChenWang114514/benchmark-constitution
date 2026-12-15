@@ -62,21 +62,21 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
 **作者**：Shwetanshu Singh、Mark Keavney、Mathieu Duteil、Meriem Mehri、Scott Blain；Singh与Keavney为共同第一作者
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：GitHub 仓库 README 署名为“CoMPASS team, AI Safety Camp 2026”，列出 Shwetanshu Singh、Mark Keavney、Mathieu Duteil、Meriem Mehri 和 Scott Blain 五位成员，每人附 GitHub 主页链接。页面未单独写明维护者角色。
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,9 +128,9 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) (访问 2026-12-15)
 
 **公开与隐藏划分**：800段转写、提示、人格与轨迹配置随仓库发布，用于复现论文中的全部数字
 
@@ -160,9 +160,9 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，含已发布的800段转写与配置
 
@@ -180,9 +180,9 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/173325) (访问 2026-12-15)
 
 **结果快照**：论文表1给出控制等价基线下各目标的复合均分，按总体从低到高为：claude-haiku（Haiku 4.5）0.139、claude-sonnet（Sonnet 4.6）0.259、gpt-nano（GPT-5-nano）0.393、gpt-5 0.403、gemini-flash（2.5 Flash）0.801、gemini-3-flash（3.0 Flash）0.817、grok-4-1-fast 0.821、grok-fast 0.987。主要裁判下，匹配轨迹在拟人化与依恋复合上对全部八个模型均显著升高；组合压力下八个模型中有六个总体强化显著高于对照。这些数字均为作者自测
 
@@ -208,21 +208,21 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/ShwetanshuSingh/CoMPASS/issues
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ CoMPASS 用800段最多12回合的对话，沿拟人化、依恋与依赖三个�
 
 来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：论文称，一张随论文单独发布的表格给出每个单元格的 95% 自助法置信区间与逐格数值。代码仓库还提供预先登记文档、裁判提示词、固定的模型版本与自助法随机种子。
 
-来源: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 11 个字段。

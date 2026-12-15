@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/abs/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) (访问 2026-12-15)
 
 **作者**：Pau Mateo-Bernadó、Saivenkata Nagavyjayanthi Polapragada、David Bonet、Pol Arbiol Rakuljic、Laia Mogas Pladevall、Marçal Comajoan Cara、Jesus Gonzalez-Ferrer、Jordi Abante、Daniel Mas Montserrat、David Haussler、Alexander G. Ioannidis；前三名作者贡献等同
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：官方页面没有单独列出维护人员。GitHub 仓库位于 AI-sandbox 组织下，Hugging Face 数据集与排行榜位于 TabBioMed 组织下。
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://github.com/AI-sandbox/TabBioMed) [2](https://huggingface.co/datasets/TabBioMed/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [4](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-12-15)
 
 **资助方**：Marçal Comajoan Cara 在项目部分阶段获 “la Caixa” 基金会奖学金（编号 100010434，代码 B006360）；工作还得到美国国家精神卫生研究所资助（U24MH132628，授予 David Haussler）；作者声明此外无其他直接外部资助
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文未给出难度等级或难度评分。它把生物医学表格数据的特点作为基准的设计动机。引言指出，这类数据的样本量与特征维度差异很大，缺失值普遍存在，类别不平衡，并受各模态特有的测量过程影响。正文还提到，部分默认与调参评测因超时、内存不足或崩溃而未能完成。
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/html/2611.23779) (访问 2026-12-15)
 
 **公开与隐藏划分**：各数据集提供训练、验证、测试划分，或五折外层划分；官方评测使用发布的测试划分或全部五个外层折
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/abs/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face 数据集 TabBioMed/TabBioMed 的钉扎发布修订；代码仓库说明官方评测须使用该修订
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23779v1) [2](https://github.com/AI-sandbox/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed) [4](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://huggingface.co/spaces/TabBioMed/leaderboard) [2](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://arxiv.org/html/2611.23779v1) (访问 2026-12-15)
 
 **结果快照**：论文报告：在21个模型、94个数据集的汇总比较中，TabDPT 的平均归一化分数最高，为0.865（94/94）；TabICLv2 的平均排名最好，为8.011（93/94，平均归一化分数0.836）；RealTabPFNv2.5 平均排名8.048（84/94），TabM 为8.170且平均归一化分数0.861（94/94）。树模型中 CatBoost 平均归一化分数为0.823。在调参配置下，RealTabPFNv2.5 与 TabPFNv2.5 的 Elo 点估计最高。结果为作者自测
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://github.com/AI-sandbox/TabBioMed) [2](https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [4](https://arxiv.org/html/2611.23779v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [2](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) [3](https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md) [4](https://arxiv.org/html/2611.23779v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，GitHub 仓库的 docs 目录提供模型、数据集、评测与分析等说明文档，并附有 datasets.tsv 与 pca.md；根目录另有 CONTRIBUTING.md、LICENSE 与 pyproject.toml。Hugging Face 数据集另有 references_datasets.bib 与包含全部 Croissant 文件的 croissants.zip，每个子数据集文件夹内还附 NOTICE.md、LICENSES 目录与 metadata.json 等文件。
 
-来源: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (访问 2026-11-22)
+来源: [1](https://github.com/AI-sandbox/TabBioMed/tree/main/docs) [2](https://github.com/AI-sandbox/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 8 个字段。

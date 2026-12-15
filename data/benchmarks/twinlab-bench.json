@@ -412,30 +412,25 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "仓库、数据集与排行榜托管于 ZJUSCL 组织名下，分别位于 GitHub 与 Hugging Face。该组织在 GitHub 上未列出公开成员，页面也未单独标注维护人员。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZJUSCL",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "待核实",
@@ -924,27 +919,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZJUSCL",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1049,30 +1040,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1127,30 +1114,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告（作者自测，DeepSeek-flash 作为 TwinLab 与裁判智能体）：Claude Fable 5.2 高力度均分45.0（物理科学34.0、生命科学48.0、工程58.3），被试成本424美元；Claude Opus 5.5 高力度40.2（成本141美元）；GPT-6.1-sol 高力度31.7（成本46美元）；其余被试智能体均分介于5.4与30.9之间。专家路线回放均分为97.8。官方排行榜见 Hugging Face Spaces",
@@ -1255,56 +1234,36 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1410,30 +1369,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "代码仓库另含 README.md、machine.example.yaml 与 requirements.txt 等文件。项目主页提供任务看板，页面标注为 52 项任务，每项任务一次 Opus 5.5 运行。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26248",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26248",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://twinlab-bench.github.io/",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1466,6 +1412,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

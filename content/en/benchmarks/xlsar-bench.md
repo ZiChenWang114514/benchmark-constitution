@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Dataset**：https://huggingface.co/datasets/Jiaqikiki/XLSAR
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Paper title**：XLSAR-Bench: Towards Extremely Large SAR Imagery Understanding of MLLMs
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Authors**：La Jiang, Lingfeng Chen, Jiaqi Zhu, Fengrong Guo, Jiehua Zhang, Panhe Hu, Li Liu, Zhen Liu (8 authors; La Jiang and Lingfeng Chen contributed equally; corresponding authors Panhe Hu and Zhen Liu)
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Funders**：Fundamental and Interdisciplinary Disciplines Breakthrough Plan of the Ministry of Education of China (JYB2025XDXM110), National Natural Science Foundation of China (62401585), Science and Technology Innovation Program of Hunan Province (2024RC3120), and the Innovation Foundation for Postgraduate of National University of Defense Technology (XJJCB2026040)
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The paper describes two verification layers. The first is automated consistency checks that all task instances undergo, covering annotation geometry, class mapping, answer correctness and target references. The second is human verification, which further checks semantic accuracy and visual evidence: a second reviewer re-examines 700 instances with an agreement of 83.1%, and unresolved cases are adjudicated by 3 senior reviewers. Ambiguous referring expressions are removed through verification.
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Quality control**：All evaluation samples are manually verified, and captions are revised by humans after semi-automatic generation. Table I marks the QA and grounding annotations as human-verified.
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper states that, to reduce information leakage, images and task instances from the same source scene are assigned to the same data partition, and that adaptation and evaluation use disjoint source-scene partitions. The paper does not discuss overlap between the evaluation samples and the training data of the tested models.
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper states that, even after adaptation, understanding large-scene SAR imagery remains challenging. It notes that downsampling complete scenes can obscure small targets, which limits fine-grained recognition and localization. Twenty experts answered in two groups, with human accuracy between 70% and 100% across the seven VQA sub-tasks, and the lowest score on Overall Counting (OC) at 70%.
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Public and hidden split**：The paper states that the benchmark is open-sourced on Hugging Face. Access to https://huggingface.co/datasets/Jiaqikiki/XLSAR returned 401 on 2026-11-19, so public split files could not be downloaded or verified.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper evaluates in a zero-shot manner, with semantically equivalent prompts written in English and Chinese. The wording of the prompts is not given in the paper. Each model is run on the identical held-out sample set, using the image interface it supports.
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：Every model is scored on the same held-out samples through its supported image interface, and the paper gives no input resolution for any model. XLSAR-Baseline uses downsampled whole-image views without tiling or cropping. The paper does not state whether results come from single runs or repeated runs.
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Latest data version**：Unverified
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run, including general-purpose and domain models and XLSAR-Baseline. In the paper’s tables, GPT-6.1-sol is higher than the listed open-source models on several English and Chinese metrics, for example one English row of 48.19, 45.85, 47.70, 80.82, 38.26, 63.26 and the corresponding Chinese row of 47.79, 42.27, 48.07, 82.70, 39.83, 64.10; grounding and captioning metrics are much lower. Column names are not assigned in this snapshot because the table header and numerals were split across columns.
 
@@ -212,13 +212,13 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (accessed 2026-12-15)
 
 **Privacy policy**：Unverified
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 15 fields from the official release pages.

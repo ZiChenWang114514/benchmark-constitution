@@ -438,15 +438,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2002.00469",
-          "accessed": "2026-11-08"
+          "url": "https://benchmarklist.com/benchmarks/weatherbench/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://raw.githubusercontent.com/pangeo-data/WeatherBench/master/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -549,19 +549,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜为 BenchmarkList 聚合站（https://benchmarklist.com/benchmarks/weatherbench/）。该页面于 2026 年 5 月 27 日更新，收录 README 历史表中的 9 个方法，列出 Z500 与 T850 在 3 天、5 天预报下的 RMSE，并标注数据导入自 WeatherBench 的 GitHub README。页面中“Inverse Z500”列在每一行都与 Z500 5 天列数值相同，引用时数值以官方 README 为准。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2002.00469",
-          "accessed": "2026-11-08"
+          "url": "https://benchmarklist.com/benchmarks/weatherbench/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2002.00469",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/pangeo-data/WeatherBench/master/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1054,19 +1052,22 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2002.00469",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2002.00469",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/pangeo-data/WeatherBench/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/pangeo-data/WeatherBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -1121,11 +1122,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库 pangeo-data/WeatherBench 除论文 PDF 和数据包外，还包含以下文件：根目录的 quickstart.ipynb 快速入门笔记本，README 同时给出该笔记本的 Binder 启动链接；notebooks 目录；src 与 scripts 目录；Snakefile（Snakemake 工作流文件）与 environment.yml（环境配置文件）；snakemake_configs_CMIP 目录；figures 目录；以及 LICENSE 与 README.md。根目录列表页标注“View all files”，所列内容可能不完整。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/pangeo-data/WeatherBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pangeo-data/WeatherBench/master/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1152,6 +1157,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

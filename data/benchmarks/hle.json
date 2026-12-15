@@ -1566,15 +1566,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2501.14249",
-          "accessed": "2026-11-08"
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://lastexam.ai",
-          "accessed": "2026-11-08"
+          "url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1727,79 +1727,17 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Gemini 3 Pro",
-          "score": "38.3",
-          "metric": "Accuracy (%)",
-          "track": "原HLE官网：原2500题，o3-mini judge，Dataset Updated April 3rd 2025",
-          "source_url": "https://lastexam.ai",
-          "source_date": "待核实（官网只列数据更新时间，未列各次运行日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "GPT-5",
-          "score": "25.3",
-          "metric": "Accuracy (%)",
-          "track": "原HLE官网：原2500题，o3-mini judge，Dataset Updated April 3rd 2025",
-          "source_url": "https://lastexam.ai",
-          "source_date": "待核实（官网只列数据更新时间，未列各次运行日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Grok 4",
-          "score": "24.5",
-          "metric": "Accuracy (%)",
-          "track": "原HLE官网：原2500题，o3-mini judge，Dataset Updated April 3rd 2025",
-          "source_url": "https://lastexam.ai",
-          "source_date": "待核实（官网只列数据更新时间，未列各次运行日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": "61.4",
-          "metric": "Accuracy (%)",
-          "track": "AA独立评测：2158题text-only，pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Fable 5.1 (Max, Default Fallback)",
-          "score": "59.1",
-          "metric": "Accuracy (%)",
-          "track": "AA独立评测：2158题text-only，pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
-          "score": "58.7",
-          "metric": "Accuracy (%)",
-          "track": "AA独立评测：2158题text-only，pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        }
-      ],
+      "value": "原HLE官网（lastexam.ai）原始题集轨道按准确率排前三的是 Gemini 3 Pro 38.3%、GPT-5 25.3% 和 Grok 4 24.5%，页面注明裁判模型为 o3-mini，题集更新日期为 2025 年 4 月 3 日。Artificial Analysis 的 2158 题纯文本轨道（pass@1）在本次打开页面时，前三为 Claude Fable 5.2（Max）74.3%、Claude Fable 5.2（Xhigh）68.9% 和 Claude Fable 5.2（High）66.2%；其图表涵盖 686 个模型中的 27 个，名次按页面列出的顺序推断。",
       "sources": [
         {
           "url": "https://lastexam.ai",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/humanitys-last-exam",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "删除重复官网结果；官网原始多模态轨和AA 2158纯文本轨各自编号。官网2025-04-03是题集更新日，不能当当前模型测量日期。",
@@ -1842,26 +1780,44 @@
       "note": "更正：上一版写成 /issues 链接，但 GitHub API 返回 has_issues=false"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/hle/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2501.14249",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2501.14249",
-          "accessed": "2026-11-07"
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/hle/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -1913,14 +1869,29 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库含 MIT 许可证文件（版权人为 centerforaisafety，年份 2025）和 citation.txt 完整引用文件。HLE-Diamond 发布博文的日期为 2026 年 9 月 22 日。官网列出论文在 Nature 发表的日期为 2026 年 1 月 28 日，引用信息为 Nature 第 649 卷，页码 1139 到 1146（2026），DOI 为 10.1038/s41586-025-09962-4。Hugging Face 数据卡另附题目反馈表单。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/centerforaisafety/hle/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/hle/main/citation.txt",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://lastexam.ai/blog/hle-diamond",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -1936,6 +1907,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

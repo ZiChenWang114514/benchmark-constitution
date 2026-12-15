@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.31215v1 (2026-11-23)
+**Paper version**：arXiv:2611.31215v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The official code repository belongs to the GitHub account Xiwei-web, and the project page does not name a separate maintainer.
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/html/2611.31215v1) [3](https://github.com/Xiwei-web/ActSpace) [4](https://xiwei-web.github.io/actspace-bench/) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, released together with the Hugging Face dataset Belmont111/ActSpace-Bench
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md) [2](https://github.com/Xiwei-web/ActSpace) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://arxiv.org/abs/2611.31215) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper reports, in percent: in the active main setting, Claude Opus 5.5 scores 74.0 (plus 3.9 versus the random walk, 11.6 behind the oracle route), GPT-6.1 Sol 68.7 (plus 6.9, 21.0 behind) and Claude Sonnet 5.5 61.2. On the oracle route, GPT-6.1 Sol scores 89.7, GPT-6.1 Terra 86.9 and Claude Opus 5.5 85.6; on Passive-40, Sol scores 82.6. The human reference (oracle views) is 82.5. Random guessing is about 26.2 to 28.0. The active setting reorders models: Sol and Terra lead with passive views and along the oracle route, but Opus leads once models must collect views themselves.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) [4](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：The code repository has Issues and Pull requests tabs, but the page does not say how issues and contributions are handled.
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://github.com/Xiwei-web/ActSpace) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：The repository's docs folder provides an evaluation protocol document, evaluation_protocol.md, with all prompt templates, and a data construction document, data_construction.md, covering Steps 0 to 10 and human checkpoints. It also holds open-model records under docs/models with repository, revision, serving settings and per-file SHA-256 manifests. The annotation package is marked “coming soon” and will be released separately under terms compatible with the source dataset licenses, with the specific terms still to be specified. arXiv also offers an HTML version and TeX source.
 
-Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
+Sources: [1](https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

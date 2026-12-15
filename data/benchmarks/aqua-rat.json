@@ -383,11 +383,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://github.com/google-deepmind/AQuA",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2610.11978v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -473,15 +473,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/google-deepmind/AQuA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepmind/aqua_rat",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未确认独立持续更新的官方榜；论文实验不冒充官方实时榜"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "https://arxiv.org/html/2610.11978v1",
@@ -494,90 +501,13 @@
       "note": "研究论文Table2，不是持续维护排行榜。"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Qwen3.8-Max",
-          "score": 94.1,
-          "metric": "Accuracy (%)，test254/单次运行",
-          "track": "Jev论文Table2/非官方实时榜",
-          "source_url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Qwen3.8-Flash",
-          "score": 91.7,
-          "metric": "Accuracy (%)，test254/单次运行",
-          "track": "Jev论文Table2/非官方实时榜",
-          "source_url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 3.8 Flash",
-          "score": 91.3,
-          "metric": "Accuracy (%)，test254/单次运行",
-          "track": "Jev论文Table2/非官方实时榜",
-          "source_url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Our Model（program induction）",
-          "score": 36.4,
-          "metric": "Accuracy (%)",
-          "track": "原论文Table3/不可完整公开旧版本",
-          "source_url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Seq2Seq",
-          "score": 20.8,
-          "metric": "Accuracy (%)",
-          "track": "原论文Table3/不可完整公开旧版本",
-          "source_url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Seq2Seq + Copy Input",
-          "score": 20.4,
-          "metric": "Accuracy (%)",
-          "track": "原论文Table3/不可完整公开旧版本",
-          "source_url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Seq2Seq + Copy Output",
-          "score": 20.2,
-          "metric": "Accuracy (%)",
-          "track": "原论文Table3/不可完整公开旧版本",
-          "source_url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        }
-      ],
+      "value": "本快照来自第三方论文“Specialized Decision Models vs. General-Purpose LLMs: Benchmarking Jev Across Knowledge, Reasoning, and Multilingual Tasks”（arXiv:2610.11978v1）表 2，不是官方榜单，表中为 AQuA-RAT 测试集 254 题上的准确率（%），Jev 与前沿模型各运行一次，其余模型未注明运行次数。Jev 为 83.1；前沿模型中，GPT-5.6 Sol 为 89.0，Claude Opus 5.5 为 89.8，Gemini 3.8 Flash 为 91.3，Qwen3.8-Flash 为 91.7，Qwen3.8-Max 为 94.1，DeepSeek-V4.1-Flash 为 90.6。代表性模型中，GPT-4o 为 88.0，Claude 3.5 Sonnet 为 86.0，DeepSeek-R1 为 88.8，DeepSeek-V3 为 86.3，Qwen3-32B 为 88.6，Qwen2.5-72B-Instruct 为 83.7，Llama-3.1-405B-Instruct 为 81.0；小模型中，Qwen3-8B 为 86.3，Qwen3-4B 为 83.0，Llama-3.1-8B-Instruct 为 61.5，Phi-4-mini-instruct 为 72.8，Gemma-3-4B-IT 为 72.2，Mistral-7B-v0.3 为 61.0。附录 C 注明，Qwen2.5-72B-Instruct 与 Llama-3.1-8B-Instruct 的分数引自 Stephan 等（2025）的已发表结果，按 4-shot 思维链协议得出；论文称这些已发表分数的提示、少样本和推理设置各不相同，仅作粗略比较。带 † 的 GPT-5.6 Sol、Claude Opus 5.5、Gemini 3.8 Flash、GPT-4o 和 Claude 3.5 Sonnet 为闭源模型。",
       "sources": [
         {
           "url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "重新打开Jev全文确认前三分数；其实际实验日期待核实，不沿用未经证实的2026-10-08。当前公开数据与原论文旧版本严格分轨。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "核验Jev全文Table2及附录A（test254，单次运行）和原论文Table3；两者不是同一版本/同一协议，不据选列分数宣称全局榜首。",
@@ -623,26 +553,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/google-deepmind/AQuA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepmind/aqua_rat",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/google-deepmind/AQuA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepmind/aqua_rat",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1705.04146",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -693,14 +637,17 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，ACL Anthology 论文页面还链接了一个视频文件 P17-1015.mp4，页面未列补充材料、海报和幻灯片。官方 GitHub 仓库另含 README 和 LICENSE 两个说明文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/P17-1015/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-deepmind/AQuA",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -716,6 +663,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

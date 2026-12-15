@@ -268,19 +268,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/D19-1259/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pubmedqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -405,19 +416,30 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/D19-1259/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pubmedqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -590,11 +612,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/D19-1259/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://pubmedqa.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -648,41 +686,47 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "PQA-L仅1,000题，需严守500题test隔离；HF打包train包含全部PQA-L，若直接用于训练将泄漏测试。PQA-A按否定规则生成且yes占92.8%，存在标签偏置；现代预训练污染规模待核实。",
+      "value": "论文、README 与 Hugging Face 数据卡均未讨论数据污染或与预训练语料的重叠，也没有去污染说明。论文指出 PQA-A 为 92.8% yes、7.2% no 的强不平衡标签，题目由陈述式标题移动或添加系动词转成，答案依据动词的否定状态生成，PQA-A 的题目可能与 PQA-U 和 PQA-L 差异很大。README 注明没有 PQA-U 的官方划分代码。Hugging Face 数据卡写明 pqa_labeled 中的 500 题用作测试集。",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/abs/1909.06146",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/D19-1259/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pubmedqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -705,19 +749,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜为 https://benchmarklist.com/benchmarks/pubmedqa/，是 BenchmarkList 聚合站的 PubMedQA 页面，列出 24 个模型，页面标注结果更新于 2026 年 5 月 29 日。来源列每行都标为 Imported 并指向官网，页面没有说明分数的设定和复现方式。图表中 Human Performance、GPT-3.5 + Z-Code++ 与 BioBERT 三行的 Macro-F1 显示为 0，与表格数值不一致。",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259/",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://benchmarklist.com/benchmarks/pubmedqa/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1086,19 +1124,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://aclanthology.org/D19-1259/",
-          "accessed": "2026-11-07"
+          "url": "https://pubmedqa.github.io/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://aclanthology.org/D19-1259.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/1909.06146v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/D19-1259/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -1183,6 +1228,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

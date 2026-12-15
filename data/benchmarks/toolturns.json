@@ -249,22 +249,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.14925v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Milad Gholami、Brendan King、Jeffrey Flanigan（论文未标注同等贡献或通讯作者）",
@@ -284,40 +284,47 @@
       ]
     },
     "maintainer": {
-      "value": "待核实。仓库许可证范围写明版权归上述三位作者；未另列维护者职务。",
+      "value": "官方未列出维护方或维护者职务。LICENSE_SCOPE.md 写明版权归三位作者所有，仓库所在的 GitHub 账号为 milad621。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
+          "url": "https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://github.com/milad621/ToolTurns/blob/main/CITATION.cff",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.14925v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/milad621/ToolTurns/blob/main/CHANGELOG.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -636,19 +643,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-14",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.14925v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -721,22 +728,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.14925v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -775,22 +786,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.14925v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "均为论文表 3 与表 4 所报告的作者自测，评测九个模型、共享 2,620 道题，并排除裁判返回错误的对话与子任务。任务成功与整段对话完成率最高的是 Claude Opus 4.8，分别为 69.6% 与 39.8%；加权对话质量最高的是 GPT-5.4-mini，为 0.817，其任务成功仅为 56.3%。其余任务成功为：Gemma 4-31B-IT 67.5%，GLM-5.2-744B 67.9%，GPT-4.1-mini 64.5%，Qwen3.6-27B 61.0%，Qwen3.5-397B-A17B 60.9%，GPT-4o-mini 57.0%，GPT-OSS-120B 55.2%。论文称任务成功与对话质量排名的斯皮尔曼相关系数仅为 0.23。表 4 显示所有模型在两次后续请求上的成功分数都低于初始请求，从初始请求到第二次后续请求的降幅为 2.1 至 16.2 个百分点。检查修正流水线在被改写的 536 条回合上使检出缺陷减少 41.2%，盲法人工标注在 120 对中有 76 对偏向修订稿。",
@@ -863,40 +870,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.14925",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.14925.pdf",
-          "accessed": "2026-11-14"
-        },
-        {
           "url": "https://github.com/milad621/ToolTurns",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/milad621/ToolTurns/blob/main/LICENSE",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1009,6 +1008,10 @@
       {
         "date": "2026-11-14",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

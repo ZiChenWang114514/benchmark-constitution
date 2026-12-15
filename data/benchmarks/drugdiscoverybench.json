@@ -23,26 +23,56 @@
       "note": "沿用官方名称；不将论文标题臆造为全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/drugdiscoverybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/DrugDiscoveryBench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench-Preview",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已读取所列论文/数据卡/README；未确认可追踪的正式版本编号。运行镜像tag、网页更新日与数据版本不混同。"
+      "status": "未公开"
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/drugdiscoverybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/DrugDiscoveryBench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench-Preview",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已读取所列论文/数据卡/README；未确认可追踪的正式版本编号。运行镜像tag、网页更新日与数据版本不混同。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "待核实",
@@ -189,15 +219,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/drugdiscoverybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/DrugDiscoveryBench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench-Preview",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核对论文/官方报告的作者、合作与致谢信息；未确认可列入该项目的直接资助方，不从机构隶属或合作协议推定。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -396,11 +441,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/drugdiscoverybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/DrugDiscoveryBench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench-Preview",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DrugDiscoveryBench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -504,15 +565,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "BenchLM（https://benchlm.ai/benchmarks/scale-drugdiscoverybench）是第三方聚合站，其 DrugDiscoveryBench 页面镜像了 Scale Labs 公开榜的 49 行数据，标注快照日期为 2026 年 12 月 15 日，并写明这些数据仅作展示用参考，不影响其自身排名。页面没有说明这些数值经过独立核验。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/drugdiscoverybench",
-          "accessed": "2026-11-07"
+          "url": "https://benchlm.ai/benchmarks/scale-drugdiscoverybench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未定位同一版本与可比协议下独立第三方成绩榜；论文被引用或模型卡自报不等于独立复现。"
+      ]
     },
     "results": {
       "value": [
@@ -693,7 +752,11 @@
         "date": "2026-11-07",
         "change": "最近复核"
       },
-      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。"
+      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。",
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
+      }
     ],
     "sources": [
       {

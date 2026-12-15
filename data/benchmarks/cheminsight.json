@@ -126,46 +126,54 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://huggingface.co/datasets?search=cheminsight",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "ChemInsight: A Comprehensive Benchmark for Evaluating and Diagnosing Chemistry Understanding and Reasoning in Large Language Models",
@@ -222,32 +230,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -412,18 +420,18 @@
       ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "evaluation": {
@@ -467,18 +475,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "大模型裁判对开放式答案的评分存在不确定性，偏离参考答案的正确推理可能被误判；广度分与深度分归一化分母不同，且两者之和不以100为上限",
@@ -496,15 +504,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-12",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -561,18 +573,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets?search=cheminsight",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -590,32 +606,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表1（8次运行平均）：Gemini 3 Pro 广度0.278、深度0.107；GPT-5 广度0.215、深度0.069；Gemini 2.5 Pro 广度0.212、深度0.059；DeepSeek-V3.2-Speciale 广度0.208、深度0.067；DeepSeek-V3.2 广度0.181、深度0.047；DeepSeek-V3.1（非思考）广度0.116、深度0.024；人类专家广度分36.3%",
@@ -659,46 +675,46 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/search?q=ChemInsight+2611.11794&type=repositories",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -756,18 +772,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 页面另提供 HTML 实验版（https://arxiv.org/html/2611.11794v1）、TeX 源文件（https://arxiv.org/src/2611.11794）和 DOI（https://doi.org/10.48550/arXiv.2611.11794）。论文附录引用了 examples/essence.txt 与 examples/ordinary.txt 两个文件名，但没有给出这两个文件的获取地址。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.11794",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.11794",
-          "accessed": "2026-11-12"
+          "url": "https://arxiv.org/html/2611.11794v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -788,6 +803,10 @@
       {
         "date": "2026-11-12",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 14 个字段"
       }
     ],
     "sources": [

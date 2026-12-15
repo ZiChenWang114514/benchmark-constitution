@@ -31,15 +31,22 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2024-04-12（官方发布页自写日历日期，无精确时刻/时区，不能伪造小时）。",
@@ -81,30 +88,44 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "检查xAI Grok-1.5 Vision Preview公告及xai-org/RealworldQA官方数据卡：未找到独立benchmark论文链接或题名；两页均未明确声称“不存在论文”或“未公开论文”，故撤销未公开，恢复待核实。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/xai-org/RealworldQA",
@@ -129,19 +150,22 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "检查xAI Grok-1.5 Vision Preview公告及xai-org/RealworldQA官方数据卡：未找到独立benchmark论文链接或题名；两页均未明确声称“不存在论文”或“未公开论文”，故撤销未公开，恢复待核实。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -155,26 +179,36 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "authors": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "maintainer": {
       "value": "xai-org官方数据集发布账号",
@@ -186,15 +220,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -228,15 +265,18 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "review_process": {
       "value": "官方说明答案易于验证；具体出题、复核人员和流程未在本批材料中核实。",
@@ -257,15 +297,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -361,15 +404,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "初始公告的over700和HF的765不冲突；2024首发厂商自报结果不能作2026实时独立排名。不存在已核实的独立论文PDF，不能用其他论文冒充。",
@@ -387,11 +437,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-08"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -470,15 +528,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -501,15 +566,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方汇总榜为 llm-stats.com 的 RealWorldQA 排行榜，收录33个模型的分数，分数标度为0到1。页面标明这些分数均为厂商自报且未经验证，已验证结果为0条，并邀请用户补报或更正数据。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/realworldqa",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -717,37 +780,50 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "仅记录官方公开项目反馈渠道，不收集或推测私人联系方式。",
@@ -761,15 +837,22 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://x.ai/news/grok-1.5v",
-          "accessed": "2026-11-07"
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.01352v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -836,6 +919,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 16 个字段"
       }
     ],
     "sources": [

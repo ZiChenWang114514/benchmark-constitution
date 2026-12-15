@@ -386,15 +386,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.28916",
-          "accessed": "2026-11-08"
+          "url": "https://besimple.ai",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/besimple-ai/voice-code-bench/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://www.vals.ai/benchmarks/voice-code-bench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -3569,15 +3569,17 @@
       "note": "项目代码托管HF，不冒称GitHub Issues；官方数据卡要求通过issues/PR提供复现信息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Besimple AI 官网首页页脚的“Social”栏列有两个账号：LinkedIn（https://www.linkedin.com/company/besimple-ai）和 X（https://x.com/besimple_ai）。Vals AI 页面上的 X 与 LinkedIn 账号属于第三方评测方，不作为本基准的官方账号。",
       "sources": [
         {
+          "url": "https://besimple.ai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/voice-code-bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "录音者付费参与并同意发布，仅公开匿名ID及粗粒度属性；声纹仍可能识别个人。禁止克隆声音，且不适用于身份识别、生物特征建模、人口画像或尝试重识别。脚本值为合成/保留范围，不是私人账户记录。",
@@ -3667,6 +3669,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

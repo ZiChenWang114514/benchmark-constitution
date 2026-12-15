@@ -177,15 +177,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2311.12983",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2311.12983",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -372,11 +375,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://huggingface.co/gaia-benchmark",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.12983",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2311.12983",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -490,15 +497,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Holistic Agent Leaderboard（HAL）的 GAIA 页面，网址 https://hal.cs.princeton.edu/gaia。榜单使用公开验证集 165 题，表中设有“Verified”列，标记结果由 HAL 团队复现。页面带 Princeton 与 PLI 标识，但正文未写明维护方。页面写明已暂停向榜单添加新模型，并标注 2026 年 10 月 5 日的已知问题：报告的成本与 token 数被高估，受影响模型的数值恰好偏高两倍。",
       "sources": [
         {
-          "url": "https://huggingface.co/gaia-benchmark",
-          "accessed": "2026-11-07"
+          "url": "https://hal.cs.princeton.edu/gaia",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -661,26 +666,35 @@
       "note": "官方HF Space社区反馈，不伪造不存在的GitHub Issues。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.12983",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/gaia-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/blob/main/app.py",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "GAIA 没有单独发布的隐私政策。评测 Space 的提交表单写明联系邮箱会被私密保存，代码同时把提交者邮箱写入 gaia-benchmark/contact_info 数据集。组织页面页脚只链接到 Hugging Face 站点通用的 Privacy 与 TOS 页面，并非 GAIA 自有文件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.12983",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/blob/main/app.py",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/gaia-benchmark",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -724,14 +738,25 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方可查的材料包括评测 Space 的源码 scorer.py 与 app.py，以及 Space 的 README。论文附录 B 为内嵌数据卡，附录 D 为内嵌标注指南，二者都在论文正文中，没有单独文件。论文的 arXiv HTML 版是网页渲染，不等同于原始 PDF。",
       "sources": [
         {
-          "url": "https://huggingface.co/gaia-benchmark",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/scorer.py",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/blob/main/app.py",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2311.12983",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -756,6 +781,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

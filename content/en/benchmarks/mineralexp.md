@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-12-15)
 
 **Authors**：Bing Wang, Mingyang Wang, Yuanhang Mi, Yue Xu, Kaibo Su, Li'ang Xiao, Chunguo Wu, Changchun Li, Ximing Li, Kun-Feng Qiu, Bo Yang (11 authors; Bing Wang and Mingyang Wang are co-first authors; corresponding authors Changchun Li and Ximing Li)
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：The repository maintainer is the GitHub user wangbing1416. The README gives no contact email or other contact details and shows only a repository report link.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://github.com/wangbing1416/MineralExp) (accessed 2026-12-15)
 
 **Funders**：New Generation Artificial Intelligence National Science and Technology Major Project (2026ZD0126104)
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper says the cases were built from published ore-deposit literature and reviewed by experts in economic geology and geochemistry. The paper does not state how many experts or annotators took part.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Large language models first drafted structured records, which humans then checked, and automated schema validation checked completeness, label consistency and source traceability. Domain experts independently reviewed the candidate cases, rebuilt the inputs and checked the mapping between plans and tasks, and the maintainer confirmed on 2026-10-27 that the dataset had been reviewed by experts. The repository provides no signed review report and no inter-annotator agreement statistics. The README records that O05 of G19-0161 was relabeled from S1 to M1 after expert feedback, that 76 cases were excluded (54 with incomplete inputs and 22 out of scope), that 1,572 of 1,928 extracted plans were kept as reference plans, and that the full archive of 353 papers stays local.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json) (accessed 2026-12-15)
 
 **Quality control**：Reference annotations are expert-reviewed and must be supported by the source text. The project page states that the public explorer shows references for inspection, while evaluation requests contain only the three input fields, the shared taxonomy and output instructions, not publication metadata or reference answers.
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper says current agents generally show high recall but low precision, and over-proposing experiments is the main failure mode. Overall recall ranges from 70.76% to 91.56%, but the best overall F1 is only 63.84%, and DeepSeek-V4.1-Flash predicts nearly 10 experiments per case with precision of about 32%. The preservation process (46 cases) is hard for models that over-propose, and macro-F1 is consistently below micro-F1. Strict coverage ranges from 22.65% to 36.83%, and partial coverage from 83.59% to 93.51%.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://arxiv.org/html/2611.17931) (accessed 2026-12-15)
 
 **Public and hidden split**：Data and code are released on GitHub, and the project page provides a case explorer and a JSONL download. The paper does not describe a hidden test split.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Agents receive the hypothesis, initial information and available conditions, but no source metadata or ground-truth labels. The shared instruction asks for one decision for each of the 19 classes, at least one experiment for each selected class with seven fields (name, design, why_needed, expected_evidence, supports_hypothesis_if, weakens_hypothesis_if and limitations), and no default selection of every class. Each framework keeps its native execution mechanism and follows a common output schema. Biomni uses sampling temperature 0.7 and a completion budget of 8,192 to 32,768 tokens, and ChemToolAgent runs up to 40 iterations per case with up to two format-repair retries. The paper gives no temperature or turn limits for OpenCode, OpenHands or the other models. GPT models use reasoning_effort=medium, DeepSeek, Claude and Qwen3.8-27B use thinking mode, and the maximum completion budget for other models is 65,536 tokens. The judge is gpt-6-luna with reasoning_effort=medium and a maximum completion of 12,000 tokens, and the coverage judge does not know which model produced each candidate and scores 1, 0.5 or 0.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-12-15)
 
 **Official scripts**：https://github.com/wangbing1416/MineralExp
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Comparability note**：Unverified
+**Comparability note**：The judge model gpt-6-luna is also one of the seven evaluated models, although the coverage judge does not know which model produced each candidate. Temperature, token budgets and iteration limits differ across frameworks, and Table 4 covers only two models and four frameworks, while Figure 3 covers four models on OpenCode only. The fixed-label macro F1 includes S4, which has no positive cases, so a perfect prediction scores 18/19 overall; the official notes also report a macro F1 over supported labels only, and the two should not be mixed. The only saved run, gpt-6.1-sol on case G19-0002, covers one case and is neither a full-benchmark score nor a leaderboard result.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) [3](https://wangbing1416.github.io/projects/mineralexp) [4](https://github.com/wangbing1416/MineralExp) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The release_version in the repository's data/summary.json is 0.2.0, with the state github_submission_candidate_not_uploaded, 277 evaluable samples (previously 276) and the newly admitted case ID G19-0161. The repository has a single commit dated 2026-11-02 with the message Add files via upload, lists no releases or tags, and the paper has only arXiv v1.
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json) [2](https://github.com/wangbing1416/MineralExp/commits/main) [3](https://arxiv.org/abs/2611.17931) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; the first submission date is 2026-11-13.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://github.com/wangbing1416/MineralExp) [2](https://wangbing1416.github.io/projects/mineralexp) [3](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://github.com/wangbing1416/MineralExp) [2](https://wangbing1416.github.io/projects/mineralexp) [3](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run on four open-source harnesses and seven models. The highest overall F1 is 63.84% for GPT-6.1 Sol with OpenCode; Claude Sonnet 5.5 scores 60.42% on OpenCode. These flagship reasoning models lead F1 on all four harnesses, for example 60.73% and 60.51% on another harness. Overall recall ranges from 70.76% to 91.56%.
 
@@ -208,7 +208,7 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 ## Contact
 
-**Public email**：wangbing1416@gmail.com, Huysmanwang@qq.com, miyh26@mails.jlu.edu.cn, yuexu26@mails.jlu.edu.cn, sukb26@mails.jlu.edu.cn, xiaola26@mails.jlu.edu.cn, wucg@jlu.edu.cn, changchunli93@gmail.com, liximing86@gmail.com, kunfengqiu@qq.com, ybo@jlu.edu.cn
+**Public email**：wangbing1416@gmail.com、Huysmanwang@qq.com、miyh26@mails.jlu.edu.cn、yuexu26@mails.jlu.edu.cn、sukb26@mails.jlu.edu.cn、xiaola26@mails.jlu.edu.cn、wucg@jlu.edu.cn、changchunli93@gmail.com、liximing86@gmail.com、kunfengqiu@qq.com、ybo@jlu.edu.cn
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://wangbing1416.github.io/projects/mineralexp) [2](https://github.com/wangbing1416/MineralExp) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
+Sources: [1](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 13 fields from the official release pages.

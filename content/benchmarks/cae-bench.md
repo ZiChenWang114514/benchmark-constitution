@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：官方主页为 https://cae-bench.github.io/ ，代码仓库 README 将其列为主页。页面只有一句标语“Reusable solvers. Changing inputs.”，没有其他内容。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 **论文题名**：CAE-Bench: Benchmarking AI Agents for Reusable CAE Solver Development
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：论文没有列出协作机构。致谢提到宁波东方理工大学高性能计算平台提供计算资源，南方科技大学的魏张（Wei Zhang）提供 Titan 工作站。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) (访问 2026-12-15)
 
 **作者**：Zhiyu Zhou、Tianyou Liu、Xinping Yang、Yiyao Liu、Jiayi Dong、Yihan Lin、Haokai Ye、Yifan Lu、Zeyu Dong、Yansong Li、Shengqi Zhang（共11位作者；Zhiyu Zhou 与 Tianyou Liu 为共同第一作者；通讯作者为 Yansong Li）
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：论文和主页没有给出维护机构或维护人姓名。代码仓库所有者为 GitHub 账号 AXeonV，RC7 发布页显示发布者为 GitHub 账号 JimZhouZZY，Hugging Face 数据集所有者为账号 jimzhouzzy2006。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://github.com/AXeonV/CAE-Bench) [2](https://github.com/AXeonV/CAE-Bench/releases/tag/caeoj-qbank-20261029-rc7) [3](https://huggingface.co/datasets/jimzhouzzy2006/CAE-Bench) (访问 2026-12-15)
 
-**资助方**：待核实。致谢感谢宁波东方理工大学高性能计算平台提供计算资源，以及南方科技大学魏张（Wei Zhang）提供 Titan 工作站。
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,13 +94,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：论文没有描述题目的审核流程。第 5 节指出，部分参考结果没有经过数值精度的独立检查；附录 B.3 写明作者不保证全部参考数据足够可信；附录 A.2 写明校验器不核验也不修正物理结果。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) (访问 2026-12-15)
 
 **质量控制**：每个工况有输入与用于计分的参考结果。公开工况在开发阶段提供输入和格式正确但数值随机的模板输出；留出工况仅用于评测。评测通过求解器入口 solve.py 进行。基础设施测试在最终报告中剔除。
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) [3](https://huggingface.co/datasets/jimzhouzzy2006/CAE-Bench) (访问 2026-12-15)
 
 **公开与隐藏划分**：公开工况用于开发与评测；留出工况只用于评测。24 项固定问题没有留出工况。数据格式与软件开发工具包用于在自有基础设施上注册任务和评测。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：智能体框架为 mini-swe-agent 2.4.6，初始提示由任务说明、DATA.md 与共用的 CONTRACT.md 组成。推理强度按模型设置：OpenAI Luna 模型测试 none、low、medium、high、xhigh 与 max，其他模型测试 low、medium、high 或 thinking 中的一种或几种。智能体可用 shell 读写文件、运行程序，开发时可联网，时限为 30 到 120 分钟，每个智能体配 8 个 vCPU 与 24 GiB 内存；评测时不联网，论文未给出迭代次数上限。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) (访问 2026-12-15)
 
 **官方评测脚本**：https://github.com/AXeonV/CAE-Bench
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：论文写明，分数只反映所选工况。留出工况的源数据可能已出现在训练数据中，且公开与留出工况的输入不同，因此分数差距不能全部归因于是否保密。Gemini 模型在本地用 Harbor 运行，其他模型在 Hugging Face Jobs 上运行；Qwen3.8-Flash 在 medium 档只有 80 项中的 79 项报告。作者称在中国无法访问 Claude 系列模型，因此未评测。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 **最新数据版本**：RC7
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：官方未公开基于 CAE-Bench 衍生的基准，README 中也没有提及衍生基准或分支，仓库分叉数为 0。论文采用的上游来源包括改编自 CFDCodeBench 的 24 项固定问题，以及改编自 PDEBench 的 11 项任务（210 个工况）。
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) [3](https://cae-bench.github.io/) [4](https://github.com/AXeonV/CAE-Bench/releases/tag/caeoj-qbank-20261029-rc7) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，12 个模型、多种推理设置。表 4 中等或高推理设置下，总分最高为 GPT-6.1 Sol medium 的 65.24，随后是 GPT-6 Astra medium 的 64.85 与 Gemini 4 Argon medium 的 62.49。GPT-5.6 Sol 在给定方程任务上最高，为 87.27；GPT-6.1 Sol 在流体力学任务上最高，为 40.25。GLM-5.3-Flash high 总分最低，为 27.10。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-11-19)
+来源: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 14 个字段。

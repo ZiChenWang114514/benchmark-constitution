@@ -152,15 +152,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官网“Partners in Evaluation”栏目列出四家机构的标识，依次链接到 Fisher Phillips（fisherphillips.com）、McDermott（mcdermottlaw.com）、Reed Smith（reedsmith.com）和 LegalTech Hub（legaltechnologyhub.com）。标识的替代文字只有文件名，机构名称由文件名与链接域名对应得出。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/legal_research",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -186,15 +184,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2610.00609",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.00609",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/legal-research-bench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/legal_research",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -372,15 +381,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.00609",
-          "accessed": "2026-11-08"
-        },
-        {
           "url": "https://www.vals.ai/benchmarks/legal_research",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -470,15 +475,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "BenchLM 镜像页（https://benchlm.ai/benchmarks/legalResearchBench）和 DataLearnerAI 页面（https://www.datalearner.com/benchmarks/legal-research-bench）转载 Vals AI 发布的结果。两者均为第三方页面，不是官方榜。BenchLM 页面标注更新于 2026年12月12日，列出 43 个模型，指标为 All-pass 通过率，并另报部分加权通过率。DataLearnerAI 页面标注更新于 2026年12月1日，页内分析段却写“截至 2026-10-25”，两处日期不一致，共 97 条成绩。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/legal_research",
-          "accessed": "2026-11-07"
+          "url": "https://benchlm.ai/benchmarks/legalResearchBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.datalearner.com/benchmarks/legal-research-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -575,15 +582,13 @@
       "note": "公开仓库问题入口；访问许可仍应联系Vals。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Vals AI 官网页脚列有两个公司账号：X（Twitter）https://x.com/ValsAI，LinkedIn https://www.linkedin.com/company/vals-ai/posts/?feedView=all。页面没有为本基准单独设立账号。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/legal_research",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "论文声明题目为原创假设事实场景，无真实客户信息、个人可识别信息或特权/机密材料；参与律师获报酬并同意使用。",
@@ -677,6 +682,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

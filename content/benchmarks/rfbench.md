@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 **论文题名**：RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) (访问 2026-12-15)
 
 **作者**：Jiarui Cui、Boxun Yan；二人贡献等同
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/html/2611.23410) [3](https://github.com/jerry66s6/RFBench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23410) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 **公开与隐藏划分**：评测分数在留出设计或独立仿真上计算；精确划分比例除上述任务子集外待核实
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -176,13 +176,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**污染与争议**：待核实
+**污染与争议**：论文称无设计标识同时出现在两个划分中，附录 C 的面板校验器检查划分计数与连接，并把评测编号排除在每个适配划分之外。论文未讨论评测的基座模型在预训练阶段是否接触过类似数据。已记录的局限包括：仅覆盖单一衬底叠层的双端口平面版图，响应标签按构造不平衡，ADS 工程文件与仿真软件不予分发。
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23410) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://github.com/jerry66s6/RFBench) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 **结果快照**：论文报告：在共享1,000个设计的 T1a/T1b 生成任务上，未微调模型的 Valid 均为0.0%，Qwen3 GRPO 分别为83.2%与86.4%，严格 T4 地标通过率为2.8%。在表示翻译等任务上，Qwen3 监督微调在基元输入下的精确匹配为99.4%。结果为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**代码讨论**：待核实
+**代码讨论**：GitHub 仓库 https://github.com/jerry66s6/RFBench 设有 Issues 页面，打开时显示 0 个开放问题。页面未说明可报告哪类问题，“New issue”按钮需先登录。README 也没有讨论或联系方式的说明。
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://github.com/jerry66s6/RFBench/issues) [2](https://github.com/jerry66s6/RFBench) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://github.com/jerry66s6/RFBench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，arXiv 摘要页还列出 TeX 源文件（https://arxiv.org/src/2611.23410）与实验性 HTML 版。GitHub 仓库含 evaluation/reported_results 目录，存放论文表格对应的各模型汇总结果。Hugging Face 数据集含 data、benchmark（task1 至 task7）与 splits 目录，以及 split_summary.json 文件。
 
-来源: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 13 个字段。

@@ -46,26 +46,30 @@
       "note": "使用官方名称；未有已核实全称扩展时保留原名，不把论文标题误当基准全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.12022",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2311.12022",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.12022v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/idavidrein/gpqa",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v1；2023-11-21（论文修订号，不是数据版本）",
@@ -612,35 +616,55 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.12022",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2311.12022v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/idavidrein/gpqa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.12022",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2311.12022",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.12022v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/idavidrein/gpqa",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -659,27 +683,30 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.12022",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2311.12022",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.12022v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/idavidrein/gpqa",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "公开题及解释可能进入后续训练语料；canary和HF不转载条款用于降低风险，不证明实际无污染。专家回看纠错与Diamond选择效应必须注明。",
@@ -885,27 +912,26 @@
       "note": "仓库另公开纠错表单：https://forms.gle/iTY4zMETNsPhJq8R9；仅记录，不代为提交。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.12022",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2311.12022",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.12022v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/idavidrein/gpqa",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/evaluations/gpqa-diamond",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -960,11 +986,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub 仓库 idavidrein/gpqa 还包括 README.md、LICENSE、GPQA_Analysis.ipynb、environment.yml、requirements.txt、.gitignore、.pre-commit-config.yaml 和 .project-root 等文件，以及 baselines/、baseline_results/ 与 prompts/ 三个目录。仓库中的 dataset.zip 为压缩包，存放数据文件，需口令才能解压；同一数据也可在 Hugging Face 数据集页获取。仓库引用信息列出该论文发表于 First Conference on Language Modeling（2024），并附 OpenReview 页面链接。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/idavidrein/gpqa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/idavidrein/gpqa/HEAD/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/idavidrein/gpqa",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -991,6 +1025,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

@@ -493,14 +493,13 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://mmmu-benchmark.github.io/",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/mmmu",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
+      ]
     },
     "latest_dataset_version": {
       "value": "原版MMMU；2026-02-12答案开放，2026-07-28新增EvalScope社区工作流。后者默认ModelScope镜像的900题validation、0-shot，并非官方test协议替代品。",
@@ -565,19 +564,26 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.16502",
-          "accessed": "2026-11-08"
+          "url": "https://mmmu-benchmark.github.io/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mmmu-benchmark.github.io/",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/MMMU-Benchmark/MMMU",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2311.16502",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mmmu-benchmark.github.io/leaderboard_data.json",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本批尚未完成此字段的精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "dev可作few-shot，validation用于提示/超参数调试，test现已公开答案；不能继续标成隐藏测试。图像类型数有论文30/README32的文档冲突。EvalScope默认900题validation与官方10500题test必须分轨。",
@@ -630,15 +636,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "https://llm-stats.com/benchmarks/mmmu 为 LLM Stats 聚合榜，不是官方榜单。页面将 MMMU 关联到 arXiv 2311.16502，列出 66 个模型，其中 64 条为自报结果、2 条未验证、0 条已验证，基准状态标为“未验证”。页面未写明数据划分（split），页面标注更新于 2026-12-15。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/mmmu",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次打开AA评测目录，未确认该原始基准的独立追踪页。AA追踪MMMU-Pro不等于追踪MMMU原版；不拿LMArena偏好Elo或其他基准分数替代。Epoch/LMArena的同口径结果仍待逐项核实。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -1227,6 +1231,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

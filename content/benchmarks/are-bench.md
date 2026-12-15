@@ -40,13 +40,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/html/2611.14364v1) [3](https://arebench.com) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) [2](https://arebench.com/#/tasks) [3](https://arebench.com) (访问 2026-12-15)
 
 **官方主页**：https://arebench.com
 
@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arebench.com) (访问 2026-12-15)
 
 **资助方**：待核实
 
@@ -94,9 +94,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**出题人背景**：待核实
+**出题人背景**：论文称任务取自招募研究者自己的会话与项目工作区。论文没有给出被招募研究者的人数、学科、身份或职称、所属机构。论文把流程分为三种角色：整理者挑选研究者会话，构建者把请求编译成可见指令、重放工作区并生成检查清单，验证者测试任务。论文没有说明这些角色由人还是自动系统承担，但称评分细则的撰写仍是人工判断过程，人工审核时由任务作者逐条检查未通过的项。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/html/2611.14364v1) (访问 2026-12-15)
 
 **审核流程**：三阶段流水线：整理者规范化原始会话、对照完整交互核实需求并按需求分类标注；构建者把目标请求与仍有效的历史编译成可见指令、重放工作区，并把隐藏评分细则编译成二值检查清单；验证者校准裁判、核验任务包、运行智能体，并逐项送人工审核，不合格任务退回构建者。
 
@@ -128,13 +128,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**难度**：待核实
+**难度**：整理规则 S2 要求入选任务为中等或高难度。按阶段看，设计与执行两个阶段在所有模型中都属最难之列。论文给出各阶段的实例成功率（表 9）和各阶段最优与最差模型之间的差距（表 10）。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/html/2611.14364v1) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：论文没有描述公开与隐藏的划分，也没有给出两部分各自的题数。论文称评分细则与溯源包构成隐藏评测集，溯源包设有访问控制，不包含在智能体输入中。论文还称只发布复现每项任务所需的工作区文件，但没有说明 75 项任务中哪些会公开。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：智能体框架：GPT-6.1-Sol 使用 Codex，其余模型使用 Claude Code。GPU 与研究批次使用的框架版本为 Codex 0.118.0 或 Claude Code 2.1.283，CPU 批次未给出版本号。CPU 任务在 E2B 沙箱或 Docker 中运行，GPU 任务在 Docker 中运行。时间上限为 CPU 任务 30 分钟到 6 小时，GPU 任务 2、3、4、6 或 48 小时；到时仍未结束的运行，按届时已交付的产物评分。每个模型对每项任务运行三次。正文未给出系统提示词、最大轮数、采样温度和推理设置。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) [2](https://arebench.com) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：论文指出，GPT-6.1-Sol 使用 Codex 框架，其余模型使用 Claude Code，因此跨模型的差异同时反映模型与框架。论文还指出，源会话可能偏向某些项目、工具或研究者群体，分数应理解为对已发布任务分布的证据，而不是对科研能力的通用度量。回放可能丢失上下文，匿名化可能去掉线索，检查项评估器可能漏掉证据或高估看似合理的说法。裁判为 GLM-5.3，另用 deepseek-v4.1-flash-1017 和 qwen3.8-flash 两个裁判做敏感性分析。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/html/2611.14364v1) [3](https://arebench.com) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arebench.com) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-10 17:21:31 UTC。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) [2](https://arebench.com) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,39 +190,39 @@
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**官方榜**：待核实
+**官方榜**：官方榜位于项目主页的排行榜页面：https://arebench.com/#/leaderboard
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com) [2](https://arebench.com/#/leaderboard) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com/#/leaderboard) [2](https://arxiv.org/abs/2611.14364) (访问 2026-12-15)
 
 **结果快照**：论文作者自测七个前沿模型，每任务三次运行。GPT-6.1-Sol 实例成功率 66.2%，Claude Opus 5.5 为 56.9%，其余五个模型低于 40%，Qwen3.8-27B 仅 25.8%。
 
 来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
 
-**覆盖说明**：待核实
+**覆盖说明**：论文报告的成绩是作者自测的结果，覆盖七个前沿模型，每项任务运行三次。论文表 3 列出各模型的归档标识，例如 gpt-6.1-sol、claude-opus-5-5 和 kimi-k3。主页写明，测试其他模型需要联系官方邮箱。
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14364v1) [2](https://arebench.com) (访问 2026-12-15)
 
 ## 联系方式
 
 **公开邮箱**：官方主页写明的联系邮箱：25213050261@m.fudan.edu.cn
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com) [2](https://arxiv.org/abs/2611.14364) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14364) [2](https://arxiv.org/pdf/2611.14364) [3](https://arebench.com) (访问 2026-11-16)
+来源: [1](https://arebench.com) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,6 +248,4 @@
 
 ## 变更记录
 
-2026-11-16：初次收录。
-
-2026-11-19：补充公开联系邮箱。
+2026-11-16：最近复核；2026-11-19：补充公开联系邮箱；2026-12-15：按官方发布页补全 17 个字段。

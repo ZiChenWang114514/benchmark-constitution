@@ -139,15 +139,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢中感谢 NIST 的 John Bonini、Orbital Materials 与 Preferred Networks 就稿件和软件的讨论。论文没有将这些机构列为正式协作方。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.10516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135062/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -376,11 +378,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.10516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135062/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -429,15 +435,30 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2412.10516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.19487v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/usnistgov/chipsff/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -460,15 +481,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "url": "https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_chipsff_vac_en/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2412.10516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/usnistgov/chipsff/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -706,26 +738,44 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/usnistgov/chipsff/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.10516",
-          "accessed": "2026-11-07"
+          "url": "https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/usnistgov/chipsff/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/guide/guide_short/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_chipsff_vac_en/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -766,11 +816,27 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方文件包括：usnistgov/jarvis 仓库中的 Contribution.rst 与 CODE_OF_CONDUCT.md；两个 Google Colab 笔记本，分别做结构优化和扩展性计时比较，托管于 knc6/jarvis-tools-notebooks 仓库；JARVIS-Leaderboard 的详细指南与简短指南页面；排行榜每个模型条目可下载的测试 MAE 结果 CSV、基准 JSON、run.sh 与 metadata.json。论文预印本称全部数据将在发表后上传 Figshare，但发表版的数据可用性声明未提及该 Figshare 数据集，本次核查也未找到对应条目。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.10516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135062/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/usnistgov/chipsff/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/Special/CHIPS_FF/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/guide/guide_short/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -797,6 +863,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

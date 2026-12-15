@@ -539,56 +539,22 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "任务由标注团队编写，该团队由本文作者组成。论文未描述作者的专业背景或既往研究经历。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "标注人员在专用界面中写下任务意图、选择涉及的网站并起草评分细则。随后由 LLM 辅助分诊剔除首次尝试即能解出的任务，再由第二名标注人员在真实应用上审阅，确认可行性、定稿评分条目并确认难度标签。人类审阅者做最终接受决定，未通过任一检查的任务不予发布，论文未报告编写环节的标注者一致性。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "任务通过专用标注界面编写，先由大语言模型辅助分诊标出看似不可行或过于简单的候选，再由人类审阅做最终接受决定，从而在扩展编写的同时把质量建立在人类判断上。",
@@ -616,30 +582,30 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://webarena-pro.github.io",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -719,56 +685,26 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "数据卡的语言标签为英语。论文未声明语言政策，所示任务意图与示例均为英文。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文未定义难度等级或分档，也未说明难度标签的取值与判据。审阅人员确认每项任务的难度标签，LLM 辅助分诊会剔除首次尝试即能解出的任务。论文按单站与跨站、文本或视觉与音频或视频、以及领域分别报告结果，并称跨站任务的成功率普遍低于单站任务。论文附录称，开发集任务比测试集更容易解出。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "项目页、代码与数据集已公开。论文将 300 项任务称为测试集，用于主实验。",
@@ -926,27 +862,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1051,30 +971,30 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17955",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://webarena-pro.github.io",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1257,56 +1177,48 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1412,30 +1324,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "代码仓库 README 链接的指南包括 Getting started、Evaluators、Media 与 Resets，并提到仓库中的 AGENTS.md，该文件说明开发环境搭建与验证命令。数据卡链接了 GitHub 上的任务配置指南，并说明网站媒体、数据库快照与容器镜像另行分发，相关网站资源数据集链接至 Hugging Face 的 WebArena-Pro 组织页。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17955",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://webarena-pro.github.io",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://github.com/McGill-NLP/webarena-pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1468,6 +1367,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
 **Authors**：Tung Sum Thomas Kwok, Xiaotian Lin, and Yuyu Luo (3 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Each task must pass an admission gate: the symptom must reproduce, the oracle must be able to solve the root cause, and the evidence path must be non-trivial. An optional exploration partition, which relies on agreement and checklist verifiers, is left out of the frozen leaderboard. Appendix O.7 gives an expert-audit instrument, but the Limitations section says it has only been tested with simulated raters.
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.18926) (accessed 2026-12-15)
 
 **Quality control**：Root causes and evidence paths are derived mechanically from executable task structure, without human annotation. CoSE is an optional generator-solver protocol in which an external verifier admits only reproducible, oracle-solvable faults with a non-trivial evidence path, and then checks both the submitted answer and the inspected evidence.
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper does not describe a decontamination or leakage-check procedure. It says consultation rates measure behavior rather than exposure during pretraining, and that pretraining exposure is not measured directly.
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.18926) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,9 +124,9 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
 **Difficulty**：Tasks vary by fault mechanism, graph distance, symptom type, modality span, and decoy evidence. The paper reports that root-cause accuracy declines toward zero at five hops from the symptom.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The homepage labels the dataset as v1.0, and the arXiv record has only v1. Neither the homepage nor the paper lists any other dataset version.
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://hkustdial.github.io/datatrace/) [2](https://arxiv.org/abs/2611.18926) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-13 20:27:06 UTC. The arXiv comment and preprint are marked for the KDD 2027 Datasets and Benchmarks Track (KDD ’27, August 2027, San Jose).
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://hkustdial.github.io/datatrace/) [2](https://hkustdial.github.io/datatrace/leaderboard/leaderboard.md) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run. The abstract states that seven proprietary models achieve average root-cause accuracy of 48%, with a mean per-model conditional unsupported rate of 18%. On the Table 6 frozen board (64 tasks × 2 repeats), gpt-5.6-sol scores RC@1 / RC@1^g / ER / LG / CUR / EG-Elo of 0.688 / 0.586 / 0.816 / 0.102 / 0.148 / 1588; kimi-k3 0.641 / 0.531 / 0.741 / 0.109 / 0.171 / 1532; claude-sonnet-5 0.633 / 0.523 / 0.686 / 0.109 / 0.173 / 1524; glm-5.2 0.492 / 0.398 / 0.804 / 0.094 / 0.190 / 1396; deepseek-v4-flash 0.414 / 0.344 / 0.841 / 0.070 / 0.170 / 1340; grok-4.5 0.305 / 0.234 / 0.821 / 0.070 / 0.231 / 1229; gemini-3.5-flash 0.195 / 0.164 / 0.840 / 0.031 / 0.160 / 1157. After in-loop training on a matched held-out batch, the share of grounded correct diagnoses rises from 83.7% to 94.6%, and root-cause accuracy rises from 29.2% to 36.7%.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
 **Code discussion**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://hkustdial.github.io/datatrace/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18
 
 Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The homepage also links the corpus manifest file data/corpus_manifest.jsonl and the leaderboard file leaderboard/leaderboard.md. The arXiv record also offers a TeX source package at https://arxiv.org/src/2611.18926.
 
-Sources: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (accessed 2026-11-19)
+Sources: [1](https://hkustdial.github.io/datatrace/) [2](https://arxiv.org/abs/2611.18926) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 14 fields from the official release pages.

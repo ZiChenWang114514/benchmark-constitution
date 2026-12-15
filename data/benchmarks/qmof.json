@@ -402,11 +402,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/arosen93/QMOF/main/updates.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/benchmarks.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://docs.materialsproject.org/methodology/mof-explorer/downloading-the-data",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -764,11 +776,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库根目录的 README.md 给出数据下载、引用和 CC BY 4.0 许可说明，并链接了 Figshare 数据、Materials Project 文档、更新日志和两篇论文。updates.md 记录 v1 到 v18 的版本变更，benchmarks.md 记录维护方在 v13 数据上以 80% 训练集给出的带隙基准表。Materials Project 文档页说明从 Figshare、NOMAD 和 Globus 下载数据的方式，另有 2022 年 npj Computational Materials 扩展论文（doi 10.1038/s41524-022-00796-6）。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/arosen93/QMOF/main/updates.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/benchmarks.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://docs.materialsproject.org/methodology/mof-explorer/downloading-the-data",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -797,6 +821,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

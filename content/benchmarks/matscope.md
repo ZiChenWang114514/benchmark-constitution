@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (访问 2026-12-15)
 
 **论文题名**：Benchmarking language models and agents for scientific reasoning in evolving materials laboratories
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (访问 2026-12-15)
 
 **可比性说明**：结果依赖具体部署配置与作答成本，不含评分成本；M2 中12个案例保留完整题目、8个使用选定子题投影，输入范围存在差异
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-12
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -212,13 +212,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://github.com/dddxs/MatScope) [2](https://github.com/dddxs) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (访问 2026-12-15)
 
 **隐私政策**：待核实
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-12：初次收录。
+2026-11-12：最近复核；2026-12-15：按官方发布页补全 5 个字段。

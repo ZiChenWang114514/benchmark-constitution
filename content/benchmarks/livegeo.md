@@ -70,13 +70,13 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
 
-**当前维护方**：待核实
+**当前维护方**：官方代码仓库 GeoWorld 与题目数据仓库 LiveGeo-benchmark 均归属 GitHub 组织 LiveGeoWorld。两个仓库页面均未列出维护者个人，README 中出现的人员名单为论文作者。
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://github.com/LiveGeoWorld/GeoWorld) [2](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/html/2611.17267) [3](https://livegeoworld.github.io/) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 ## 最新情况
 
-**核验日期**：2026-11-14
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://github.com/LiveGeoWorld/GeoWorld) [2](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
 **最新数据版本**：论文与 GeoWorld 说明将题目数据指向 LiveGeo-benchmark；该仓库默认分支目前仅有一份占位说明文件。GeoWorld 仓库版本在其项目文件中记为0.1.0。完整基准数据版本待核实。
 
@@ -180,9 +180,9 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
 **结果快照**：论文表3报告九个模型在七类静态任务及149道配对动态任务上的成功率（百分数，均值±标准误），均为论文作者报告。静态任务：GPT-5.6 Sol 在地点定位、地点发现、出行规划、多主体、长时程、安全感知、区域感知上分别为31.1±4.0、26.9±3.4、31.4±3.5、35.2±3.6、2.0±1.1、7.4±2.4、12.3±2.6，配对静态基线18.1±3.2，共享动态1.3±0.9，仅任务动态2.7±1.3；Claude Opus 5 为26.5±3.8、26.3±3.4、26.3±3.3、36.9±3.6、1.3±0.9、17.4±3.4、24.5±3.4，静态21.5±3.4，共享1.3±0.9，仅任务4.7±1.7；Claude Sonnet 5 为26.5±3.8、25.7±3.3、25.1±3.3、36.4±3.6、0.0±0.0、19.8±3.6、23.9±3.3，静态22.8±3.4，共享2.0±1.2，仅任务2.7±1.3；Gemini 3.1 Pro Preview 为22.0±3.6、30.4±3.5、21.1±3.1、33.5±3.6、8.7±2.3、15.7±3.3、27.0±3.5，静态21.5±3.4，共享3.4±1.5，仅任务6.0±2.0；Gemini 3.7 Flash 为37.1±4.2、38.0±3.7、19.4±3.0、42.6±3.7、8.7±2.3、17.4±3.4、27.6±3.5，静态26.2±3.6，共享13.4±2.8，仅任务14.1±2.9；Grok 4.5 为6.1±2.1、17.5±2.9、17.1±2.8、17.6±2.9、6.0±1.9、11.6±2.9、20.2±3.1，静态14.8±2.9，共享6.7±2.0，仅任务10.1±2.5；Qwen3.8-Max 为28.0±3.9、32.7±3.6、30.3±3.5、43.8±3.7、1.3±0.9、10.7±2.8、28.2±3.5，静态22.8±3.4，共享4.0±1.6，仅任务4.7±1.7；Kimi K3 为13.6±3.0、6.4±1.9、6.3±1.8、11.4±2.4、0.7±0.7、2.5±1.4、7.4±2.0，静态6.0±2.0，共享2.0±1.2，仅任务2.7±1.3；DeepSeek-V4-Flash-Vision-Exp 为20.5±3.5、12.9±2.6、21.1±3.1、19.9±3.0、2.0±1.1、13.2±3.1、22.1±3.2，静态18.1±3.2，共享1.3±0.9，仅任务3.4±1.5。论文称最佳模型 Gemini 3.7 Flash 的总体成功率为27.8%；在149道配对任务上，平均成功率由静态19.1%降至仅任务动态5.7%、共享动态4.0%，相对降幅分别为70.3%与79.3%。
 
@@ -208,21 +208,21 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/html/2611.17267) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-12-15)
 
 **代码讨论**：官方代码仓库议题页：https://github.com/LiveGeoWorld/GeoWorld/issues；题目数据仓库议题页：https://github.com/LiveGeoWorld/LiveGeo-benchmark/issues
 
 来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (访问 2026-11-14)
+来源: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@ LiveGeo 含1237道任务实例（1088道静态、149道配对动态），论文�
 
 ## 变更记录
 
-2026-11-14：初次收录。
+2026-11-14：最近复核；2026-12-15：按官方发布页补全 7 个字段。

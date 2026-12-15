@@ -148,15 +148,21 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢只点名为本文提供有益意见的个人，未列出协作机构。Hugging Face 上的数据集仓库 cais/mmlu 挂在 cais 组织下，该组织的显示名为 Center for AI Safety，网站为 https://www.safe.ai。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2009.03300",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/mmlu",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/cais",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -371,11 +377,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2009.03300",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/mmlu",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/cais",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -464,15 +478,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Stanford CRFM 的 HELM 项目公开了 MMLU 榜单，地址为 https://crfm.stanford.edu/helm/mmlu/latest/。榜单使用全部 57 个学科，每科 5 个上下文示例，仅用 test 划分的全部实例。评分依据模型生成的答案字母，而非原论文的选项概率。博文作者 Yifan Mai 与 Percy Liang 表示该榜单将持续更新。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "url": "https://crfm.stanford.edu/2024/05/01/helm-mmlu.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://crfm.stanford.edu/helm/mmlu/latest/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -676,15 +692,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2009.03300",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/test",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/mmlu",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/hendrycks/test/issues",
@@ -696,15 +723,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/hendrycks/test",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/mmlu",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/cais",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -756,11 +790,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 README 将测试数据以压缩包 data.tar 提供，下载地址为 https://people.eecs.berkeley.edu/~hendrycks/data.tar。仓库另含 evaluate.py、evaluate_flan.py、calib_tools.py 等代码文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/hendrycks/test/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/test",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -787,6 +825,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

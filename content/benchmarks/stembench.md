@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (访问 2026-12-15)
 
 **最新数据版本**：Zenodo 软件与数据记录 v1.0.0（2026-09-25）：10.5281/zenodo.22959834 与 10.5281/zenodo.22960135
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：论文提到，一个基本智能体加参考资料的变体随装具一同发布，但其评测留待后续工作。除此之外，论文和 Zenodo 记录中未列出基于本基准的其他衍生基准。
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24321) [2](https://arxiv.org/abs/2611.24321) [3](https://zenodo.org/doi/10.5281/zenodo.22959834) [4](https://zenodo.org/records/22960135) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/doi/10.5281/zenodo.22959834) [3](https://benchlm.ai/benchmarks/stembench) (访问 2026-12-15)
 
 **结果快照**：论文报告基本智能体、三次高力度保留运行的均值（含零分）：DeepSeek V4 Pro 高能物理领域均值最高，为0.60；Gemini 3.1 Pro 在天体物理为0.84、在神经科学为0.32，均居领域首位。Opus 5 与 Gemini 3.1 Pro 各在12项中的5项上领先，但 Opus 5 不领先任何领域均值（高能物理为0.55）。任务层面，Gemini 3.1 Pro 在模拟 Stokes 反演上均分为0.78、在真实 Stokes 反演上为0.82，Opus 5 在顶夸克标记上为0.94。结果为作者自测
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/doi/10.5281/zenodo.22959834) [3](https://github.com/aayushkrm/llm-stembench) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24321) [2](https://zenodo.org/records/22960135) [3](https://zenodo.org/doi/10.5281/zenodo.22959834) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/records/22960135) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：数据记录中另有任务说明压缩包 stembench-task-descriptions-v1.zip，大小为 157.6 kB，与 11 个任务数据压缩包并列。论文另在 arXiv 提供 HTML 版和 TeX 源文件。
 
-来源: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (访问 2026-11-22)
+来源: [1](https://zenodo.org/records/22960135) [2](https://arxiv.org/abs/2611.24321) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 9 个字段。

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/abs/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) (accessed 2026-12-15)
 
 **Authors**：Pau Mateo-Bernadó, Saivenkata Nagavyjayanthi Polapragada, David Bonet, Pol Arbiol Rakuljic, Laia Mogas Pladevall, Marçal Comajoan Cara, Jesus Gonzalez-Ferrer, Jordi Abante, Daniel Mas Montserrat, David Haussler and Alexander G. Ioannidis; the first three authors contributed equally
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The official pages do not name individual maintainers. The GitHub repository sits under the AI-sandbox organization, while the Hugging Face dataset and leaderboard sit under the TabBioMed organization.
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://github.com/AI-sandbox/TabBioMed) [2](https://huggingface.co/datasets/TabBioMed/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [4](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-12-15)
 
 **Funders**：Marçal Comajoan Cara was supported by a fellowship from the “la Caixa” Foundation (ID 100010434, code B006360) during part of the project; the work was also supported by the National Institute of Mental Health (U24MH132628 to David Haussler); the authors state that they received no other external funding in direct support of this work
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty level or difficulty rating. It treats the properties of biomedical tabular data as the motivation for the benchmark. The introduction says these data vary widely in sample size and feature dimensionality, have pervasive missingness and class imbalance, and depend on modality-specific measurement processes. The main text also reports that some default and tuned evaluations did not finish because of timeouts, out-of-memory errors or crashes.
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/html/2611.23779) (accessed 2026-12-15)
 
 **Public and hidden split**：Each dataset provides train, validation and test splits, or five outer folds; official evaluation uses the released test split or all five outer folds
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23779v1) [2](https://arxiv.org/abs/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) (accessed 2026-12-15)
 
 **Latest data version**：The pinned released revision of the Hugging Face dataset TabBioMed/TabBioMed; the code repository states that official evaluations must use this revision
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23779v1) [2](https://github.com/AI-sandbox/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed) [4](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/spaces/TabBioMed/leaderboard) [2](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://arxiv.org/html/2611.23779v1) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: in the aggregate comparison of 21 models across 94 datasets, TabDPT has the highest mean normalised score at 0.865 (94/94); TabICLv2 has the best mean rank at 8.011 (93/94, mean normalised score 0.836); RealTabPFNv2.5 has mean rank 8.048 (84/94) and TabM has mean rank 8.170 with a mean normalised score of 0.861 (94/94). Among tree models, CatBoost reaches a mean normalised score of 0.823. Under tuned configurations, RealTabPFNv2.5 and TabPFNv2.5 have the highest Elo point estimates. Results are author-reported
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://github.com/AI-sandbox/TabBioMed) [2](https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [4](https://arxiv.org/html/2611.23779v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) [2](https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md) [3](https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md) [4](https://arxiv.org/html/2611.23779v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the docs folder of the GitHub repository holds guides on models, datasets, evaluation and analysis, along with datasets.tsv and pca.md, and the root contains CONTRIBUTING.md, LICENSE and pyproject.toml. The Hugging Face dataset adds references_datasets.bib and croissants.zip, which bundles all Croissant files, and each subset folder carries NOTICE.md, a LICENSES folder and metadata.json.
 
-Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
+Sources: [1](https://github.com/AI-sandbox/TabBioMed/tree/main/docs) [2](https://github.com/AI-sandbox/TabBioMed) [3](https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 8 fields from the official release pages.

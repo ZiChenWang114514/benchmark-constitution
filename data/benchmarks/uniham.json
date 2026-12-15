@@ -179,40 +179,31 @@
       ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "数据文件通过官方仓库提供的下载工具获取，索引文件地址为 https://ai4m.nscc-gz.cn/datasets/public/uni-ham/index.txt。仓库提供 download_data.sh 与 download_data.py 两个脚本，可按数量与文件类型选择性下载。论文称数据集、基准划分与评测代码均在 https://github.com/WendyYW/UniHam 公开。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "UniHam: A Large-Scale SOC-Complete Dataset and Benchmark for Hamiltonian Learning in Materials",
@@ -251,22 +242,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Yuewen Huang、Pin Chen、Yutong Lu（共3位作者）",
@@ -286,40 +273,30 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "论文与 README 均未写明维护方。GitHub 仓库的拥有者为账号 WendyYW，MIT 许可证的版权声明人为 Huang Yuewen。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "论文致谢部分指出，研究得到中国国家自然科学基金资助，项目编号为 62461146204。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "design_goals": {
@@ -377,76 +354,46 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文共三位作者，署名单位均为中山大学（广州，中国）。论文正文未介绍各作者的专业背景。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "论文附录 A 写道，约 33% 的初始候选被过滤，最终得到 103,121 条“经验证的条目”。计算流程采用自适应 SCF 收敛，失败后自动重算；未收敛的结构把 k 点密度提高到 6000 到 8000 kppa。论文未描述独立的人工复核或标签校验步骤。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -502,40 +449,27 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文未给出数据集级别的难度等级。按论文分析，困难样本集中在强自旋轨道耦合、小晶胞与高对称性的物相。组成分布外设置与性质层面结果相对重建任务都有明显差距。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "训练池限于不超过 60 个原子的结构（约 9 万个），按最稀有元素分箱分层，划分为约 86,000 训练、2,000 验证、2,000 测试（随机种子 42）。任务包括 Recon-ID（8:1:1 随机划分）、OOD-Size（更大结构）、OOD-Comp（移除指定元素后重训）与 Prop-ID（性质预测）。",
@@ -591,95 +525,72 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "论文与仓库均未使用提示词，模型输入只有晶体结构，且不使用零步哈密顿量 H(0)。训练与推理通过 YAML 与 TOML 配置文件设置。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方仓库的 benchmark 目录提供三组评测脚本。哈密顿量误差模块为 batch_compare_h5_mae.py 与 cal_h5_mae_avg.py。格式转换模块为 batch_convert_npy_to_h5.py 与 npy_to_deeph_h5.py，用于把 HamGNN 的 NPY 预测转为 DeepH 的 H5 格式。能带与态密度模块为 step0 到 step4 脚本，以及 calc_band_metrics.py 与 calc_dos_metrics.py，其中第 2 到 4 步需要 DeepH 的 dock 命令行工具。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/benchmark/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "论文正文把 Recon-ID 描述为按最稀有元素分层的划分，表 2 却写为随机 8:1:1 划分，两处表述不一致，比较时需注明所用划分。论文没有官方榜单，表 7 的性质结果由作者自测。评测指南给出的能量窗为 step3 的 -10.0 到 10.0 eV 与 step4 的 -3.0 到 3.0 eV，比较结果时需使用相同参数。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/benchmark/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-16",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": "arXiv 仅有 v1，v1 提交于2026-11-09 14:49:03 UTC。",
@@ -733,22 +644,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -770,40 +677,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/benchmark/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文作者自测。性质预测任务中，微调后的 HamGNN 带隙平均绝对误差 0.622 eV（皮尔逊相关 0.988）、能带结构 0.360 eV、态密度 4.73 st/eV，优于 HamGNN 基础版（1.697 eV）与 DeepH-pack（1.925 eV）。",
@@ -823,22 +722,13 @@
       ]
     },
     "coverage_note": {
-      "value": "待核实",
+      "value": "论文结果覆盖三类：结构到哈密顿量的重建、组成分布外设置，以及性质预测（表 7 位于第 5.3 节）。比较的模型为 DeepH-pack、HamGNN（Base）与 HamGNN（FT）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.12509",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -877,40 +767,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -984,22 +866,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库还包含 LICENSE（MIT 许可证全文）、requirements.txt（依赖列表）、benchmark/README.md（评测指南）、model/DeepH/README.md（DeepH 相关说明）与 model/hamgnn_modifications/README.md（HamGNN 改动说明）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12509",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/benchmark/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/WendyYW/UniHam",
-          "accessed": "2026-11-16"
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/LICENSE",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1024,6 +905,10 @@
       {
         "date": "2026-11-16",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 22 个字段"
       }
     ],
     "sources": [

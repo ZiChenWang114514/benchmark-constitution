@@ -16,9 +16,9 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**论文版本**：待核实
+**论文版本**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **发布日期**：2026-11-06
 
@@ -32,29 +32,29 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**许可证**：待核实
+**许可证**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**论文或技术报告**：待核实
+**论文或技术报告**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **官方主页**：https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**论文题名**：待核实
+**论文题名**：官方没有发布独立论文，官网发布页标题为“Measuring how AI agents handle everyday wet-lab science”，页面类别标为“Publication”。
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 发起与维护
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**协作机构**：待核实
+**协作机构**：协作机构为Ligo，页面称其为专注酶设计的生物技术公司，该基准由OpenAI与Ligo共同开发。页面未列出其他合作方。
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**作者**：待核实
+**作者**：页面的作者署名只有OpenAI，没有列出任何个人作者或贡献者。
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **当前维护方**：OpenAI
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,17 +124,17 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **难度**：从读取凝胶中DNA样品分子量，到较详细的测定分析。页面称这些都是湿实验科学家应能稳定完成的日常工作。
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **可比性说明**：页面上的分数是OpenAI自报，不是独立机构复测。
 
@@ -160,29 +160,29 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-08
+**核验日期**：2026-12-15
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **最新数据版本**：2026-11-06官方页面所述版本
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**论文修订**：待核实
+**论文修订**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**饱和情况**：待核实
+**饱和情况**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**污染与争议**：待核实
+**污染与争议**：页面未提及数据污染或去污染检查。页面列出的局限包括：某个假设压过了依据对照做出的判读，导致菌落PCR选错了菌落；一条显微镜结论忽略了相互矛盾的观察；某一平板的菌落计数约高估12%。这些分数是OpenAI在自家页面报告的结果，页面未提及独立验证。
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **结果快照**：页面的xhigh表中，GPT-6 Astra平均奖励66.7%，GPT-5.6 Sol为43.8%。
 
@@ -208,27 +208,27 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 ## 原始文件
 
-**论文PDF**：待核实
+**论文PDF**：未公开
 
-来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-11-08)
+来源: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (访问 2026-12-15)
 
 **文件校验**：待核实
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-08：初次收录。
+2026-11-08：最近复核；2026-12-15：按官方发布页补全 23 个字段。

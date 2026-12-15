@@ -508,144 +508,46 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.tbench.ai/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": {
-        "current_version": "4.1.0（最新发布）；官网/AA可见榜仍4.0",
-        "release_date": "4.0.0：2026-08-26 13:48:12；4.1.0：2026-11-04 05:39:05 （GitHub published_at，）",
-        "version_changes": "4.0从3.0的74题中移除8题，保留66题，重新校准计算/时间预算并改进指令、环境及验证器。2.0与2.1的89题仅作为旧协议，不与66题相混。另：官方4.1.0已发布，66题均有修改但未增删任务，新增63题CPU-only数据集；4.0成绩不能重标为4.1。",
-        "trending": "A",
-        "why_trending": "2026-08-26官方发布4.0；Cognition 2026-10-27官方FrontierCode 2.0文章将Terminal-Bench 4.0作对照；AA 2026-10-28独立发布Gemini 4 Carbon在4.0上的结果，当前另有66题统一harness榜。多机构材料支持A级，但不将不同agent的64%与65.2%混排。",
-        "history": {
-          "previous_version_field": {
-            "value": "当前官网 / AA 为 4.0；保留论文2.0与H2研究2.1",
-            "sources": [
-              {
-                "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-                "accessed": "2026-11-07"
-              }
-            ]
-          },
-          "previous_release_date_field": {
-            "value": "2026-01-17 10:29:30",
-            "sources": [
-              {
-                "url": "https://arxiv.org/abs/2601.11868",
-                "accessed": "2026-11-07"
-              }
-            ],
-            "note": "首次 arXiv 论文提交时间，已转；不自动视为数据集首发时间。"
-          },
-          "previous_status_field": {
-            "value": {
-              "version": "当前官网 / AA 为 4.0；保留论文2.0与H2研究2.1",
-              "evidence_2026_h2": [
-                {
-                  "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
-                  "date": "2026-10-28",
-                  "note": "Artificial Analysis 2026-10-28明确报告 Terminal-Bench 4.0 的评测结果；作为版本化套件只计一次。"
-                },
-                {
-                  "url": "https://arxiv.org/html/2609.20804v1",
-                  "date": "2026-09-17",
-                  "note": "H2 harness研究同时在 Terminal-Bench 2.1 的89个端到端CLI任务上实际开展实验，显示版本差异必须保留。"
-                }
-              ]
-            },
-            "sources": [
-              {
-                "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
-                "accessed": "2026-11-07"
-              },
-              {
-                "url": "https://arxiv.org/html/2609.20804v1",
-                "accessed": "2026-11-07"
-              },
-              {
-                "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-                "accessed": "2026-11-07"
-              }
-            ],
-            "note": "H2 活跃证据区分实际评测、第三方追踪和仅学术引用；不据引用推断实跑。"
-          },
-          "previous_results_field": {
-            "value": [
-              {
-                "model": "Kimi K3.1 Pro",
-                "score": 67.2,
-                "metric": "pass@1 (%)",
-                "benchmark_version": "4.0/66题",
-                "result_type": "AA独立当前页面",
-                "source_date": "待核实（页面未给出该结果运行/发布日期）",
-                "collected_at": "2026-11-07",
-                "harness": "mini-swe-agent；3 repeats",
-                "leaderboard_updated_at": "待核实（静态正文未标注整体更新时间）"
-              },
-              {
-                "model": "Gemini 4 Carbon (High)",
-                "score": 65.2,
-                "metric": "pass@1 (%)",
-                "benchmark_version": "4.0/66题",
-                "result_type": "AA独立当前页面",
-                "source_date": "待核实（页面未给出该结果运行/发布日期）",
-                "collected_at": "2026-11-07",
-                "harness": "mini-swe-agent；3 repeats",
-                "leaderboard_updated_at": "待核实（静态正文未标注整体更新时间）"
-              },
-              {
-                "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-                "score": 63.6,
-                "metric": "pass@1 (%)",
-                "benchmark_version": "4.0/66题",
-                "result_type": "AA独立当前页面",
-                "source_date": "待核实（页面未给出该结果运行/发布日期）",
-                "collected_at": "2026-11-07",
-                "harness": "mini-swe-agent；3 repeats",
-                "leaderboard_updated_at": "待核实（静态正文未标注整体更新时间）"
-              },
-              {
-                "model": "Gemini 4 Carbon (High) + Antigravity CLI",
-                "score": 64,
-                "metric": "Terminal-Bench score (%)",
-                "benchmark_version": "4.0",
-                "result_type": "AA历史产品agent评测",
-                "source_date": "待核实（页面未给出该结果运行/发布日期）",
-                "collected_at": "2026-11-07",
-                "leaderboard_updated_at": "待核实（静态正文未标注整体更新时间）"
-              }
-            ],
-            "sources": [
-              {
-                "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-                "accessed": "2026-11-07"
-              },
-              {
-                "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
-                "accessed": "2026-11-07"
-              }
-            ]
-          }
-        },
-        "dataset_url_4_1": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5"
-      },
+      "value": "最新数据版本为 4.1.0，GitHub 发布页标为 Latest，官方说明称其做了验证器修复、可复现性改进与防 reward hacking 加固。主集 66 题均有修改，无新增或删除；另新增 63 题的 CPU-only 数据集（terminal-bench-cpu@4.1.0）。Harbor Hub 以 @5（修订版 5）引用 4.1，页面标注发布于 2026 年 11 月 3 日。Artificial Analysis 榜单仍用 4.0，tbench.ai 首页的榜单标题写的是 4.1 任务，但未读出具体数值。",
       "sources": [
         {
           "url": "https://github.com/harbor-framework/terminal-bench/releases/tag/v4.1.0",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": [
@@ -730,54 +632,21 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "model": "Kimi K3.1 Pro",
-          "score": 67.2,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 4.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "4.0 / 66 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（页面未标各次运行或榜单整体更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 65.2,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 4.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "4.0 / 66 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（页面未标各次运行或榜单整体更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 63.6,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 4.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "4.0 / 66 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（页面未标各次运行或榜单整体更新时间）",
-          "rank": 3
-        }
-      ],
+      "value": "Artificial Analysis 的 Terminal-Bench 4.0 页面（66 题，mini-swe-agent，每题 3 次重复取 pass@1 平均）前三名为 Kimi K3.1 Pro 67.2%、Gemini 4 Carbon (High) 65.2%、GPT-6.2 Astra (Max) 64.1%。该页面图表覆盖 289 个模型中的 27 个，未标注更新或采集日期。Harbor Hub 官方 4.1 榜单显示 72 个条目中的 59 个，更新于 2026 年 12 月 14 日，本次未读出条目分数。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/terminalbench-4-0",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/5",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "本次重新打开官网及AA；官网首屏未输出系统榜数值，保留AA当前页明确写出的前三名，非完整244模型榜。官方最新发布4.1.0，所列仍严格为4.0 / 66题 / mini-swe-agent / 三次重复，不重标4.1。",
@@ -791,15 +660,29 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "Terminal-Bench 项目页面未列出专用邮箱：tbench.ai、GitHub 仓库 README 与 CONTRIBUTING.md、arXiv 摘要页及 HTML 版开头的作者区块均无邮箱，论文也未标注通讯作者的联系方式。反馈渠道为 GitHub issues 与 Discord。列有 Terminal-Bench 的 Laude 官网（laude.org）页脚公开通用联系邮箱 hello@laude.org，其隐私政策中处理隐私问题的邮箱是 support@laude.org。",
       "sources": [
         {
+          "url": "https://www.tbench.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/blob/main/CONTRIBUTING.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2601.11868",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2601.11868",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/laude-institute/terminal-bench/issues",
@@ -821,15 +704,21 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Terminal-Bench 没有项目专属隐私政策：tbench.ai/privacy 返回 404，GitHub 仓库页面只链接到 GitHub 通用隐私声明。列有 Terminal-Bench 的 Laude 官网在 laude.org/privacy 发布隐私政策，发布方为 Laude Research Institute PBC，生效日期为 2025 年 8 月 22 日，适用于该机构网站及其提供的服务（政策称 Services）。该政策未点名 tbench.ai 或 Terminal-Bench。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2601.11868",
-          "accessed": "2026-11-07"
+          "url": "https://www.laude.org/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -870,14 +759,25 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库中的官方辅助文件有：CONTRIBUTING.md（任务创建与提交的技术指南），docs/task-guidelines.md（任务指南），docs/TASK_REVIEW_AUTOMATION.md（PR 审查流程），docs/RELEASING.md（发布流程与贡献者添加）。CITATION.cff 为引用元数据，标题为 Terminal-Bench，版本写作 v4.0.0，发布日期 2026-08-26，DOI 为 10.5281/zenodo.22105680，作者条目共 131 项（113 位个人、11 个机构、5 个别名、2 个单名）。Harbor 文档位于 harborframework.com/docs，运行指南位于 harborframework.com/docs/running-tbench。arXiv HTML 页面（arxiv.org/html/2601.11868）是论文的另一种排版，本次未与 PDF 逐字核对。",
       "sources": [
         {
-          "url": "https://www.tbench.ai/",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/harbor-framework/terminal-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/blob/main/CONTRIBUTING.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/blob/main/CITATION.cff",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2601.11868",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -932,6 +832,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

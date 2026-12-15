@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：代码仓库与 Hugging Face 数据集均挂在 mbzuai-ai4bio 组织名下。论文称该基准是可持续更新的版本化基准，并维护公开审计日志与私有标签评测服务器。官方材料未单独写明维护人；项目主页将 Duzhen Zhang 与 Le Song 标为通讯作者。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [3](https://arxiv.org/html/2611.13994) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [5](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
 
-**语言**：待核实
+**语言**：Hugging Face 数据卡的语言标签为英文。论文和 README 未说明任务描述的自然语言。任务输入保留原始科学格式，包括图像、体数据、结构、表达矩阵和图等。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [2](https://arxiv.org/html/2611.13994) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未设难度等级或标签，主页也未列出难度标签。难度通过构造方式体现，包括整组生物单元留出、多模态输入以及数据量等因素。论文以“困难”为选题标准，并以 90 分为接近饱和的阈值，按任务取 22 种配置的最佳成绩，64 项中达到该阈值的为 0 项。项目主页称 Pro 版按构造比 BioXArena 更难，只有 16% 的任务可由单一训练/测试表格解决，BioXArena 中为 50%。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.13994) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) (访问 2026-12-15)
 
 **公开与隐藏划分**：公开任务包含训练数据、未标注测试输入、原生格式资产与任务描述，测试标签保密；83% 的任务按整组样本留出（如物种、队列、供体、患者、细胞系、蛋白家族），而 BioXArena 为 66%。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：共享任务提示词禁止智能体访问私有数据、标签、答案文件、评分器和非公开材料，64 项任务中有 62 项在描述里写明了禁用的外部数据和查询。提示消融实验比较两种提示：“禁止”提示禁用预训练权重和嵌入，“鼓励”提示推荐使用预训练模型，并指向一个含 99 个模型的本地模型库，单项任务自身的规则优先。README 称所有框架共用同一个提示文件 prompts/unified_prompt_v5.py，使用工具的命令行框架会追加一段说明自身的附录。每项任务的壁钟时限为 7,200 秒，每次运行配备一块 NVIDIA A100（80 GB）、16 个 AMD EPYC 7713P 核心和 96 GB 内存；网络不封锁，Landlock 文件系统沙箱使公开目录只读、输出目录可写。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：官方代码仓库 mbzuai-ai4bio/BioXArena-Pro 以 MIT 许可发布，包含评测框架、七种智能体框架的适配器、共享提示词、评分器、标准化与评分代码以及榜单脚本。README 列出的运行脚本有 make_runs.py、run_agent.py、worker.sh 和 status.py，评分脚本有 scoring/score_final.py、scoring/make_leaderboard.py 与 scoring/make_leaderboard_page.py，每项任务还有 tasks/<领域>/<任务>/grade.py。论文称 Zenodo 归档将在录用后发布。测试标签保密，分数需通过 Codabench 竞赛提交预测获得。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://arxiv.org/html/2611.13994) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：GPT 与 Claude 骨干经机构代理访问，DeepSeek 以及搭配 Gemini 的 Biomni 经 OpenRouter 访问，其余 Gemini 运行经原生协议网关访问，其中十次运行因失败而重跑。Gemini 运行所用网关位于独立硬件上，主页与 README 称其分数可比，但智能体用时不可比。MLEvolve 搭配 Opus 5.5 时有两项任务返回空结果，分数改用 Opus 5 的结果，论文称去掉这两项后该配置均分为 51.3，原为 52.7；Claude Code 还因生物安全标记拒绝了两项任务，其拒答后备机制改用 Opus 5 完成。多数配置每项任务只运行一次，排名最高的配置两次重复运行分别为 54.5 ± 0.5 和 53.5 ± 0.3（均值 ± 标准差），单项任务的成绩在多次运行间可能波动超过 15 分，前几名配置之间的差异小于其自助法置信区间。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [3](https://arxiv.org/html/2611.13994) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (访问 2026-12-15)
 
 **最新数据版本**：v5.1.2（论文数据可用性部分所述公开任务包版本）
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (访问 2026-12-15)
 
 **结果快照**：论文作者自测，22 种配置。Codex CLI 搭配 GPT-6 Astra 最高，55.1 分（95% 置信区间 50.0 至 59.8，三次运行平均 54.5）；Claude Code 搭配 Opus 5.5、OpenCode 搭配 GPT-6 Astra 或 Opus 5.5 均为 53.2；最简框架搭配 DeepSeek V4.1 Flash 最低，33.6。已发表方法的复现参考平均 48.6，智能体在 64 项中的 53 项更高。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方未列出项目或机构的社交账号。项目主页只链接了部分作者的个人主页和 Leonard Song 的 LinkedIn 个人资料，未见 X 账号。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：官方仓库、Hugging Face 数据卡和主页未提供独立的隐私政策文件。论文第 3.3 节称，研究只分析已公开发表的去标识化数据，不涉及人类受试者，其中 27 项含人类来源数据的任务均使用公开分发的去标识化资源。标识符被替换为不透明编码，自由文本与日期字段被删除，作者未尝试重识别或记录关联，使用者须遵守各数据来源的条款。数据卡同样要求使用者不得尝试重识别，论文还称应数据提供方要求，任务会被移除或替换。
 
-来源: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (访问 2026-11-16)
+来源: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [3](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [4](https://arxiv.org/html/2611.13994) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-16：初次收录。
+2026-11-16：最近复核；2026-12-15：按官方发布页补全 10 个字段。

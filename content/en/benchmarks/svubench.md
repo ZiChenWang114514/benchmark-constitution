@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30541v1 (2026-11-23)
+**Paper version**：arXiv:2611.30541v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper and the dataset card do not name a maintainer. The dataset is hosted under the Hugging Face account yuxuanliang, and the page shows only that account name, with no stated person or institution.
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
 ## Data format
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main) (accessed 2026-12-15)
 
 **Comparability note**：The unified protocol may mismatch some reactive models' training distributions, yielding few valid responses. Results depend on the 2-FPS, one-response-per-second setup and each model's default inference settings. Upstream video licences restrict redistribution, so users must obtain underlying videos from the original providers.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1; the Hugging Face repository yuxuanliang/SVUBench was accessible on 25 November 2026
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper reports Basic and Trajectory averages of 14.55 and 9.21 for MOSS-VL-Realtime-11B, 13.28 and 3.53 for OneStreamer-4B, 12.66 and 9.05 for JoyAI-VL-Interaction, and 11.17 and 5.50 for VideoChat3 among proactive models. The API baseline DeepSeek-v4.1-Flash scores 8.07 and 6.85. The strongest offline model is Qwen3.5-35B-A3B at 8.39 and 5.11. All listed reactive streaming models have averages below 4.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/discussions) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main) [3](https://arxiv.org/html/2611.30541) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

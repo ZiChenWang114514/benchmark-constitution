@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 **Paper title**：RFBench: A Simulator-Grounded Multimodal Benchmark for Passive RF Layout Design and Understanding
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) (accessed 2026-12-15)
 
 **Authors**：Jiarui Cui and Boxun Yan; the two authors contributed equally
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/html/2611.23410) [3](https://github.com/jerry66s6/RFBench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23410) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 **Public and hidden split**：Evaluation scores are computed on held-out designs or independent simulations; exact split proportions beyond the task subsets above are unverified
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper states that no design identifier appears in both partitions, and Appendix C says the released panel verifier checks split counts and joins and excludes evaluation IDs from every adaptation split. The paper does not discuss whether the evaluated base models may have seen similar data during pretraining. The recorded limitations are that the layouts are two-port planar designs on a single substrate stack, response labels are imbalanced by construction, and ADS project files and the simulator are not redistributed.
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23410) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://github.com/jerry66s6/RFBench) [2](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: on the shared 1,000-design T1a/T1b generation tasks, untuned models have Valid of 0.0%, while Qwen3 GRPO reaches 83.2% and 86.4%, with a strict T4 landmark pass rate of 2.8%. On representation-translation tasks, Qwen3 supervised fine-tuning attains 99.4% exact match on primitive inputs. Results are author-reported
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Code discussion**：Unverified
+**Code discussion**：The GitHub repository https://github.com/jerry66s6/RFBench has an Issues page, which showed 0 open issues when it was opened. The page gives no guidance on what kind of problem to report, and the “New issue” button requires signing in. The README gives no instructions for discussion or contact either.
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://github.com/jerry66s6/RFBench/issues) [2](https://github.com/jerry66s6/RFBench) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://github.com/jerry66s6/RFBench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the arXiv abstract page lists the TeX source (https://arxiv.org/src/2611.23410) and an experimental HTML version. The GitHub repository contains an evaluation/reported_results folder with per-model summaries behind the paper's tables. The Hugging Face dataset contains data, benchmark (task1 to task7) and splits folders, plus a split_summary.json file.
 
-Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://arxiv.org/pdf/2611.23410) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.23410) [2](https://github.com/jerry66s6/RFBench) [3](https://huggingface.co/datasets/Jerry1030/RFBench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 13 fields from the official release pages.

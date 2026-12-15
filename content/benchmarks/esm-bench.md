@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**官方主页**：待核实
+**官方主页**：论文未给出项目主页。作者个人站上有一个同名项目页 https://koutian.is-a.dev/portfolio/esm-bench/，其中描述的是 243 项任务的版本，与本论文 arXiv v1 的 60 项任务语料不一致。
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (访问 2026-12-15)
 
 **论文题名**：ESM-Bench: A Benchmark for Evaluating Whether AI Agents Understand Earth System Model Physics and Code
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：论文未列出得克萨斯大学奥斯汀分校之外的合作机构，作者单位均为该校。致谢提到模拟运行于美国国家大气研究中心（NCAR）计算与信息系统实验室（CISL）及得克萨斯高级计算中心（TACC）的超级计算机上。
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) (访问 2026-12-15)
 
 **作者**：Koutian Wu（通讯作者）、Yuxuan Cao、Gengchen Mai、Zeping Liu
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：论文未指定维护方。通讯作者为 Koutian Wu，Zenodo 预印本记录将 Koutian Wu 列为项目负责人，并写明新版本将在 arXiv 上维护。
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) [2](https://zenodo.org/records/19802836) (访问 2026-12-15)
 
 **资助方**：美国国家科学基金会国家大气研究中心计算与信息系统实验室机时项目UTAA0012；部分模拟在该实验室及得克萨斯高级计算中心超级计算机上完成
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (访问 2026-12-15)
 
 **最新数据版本**：论文所述v5语料
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**官方榜**：待核实
+**官方榜**：论文未提供榜单，并称本版本未报告可比的模型或智能体性能。作者个人站有一个 ESM 榜单页 https://koutian.is-a.dev/esm-leaderboard/，快照日期为 2026 年 4 月 25 日，分为 Track A 文件定位与 Track B 物理感知补丁生成两个赛道。该页的赛道设置与本论文版本不同，页面也未说明二者的对应关系。
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/esm-leaderboard/) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/html/2611.28477) (访问 2026-12-15)
 
 **结果快照**：论文报告工件审计：全部60个参考差异均可应用于所提供起始文件。对5个归档夹具的复查显示，5个夹具差异均无法应用于所提供起始文件，但其中3个文本模式检查器仍给出通过。本版本未报告可比的模型或智能体性能数字
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) [2](https://github.com/ktwu01) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28477) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：除 PDF 外，arXiv 页面另提供 HTML 实验版（https://arxiv.org/html/2611.28477v1）、TeX 源码包（https://arxiv.org/src/2611.28477）和 DOI 页面（https://doi.org/10.48550/arXiv.2611.28477）。Zenodo 预印本记录另附一份 PDF（ESM-BENCH v2.pdf，329.5 kB），并标注其与 arXiv 论文相同。论文附录提到的快照文件、检查脚本与任务记录由作者留存，不随文分发。
 
-来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/html/2611.28477) [3](https://zenodo.org/records/19802836) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 10 个字段。

@@ -81,15 +81,21 @@
       "note": "编辑标签"
     },
     "license": {
-      "value": "待核实",
+      "value": "论文页面标注许可证为 CC BY 4.0，该标注只出现在 arXiv 页面导航中，论文正文没有写明。Hugging Face 数据卡的元数据与正文均未给出数据集许可证。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gdpval/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2510.04374",
@@ -101,15 +107,26 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/gdpval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gdpval/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gdpval/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/openai/gdpval",
@@ -201,15 +218,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gdpval/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -399,11 +423,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.04374",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gdpval/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -653,37 +685,48 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/gdpval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gdpval/tree/main",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "GDPval 页面未列专属社交账号。发布页页脚列出的是 OpenAI 总账号：X（https://x.com/OpenAI）、YouTube（https://www.youtube.com/OpenAI）、LinkedIn（https://www.linkedin.com/company/openai）、Instagram（https://www.instagram.com/openai/）、TikTok（https://www.tiktok.com/@openai）和 Discord（https://discord.gg/openai）。",
       "sources": [
         {
+          "url": "https://openai.com/index/gdpval/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "GDPval 没有专属隐私政策。发布页页脚链接 OpenAI 通用隐私政策（/policies/privacy-policy/），该政策页面未提及 GDPval。Hugging Face 数据集页面只链接平台级隐私政策（/privacy）。",
       "sources": [
         {
+          "url": "https://openai.com/index/gdpval/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/policies/privacy-policy/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/openai/gdpval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -776,6 +819,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

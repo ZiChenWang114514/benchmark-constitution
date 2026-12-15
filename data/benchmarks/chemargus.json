@@ -249,22 +249,30 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2610.20012",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "同等贡献作者 Hanyao Guo、Mo Cui、Zihan Tan、Leixin Sun；项目负责人 Mo Cui、Yichun Wang、Yinan Shen、Guojun Zhu；通讯作者 Mang Ye、Guancheng Wan；其余作者包括 Jia Jiang、Erhao Chen、Zui Chen、Wenzhe Gao、Zhihao Yu、Qijun Wang、Yetian Zhu、Jiande Chen、Chuhang Pei、Yao Jiang、Yichen Fan、Pinhan Wang、Xiaorui Pan、Qianyi Zhu、Yang Liu",
@@ -301,22 +309,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2610.20012",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -635,19 +651,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-11",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2610.20012",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -720,22 +744,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
-        },
-        {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2610.20012",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -774,22 +802,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
+          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.20012",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "官方榜与论文表2快照（归一化评分量表得分，百分数，标注为2026年9月）。多模态：Claude Opus 5 整题53.8、顺序承接59.4、脚手架64.9；Gemini 3.8 Flash 为48.5、58.5、60.3；Grok 4.6 为33.8、41.8、45.5；GPT-5.6-Sol 为23.2、28.8、30.4。纯文本：Claude Opus 5 为61.5、61.7、61.7，为该输入方式下最高。文本加阅读器：GLM-5.2 整题52.0，为该方式下最高。上述 Claude 分数被官方标明为临时前缀，Gemini 与 Grok 为子集结果",
@@ -862,40 +894,35 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方主页页脚列出两个账号：GitHub 组织页 https://github.com/CosmosMind-ai，以及小红书主页 https://www.xiaohongshu.com/user/profile/6a9a59890000000013023404。主页导航与页脚中没有 X、LinkedIn、YouTube、微信、微博或 Discord 等其他社交账号的链接。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
-        },
-        {
-          "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
-        },
-        {
-          "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "url": "https://www.cosmosmind.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.20012",
-          "accessed": "2026-11-11"
+          "url": "https://www.cosmosmind.ai/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.cosmosmind.ai/leaderboard/chemargus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CosmosMind/ChemArgus",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/CosmosMind-ai/ChemArgus",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1008,6 +1035,10 @@
       {
         "date": "2026-11-11",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

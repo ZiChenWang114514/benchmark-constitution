@@ -30,18 +30,29 @@
       "note": "使用官方名称；未有已核实全称扩展时保留原名，不把论文标题误当基准全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "DeepChem 教程页和文档页都没有给出 MoleculeNet 的统一版本号，教程只把原论文中的 17 个数据集标为 V1，其余后加入的数据集标为 V2。论文 arXiv 页面的当前版本为 v3，于 2018 年 10 月 26 日修订，页脚标注为 arXiv:1703.00564v3 [cs.LG] 26 Oct 2018。benchmark.py 的文档字符串引用的超参数归档名为 Hyperparameter_MoleculeNetv3.tar.gz。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/1703.00564",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/deepchem/deepchem/blob/master/examples/benchmark.py",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_version": {
       "value": "arXiv v3",
@@ -92,18 +103,29 @@
       ]
     },
     "license": {
-      "value": "DeepChem代码为MIT（Copyright 2017 PandeLab）；MoleculeNet汇集独立上游数据集，不能把代码许可外推为17个子集的统一数据许可。各数据集完整授权清单待核实。",
+      "value": "DeepChem 代码库的 LICENSE 文件为 MIT 许可，版权声明为 Copyright 2017 PandeLab。论文页面标注的文章许可为 arXiv.org 永久非独占许可（arXiv.org perpetual non-exclusive license），只涉及论文文本。在已核对的论文、DeepChem 文档与教程页面中，没有给出 17 个数据集或当前全部 loaders 统一的数据使用许可，各上游数据集的授权条款也没有逐条列出。",
       "sources": [
         {
           "url": "https://github.com/deepchem/deepchem/blob/master/LICENSE",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/1703.00564",
@@ -179,19 +201,17 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方页面没有单独列出协作机构名单，DeepChem 教程页也未点名合作方。论文致谢中出现的支持方包括：NIH（支持 Pande 团队，编号 R01 GM062868、U19 AI109662）、Folding@home 捐赠者、Anders G. Frøseth 与 Christian Sundt（支持机器学习工作）、Fannie and John Hertz Foundation（支持 Bharath Ramsundar）、Stanford Computing Resources（提供 Sherlock 与 Xstream GPU 节点）。论文另感谢 Patrick Hop 贡献 Lipophilicity 数据集。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -308,14 +328,17 @@
       ]
     },
     "decontamination": {
-      "value": "原论文用骨架划分检验未见结构泛化，时间划分用于PDBbind，随机划分用于其他若干任务；这些是监督学习数据泄漏控制，不等于LLM训练语料去污染。面向LLM的专项污染审计待核实。",
+      "value": "论文没有描述去重或去污染步骤。论文用骨架划分把结构不同的分子分到不同子集，并指出随机划分对化学数据往往并不恰当；PDBbind 的 refined 与 core 子集经过更仔细的数据伪影处理，数据量较小的数据集比大数据集清洗得更彻底。已核对的论文与文档页面都没有涉及大语言模型训练语料的去污染。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -567,28 +590,51 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
-      "sources": [
-        {
-          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
-          "accessed": "2026-11-08"
-        }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
-    },
-    "latest_dataset_version": {
-      "value": "待核实",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/1703.00564",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/deepchem/deepchem/blob/master/examples/benchmark.py",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/deepchem/moleculenet/blob/master/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -615,19 +661,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方没有对该基准是否饱和或已被解决作出判断。原论文（2018 年修订版）仍写明存在差距：摘要称可学习表示在数据稀缺时处理复杂任务仍然困难，量子力学部分的 MoleculeNet 实现与此前文献的最佳数字之间仍有差距，生理与生物物理数据集的结果弱于其他数据集。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1703.00564",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "公开训练/验证/测试不是隐藏试题机制；随机划分可较容易，而骨架与时间外推要求不同。官方分榜README的误差条、特征化和提交时间应保留，不能构造跨17集的平均“总榜”。",
@@ -1021,19 +1061,17 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "在已核对的页面中，MoleculeNet 没有单独的社交账号，以下为 DeepChem 官方渠道。教程页页眉的链接有论坛 https://forum.deepchem.io、Discord 邀请链接 https://discord.gg/deXJEfyn5x（标为 Discuss）和 GitHub https://github.com/deepchem/deepchem；页脚另有 Gitter 聊天室 https://gitter.im/deepchem/Lobby（同样标为 Discuss）、Twitter 账号 @deep_chem（https://twitter.com/deep_chem?lang=en）、Facebook 群组，以及 LinkedIn 公司页 https://www.linkedin.com/company/deep-forest-sciences/。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://deepchem.io/tutorials/an-introduction-to-moleculenet/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/1703.00564",
-          "accessed": "2026-11-08"
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -1188,6 +1226,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

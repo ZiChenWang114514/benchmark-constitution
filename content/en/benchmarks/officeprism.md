@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
 **Paper title**：OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions
 
@@ -62,9 +62,9 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：The paper does not list collaborating institutions separately. The author affiliations are Alibaba Group (Hangzhou), HKUST(GZ) (Guangzhou), Alibaba International Digital Commerce Group (Beijing), and the Cyberspace Institute of Advanced Technology at Guangzhou University. The acknowledgements also thank three Alibaba technical experts, without stating their role.
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) (accessed 2026-12-15)
 
 **Authors**：Hanfeng Liu, Zhenyu Luo, Dongchao Zhang, Zexi Liu, Zulong Chen, Jinxin Hu, Jia Xu, and Zeyi Wen (8 authors). Hanfeng Liu and Zhenyu Luo are equal first authors; Zulong Chen and Zeyi Wen are corresponding authors. The paper notes that Hanfeng Liu's work was done while he worked at Alibaba Group.
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Review runs in two steps. First, automated checks replay each reference witness and reject cases with empty or malformed chains, unknown tools, invalid arguments, or runtime exceptions; a model then scores each case on three criteria, namely logical coherence without answer shortcuts, natural workplace wording without implementation leakage, and fit with the level-specific rubric, where each score must reach four on a five-point scale. Second, human curators accept a case, repair its expected response when the evidence supports it, or remove it when no reproducible response can be recovered, which reduced 852 candidates to a curated pool of 574. The paper says the additions were chosen by pilot performance, with a tie preference for search-friendly cases.
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) (accessed 2026-12-15)
 
 **Quality control**：From one grounding packet the pipeline jointly constructs a Chinese ticket, a hidden executable reference witness, and an expected response; replaying the witness checks that its functions and arguments execute in the task environment. Quality filtering, redundancy control (including deduplication with character-trigram cosine similarity at a threshold of 0.85), and human curation precede benchmark-set selection.
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) (accessed 2026-12-15)
 
 ## Data format
 
@@ -146,9 +146,9 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper does not publish agent system prompts or prompt templates. It describes only level-specific generation instructions, with an optional level-matched example. The judge must return one JSON decision for each expected outcome, and the database text judge is qwen3-max at temperature zero. Runs continue until the harness terminates or reaches a step or error limit, and the text gives no numeric value. The README's manual single-agent example uses --max-steps 50.
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
 **Official scripts**：The paper states that code and data are available at https://github.com/Leozyu/OfficePrism.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The evaluation set in the repository is the file data/tasks_eval/task_v1.json, which contains 420 tasks. The repository has no releases or version numbers. The paper says the set keeps all 300 records from an earlier collection and adds 120 records, without explaining where the earlier collection came from.
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://github.com/Leozyu/OfficePrism) [2](https://arxiv.org/html/2611.22262) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-17 06:10:32 UTC. The preprint is marked for The 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD ’27, 1–5 August 2027, San Jose).
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The paper has appendices A.1 to A.10 and B.1 to B.4. Appendix A covers the top 30 overall leaderboard, performance by business function, the token and performance trade-off, paired full and search comparison, the effect of tool-pool size, failure root-cause analysis, typical failure cases, base-set comparison, judge validation, and stability analysis. Appendix B covers construction configuration, selection and environment statistics, runner outcome fields, and a displayed result ledger. The paper also mentions an accompanying audit that records input hashes and every transformation used to produce the tables and figures.
 
-Sources: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22262) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 12 fields from the official release pages.

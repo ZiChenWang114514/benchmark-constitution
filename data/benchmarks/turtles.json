@@ -347,26 +347,26 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
       "value": "致谢列出法国国家研究署项目 DEEPNUM（ANR-21-CE23-0017-02）、PHLUSIM（ANR-23-CE23-0025-02）、MELISSA（ANR-24-CE23-7140-01）与 PEPR Sharp（ANR-23-PEIA0008，法国 2030）等",
@@ -457,92 +457,54 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "review_process": {
-      "value": "待核实",
+      "value": "论文未描述数据审核流程。数据由隐式大涡模拟生成，除求解器与 DNS 及实验文献对比的四个算例验证外，没有人工审核或标注环节的说明。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "论文的质量控制以求解器验证为主：将两个圆柱、一个方柱和一个细长矩形四个算例与 DNS 及实验文献对比，并做圆柱网格收敛性研究。初始瞬态用 Boudet 等（2015）的收敛统计量去除。数据生成流程在尾流探针处做平稳性检查，每个算例附带的尾流速度谱用于展示湍流能量级联。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -610,48 +572,32 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "public_hidden_split": {
       "value": "轨迹固定划分为训练、验证、测试 320/40/40 条，划分随数据集发布。",
@@ -719,115 +665,88 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "论文未涉及提示词设置，评测对象是神经算子代理模型。模型输入为一帧上下文流场和雷诺数，推演只使用初始条件与 Re。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方评测入口是 GitHub 仓库中的命令行工具 turtles-eval，可对训练得到的检查点（turtles-eval checkpoint=<run_name>）或持久性基线（turtles-eval model=persistence）运行评测。每条测试轨迹以 399 步自回归推演，输出 metrics.json、summary.md、逐帧记录与图。数据集卡还列出 download_turtles.py、h5_to_vtu.py 与 compute_spectra.py 三个脚本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "论文报告的是作者自测结果。四个基线在共享训练预算下比较，每个基线都没有额外调参，且 GINO 在该预算内未收敛。论文也指出这四个基线并非穷举的对比集合。项目主页称固定、命名的子集可使各实验室结果保持可比。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-16",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": "arXiv 仅有 v1，v1 提交于2026-11-06 15:07:53 UTC。",
@@ -893,26 +812,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -938,48 +849,40 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文作者自测。在共享训练预算下，CALM-PDE 在四个基线中场精度最好，相对 L2 误差 6.80×10⁻²，VRMSE 7.26×10⁻²，并且在低、中波数段与参考能谱最接近。",
@@ -1003,26 +906,17 @@
       ]
     },
     "coverage_note": {
-      "value": "待核实",
+      "value": "官方未设置榜单，因此没有榜单覆盖范围说明。论文自测结果覆盖四个基线（UPT、GINO、Transolver++、CALM-PDE），报告推演精度、谱保真度与每条轨迹的 GPU 耗时。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2611.09567",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -1069,48 +963,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.09567",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/itsakk/TurtLES",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://huggingface.co/datasets/turtlesprojectml/turtles",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://turtlesprojectml-alt.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1247,6 +1125,10 @@
       {
         "date": "2026-11-16",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 17 个字段"
       }
     ],
     "sources": [

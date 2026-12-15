@@ -106,9 +106,9 @@
 
 来源: [1](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：数据卡写明基准数据不应出现在训练语料中，并附有 canary 字符串（harbor-canary GUID）。数据卡称任务代码、参考解、校验器与环境镜像与仓库分开分发。数据卡未描述去污染流程或留出划分。
 
-来源: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) (访问 2026-11-10)
+来源: [1](https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam) [2](https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam/blob/main/README.md) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) [4](https://ai123.com/newshub/17728) [5](https://feng.ifeng.com/c/8xupEkUBbFb) [6](https://mittrchina.com/news/detail/17220) (访问 2026-11-10)
+来源: [1](https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam) [2](https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam/blob/main/README.md) (访问 2026-12-15)
 
 **最新数据版本**：AISLE v0.1；论文标注为进行中的工作，后续将扩展实验室、任务与模型。
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) [2](https://aisle.science/) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：主页与榜单页没有勘误、争议或污染相关的说明。两页将部分模型标为“进行中”或“多模态不支持”，并写明后续将评测更多模型、增加实验任务。
 
-来源: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) (访问 2026-11-10)
+来源: [1](https://aisle.science/) [2](https://aisle.science/leaderboard.html) (访问 2026-12-15)
 
 **衍生基准**：相关湿实验评测可对照本库已收录的BioBasicsBench：后者侧重日常湿实验原始数据判读与错误识别，AISLE侧重干湿闭环中的连续实验决策与物理反馈。
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://aisle.science/) [2](https://aisle.science/leaderboard.html) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：主页与榜单页只链接到项目自己的榜单、GitHub 仓库和 Discord，未列出第三方榜单或独立复测结果。
 
-来源: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) (访问 2026-11-10)
+来源: [1](https://aisle.science/) [2](https://aisle.science/leaderboard.html) (访问 2026-12-15)
 
 **结果快照**：湿实验总分（完成全部维度者）：GPT 5.5为41.19，Qwen 3.6 Plus为32.52，Claude Sonnet 4.6为26.23，Gemini 3.1 Pro Preview为24.27，Kimi K2.6为21.24。GPT 5.5湿实验优化16.46、干实验优化90.74；GPT-6 Astra干实验优化96.53、干实验安全24.98。安全约束任务完整通过率0%。
 
@@ -220,9 +220,9 @@
 
 来源: [1](https://aisle.science/) (访问 2026-11-12)
 
-**隐私政策**：待核实
+**隐私政策**：主页页脚只有“© 2026 AISLE”版权声明和导航链接，未见隐私政策链接。Hugging Face 数据卡也没有个人信息或数据处理说明。
 
-来源: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) (访问 2026-11-10)
+来源: [1](https://aisle.science/) [2](https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,5 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
-2026-11-12：补记官方网站公布的联系邮箱与 Discord 社区入口。
+2026-11-10：最近复核；2026-11-12：最近复核；2026-12-15：按官方发布页补全 4 个字段。

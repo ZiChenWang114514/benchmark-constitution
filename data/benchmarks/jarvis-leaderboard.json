@@ -200,23 +200,13 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位涵盖 NIST 材料测量实验室与物理测量实验室，12 所高校（多伦多大学、西北大学、普林斯顿大学、西弗吉尼亚大学、得克萨斯农工大学、卡尔斯鲁厄理工学院、马里兰大学帕克分校、伦斯勒理工学院、华盛顿大学圣路易斯分校、普渡大学、伊利诺伊大学厄巴纳香槟分校、弗吉尼亚理工大学），以及橡树岭、洛斯阿拉莫斯、桑迪亚、阿贡等国家实验室和芝加哥大学的 Globus。致谢中另提及德国-加拿大材料加速中心（German-Canadian Materials Acceleration Center）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2306.11688v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -536,15 +526,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.11688",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2306.11688v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -603,23 +589,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2306.11688v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/usnistgov/jarvis_leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -654,186 +639,60 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2306.11688v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/usnistgov/jarvis_leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "kgcnn_coGN",
-          "score": "0.0271",
-          "unit": "eV/atom",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_formation_energy_peratom / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 2,
-          "model": "kgcnn_coNGN",
-          "score": "0.0291",
-          "unit": "eV/atom",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_formation_energy_peratom / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 3,
-          "model": "potnet",
-          "score": "0.0293",
-          "unit": "eV/atom",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_formation_energy_peratom / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "06-02-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 1,
-          "model": "kgcnn_coGN",
-          "score": "0.1219",
-          "unit": "eV",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_bandgap / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 2,
-          "model": "potnet",
-          "score": "0.1246",
-          "unit": "eV",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_bandgap / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "06-02-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 3,
-          "model": "kgcnn_coNGN",
-          "score": "0.1267",
-          "unit": "eV",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_bandgap / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。"
-        },
-        {
-          "rank": 1,
-          "model": "kgcnn_coGN",
-          "score": "0.0262",
-          "unit": "待核实（此任务页未明确每原子归一化）",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_total_energy / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_total_energy/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。 未用formation-energy的eV/atom单位推断total-energy单位。"
-        },
-        {
-          "rank": 2,
-          "model": "kgcnn_coNGN",
-          "score": "0.0273",
-          "unit": "待核实（此任务页未明确每原子归一化）",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_total_energy / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "05-06-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_total_energy/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。 未用formation-energy的eV/atom单位推断total-energy单位。"
-        },
-        {
-          "rank": 3,
-          "model": "potnet",
-          "score": "0.0321",
-          "unit": "待核实（此任务页未明确每原子归一化）",
-          "metric": "MAE（越低越好）",
-          "track": "dft_3d_optb88vdw_total_energy / test",
-          "dataset": "dft_3d",
-          "dataset_total_size": "55713",
-          "source_submitted_label": "06-02-2023",
-          "source_url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_total_energy/",
-          "snapshot_date": "2026-11-08",
-          "note": "Dataset size为数据集规模，不自动等于test样本数；提交日按源标签保留。 未用formation-energy的eV/atom单位推断total-energy单位。"
-        }
-      ],
+      "value": "三个 dft_3d 性质子榜各取 MAE 最小的前三名，按从小到大排列，页面表格未标注单位。形成能（每原子）：kgcnn_coGN（团队 kgcnn，提交标签 05-06-2023）0.0271；kgcnn_coNGN（团队 kgcnn，提交标签 05-06-2023）0.0291；potnet（团队 DIVE@TAMU，提交标签 06-02-2023）0.0293。optb88vdw 带隙：kgcnn_coGN（kgcnn，05-06-2023）0.1219；potnet（DIVE@TAMU，06-02-2023）0.1246；kgcnn_coNGN（kgcnn，05-06-2023）0.1267。optb88vdw 总能：kgcnn_coGN（kgcnn，05-06-2023）0.0262；kgcnn_coNGN（kgcnn，05-06-2023）0.0273；potnet（DIVE@TAMU，06-02-2023）0.0321。读取日为 2026 年 12 月 15 日。",
       "sources": [
         {
           "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_total_energy/",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
-      "value": "直接打开三个性质任务页，按MAE从小到大提取各自前三名；formation energy单位eV/atom与bandgap单位eV可由论文确认，total_energy归一化单位仍待核实，不猜填。三条轨不可合成平台总榜。",
+      "value": "覆盖的是官网 AI 类单性质预测子榜中的三个 dft_3d 任务（形成能、optb88vdw 带隙、optb88vdw 总能）。各页按页面顺序列出全部条目（形成能 16 行、带隙 15 行、总能 14 行），前三名由人工按 MAE 从小到大选出。三个任务都使用 JARVIS-DFT（dft_3d）数据集，各页标注的数据集规模均为 55713，页面未说明测试样本数。页面均未给出 MAE 的单位，总能页也未说明是否按原子归一化。三个子榜不能合成平台总榜，它们只覆盖平台 322 个基准中的一小部分。",
       "sources": [
         {
           "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-08"
+          "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_formation_energy_peratom/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_bandgap/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/AI/SinglePropertyPrediction/dft_3d_optb88vdw_total_energy/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -857,23 +716,22 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2306.11688",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://pages.nist.gov/jarvis_leaderboard/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2306.11688",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/usnistgov/jarvis_leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -968,6 +826,10 @@
       {
         "date": "2026-11-16",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

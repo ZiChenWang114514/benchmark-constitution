@@ -8,7 +8,7 @@ Eight tasks built on experimental data test whether genomic foundation models ca
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Full name**：BEND 2.0 (BENchmark for DNA language models 2.0)
+**Full name**：BEND 2.0（BENchmark for DNA language models 2.0）
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2611.03806v1 (2026-11-02)
+**Paper version**：arXiv:2611.03806v1（2026-11-02）
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
@@ -66,7 +66,7 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Authors**：Andreas Bjerregaard, Rachael DeVries, Dionysia Danai Brilli, Panagiotis Antoniadis, Yan Li, Anders Krogh, Wouter Boomsma, Ole Winther, Frederikke Isa Marin
+**Authors**：Andreas Bjerregaard、Rachael DeVries、Dionysia Danai Brilli、Panagiotis Antoniadis、Yan Li、Anders Krogh、Wouter Boomsma、Ole Winther、Frederikke Isa Marin
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
@@ -98,9 +98,9 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Review process**：Unverified
+**Review process**：The paper describes no external peer review, independent validation or annotation review process. The authors state that they checked the AI-assisted work and accept responsibility for the final manuscript. For leaderboard submissions, maintainers check each model setup and recompute scores from the saved predictions before accepting the submission.
 
-Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) (accessed 2026-12-15)
 
 **Quality control**：Evaluation splits grouped by gene, regulatory element, locus or sequence family; experimental references built from repeat measurements; block bootstrap over biological units for confidence intervals
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) (accessed 2026-12-15)
 
 **Latest data version**：The version described in arXiv:2611.03806v1
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Paper revisions**：v1 (2026-11-02)
+**Paper revisions**：v1（2026-11-02）
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://machinelearninglifescience.github.io/BEND2) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 1: splicing-effect Spearman of 0.650 for AlphaGenome with a linear head, 0.674 for SpliceAI and 0.564 for post-trained NTv3 650M; tissue identification accuracy of 68.6% for AlphaGenome native outputs against 99.0% for the experimental reference
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://machinelearninglifescience.github.io/BEND2) [4](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
+Sources: [1](https://github.com/machinelearninglifescience/BEND2) [2](https://machinelearninglifescience.github.io/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 4 fields from the official release pages.

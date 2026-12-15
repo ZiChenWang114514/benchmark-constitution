@@ -522,11 +522,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2005.00707",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/materialsproject/matbench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://matbench.materialsproject.org/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://docs.materialsproject.org/services/ml-and-ai-applications/matbench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -831,23 +843,26 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2005.00707",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2005.00707",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/materialsproject/matbench/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://matbench.materialsproject.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://docs.materialsproject.org/services/ml-and-ai-applications/matbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -902,11 +917,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方首页提供分类分数审计文件，格式为 JSON，页面上的下载标签为“Download classification score audit (JSON)”。GitHub 仓库的 README 链接了分类指标迁移说明，路径为 docs_src/How To Use/probability-migration.md。arXiv 摘要页注明论文包含正文与补充材料（supplemental info）。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://matbench.materialsproject.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/materialsproject/matbench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2005.00707",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -933,6 +956,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

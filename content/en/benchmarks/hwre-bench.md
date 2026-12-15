@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30422v1 (2026-11-23)
+**Paper version**：arXiv:2611.30422v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
@@ -44,13 +44,13 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) [3](https://huggingface.co/datasets?search=HWRE-Bench) [4](https://github.com/search?q=HWRE-Bench&type=repositories) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 **Paper title**：HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) [3](https://huggingface.co/datasets?search=HWRE-Bench) [4](https://github.com/search?q=HWRE-Bench&type=repositories) (accessed 2026-12-15)
 
 **Latest data version**：The pilot version described in paper v1; the status of a full release is unverified
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 **Results snapshot**：Reported as a pilot: agents built their own layout extractors and audited a sanitized layout as reliably as a netlist, at about 27% more turns. Keyless, equivalence-preserving obfuscation changed neither pass rates nor defect-repair scores. Provider safety filters stopped 16% of one agent's runs on the audit tasks. In a case study, Claude Opus 5.5 wrote, from GDSII alone and in under ten minutes, RTL that matched a sanitized 7 nm softmax accelerator cycle-exactly over more than 250,000 simulated cycles, but under HWRE-Bench rules that task would be rejected because a transcribed netlist also passes equivalence. Table 2 lists valid-run pass rates from 0.00 to 0.80 across conditions.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30422v1) [2](https://github.com/search?q=HWRE-Bench&type=repositories) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：No other public files of the benchmark itself were found beyond the paper. The paper states that the stage annotation rules and extraction scripts have been released for audit, but gives no access address. Appendix A holds the stage annotation rules and Appendix B holds the seed task details, both within the paper. The arXiv page also lists a TeX source and an audio summary for the paper.
 
-Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 12 fields from the official release pages.

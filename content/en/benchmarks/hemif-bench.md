@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://huggingface.co/datasets?search=HEmIF) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
 **Paper title**：HEmIF-Bench: Benchmarking H&E-to-mIF Models Beyond Virtual-Stain Fidelity
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
 **Authors**：Fuxian Zhao, Hyokeun Park (2 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
 **Funders**：Research Grants Council of Hong Kong grants 16103224, 16103625, 16102322, 16100926 and N_HKUST648/24 to Hyokeun Park
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The authors are Fuxian Zhao (Department of Physics, HKUST) and Hyokeun Park (Division of Life Science, HKUST, corresponding author). The paper gives no further description of the authors' professional background.
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
 **Quality control**：Internal encoder features are taken from the deepest pre-decoder bottleneck or final backbone tokens and are scored separately from generated outputs. External CD3 recovery is reported separately to distinguish pixel-level correlation from downstream utility. The authors declare no competing interests.
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper gives no general decontamination procedure. The only overlap handling concerns Immunocto: its 32/4/4 train/validation/test slide split excludes all MIPHEI-ViT training slides from testing, but two test slides overlap the validation set.
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
 **Public and hidden split**：Evaluation is built on eight existing public datasets. The paper does not describe a new hidden split or provide a URL for a unified evaluation package.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：Internal features and generated outputs are evaluated separately, and the segmentation probing heads are route-matched. The five generators each output 3 to 50 markers, and UNI2 serves only as a frozen, encoder-only reference. CD3 recovery is reported separately, and Table 2 notes that GigaTIME was trained on the same organ and subtype as Cell-niches, which is lung adenocarcinoma.
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://huggingface.co/datasets?search=HEmIF) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; the first submission date is 2026-11-15.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) [4](https://huggingface.co/datasets?search=HEmIF) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run. Among generators, foundation-backed MIPHEI-ViT leads on internal features for single-cell classification (0.807 macro-AUROC), dense nuclear segmentation (0.527 macro-F1), TLS/GC segmentation (0.884 macro-F1) and patient survival (0.655 C-index), and reaches Spearman ρ 0.265 on external CD3 recovery from generated outputs. Generated outputs trail internal features by 0.093 mean macro-AUROC in single-cell classification (0.721 vs 0.627) and 0.084 mean macro-F1 in dense nuclear segmentation (0.363 vs 0.279). No generator consistently outperforms frozen UNI2.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 ## Contact
 
-**Public email**：fzhaoai@connect.ust.hk, hkpark@ust.hk
+**Public email**：fzhaoai@connect.ust.hk、hkpark@ust.hk
 
 Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://github.com/search?q=HEmIF-Bench&type=repositories) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 20 fields from the official release pages.

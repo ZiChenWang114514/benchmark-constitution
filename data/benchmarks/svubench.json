@@ -284,40 +284,31 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "论文和数据卡都没有指定维护方。数据集托管在 Hugging Face 账号 yuxuanliang 名下，页面只显示该账号名，没有写明个人或机构身份。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -426,22 +417,14 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -601,22 +584,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "统一协议可能与部分反应式模型的训练分布不匹配，导致有效回复很少。结果依赖每秒2帧与每秒一次作答的设定，以及各模型的默认推理配置。上游视频许可限制再分发，使用者须从原提供者获取底层视频。",
@@ -638,19 +617,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -723,22 +698,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -777,22 +748,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表2报告（Basic 与 Trajectory 平均分）：主动式模型中 MOSS-VL-Realtime-11B 为14.55与9.21，OneStreamer-4B 为13.28与3.53，JoyAI-VL-Interaction 为12.66与9.05，VideoChat3 为11.17与5.50。接口基线 DeepSeek-v4.1-Flash 为8.07与6.85。离线模型中最高为 Qwen3.5-35B-A3B 的8.39与5.11。反应式流模型平均分均低于4。",
@@ -831,76 +798,60 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench/discussions",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -974,22 +925,22 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -1014,6 +965,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

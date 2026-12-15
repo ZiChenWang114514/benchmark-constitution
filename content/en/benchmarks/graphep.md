@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：The paper's acknowledgements name TaccLab and DAWN as the providers of computing resources. The Zenodo record lists Stefania Fresca as a supervisor, with Politecnico di Milano as the affiliation.
+
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (accessed 2026-12-15)
+
+**Authors**：Matteo Baldan、Chiara D’Ercoli、James Rowbottom、Pietro Liò、Stefania Fresca
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Authors**：Matteo Baldan, Chiara D’Ercoli, James Rowbottom, Pietro Liò and Stefania Fresca
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
-
-**Maintainer**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/html/2611.26551v1) [3](https://zenodo.org/records/24085325) [4](https://zenodo.org/records/24085325/files/README.md?download=1) (accessed 2026-12-15)
 
 **Funders**：Horizon Europe projects TROPHY and CHARM (James Rowbottom); National Science Foundation AI Institute in Dynamic Systems (grant 2624398); the National Center for Gene Therapy and Drugs Based on RNA Technology, funded by the European Union Next-Generation EU under Italy’s National Recovery and Resilience Plan (project CN00000041, CUP B93D21010860004, Spoke 2 “Cancer”, supporting Matteo Baldan); computational resources provided by TaccLab and DAWN
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (accessed 2026-12-15)
 
 **Public and hidden split**：A sample-disjoint train, validation and test split (513/146/73) is stored in a frozen manifest; all 20 anatomies appear in every split, so the split is not anatomy-disjoint
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (accessed 2026-12-15)
 
 **Latest data version**：Zenodo v1.2.0 (DOI 10.5281/zenodo.24085325); this release keeps the ten v1.1.0 data shards and the frozen split byte-identical and adds an enrichment archive and the best checkpoint
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: under the full-trajectory benchmark with a budget of at most 4,000 optimiser updates, GAP2 ODE obtains a test mean squared error of 424.8±406.6 mV^2, a mean absolute error of 10.21±4.62 mV and a local-activation-time error of 103.2±124.5 ms; HGT-Lag leads on recovery morphology with an APD90 error of 375.9±130.0 ms and a repolarisation-time error of 291.2±115.4 ms. The local message-passing baseline GATv2 has a mean absolute error of 35.33±4.29 mV. Figures are author-reported means ± sample standard deviations over 73 held-out simulations
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://zenodo.org/records/24085325) [3](https://neurips.cc/virtual/2026/162340) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://zenodo.org/records/24085325) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The Zenodo v1.2.0 record includes a README.md covering download, extraction, verification and GAP2ODE checkpoint replay, plus a zenodo_package_manifest.json file list. It also includes the GAP2ODE best checkpoint graphep-lv-v1.2.0-gap2ode-best_model.pt, the replay archive graphep-lv-v1.2.0-gap2ode-replay.tar and the v1.1.0 source archive graphep-lv-v1.1.0-source.tar, together with two figures (geometry and heatmap) in PDF, PNG and SVG, six files in total. The README says audit reports, the frozen split and a replacement manifest also accompany the release, but gives no filenames.
 
-Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
+Sources: [1](https://zenodo.org/records/24085325) [2](https://zenodo.org/records/24085325/files/README.md?download=1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.29934v1 (2026-11-23)
+**Paper version**：arXiv:2611.29934v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
+
+**Authors**：Zhixing Cao、Yusen Peng
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Authors**：Zhixing Cao, Yusen Peng
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
-
-**Maintainer**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 **Funders**：The paper states that no funding was received for conducting this study, and that the authors have no relevant financial or non-financial interests to disclose
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 **Comparability note**：Although Qwen3-VL-8B and GPT-4o lead Table 3, their holistic performance is not statistically significant from Qwen3-VL-4B and MedGemma-27B. At the same parameter scale, general-purpose models outperform medical-domain models in every modality, so overall accuracy or a domain-finetuning label alone should not be used for comparison
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 **Results snapshot**：Table 3 in the paper reports the highest overall accuracy of 72.9% for Qwen3-VL-8B, followed by 70.2% for GPT-4o and 64.2% for Qwen3-VL-4B. Qwen3-VL-8B leads on CT, MRI, chest X-ray and ECG at 72.1%, 82.0%, 77.1% and 64.5%, while GPT-4o has the highest pathology accuracy at 69.6%. By question type, modality-mismatch questions have the highest mean accuracy at 64.8%, baseline questions 51.3%, incorrect-premise questions 45.9%, and false-suggestion questions the lowest at 15.8%, with even the best model, Qwen3-VL-8B, reaching only 38.0%. On average ranks across 20 tasks, Qwen3-VL-8B and GPT-4o lead, but their holistic performance is not statistically significant from Qwen3-VL-4B and MedGemma-27B. These figures are the authors' own runs
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) [3](https://api.github.com/search/repositories?q=%22Multi-Med%22+VLM+medical+hallucination) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/pdf/2611.29934) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29934) [2](https://arxiv.org/html/2611.29934v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

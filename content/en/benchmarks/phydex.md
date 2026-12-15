@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Section**：Robotics and embodied AI
+**Section**：机器人与具身
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
@@ -40,13 +40,13 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Code**：Unverified
+**Code**：The official code is the GitHub repository voanhhao3830/PhyDEX, which the project page links to. The README states that this release covers simulated tasks and automatic data generation. The code is built on Isaac Sim, Isaac Lab, RoboCasa, GraspGen-X, cuRobo, and LeRobot.
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://uark-aicv.github.io/PhyDEX/) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：The dataset is hosted on Hugging Face at https://huggingface.co/datasets/haov3830/PhyDEX, and both the project page and the GitHub README point to it. The dataset card has not been filled in yet. The page lists about 35.4k episodes at 10 fps with 3 cameras, and the videos use AV1 encoding at 352×256. The paper states that successful trajectories are saved in the LeRobot standard format.
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/datasets/haov3830/PhyDEX) [2](https://github.com/voanhhao3830/PhyDEX) [3](https://arxiv.org/html/2611.26565) (accessed 2026-12-15)
 
 **Homepage**：The paper gives the project page https://uark-aicv.github.io/PhyDEX/
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The page does not name a maintainer. The code repository is owned by the GitHub account voanhhao3830, and the dataset is owned by the Hugging Face personal account haov3830.
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://huggingface.co/datasets/haov3830/PhyDEX) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/html/2611.26565) [3](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -132,9 +132,9 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26565) [2](https://huggingface.co/datasets/haov3830/PhyDEX) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://arxiv.org/html/2611.26565) (accessed 2026-12-15)
 
 **Comparability note**：The project page given in the paper, https://uark-aicv.github.io/PhyDEX/, returned 404 on 2026-11-22, and related GitHub probes also returned 404, so official code and data URLs are unverified; the abstract says success rates below 3% and the introduction also mentions below 10%, while the main table’s overall averages are 0.9%, 0.2% and 2.4%, so quoted figures should cite the source table
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://uark-aicv.github.io/PhyDEX/) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26565) [2](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) [3](https://huggingface.co/datasets/haov3830/PhyDEX) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://uark-aicv.github.io/PhyDEX/) [3](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：The code repository at https://github.com/voanhhao3830/PhyDEX has an Issues page, which currently lists no open issues. The README does not explain how to file an issue or start a discussion.
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://github.com/voanhhao3830/PhyDEX/issues) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, arXiv provides a TeX source archive at https://arxiv.org/src/2611.26565 and an HTML version at https://arxiv.org/html/2611.26565v1. The project page and the GitHub README each provide a BibTeX citation entry.
 
-Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/html/2611.26565v1) [3](https://uark-aicv.github.io/PhyDEX/) [4](https://github.com/voanhhao3830/PhyDEX) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 13 fields from the official release pages.

@@ -30,19 +30,18 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv record is v1, submitted 2026-11-07. The Julius post is dated Nov 5, 2026 and its leaderboard, as read on 2026-12-13, includes later models. Neither page labels a dataset version such as v1.1."
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v1, submitted 2026-11-07",
@@ -114,34 +113,36 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2611.10926",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     },
     "official_homepage": {
       "value": "https://www.juliusresearch.ai/blog/deep-finance",
@@ -182,15 +183,17 @@
       "note": "The post byline is Julius Research. The paper thanks the Julius Research team. Author affiliations beyond that correspondence address were not on the pages read."
     },
     "partners": {
-      "value": "待核实",
+      "value": "页面未把下列机构称为合作方或赞助方。页面写明，任务由来自 J.P. Morgan、UBS、Evercore 等机构的私募股权和投资银行专业人士编写并审阅，并有来自 Harvard Business School、Wharton 和 Columbia Business School 的人员参与。",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "The paper says tasks were composed and reviewed by professionals from firms such as J.P. Morgan, UBS, and Evercore, and from Harvard Business School, Wharton, and Columbia Business School. It does not call those organizations partners."
+      ]
     },
     "authors": {
       "value": "Drew Hahn, Tyler Shibata, Jackson Grove, Rahul Sonwalkar",
@@ -203,34 +206,27 @@
       "note": "The arXiv HTML says all contributors contributed equally. Correspondence: research@julius.ai."
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "页面写明 DeepFinance 由 Julius Research 构建，它是位于旧金山、专注于应用人工智能的研究实验室。页面署名为 Julius Research，联系邮箱为 research@julius.ai。",
       "sources": [
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
-        },
-        {
-          "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -291,15 +287,17 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "页面没有描述专门的去污染流程。页面称，许多评测会切断智能体的网络访问以免其查到答案，而 DeepFinance 不需要这样做。运行环境中几乎所有原生工具（包括网页搜索）均已开放，每次运行都有独立沙箱，答案和评分细则存放在相互隔离的评分环境中。",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      ]
     }
   },
   "data_format": {
@@ -331,15 +329,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The pages read describe English-language deal documents. They do not state a language list."
+      "status": "未公开"
     },
     "difficulty": {
       "value": "The paper calls the tasks ultra long-horizon and says a human professional takes 20 to 30 hours, with a reported average of 27.1 hours.",
@@ -351,19 +352,18 @@
       ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     }
   },
   "evaluation": {
@@ -395,19 +395,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "The arXiv v1 leaderboard and the Julius post's later leaderboard are different snapshots. arXiv v1, submitted 2026-11-07, reports GPT-6 Astra (max) at 57.6% among 22 configurations and does not include GPT-6.3 Astra. On 2026-12-13 the Julius post listed GPT-6.3 Astra (max) first at 64.7%, with a 95% interval of 54.7% to 74.7%. OpenAI's launch post reports the same 64.7% figure with a cost of $5.99 per task. Do not merge the November paper board with the later board.",
@@ -429,36 +428,31 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-12-13",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
-        },
-        {
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "url": "https://arxiv.org/html/2611.10926",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": "arXiv HTML shows v1 submitted 2026-11-07. No later arXiv version was listed on that page.",
@@ -470,41 +464,42 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The later leaderboard's top score on 2026-12-13 was 64.7%. The page does not call the benchmark saturated."
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
-        }
-      ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
-    },
-    "derivatives": {
-      "value": "待核实",
-      "sources": [
-        {
-          "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
+    },
+    "derivatives": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2611.10926",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.juliusresearch.ai/blog/deep-finance",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -531,15 +526,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方网站 BenchLM 的 DeepFinance 页面。页面注明内容改编自 arXiv v1 论文的表 2 和表 3，采用 CC BY 4.0 许可，列出 22 个配置，首位为 GPT-6 Astra (max)，得分 57.6%。页面明确说明这份数据不是 Julius 网站上的新版排行榜。",
       "sources": [
         {
-          "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "url": "https://benchlm.ai/benchmarks/deepfinance",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "OpenAI's launch post reports one DeepFinance number. It is not a separate leaderboard."
+      ]
     },
     "results": {
       "value": "Julius Research post, read 2026-12-13: 1 GPT-6.3 Astra (max) 64.7% (95% interval 54.7–74.7%); 2 Claude Fable 5.2 (max) 62.0% (51.5–72.7%); 3 GPT-6.2 Astra (max) 61.4% (51.6–71.5%); 4 GPT-6 Astra (max) 57.6% (49.5–66.2%). arXiv v1 reports a different, earlier board whose best configuration is GPT-6 Astra (max) at 57.6%.",
@@ -579,41 +572,41 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/html/2611.10926",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "页面链接了两个 X 账号，分别是 @JuliusAI 和 @0interestrates，并写明关注这两个账号可以获得新结果。",
       "sources": [
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.juliusresearch.ai/blog/deep-finance",
-          "accessed": "2026-12-13"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.10926",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "The arXiv HTML and the Julius Research post, as read on 2026-12-13, did not state this."
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -685,6 +678,10 @@
       {
         "date": "2026-12-13",
         "change": "Added the dossier from the Julius Research post and arXiv:2611.10926. Code and dataset URLs were not on the pages read."
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 18 个字段"
       }
     ],
     "sources": [

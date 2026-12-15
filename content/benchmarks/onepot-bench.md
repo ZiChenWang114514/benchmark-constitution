@@ -32,9 +32,9 @@
 
 来源: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (访问 2026-11-10)
 
-**许可证**：待核实
+**许可证**：官方博客、基准结果页和 arXiv 摘要页都没有写明基准或数据的许可证。arXiv 摘要页标注的是论文本身的 arXiv 非独占分发许可证 1.0。官方 GitHub 组织和 Hugging Face 用户页目前都没有公开仓库或数据集。
 
-来源: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.02595) [2](https://www.onepot.ai/blog/onepot-bench-0) [3](https://www.onepot.ai/benchmarks) [4](https://github.com/onepot-ai) [5](https://huggingface.co/onepot) (访问 2026-12-15)
 
 **论文或技术报告**：https://arxiv.org/abs/2608.02595
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.02595) [2](https://www.onepot.ai/blog/onepot-bench-0) [3](https://www.onepot.ai/benchmarks) [4](https://github.com/onepot-ai) [5](https://huggingface.co/onepot) (访问 2026-12-15)
 
 **最新数据版本**：onepot-Bench 0（arXiv:2608.02595v1；博客 2026-08-04）。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 1 个字段。

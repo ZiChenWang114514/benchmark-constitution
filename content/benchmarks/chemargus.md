@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (访问 2026-12-15)
 
 **作者**：同等贡献作者 Hanyao Guo、Mo Cui、Zihan Tan、Leixin Sun；项目负责人 Mo Cui、Yichun Wang、Yinan Shen、Guojun Zhu；通讯作者 Mang Ye、Guancheng Wan；其余作者包括 Jia Jiang、Erhao Chen、Zui Chen、Wenzhe Gao、Zhihao Yu、Qijun Wang、Yetian Zhu、Jiande Chen、Chuhang Pei、Yao Jiang、Yichen Fan、Pinhan Wang、Xiaorui Pan、Qianyi Zhu、Yang Liu
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-11
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (访问 2026-12-15)
 
 **最新数据版本**：公开数据与 arXiv:2610.20012v1 及 Hugging Face 仓库对应；官方榜快照标注为2026年9月
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://arxiv.org/html/2610.20012) [2](https://github.com/CosmosMind-ai/ChemArgus) [3](https://huggingface.co/datasets/CosmosMind/ChemArgus) [4](https://www.cosmosmind.ai/leaderboard/chemargus) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://www.cosmosmind.ai/leaderboard/chemargus) [2](https://huggingface.co/datasets/CosmosMind/ChemArgus) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://arxiv.org/abs/2610.20012) (访问 2026-12-15)
 
 **结果快照**：官方榜与论文表2快照（归一化评分量表得分，百分数，标注为2026年9月）。多模态：Claude Opus 5 整题53.8、顺序承接59.4、脚手架64.9；Gemini 3.8 Flash 为48.5、58.5、60.3；Grok 4.6 为33.8、41.8、45.5；GPT-5.6-Sol 为23.2、28.8、30.4。纯文本：Claude Opus 5 为61.5、61.7、61.7，为该输入方式下最高。文本加阅读器：GLM-5.2 整题52.0，为该方式下最高。上述 Claude 分数被官方标明为临时前缀，Gemini 与 Grok 为子集结果
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方主页页脚列出两个账号：GitHub 组织页 https://github.com/CosmosMind-ai，以及小红书主页 https://www.xiaohongshu.com/user/profile/6a9a59890000000013023404。主页导航与页脚中没有 X、LinkedIn、YouTube、微信、微博或 Discord 等其他社交账号的链接。
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://www.cosmosmind.ai/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-11-11)
+来源: [1](https://www.cosmosmind.ai/) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://huggingface.co/datasets/CosmosMind/ChemArgus) [4](https://github.com/CosmosMind-ai/ChemArgus) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-11：初次收录
+2026-11-11：最近复核；2026-12-15：按官方发布页补全 6 个字段。

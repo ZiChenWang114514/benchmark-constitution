@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.28194v1 (2026-11-20)
+**Paper version**：arXiv:2611.28194v1（2026-11-20）
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper, the README and the official homepage name no maintainer. The Hugging Face organization page lists two members, with usernames yiyangz (display name Yiyang Zhao) and andrzejnovak.
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (accessed 2026-12-15)
 
 **Funders**：National Science Foundation Cooperative Agreement PHY-2019786 (NSF AI Institute for Artificial Intelligence and Fundamental Interactions). A. Novák, E. Moreno and P. Harris are also supported by the NSF-funded A3D3 Institute (NSF-PHY-2117997), a DOE Early Career award and a DOE Genesis award. D. Garcia is supported by Swiss National Science Foundation Postdoc.Mobility Fellowship 235361. V. Bresó-Pla acknowledges a Real Colegio Complutense at Harvard University Postdoctoral Research Fellowship. M. Kagan and J. Krupa are supported by the US Department of Energy under Grant DE-AC02-76SF00515. L. Heinrich is supported by the Excellence Cluster ORIGINS, funded by the Deutsche Forschungsgemeinschaft
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (accessed 2026-12-15)
 
 **Public and hidden split**：The public world of every task is released with the benchmark; the sealed worlds used for the results are not
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (accessed 2026-12-15)
 
 **Latest data version**：The official homepage labels the release v0.1, matching the tasks in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The official homepage, the paper and the Hugging Face organization page list no published derivative benchmark. The conclusions say the benchmark can be extended to calibrations of other physics objects and to other experiments, such as ATLAS, LHCb, neutrino detectors and gravitational waves. The paper also leaves testing more involved frameworks such as JFC to future work. The GitHub repository page shows 2 forks, and the official sources do not describe them.
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28194) [2](https://hep-ex-bench.github.io/) [3](https://huggingface.co/hep-ex-bench) [4](https://github.com/hep-ex-bench/hep-ex-bench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28194) [2](https://hep-ex-bench.github.io/) [3](https://github.com/hep-ex-bench/hep-ex-bench) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: at the time of writing, the best-performing model, Gemini 4 Argon, reaches 60% ± 8 of the expert reference score on average, ahead of GPT 6 Astra at 38% ± 4 and Claude Opus 5.5 at 31% ± 3; GPT 6.1 Sol scores 27% ± 3. On JETCALIB, six Gemini 4 Argon sessions score above the reference; on the other three tasks, no session reaches it. DeepSeek V4.1 Flash is the only open-weight model that reliably delivers working analyses, although 29 of its 36 sessions score below 10% of the reference. These figures are the authors' own runs
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The GitHub repository has an Issues page, which currently shows no open issues. The README and the paper do not explain how to submit questions or start discussions, and the repository has no Discussions page.
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://github.com/hep-ex-bench/hep-ex-bench/issues) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://arxiv.org/html/2611.28194) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://hep-ex-bench.github.io/) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://huggingface.co/hep-ex-bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (accessed 2026-11-25)
+Sources: [1](https://hep-ex-bench.github.io/) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://huggingface.co/hep-ex-bench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 7 fields from the official release pages.

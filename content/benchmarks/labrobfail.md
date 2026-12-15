@@ -32,9 +32,9 @@
 
 来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
 
-**许可证**：待核实
+**许可证**：论文页面标注的许可为 arXiv.org perpetual non-exclusive license（非独占永久分发许可），只适用于论文本身。GitHub 仓库 README 只写明项目遵循仓库中的许可证文件（如存在 LICENSE），仓库根目录未见 LICENSE 文件，因此没有数据或代码的许可证声明。
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) (访问 2026-12-15)
 
 **论文或技术报告**：https://arxiv.org/abs/2607.23704
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) [3](https://github.com/Su-ISE-2001/LabRobFail) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -98,17 +98,17 @@
 
 来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
 
-**审核流程**：待核实
+**审核流程**：LabRobFail-Sim 的语义标注由 GPT-5.4 完成，原因是时序与语义标签的人工标注在规模上不可行，标注随后经规则过滤与人工抽检验证。附录 A 写明，对剩余标注随机抽取一部分进行人工检查，未通过检查的问答对会重新生成；规则过滤还会检查答案是否与仿真真值元数据一致。论文未报告抽检比例、错误率或标注者一致性。arXiv 页面的评论栏标注为“Under review”。
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) (访问 2026-12-15)
 
 **质量控制**：自动化失效注入生成带标注轨迹，并平衡成功执行与多样失效模式。
 
 来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) [3](https://github.com/Su-ISE-2001/LabRobFail) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) (访问 2026-12-15)
 
 **最新数据版本**：论文报告 LabRobFail-Data / Bench（arXiv:2607.23704v2）。
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：论文未公开去污染步骤，也没有说明与被评测模型预训练数据的重叠检查。论文在结论与局限部分指出，训练完全依赖合成数据，对真实部署存在视觉域差距。论文还指出，组合分布偏移下的鲁棒性仍是开放问题，附录 C 提到部分语义输出无法直接映射为底层机器人动作。
 
-来源: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2607.23704) (访问 2026-12-15)
 
 **衍生基准**：可对照 AISLE、LabRobotBench、SciHorizon-eLab、BioLab Bench、LabOPBench。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 5 个字段。

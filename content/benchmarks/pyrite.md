@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**官方主页**：待核实
+**官方主页**：NeurIPS 2026 会议页面把 OpenReview 论坛页列为项目页：https://openreview.net/forum?id=1D1zTveOCw。论文页面与 GitHub 仓库都未列出独立的项目主页。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://neurips.cc/virtual/2026/172672) [2](https://arxiv.org/abs/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
 **论文题名**：Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents
 
@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) [3](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -102,13 +102,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**质量控制**：待核实
+**质量控制**：每个构象按配体 RMSD、lDDT-PLI 与相互作用召回率分为 GOOD、MAYBE、BAD 三类，每对至少含一个 GOOD 构象。论文附录 A 列出九条筛选条件，包括真值配体密度支持度低于 0.75 RSCC、GOOD 构象密度低于 0.50、两构象密度差小于 0.10、ROCS 重叠大于 1.5、缺少配位离子、蛋白 Cα RMSD 大于 10 Å、配体 RMSD 小于 1.0 Å、位移原子数过少，以及类药性不达标（QED、分子量、可旋转键、简单烷烃）。精选子集的每对由专家标注两次。数据卡另称用 PoseBusters 与 Mogul 扭转角、环分析检查构象有效性，并只保留 2Fo-Fc 密度图可用的条目。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
-**去污染**：待核实
+**去污染**：以 2021 年 9 月 30 日这一 AlphaFold3 训练截止时间为界。论文将该日之前发布的数据留作训练（用于 GRPO 与逻辑回归），并称智能体评测只使用 AF3 之后的子集；人类专家另在 AF3 之前的精选子集上作过评测。论文还指出 AF3 之前与之后的结构之间可能存在分布偏移。数据卡另列出了基线在 AF3 之前子集上的结果。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**语言**：待核实
+**语言**：数据卡称该项不适用。Hugging Face 的模态标签为文本，但数据为化学与结构信息，卡片未描述任何自然语言。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：按 pair_kind 字段分为两类：Easy 为 GOOD 与 BAD 配对（good_bad），Hard 为 GOOD 与 MAYBE 配对（good_maybe）。论文称专家在两类上的准确率差异显著。GitHub 仓库称 curated 子集为较难的手工筛选子集，random 子集为另一组。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) [3](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文重点使用三个子集：pre-AF3 curated（485 对、121 个结构，留作训练数据，只报告人类准确率）；post-AF3 all（484 对、90 个结构）；post-AF3 curated（265 对、56 个结构，含人工标注，是唯一可直接比较智能体与专家的子集）。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：PyriteReasoner 比较五种输入消融设置：原始坐标；相互作用加坐标；完整 PyriteRep 加坐标；去掉坐标的 PyriteRep；以及按 Tanimoto 相似度检索的两个 AF3 之前示例作为上下文。PyriteFeaturizer 比较仅代码、加入蛋白 LLM 子调用、加入构象 LLM 子调用（Qwen3.5-9B）三种设置，并与普通逻辑回归基线对照。论文称示例提示词见附录 C。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://github.com/genesistherapeutics/pyrite) [2](https://github.com/genesistherapeutics/pyrite/tree/main) [3](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：构象来自作者的专有共折叠模型，无法用公开工具重新生成。专家与语言模型获得的信息不同：专家看到 MM-GBSA 分数与 Mogul 异常扭转角数量，语言模型看到完整的 29 项 PyriteRep 特征。人类结果只在精选子集上报告，智能体只在 AF3 之后的子集上评测，因此只有 AF3 之后的精选子集可以直接比较。论文称该基准衡量两两比较，不等同于整体排序；数据卡提醒晶体派生列只能用于标注与分析。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://neurips.cc/virtual/2026/172672) [2](https://arxiv.org/abs/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：数据文件名标注为 v6.1，对应 pyrite_v6.1_curated 与 pyrite_v6.1_random 两组文件。GitHub 仓库的数据目录同时包含这两组文件。Hugging Face 数据卡只列出 curated 文件与基线预测文件，未提供版本说明或更新记录。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://github.com/genesistherapeutics/pyrite) [2](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-10 18:56:32 UTC。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) [3](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14511) [2](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
 **结果快照**：论文作者自测。直接以文本化学推理排序的 PyriteReasoner 准确率最高 67%；结合代码描述符与语言模型子调用特征的 PyriteFeaturizer 最高 74%，为本基准最佳。在 post-AF3 curated 子集上，普通逻辑回归的平均单构象准确率为 64%，超过 Sonnet 5 与 GPT-5.6-sol，但低于最强的 Opus 4.8。GRPO 训练可使开放权重模型达到或超过闭源前沿模型。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.14511) [2](https://neurips.cc/virtual/2026/172672) [3](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://github.com/genesistherapeutics/pyrite) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，GitHub 仓库还提供 LICENSE 许可文件和离线查看器 viewer.html。查看器默认隐藏真值，点击“Show ground truth”开关后显示答案，并把晶体配体以绿色叠加显示。Hugging Face 数据集另提供基线预测文件 pyrite_grpo_predictions.csv 与 .parquet。arXiv 另提供 TeX 源码包。
 
-来源: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (访问 2026-11-16)
+来源: [1](https://github.com/genesistherapeutics/pyrite) [2](https://huggingface.co/datasets/genesisml/pyrite) [3](https://arxiv.org/abs/2611.14511) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-16：初次收录。
+2026-11-16：最近复核；2026-12-15：按官方发布页补全 17 个字段。

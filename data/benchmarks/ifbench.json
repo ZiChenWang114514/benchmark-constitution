@@ -155,15 +155,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2507.02833",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/allenai/IFBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -376,15 +379,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2507.02833",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/allenai/IFBench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -494,79 +497,21 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Grok 4.3 (Medium)",
-          "score": "83.3",
-          "metric": "pass@1 (%)",
-          "track": "AA独立294题，规则验证pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/ifbench",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Grok 4.20 0309 (Reasoning)",
-          "score": "82.9",
-          "metric": "pass@1 (%)",
-          "track": "AA独立294题，规则验证pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/ifbench",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "MiniMax-M3",
-          "score": "82.9",
-          "metric": "pass@1 (%)",
-          "track": "AA独立294题，规则验证pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/ifbench",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "IF-RLVR qwen2.5 7b",
-          "score": "53.7",
-          "metric": "prompt-level loose accuracy (%)",
-          "track": "作者论文表3，原始300题，prompt-level loose",
-          "source_url": "https://arxiv.org/pdf/2507.02833",
-          "result_type": "历史论文；表3列出模型子集内排序",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "IF-RLVR TULU-DPO 8b",
-          "score": "44.6",
-          "metric": "prompt-level loose accuracy (%)",
-          "track": "作者论文表3，原始300题，prompt-level loose",
-          "source_url": "https://arxiv.org/pdf/2507.02833",
-          "result_type": "历史论文；表3列出模型子集内排序",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "TULU",
-          "score": "28.9",
-          "metric": "prompt-level loose accuracy (%)",
-          "track": "作者论文表3，原始300题，prompt-level loose",
-          "source_url": "https://arxiv.org/pdf/2507.02833",
-          "result_type": "历史论文；表3列出模型子集内排序",
-          "snapshot_date": "2026-11-08"
-        }
-      ],
+      "value": "Artificial Analysis 评测页的 IFBench 最高分表列出前三名：Grok 4.3 (Medium) 为 83.3%，Grok 4.20 0309 (Reasoning) 与 MiniMax-M3 均为 82.9%。该页面未给出数据更新日期、题数、重复次数，也没有给出评分指标的正式定义。作者论文表 3 的标题为“Model performances on different benchmarks”，表中未标注指标，IFBench 一列依次为 Tülu-sft 20.7、Tülu-DPO 25.5、Tülu 28.9、IF-RLVR Tülu-DPO 8b 44.6、IF-RLVR qwen2.5 7b 53.7，该表没有排名列。Hugging Face 数据集页面的 Prompt Level Loose 榜单显示 30 个模型中的前 10 个，前三名为 Qwen/Qwen3.8-2.4T-A95B 82.8、Aleph-Alpha/Bienenelfe-1.1 82.7、FINAL-Bench/Darwin-180B-RSI-R3 81.33（带星号，页面未作说明），页面未逐条标注官方或第三方。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/ifbench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2507.02833",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2507.02833v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/IFBench_test",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "AA294题与原论文300题分轨；HF自动模型成绩来自第三方模型卡，不作为作者维护实时总榜；不混淆83种软件验证器与58种OOD测试约束。",
@@ -608,26 +553,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://github.com/allenai/IFBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2507.02833",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/IFBench_test",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://github.com/allenai/IFBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2507.02833",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/IFBench_test",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -705,6 +664,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

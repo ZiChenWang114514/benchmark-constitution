@@ -403,15 +403,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2502.01100",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/WildEval/ZeroEval/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/zebralogic",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -522,15 +518,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "llm-stats.com 上的 ZebraLogic 榜单（https://llm-stats.com/benchmarks/zebralogic）是第三方聚合榜，收录9个模型。全部9条结果均为厂商自报，没有已验证结果，页面状态为未验证，并标注最近更新为2026年12月15日。榜首为 Qwen3 VL 235B A22B Thinking，分数0.973。该榜只作补充，不等同官方榜单。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2502.01100",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/zebralogic",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认AA/Epoch/LMArena有单独追踪该精确版本的可读榜；下列研究/厂商表仅补充，不冒充二级榜"
+      ]
     },
     "results": {
       "value": [
@@ -8818,26 +8812,48 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.01100",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/WildEval/ZeroEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/WildEval/ZebraLogic",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/blog/yuchenlin/zebra-logic",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.01100",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/WildEval/ZeroEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/WildEval/ZebraLogic",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/blog/yuchenlin/zebra-logic",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -8888,14 +8904,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文和代码仓库外，还有三类相关文件。第一是第一作者 Bill Yuchen Lin 于2024年7月27日在 Hugging Face 发布的博客，介绍1000题、2到6规格且每种尺寸40题，博文未声明许可证。第二是 ZeroEval 仓库中的 result_dirs/zebra-grid.summary.md 汇总表，共69行结果，是官方排行表的作者仓库来源。第三是 Ai2 在 Hugging Face 上的镜像数据集 allenai/ZebraLogicBench，含 grid_mode 1k 行和 mc_mode 3.26k 行，数据卡正文为空。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/blog/yuchenlin/zebra-logic",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/WildEval/ZeroEval/main/result_dirs/zebra-grid.summary.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/ZebraLogicBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -8911,6 +8934,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

@@ -239,26 +239,26 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25066v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "DVBench: End-to-End Benchmark for Real-World UVM Design Verification Agents",
@@ -347,48 +347,43 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "GitHub 仓库挂在账号 JiaruQian 下，Hugging Face 数据集挂在账号 qianjiaru 下。GitHub 与 Hugging Face 两处页面，以及仓库内的 maintainer/README.md，都没有列出维护者名单或所属机构，仓库的贡献者栏也为空。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25066v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -779,23 +774,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25066v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -884,26 +879,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25066",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -929,48 +920,40 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表1在95个任务上报告：Codex加GPT-6 Astra 总体成功率21.05%，为最高，杀死全部10个突变体的比例为55.79%；Codex加GPT-6.1 Sol 为20.00%；Claude Code加GPT-6 Astra 为18.95%；Claude Code加Claude Opus 5.5 为16.84%。这些数字均为作者自测",
@@ -1059,48 +1042,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1190,26 +1157,25 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，仓库 docs 目录下有 BENCHMARK.md、BUILTIN_BACKEND.md、DATA_ISOLATION.md、EVALUATION_RETEST.md、GITHUB.md、RELEASE_V1.md、RUNTIME.md 与 level-review.json，仓库还有评测服务实现与维护指南 maintainer/README.md。README 的延伸阅读另列有 docs/TASK_REVISIONS.md。仓库另有数据与配置文件 catalog.json、task-id-map.json 与 examples/ssh.json，以及 questions 目录下的题目。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25066",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/JiaruQian/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench/tree/main/docs",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/qianjiaru/DVBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1238,6 +1204,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

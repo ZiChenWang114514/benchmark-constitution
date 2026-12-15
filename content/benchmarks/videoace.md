@@ -40,17 +40,17 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://huggingface.co/datasets?search=VideoACE) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
 **论文题名**：VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions
 
@@ -62,21 +62,21 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
 **作者**：Luoyuan Zhang、Xuanyu Zheng、Yancheng Long、Haoyang Xu、Bin Wen、Tingting Gao；四人标注为共同贡献，通讯作者为Xuanyu Zheng与Bin Wen，项目负责人为Xuanyu Zheng。Zhang的工作完成于在KlingAI实习期间
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -150,9 +150,9 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (访问 2026-12-15)
 
 **可比性说明**：共享工具接口相同，但模型从交互中获得的收益差异很大。题干中的时间指称在单次与自主工具设置中保留，在模拟器任务产物中被改写。论文还构造了一组针对同一100个源视频、覆盖更宽问题的对照集vanilla，用于说明题目设计如何改变所需证据，不算主榜
 
@@ -160,9 +160,9 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，文内日期为2026年11月18日
 
@@ -190,13 +190,13 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
 **结果快照**：论文表2报告五个模型在全部1,000题上的结果：Gemini 4 Argon 单次80.8%、工具使用88.1%，增益7.3个百分点；Gemini 3.8 Flash 为75.4%与86.4%，增益11.0；Gemini 3.6 Flash 为65.6%与79.8%，增益14.2，为最大增益；Qwen3.8-Flash 为63.5%与76.2%，增益12.7；Qwen3.7-Flash 为56.3%与59.3%，增益3.0。在工具加反馈设置中，Gemini 4 Argon 由84.8%升至终回87.1%。这些数字均为作者自测
 
@@ -208,21 +208,21 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ VideoACE 用100个高帧率视频上的1,000道细粒度动作选择题，比较
 
 来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，arXiv 页面另提供 TeX 源码包，地址为 https://arxiv.org/src/2611.24184。未找到其他原始文件。
 
-来源: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24184) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 14 个字段。

@@ -146,15 +146,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢部分感谢 Surge AI 团队承担 GSM8K 的数据收集工作，正文称 Surge AI 是 NLP 数据标注平台，用于扩大收集规模。附录说明，最初约一千道题由通过 Upwork 招募的自由职业者完成，之后再交由 Surge AI 扩展。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2110.14168v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "仅确认论文署名机构，不将所有署名单位自动认定为正式合作方"
+      ]
     },
     "authors": {
       "value": [
@@ -188,15 +186,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2110.14168v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未逐项核实论文致谢及当前运营资助；机构归属不等于资金来源"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -383,11 +384,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2110.14168v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -428,19 +429,22 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2110.14168v2",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/grade-school-math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/blog/grade-school-math/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "是否饱和依赖具体split、工具和协议；下方分数仅为限定来源快照，不作整体饱和或SOTA判断"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "仓库注明示例模型解答中的旧计算器曾有约1%失败，代码已修复但示例未重生成；这是历史样例问题非当前整体标签错率。",
@@ -476,26 +480,31 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/grade-school-math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2110.14168v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gsm8k",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未确认独立持续更新的官方榜；论文实验不冒充官方实时榜"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "llm-stats 的 GSM8k 榜单页（https://llm-stats.com/benchmarks/gsm8k）收录 49 个模型，前三名为 MiMo-V2.5-Pro 0.996、Kimi K2 Instruct 0.973 和 o1 0.971。页面标注全部结果为自报且未验证，未注明评测划分与协议，因此分数不宜与其他来源直接比较。页面显示最近更新为 2026 年 12 月 15 日。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/gsm8k",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认AA/Epoch/LMArena有单独追踪该精确版本的可读榜；下列研究/厂商表仅补充，不冒充二级榜"
+      ]
     },
     "results": {
       "value": [
@@ -592,26 +601,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/blog/grade-school-math/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/grade-school-math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gsm8k",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2110.14168",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/grade-school-math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/gsm8k",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/blog/grade-school-math/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -662,14 +685,17 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方仓库提供 train.jsonl 与 test.jsonl 两个主数据文件、对应的 Socratic 版本文件、example_model_solutions.jsonl 示例模型解答，以及计算器、判分和采样等辅助脚本。OpenAI 另于 2021 年 10 月 29 日发布博客文章“Solving math word problems”。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/grade-school-math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/blog/grade-school-math/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -685,6 +711,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

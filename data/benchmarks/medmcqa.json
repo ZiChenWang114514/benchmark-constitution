@@ -22,15 +22,26 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v1（2022-03-28 03:59:16 ）；CHIL 2022 / PMLR174, pp248–260为正式发表书目信息。",
@@ -150,15 +161,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2203.14371v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -183,15 +205,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2203.14371v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v174/pal22a.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -398,27 +435,47 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2203.14371",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "原始MedMCQA当前HF default配置：train182822、test6150、validation4183；精确语义版本号待核实。当前卡与原GitHub README的valid/test标签冲突已记录。",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2203.14371",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -484,15 +541,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2203.14371v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -515,307 +583,38 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "README 与 Hugging Face 数据卡都把 Papers with Code 页面 https://paperswithcode.com/dataset/medmcqa 列为榜单入口。该地址现在以 302 跳转到 Hugging Face 上的 https://huggingface.co/datasets/openlifescienceai/medmcqa，这个数据卡的“Supported Tasks and Leaderboards”一节没有列出任何模型、分数、指标或日期。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://paperswithcode.com/dataset/medmcqa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": null,
-          "model": "BERT Base",
-          "score": 0.33,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BERT Base",
-          "score": 0.35,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BioBERT",
-          "score": 0.37,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BioBERT",
-          "score": 0.38,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "SciBERT",
-          "score": 0.39,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "SciBERT",
-          "score": 0.39,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "PubmedBERT",
-          "score": 0.41,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "PubmedBERT",
-          "score": 0.4,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "Codex 5-shot CoT",
-          "score": 0.6,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-12-05",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "Codex 5-shot CoT",
-          "score": 0.63,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / without context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-12-05",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BERT Base",
-          "score": 0.37,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BERT Base",
-          "score": 0.35,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BioBERT",
-          "score": 0.42,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "BioBERT",
-          "score": 0.39,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "SciBERT",
-          "score": 0.43,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "SciBERT",
-          "score": 0.41,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "PubmedBERT",
-          "score": 0.47,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "PubmedBERT",
-          "score": 0.43,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-03-10",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "InstructGPT zero-shot CoT",
-          "score": 0.49,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-07-17",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "InstructGPT zero-shot CoT",
-          "score": 0.49,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-07-17",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "VOD BioLinkBERT",
-          "score": 0.58,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Test Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-09-23",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "VOD BioLinkBERT",
-          "score": 0.63,
-          "unit": "fraction（原网页数值，栏标题误写Acc%）",
-          "metric": "Accuracy",
-          "track": "官方历史网页 / with context / Dev Set",
-          "source_url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08",
-          "source_date": "2022-09-23",
-          "result_type": "官方收录历史成绩；未推定测试文件对应关系"
-        },
-        {
-          "rank": null,
-          "model": "AMR (GPT-4o)",
-          "score": 90,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "AMR论文 / 独立MedMCQA子集 / train检索冻结",
-          "source_url": "https://arxiv.org/html/2608.19029v1",
-          "accessed": "2026-11-08",
-          "source_date": "2026-08-19",
-          "settings": "分批50题；精确API快照与样本清单待核实",
-          "result_type": "作者自报，不是官方隐藏test"
-        }
-      ],
+      "value": "官网两张表分别是无上下文（without context）和有上下文（with context）设置，表头写 Test Set Acc (%) 和 Dev Set Acc (%)，数值却是小数（fraction），排名列全部为 1。无上下文：BERT Base 测试 0.33、开发 0.35（2022-03-10）；BioBERT 0.37、0.38（2022-03-10）；SciBERT 0.39、0.39（2022-03-10）；PubmedBERT 0.41、0.40（2022-03-10）；Codex 5-shot CoT 0.60、0.63（2022-12-05）。有上下文：BERT Base 0.37、0.35（2022-03-10）；BioBERT 0.42、0.39（2022-03-10）；SciBERT 0.43、0.41（2022-03-10）；PubmedBERT 0.47、0.43（2022-03-10）；InstructGPT zero-shot CoT 0.49、0.49（2022-07-17）；VOD BioLinkBERT 0.58、0.63（2022-09-23）。另有 arXiv 2608.19029 论文（2026-08-19）作者自报 GPT-4o 在独立 MedMCQA 子集上的准确率为 90.0%，每批 50 题；论文未说明该子集规模，也未说明是否为官方测试集，该数字不在官网榜单内。",
       "sources": [
         {
           "url": "https://medmcqa.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2608.19029v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "结构化保留官网全部11种模型/上下文配置各自test与dev（22行）及AMR子集1行；不发明统一名次。原网页0.xx数值不擅自改成0.xx%，按fraction保留。官网最后可见提交日为2022-12-05，并非2026新SOTA榜。",
@@ -855,26 +654,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2203.14371",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://medmcqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -951,6 +764,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

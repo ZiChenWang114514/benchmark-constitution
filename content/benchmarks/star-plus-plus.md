@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) [4](https://huggingface.co/datasets/KUOCHENG/STAR) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 **论文题名**：STAR++: A Physical-Aware Benchmark and Framework for Astronomical Super-Resolution across Multiple Filters
 
@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 **资助方**：由香港赛马会慈善信托基金资助的 JC STEM Lab of AI for Science and Engineering，以及香港研究资助局项目 CUHK14213224；第一作者部分工作完成于在上海人工智能实验室的实习期间
 
@@ -128,13 +128,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：论文给出了四个划分：训练集含29个滤光片、1,008幅图像、922,586对；验证集含29个滤光片、237幅图像、162,593对；未见插值测试集含F435W、F555W、F606W、F625W四个滤光片、606幅图像、523,137对；未见外推测试集含F218W、F225W、F850LP三个滤光片、168幅图像、89,500对。划分按天区进行。论文未说明测试集标签是否公开或隐藏。
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (访问 2026-12-15)
 
 **可比性说明**：论文未提供已解析的官方代码或数据发布地址；摘要写作“约170万”对，正文统计表给出精确总数1,697,816
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -176,13 +176,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**污染与争议**：待核实
+**污染与争议**：论文未讨论与预训练语料或其他公开基准的污染问题。作者称划分按天区进行，并验证各划分之间没有天区重叠或共享原始曝光。论文 v1 中未记录争议或更正。
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 **结果快照**：论文报告：作者提出的 FISR++ 在 STAR++ 上的 PSNR 为35.42、通量误差为0.4341，相对会议版 FISR 提升1.1分贝的 PSNR，并在未见插值与外推滤光片上保持更小的恒星质心偏移。结果为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面提供论文的 PDF、HTML（实验版）与 TeX 源文件下载。
 
-来源: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24023) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 15 个字段。

@@ -40,17 +40,17 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **论文题名**：Omni-Workspace: Benchmarking Omni-Modal AI Assistants on Multimodal Workspace Tasks
 
@@ -62,17 +62,17 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **作者**：Yuhao Wang、Yucheng Zhao、Yiran Zhong、Feida Zhu、Hongcheng Liu、Qichao Wang、Ming Ma、Yu Wang（共8位作者）。通讯作者为 Yiran Zhong 与 Yu Wang。
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **资助方**：待核实
 
@@ -94,13 +94,13 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：题目初稿由 GPT-5.5 任务生成智能体起草。人工审阅由三名具有研究生级科研经验的标注者完成，标注者事先知悉研究目的以及其反馈的用途。公开发布时不包含标注者的个人标识信息。
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：论文设两道审核。第一道是自动检查，由基于大模型的检查器核验可解性与必要性、答案泄漏和评测正确性。第二道是人工审阅，三名具有研究生级科研经验的标注者评审任务清晰度、可行性与评分量规质量，至少两名标注者判定通过，该任务才算通过人工审阅。两道审核发现的问题都由任务生成智能体修订并重新检查，无法可靠修复的任务被丢弃。
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **质量控制**：构造含可解性与必要性、答案泄漏、评测正确性等检查，失败案例会修复或删除，并经人工审阅。任务用 GPT-5.5 任务生成智能体起草后再检查清晰度与可行性。
 
@@ -146,13 +146,13 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：每项任务最多 50 个智能体步骤。除 MiMo-V2.5、Qwen3-VL-30B-A3B-Instruct、Qwen3-VL-8B-Instruct、MiniCPM-o-4.5、Nemotron-3-Nano-Omni 和 Qwen3-Omni 外，其余受评模型均开启思考模式。确定性检查由程序评分，语义检查由 Qwen3.7-Max 评判。其余推理设置与完整评判提示词见附录 C.2。
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **可比性说明**：分数使用 S = 0.9C + 0.1F。L1 与 L2、不同工作区类型应分开报告。同一论文中的 OmniFocus 是方法而非新基准。
 
@@ -160,13 +160,13 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-14 06:49:09 UTC。
 
@@ -180,9 +180,9 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，共 18 个代表性模型。Gemini 3.5 Flash 总体分最高，为 65.93，随后是 Qwen3.7-Plus 的 64.78。Gemini 3.5 Flash 在 A+I+T 上得到其最高工作区分数 68.42，L1 为 72.77，L2 为 57.38；Qwen3.7-Plus 的 L1 与 L2 为 68.70 与 59.88，并在 V+A+T、V+I+T 和 L2 上领先。论文称原生全模态智能体中较强表现集中在 Gemini 系列，较小的开放权重模型分数明显更低。
 
@@ -208,21 +208,21 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ Omni-Workspace 评测全模态助手在持久多模态工作区中完成深度�
 
 来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面另列出论文的实验 HTML 版（https://arxiv.org/html/2611.19202v1）和 TeX 源码（https://arxiv.org/src/2611.19202）。除论文本身外，该页面未列出其他文件。
 
-来源: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19202) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 18 个字段。

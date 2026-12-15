@@ -48,9 +48,9 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 **论文题名**：SWE-Recreation: Benchmarking Coding Agents for Software Recreation
 
@@ -62,21 +62,21 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) (访问 2026-12-15)
 
 **作者**：Zhiyao Xu、Zhanjie Ding、Hongyao Yu、Jingyu Xiao；Xu、Ding与Yu为共同第一作者
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：GitHub 仓库 nologistic/recreate-anything 的所有者账号为 nologistic，贡献者列表为空。论文未指定维护方，论文由 Jingyu Xiao 于 2026 年 11 月 19 日提交至 arXiv。
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/abs/2611.26311) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**去污染**：待核实
+**去污染**：论文未描述去污染或防泄漏流程。附录A指出，实时目标缺少确定性重置，且可能已出现在预训练数据中。论文另称，工作流集合 W 从不向智能体透露，复现件使用公开的虚构素材，不需要真实用户数据。
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26311v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,9 +124,9 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**语言**：待核实
+**语言**：论文未说明应用或界面的自然语言。论文称安卓复现件面向一个固定的原生技术栈，但未点名。仓库 README 写明运行环境为 Python 3.12，并称安卓流水线生成的工程为 Kotlin 加 Compose。
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 **难度**：不同应用与工作流差异明显：论文举例称Trello的36条需求中有26条涉及自动化，Desmos Geometry的均分为0.203、极差仅0.066，显示分数普遍偏低
 
@@ -160,9 +160,9 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -180,9 +180,9 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (访问 2026-12-15)
 
 **结果快照**：论文在42个目标的应用宏平均上报告：Kimi Code加Kimi K3 加权保真0.530、完全得分22.9%；DeepSeek Harness加V4.1-Flash为0.472；ZCode加GLM-5.3-Flash为0.362；Codex加GPT-6-Sol为0.352；Claude Code加Opus 4.8为0.277。Kimi的组合视觉相似度为0.295、探索动作比为0.535。这些数字均为作者自测
 
@@ -216,13 +216,13 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/html/2611.26311v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/html/2611.26311v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ SWE-Recreation 要求智能体仅通过像素与键鼠操作理解并重建54个
 
 来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：代码仓库另有 README.zh-CN.md、USAGE.md、AGENTS.md，以及 docs 目录（含架构、API 契约、评测契约、指标、安卓平台与安全模型等说明），并附带 review_specs 评审清单、android_targets 安卓目标登记、android_apks 目标安装包、android_seeds 种子材料、sample_apps 示例应用与 schemas 模式定义。arXiv 摘要页另给出论文的 TeX 源文件。
 
-来源: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (访问 2026-11-22)
+来源: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/abs/2611.26311) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 12 个字段。

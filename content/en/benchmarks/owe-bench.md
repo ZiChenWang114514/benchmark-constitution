@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30017v1 (2026-11-23)
+**Paper version**：arXiv:2611.30017v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-12-15)
+
+**Authors**：Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Authors**：Jacob Cole, Martin Dimakis, Victor Barres, Bertie Vidgen, Edward Hu and Jason Wei
+**Maintainer**：The code repository and the dataset are owned by Mercor's GitHub organization Mercor-Intelligence and Hugging Face organization mercor, respectively, and no individual maintainers are named.
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [3](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
-**Maintainer**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
-
-**Funders**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, released together with the Hugging Face dataset mercor/OpenWorldEngineer
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [3](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [4](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Code discussion takes place in the Issues and Pull requests tabs of the GitHub repository Mercor-Intelligence/OpenWorldEngineer. The page shows that these tabs exist but does not show counts. The Hugging Face dataset page has a separate community discussions area, which shows 2 discussions.
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [3](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [4](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Apart from the paper PDF, the code repository root contains README.md, LICENSE, NOTICE, THIRD_PARTY_NOTICES.md, DATA_PROVENANCE.md and a LICENSES folder, and the dataset repository root likewise lists LICENSE, THIRD_PARTY_NOTICES.md, DATA_PROVENANCE.md and a LICENSES folder. The official methodology page how-it-works and the reproduction guide docs/reproducing-openworldengineer.md in the OpenWorld-harness repository are also provided. The homepage lists no PDFs, datasheets or slides.
 
-Sources: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [3](https://openworldengineer.mercor.com) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 8 fields from the official release pages.

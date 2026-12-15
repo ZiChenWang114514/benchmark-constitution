@@ -38,18 +38,22 @@
       ]
     },
     "paper_version": {
-      "value": "所链接的是MMLU母题论文arXiv v3（2021-01-13 03:57:11 ）；MMMLU独立论文及版本待核实。",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "release_date": {
       "value": "HF仓库创建于2024-09-14 01:37:19；这不是已确认的MMMLU正式首发时间，正式发布日期待核实。",
@@ -133,18 +137,22 @@
       ]
     },
     "paper_title": {
-      "value": "母题论文：Measuring Massive Multitask Language Understanding；MMMLU独立论文待核实。",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2009.03300",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -158,25 +166,35 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
-        }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
-    },
-    "authors": {
-      "value": "数据发布署名OpenAI；数据卡未列出各译者或MMMLU独立论文作者名单，个人名单待核实。",
-      "sources": [
+          "accessed": "2026-12-15"
+        },
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
+    },
+    "authors": {
+      "value": "数据卡以 OpenAI 名义发布，账号为 openai，未列出译者、贡献者或 MMMLU 独立论文的个人作者名单。数据卡引用的是 MMLU 原论文，其引用条目列出 Hendrycks、Burns、Kadavath、Arora、Basart、Tang、Song、Steinhardt 共八人；arXiv 摘要页列出该论文的作者为 Dan Hendrycks、Collin Burns、Steven Basart、Andy Zou、Mantas Mazeika、Dawn Song、Jacob Steinhardt 共七人，两份名单不完全一致。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2009.03300",
+          "accessed": "2026-12-15"
+        }
+      ]
     },
     "maintainer": {
       "value": "OpenAI（官方数据发布命名空间 openai/MMMLU）",
@@ -239,14 +257,17 @@
       ]
     },
     "review_process": {
-      "value": "专业人工翻译，官方称其可提高低资源语言翻译准确性的可信度；逐题复核及双盲审校流程待核实。",
+      "value": "数据卡说明，MMLU 测试集由专业人工译者翻译为 14 种语言，并认为依靠人工译者可以提高译文准确性的可信度。卡片没有描述审校、逐题复核或双盲审校等具体步骤，也没有列出译者名单。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "人工译文覆盖同一MMLU测试任务；本次文件核查每语种均14042行、57学科。空名索引列在各学科内重复，不能作为全局题目ID；SW-KE、YO-NG与AR-XY的学科/索引顺序并不完全一致，逐题配对前须核对原题而非直接按行号连接。",
@@ -270,15 +291,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -480,14 +508,21 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2009.03300",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
+      ]
     },
     "latest_dataset_version": {
       "value": {
@@ -537,15 +572,18 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/openai/simple-evals/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "人工翻译不等于原题去污染。HF卡展示的393176是配置聚合计数，不能当作原始题量；simple-evals自2025年7月停止更新新模型/成绩，其英语MMLU表格不能当作MMMLU多语言榜。",
@@ -591,15 +629,13 @@
       "note": "未有已核实实时榜时提供原始论文/数据卡结果入口；不宣称是实时排行榜。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "llm-stats.com 的 MMMLU 页面（https://llm-stats.com/benchmarks/mmmlu）是第三方聚合站的展示页，不是官方榜。页面把分数标为自报、未经验证，列出 52 个模型，最后更新日期为 2026 年 12 月 15 日。页面本身没有说明评测方法，运营方也未具名。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/mmmlu",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -742,15 +778,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/MMMLU",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -1042,6 +1085,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

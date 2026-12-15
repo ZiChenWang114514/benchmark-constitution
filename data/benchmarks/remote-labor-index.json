@@ -89,18 +89,29 @@
       ]
     },
     "license": {
-      "value": "公开10项目rli-public-set数据卡明确Apache 2.0。未把该许可外推到230私有项目或评审平台软件；平台常规LICENSE路径返回404，代码许可仍待核实。",
+      "value": "公开 10 项目数据集 rli-public-set 的 Hugging Face 数据卡标注许可证为 Apache 2.0（apache-2.0）。论文的 arXiv 页面标注为 CC BY 4.0，该许可针对论文文本，不针对数据集。评审平台代码仓库的 README 与页面侧栏均未标明许可证。官方页面未说明 230 项私有项目适用哪种许可。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/rli_evaluation_platform",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://raw.githubusercontent.com/centerforaisafety/rli_evaluation_platform/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2510.26787",
@@ -261,15 +272,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/rli",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/rli",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.remotelabor.ai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -376,14 +402,25 @@
       ]
     },
     "languages": {
-      "value": "HF公开10项目数据卡明确en；完整私有集语言分布待核实，不能外推为所有文件都仅英语。",
+      "value": "公开 10 项目的 Hugging Face 数据卡 language 字段只列 en（英语）。论文没有说明任务简报与交付物的自然语言，官方榜单页也没有语言分布。在已查看的官方页面中，230 项私有项目的语言构成没有说明。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/rli",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "原始项目人类完成均值28.9小时、中位11.5小时；不是AI限时。",
@@ -457,11 +494,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/rli",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/rli_evaluation_platform",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/rli_evaluation_platform/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -532,15 +585,30 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/rli_evaluation_platform/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/rli",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.remotelabor.ai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -904,15 +972,29 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "RLI 的项目网站 remotelabor.ai、Scale 论文页、Scale 榜单页、Hugging Face 数据卡和 GitHub README 都没有列出邮箱。CAIS 官网页面列有通用邮箱 contact@safe.ai 与媒体邮箱 media@safe.ai，页面未将其标为本基准的联系方式。",
       "sources": [
         {
+          "url": "https://www.remotelabor.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/rli",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/rli",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/centerforaisafety/rli_evaluation_platform/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/centerforaisafety/rli_evaluation_platform/issues",
@@ -924,15 +1006,21 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "RLI 没有专属的官方社交账号。发起方 Scale AI 的官方账号为 X（https://x.com/scale_ai）和 LinkedIn（https://www.linkedin.com/company/scaleai），链接位于 Scale 博客页底部。CAIS 的官方账号为 X（http://x.com/cais）、LinkedIn（https://www.linkedin.com/company/center-for-ai-safety/）和 YouTube（https://www.youtube.com/channel/UCY_K5gXsXHtuiP8mj3BiWxA/featured）。项目网站 remotelabor.ai 上的公告链接指向作者 Dan Hendrycks 的个人 X 账号，不计为官方账号。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/rli",
-          "accessed": "2026-11-07"
+          "url": "https://scale.com/blog/rli",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://safe.ai/news/the-ai-wage-loss-dashboard-is-live",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.remotelabor.ai",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "采集项目经PII删除或合成替换；只公开项目仓库反馈入口，不推测个人联系方式。",
@@ -1016,6 +1104,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

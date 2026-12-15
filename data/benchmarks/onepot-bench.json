@@ -128,22 +128,29 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "官方博客、基准结果页和 arXiv 摘要页都没有写明基准或数据的许可证。arXiv 摘要页标注的是论文本身的 arXiv 非独占分发许可证 1.0。官方 GitHub 组织和 Hugging Face 用户页目前都没有公开仓库或数据集。",
       "sources": [
         {
-          "url": "https://www.onepot.ai/blog/onepot-bench-0",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://arxiv.org/abs/2608.02595",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2608.02595",
-          "accessed": "2026-11-10"
+          "url": "https://www.onepot.ai/blog/onepot-bench-0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.onepot.ai/benchmarks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/onepot-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/onepot",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.02595",
@@ -638,19 +645,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://www.onepot.ai/blog/onepot-bench-0",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://arxiv.org/abs/2608.02595",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2608.02595",
-          "accessed": "2026-11-10"
+          "url": "https://www.onepot.ai/blog/onepot-bench-0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.onepot.ai/benchmarks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/onepot-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/onepot",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1011,6 +1026,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

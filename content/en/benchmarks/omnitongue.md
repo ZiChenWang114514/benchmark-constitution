@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Paper title**：OmniTongue: A Comprehensive MLLM Benchmark for Automated Tongue Diagnosis in Traditional Chinese Medicine
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Authors**：Liuyi Xu, Yun Guo, Shusheng Li, Xuewen Zhang, Yining Qian, An-Yang Lu (6 authors; corresponding author Yining Qian)
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The annotators were two senior traditional Chinese medicine physicians, each with more than ten years of clinical experience, and a third senior expert adjudicated disagreements. Questions were generated from templates and then rewritten by large language models, and the paper does not name the models used.
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Two senior traditional Chinese medicine physicians each labeled every image independently across the 16 dimensions. A third senior expert resolved disagreements to form the final label. Questions were then generated from templates and rewritten by large language models. The paper does not say whether the rewritten questions were checked by people.
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Quality control**：Dual independent annotation with third-expert adjudication. The paper reports Cohen’s κ of 0.709 per dimension and 0.820 when pooled, with 88.4% raw agreement. Generated questions are paraphrased by LLMs into diverse natural-language wording while preserving medical meaning.
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty levels. Its introduction says the results show the difficulty and value of OmniTongue as an evaluation benchmark. It describes the data as long-tailed and states that this severe class imbalance poses a significant challenge for existing multimodal large language models.
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Public and hidden split**：The paper states that splits are image-level and that the benchmark supports zero-shot evaluation and supervised fine-tuning, but it does not report per-split sizes. Code and data have not been released.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Official scripts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper cautions that the differences between InternVL3 and InternVL2, and between Qwen3-VL and Qwen2.5-VL, may come from architecture, training data or alignment rather than from parameter scale alone. The main text gives no prompt templates, decoding parameters or system prompts, so the conditions behind the reported scores cannot be checked.
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Latest data version**：Not disclosed
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run on nine open-source MLLMs, including general-purpose models (Qwen2.5-VL-7B, LLaVA-NeXT-7B, Qwen3-VL-8B and the InternVL series), MiniCPM-V models and HuatuoGPT-Vision. On the tongue-body table, Qwen3-VL averages 35.2 Macro-F1 / 70.8% accuracy, including 38.7/80.7 on size and 29.0/90.3 on spots; its averages are 39.2/64.3 on global coating and 38.1/63.4 on regional coating. HuatuoGPT-Vision reaches only 23.7% Macro-F1 on a color dimension. No single overall score is reported.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv page also offers an HTML version and TeX source files at https://arxiv.org/src/2611.22652. The page lists no dataset or code files.
 
-Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/html/2611.22652v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 17 fields from the official release pages.

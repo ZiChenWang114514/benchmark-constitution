@@ -31,26 +31,32 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "release_date": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "section": {
       "value": "机器人与具身",
@@ -77,48 +83,61 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "GitHub 仓库未附许可证文件，GitHub 接口也未检测到许可证。README 写明请勿再分发该仓库。官方网页将该基准标注为“Proprietary”。README 另列出下载资产的许可证：G1 模型与 GR00T 全身控制代码为 Apache-2.0，GR00T 策略权重为 NVIDIA Open Model License，Panda 模型为 Apache-2.0。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "官方代码为 GitHub 仓库 https://github.com/vals-ai/robo-bench-public。仓库公开了 3 个任务，以及完整的仿真器、裁判和智能体 harness。代码以 Python 编写，README 给出安装与运行命令。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "官方页面未给出独立的数据集下载地址。公开的 3 个任务随 GitHub 仓库提供。另外 21 个私有任务不公开，官方页面称其用于防止过拟合和训练数据污染，感兴趣者可联系 Vals AI 申请评测访问。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "official_homepage": {
       "value": "https://www.vals.ai/benchmarks/robo_bench",
@@ -130,15 +149,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -152,26 +174,32 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "authors": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "maintainer": {
       "value": "Vals AI",
@@ -183,15 +211,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -225,15 +256,18 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "review_process": {
       "value": "每个任务参考解须在五个seed全部成功，静止agent不应成功；仿真器位于agent不可读端并签名计分。",
@@ -298,15 +332,17 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "官方页面未说明任务使用的自然语言。仓库代码语言为 Python，README 要求 Python 3.11 及以上版本，正式运行使用 Python 3.12。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "difficulty": {
       "value": "任务覆盖装配、灵巧操作、动力学、推理、堆叠、工具使用及人形多阶段障碍；参考解在五个seed均成功，静止agent不成功。未用统一人工难度等级。",
@@ -356,15 +392,17 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方评测脚本开源在 GitHub 仓库，通过 rbench 命令行工具运行。README 列出的命令包括：rbench validate public --seeds 0-4 校验公开任务，rbench agent 运行单个任务，rbench agents 批量运行，rbench verify 重新仿真已有运行记录，rbench bench 评测策略，另有 pytest -q 测试。默认时限为 180 秒，Claude Code 运行每个情节的费用上限为 25 美元。README 称在本仓库可用的集成可原样用于由 Vals AI 运行的私有任务集。",
       "sources": [
         {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "comparability_warning": {
       "value": "每任务只跑一次；官方说明重复运行总分可变约10分，小差距无显著性保证。不同厂商harness也影响分数。",
@@ -378,11 +416,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -408,15 +450,18 @@
       ]
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "saturation": {
       "value": "本次官方七模型中最高平均里程碑分28.33/100；所有模型的人形分项均低于2/100。该快照仍有显著未解决空间，不将平均里程碑分当完整任务成功率。",
@@ -466,15 +511,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 BenchLM 收录了该基准的榜单。页面写明结果由 Vals AI 发布，BenchLM 仅展示，不计入其模型排名。该页只包含榜单汇总与评测设置，不含数据集内容，列出截至 2026 年 12 月 1 日的模型结果。",
       "sources": [
         {
+          "url": "https://benchlm.ai/benchmarks/robo-bench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -585,38 +632,37 @@
       ]
     },
     "coverage_note": {
-      "value": "完整转录官方7模型榜表，不用首页一位小数近似值；页面更新日2026-10-13。单seed重复总分可波动约10分，不能以小差距声称显著排名。纸质论文、代码仓库及HF数据卡入口仍待核实。",
+      "value": "官方榜页标注更新于 2026 年 12 月 1 日。页面榜单标题为“Showing latest, top & frontier models (23)”，表格却列出 29 行，页面未说明两者差异。每个模型分别列出低和高两档推理设置的结果，两档都会运行，总分取两者中较好的一档。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官方页面公开的联系邮箱为 contact@vals.ai，页面请有意申请私有任务评测访问的人直接与 Vals AI 联系。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库 vals-ai/robo-bench-public 已开启 Issues 功能，检索时没有开放的议题。README 未说明提交问题或讨论的方式。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "official_social": {
       "value": "https://x.com/ValsAI",
@@ -639,15 +685,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/robo_bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -717,6 +766,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 19 个字段"
       }
     ],
     "sources": [

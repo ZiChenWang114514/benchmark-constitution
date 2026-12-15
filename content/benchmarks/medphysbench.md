@@ -46,7 +46,7 @@
 
 **数据地址**：开发集600题可由代码仓库中的生成器与公开种子复现（https://github.com/onusrat/medphysbench）；测试集1200题由未公开密钥生成，不在仓库中，作者可代为评分。评测环境标识为 Prime Intellect Environments Hub 上的 omar/medphysbench（v1.0.1）。
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://raw.githubusercontent.com/onusrat/medphysbench/main/README.md) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://raw.githubusercontent.com/onusrat/medphysbench/main/README.md) [4](https://github.com/onusrat/medphysbench) [5](https://arxiv.org/abs/2611.05340) [6](https://arxiv.org/pdf/2611.05340) (访问 2026-11-10)
 
 **官方主页**：https://github.com/onusrat/medphysbench
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://app.primeintellect.ai/dashboard/environments/omar/medphysbench) (访问 2026-12-15)
 
 **最新数据版本**：v1.0（环境版本1.0.1）
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://app.primeintellect.ai/dashboard/environments/omar/medphysbench) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
+来源: [1](https://github.com/onusrat/medphysbench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,11 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面另提供 TeX 源文件和附属文件 llms.txt。代码仓库中有 paper 目录，收录论文 v1 至 v9 各修订版及其更新日志；release 目录中的 commitments.json 记录测试题标识、参数哈希与软件包的 SHA-256 承诺，targeted_test 目录存放定向测试的提示、回答与评分；paper/generated_v2/outcomes_test.jsonl 为按哈希编号的测试逐题结果。
 
-来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-10：初次收录
-2026-11-11：补记开发集随代码仓库与公开种子发布，测试集由未公开密钥生成。
+2026-11-10：最近复核；2026-11-11：最近复核；2026-12-15：按官方发布页补全 4 个字段。

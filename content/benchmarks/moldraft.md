@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：仓库归属 GitHub 组织 the-matter-lab。README 未指定具体维护人或联系人，七位论文作者仅作为引用作者列出，未标注维护角色。arXiv 页面将 Hanyong Xu 列为提交者（submitter）。官方主页在问题“Questions about running the benchmark?”下方列出两位作者的邮箱。
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://github.com/the-matter-lab/MolDraft) [2](https://github.com/the-matter-lab/MolDraft-data) [3](https://the-matter-lab.github.io/MolDraft/) [4](https://arxiv.org/abs/2611.25041) (访问 2026-12-15)
 
 **资助方**：Olalla Nieto Faza 获西班牙科学、创新与大学部 Salvador de Madariaga 流动奖学金（PRX24/00448）；Alán Aspuru-Guzik 致谢 Anders G. Frøseth、加拿大自然资源部与 Canada 150 研究讲席；研究属多伦多大学 Acceleration Consortium，获加拿大卓越研究基金 CFREF-2022-00042 资助；并获 DARPA 协议 HR0011262E022 与 Schmidt Sciences 的 AI2050 计划支持；计算得到 SciNet、Calcul Québec 与加拿大数字研究联盟的支持
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://github.com/the-matter-lab/MolDraft) [2](https://github.com/the-matter-lab/MolDraft-data) [3](https://the-matter-lab.github.io/MolDraft/) [4](https://arxiv.org/abs/2611.25041) (访问 2026-12-15)
 
 **最新数据版本**：官方仓库与 GitHub Releases 的最新发布；论文描述的是9模型手稿评测
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25041) [2](https://github.com/the-matter-lab/MolDraft) [3](https://the-matter-lab.github.io/MolDraft/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/html/2611.25041) [3](https://github.com/the-matter-lab/MolDraft) [4](https://the-matter-lab.github.io/MolDraft/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25041) [2](https://github.com/the-matter-lab/MolDraft) [3](https://the-matter-lab.github.io/MolDraft/) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：仓库根目录另有 LICENSE、CITATION.cff、SOURCE_NOTICES.md、VALIDATION.md、checksums.sha256、environment.yml、release.json 与 requirements-verifier.txt。Zenodo 归档（DOI 10.5281/zenodo.24511623）收录 300 组绘图与结构对、九个模型的评测记录、配对工具消融和校验器压缩包 MolDraft-data-verifier.zip，许可标注为“Other (Not Open)”。论文 HTML 全文另有附录 A 到 E，涵盖基准细节、评测设置、系统提示与完整结果。
 
-来源: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (访问 2026-11-22)
+来源: [1](https://github.com/the-matter-lab/MolDraft) [2](https://zenodo.org/doi/10.5281/zenodo.24511623) [3](https://arxiv.org/html/2611.25041) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 5 个字段。

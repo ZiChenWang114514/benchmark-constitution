@@ -38,22 +38,21 @@
       "note": "使用官方名称；未有已核实全称扩展时保留原名，不把论文标题误当基准全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "论文当前为 v2，最近提交于 2024-11-07；v1 提交于 2023-08-25。GitHub 仓库没有 Releases 或版本说明，Hugging Face 数据卡也没有显式版本号。动态化学与物理文件是重新生成的版本，官方仓库称会定期更新。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.13149",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/OpenDFM/SciEval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_version": {
       "value": "v2；最近提交 2024-11-07",
@@ -209,23 +208,30 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.13149",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2308.13149",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/OpenDFM/SciEval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/#/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/app.1208b1fd.js",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/chunk-317d3319.a151eb91.js",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -504,11 +510,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/OpenDFM/SciEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -566,23 +580,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.13149",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2308.13149",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/OpenDFM/SciEval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/app.1208b1fd.js",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -605,23 +622,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.13149",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2308.13149",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/OpenDFM/SciEval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/chunk-317d3319.a151eb91.js",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -1658,23 +1678,30 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2308.13149",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.13149",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/OpenDFM/SciEval",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/app.1208b1fd.js",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bai-scieval.duiopen.com/js/chunk-317d3319.a151eb91.js",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -1729,11 +1756,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方 GitHub 仓库与 Hugging Face 数据集提供数据文件和脚本。数据文件包括 scieval-dev.json（每个任务名、能力与类别各抽 5 例，用作 few-shot）、scieval-valid.json（带答案的验证集）、scieval-test.json（测试集）、scieval-test-local.json（带标准答案的测试集，供本地评测），以及动态文件 dynamic_chem.json 与 dynamic_phy.json。脚本为 eval.py、eval_dynamic.py 与 make_few_shot.py。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/OpenDFM/SciEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/BAI-SciEval",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1764,6 +1795,10 @@
       {
         "date": "2026-11-09",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

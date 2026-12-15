@@ -259,28 +259,10 @@ for (const [label, html] of [['业界热度榜', heatPage], ['学术影响力榜
   else if (hasData && label === '业界热度榜' && html.includes('数据生成中')) fail(`${label}已有数据却仍显示数据生成中`);
   else if (html.includes('Benchmark Atlas')) fail(`${label}仍出现旧名称`);
 }
-const bannedMarkers = [
-  [/Asia\/Seoul/, 'Asia/Seoul'],
-  [/KST/, 'KST'],
-  [/首尔/, '首尔'],
-  [/\bSeoul\b/, 'Seoul'],
-  [/待核实字段数/, '待核实字段数'],
-  [/项待核实/, '项待核实'],
-  [/补传/, '补传'],
-  [/第\s*[0-9一二三四五六七八九十两]+\s*轮/, '核验轮次'],
-  [/\/api\//, '/api/'],
-  [/\/workspace\//, '/workspace'],
-  [/\/home\//, '/home'],
-  [/drive\.google\.com/, 'drive.google.com'],
-  [/docs\.google\.com/, 'docs.google.com'],
-  [/webViewLink/, 'webViewLink'],
-  [/_kst/, '_kst'],
-  [/\/home\/box/, '/home/box'],
-  [/drivesdk/, 'drivesdk'],
-  [/\bDrive\b/, 'Drive'],
-  [/\bTODO\b/, 'TODO'],
-  [/GH_TOKEN|API_KEY/, '凭据名'],
-];
+// Shared with tools/fill_dossiers.py, which refuses answers that contain these markers.
+const bannedMarkers = JSON.parse(readFileSync(join(siteRoot, 'scripts/banned-markers.json'), 'utf8')).markers.map(
+  ([pattern, label]) => [new RegExp(pattern), label],
+);
 function walkHtml(dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
     const full = join(dir, entry.name);

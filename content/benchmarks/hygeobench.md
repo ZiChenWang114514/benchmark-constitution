@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 **论文题名**：Benchmarking Reasoning Reliability, Prior–Evidence Contrast, and Spectral Discrimination in Remote-Sensing Geological Image Interpretation
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 **作者**：Jun Wang、Fengpeng Li、Wei Han、Yuxuan Li、Tianjin Huang、Jining Yan、Sheng Wang、Kan Sun、Lizhe Wang；Jun Wang、Fengpeng Li 与 Wei Han 贡献等同；通讯作者为 Lizhe Wang
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,13 +128,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文未给出难度分级或难度标签。推理可靠性类的 Q1 到 Q5 分为五个能力层级，从视觉观察一直到地质判断。论文称设计难度涵盖细粒度判别、空间推理与证据整合三个方面。
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 **可比性说明**：论文未提供已解析的官方代码或数据发布地址；少于100亿参数的本地模型在 NVIDIA A800 上运行，其余通过接口访问
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 **结果快照**：论文报告对19个基地模型、三种 HyGeoAgent 配置、GeoMM-Agent 与纯文本基线的评测。HyGeoAgent（Claude）在推理可靠性、先验–证据对照与光谱判别三个诊断度量上分别为34.63、31.76与71.66，并相对相应基地模型取得一致提升。用于选题的影像比较中，DZ01 的平均准确率为59.92%、宏平均 F1 为48.45%，高于 EMIT 与 EnMAP。结果为作者自测
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：在已打开的页面中，除论文本身外没有其他官方文件。arXiv 页面另提供同一篇论文的 HTML 与 TeX 源码访问入口。
 
-来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 17 个字段。

@@ -143,15 +143,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.04127",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aryopg/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -189,15 +196,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.04127",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aryopg/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -262,15 +276,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.04127",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aryopg/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -382,11 +403,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/aryopg/mmlu-redux/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aryopg/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -472,15 +501,17 @@
       "note": "未有已核实实时榜时提供原始论文/数据卡结果入口；不宣称是实时排行榜。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜单有两个。llm-stats 的 MMLU-Redux 页面（https://llm-stats.com/benchmarks/mmlu-redux）显示 50 个模型，分数为 0 到 1 的数值，末次更新为 2026 年 12 月 15 日。BenchLM 的 MMLU-Redux 页面（https://benchlm.ai/benchmarks/mmluRedux）显示 19 个模型，快照日期为 2026 年 12 月 15 日，并写明 BenchAlign v6.0 给 MMLU-Redux 分配知识类参考权重的 1%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.04127",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchlm.ai/benchmarks/mmluRedux",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1569,15 +1600,18 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.04127",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/aryopg/mmlu-redux",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -1629,11 +1663,27 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，arXiv 摘要页还列出 v3 的 HTML 全文（https://arxiv.org/html/2406.04127v3）和 TeX 源文件（https://arxiv.org/src/2406.04127）。Zenodo 上有两条相关记录：标题为 MMLU-Redux、DOI 为 10.57967/hf/2507 的记录（https://zenodo.org/records/11624987），以及标题为 MMLU-Redux-2.0、DOI 为 10.57967/hf/3469 的记录（https://zenodo.org/records/14051942）。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2406.04127",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/edinburgh-dawg/mmlu-redux-2.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://zenodo.org/records/11624987",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://zenodo.org/records/14051942",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1660,6 +1710,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

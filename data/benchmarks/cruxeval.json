@@ -359,11 +359,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://crux-eval.github.io/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2401.03065",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2401.03065",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -400,15 +404,17 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方材料未称 CRUXEval 已饱和。论文摘要称写作时没有模型接近满分，报告的最强设置为带思维链的 GPT-4，pass@1 在输入预测上为 75%、输出预测上为 81%。论文还称对 Code Llama 34B 做微调后，准确率停在 70% 以下。摘要同时提出可复用的生成方法，可用来制作该基准的后续版本。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2401.03065",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2401.03065",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "contamination_and_issues": {
       "value": "Hunyuan 报告参考文献把 CRUXEval 关联到 Liu 2023（EvalPlus）；本条依 Gu 等人 2401.03065 识别原基准。",
@@ -457,15 +463,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合页 https://benchmarklist.com/benchmarks/cruxeval/ 收录 25 个模型，主指标为平均 pass@1，并列出输入与输出各自的 pass@1 和 pass@5；结果标为导入，部分条目待核实，页面标注的结果更新日期为 2026-07-13，未称自己是官方榜单。另一站 https://llm-stats.com/benchmarks/cruxeval-o 的 CRUXEval-O 页面仅收录 1 个条目，标为自报且未核实。",
       "sources": [
         {
-          "url": "https://crux-eval.github.io/",
-          "accessed": "2026-11-07"
+          "url": "https://benchmarklist.com/benchmarks/cruxeval/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/cruxeval-o",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -755,26 +763,36 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://crux-eval.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/facebookresearch/cruxeval",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2401.03065",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2401.03065",
-          "accessed": "2026-11-07"
+          "url": "https://crux-eval.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/facebookresearch/cruxeval",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -818,14 +836,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库 facebookresearch/cruxeval 提供 prompts.py（提示词）、quickstart.ipynb（快速上手笔记本）和 samples/ 目录中的样本生成与评分结果压缩包。官方主页提供样本浏览页 demo.html 和榜单页 leaderboard.html，并给出 BibTeX 引用。主页是 HTML 方法介绍页，不是论文原文。",
       "sources": [
         {
+          "url": "https://github.com/facebookresearch/cruxeval",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://crux-eval.github.io/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://crux-eval.github.io/leaderboard.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -850,6 +875,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

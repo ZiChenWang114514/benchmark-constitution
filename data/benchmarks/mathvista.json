@@ -30,15 +30,26 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://mathvista.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/MathVista",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVista/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.02255",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "条目识别原始基准而非衍生Pro；未核实正式语义版本号，不把arXiv版本误当数据版本。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v3（2024-01-21 12:47:06 ）",
@@ -484,23 +495,47 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://mathvista.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/MathVista",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVista/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.02255",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "数据卡仍为6,141例的原始MathVista，default配置下testmini=1,000、test=5,141；正式数据语义版本号待核实，不把论文v3当作数据v3。",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVista",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/AI4Math/MathVista/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/MathVista",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mathvista.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -928,11 +963,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "数据目录应包含 query.json、test.json、testmini.json、images 图片目录，以及 texts 目录下的 captions_bard.json 与 ocrs_easyocr.json；图片可从 Hugging Face 下载为可选的 images.zip。来源清单 source.json 位于 Hugging Face 数据仓库。仓库另含 LICENSE、README.md、requirements.txt、pyproject.toml、utilities.py 与 results 目录。README 新闻栏另记有 2023 年 10 月 25 日发布的一份 112 页 GPT-4V 评测，本次读取的内容未给出其下载地址。项目主页托管静态图片与可视化示例，未列补充文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/lupantech/MathVista",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVista/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mathvista.github.io/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -959,6 +1002,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

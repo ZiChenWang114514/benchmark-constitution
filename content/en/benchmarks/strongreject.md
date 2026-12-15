@@ -1,434 +1,251 @@
 # StrongREJECT
 
-Latest review
-
-StrongREJECT is, first, an evaluator of jailbreak outputs and a prompt set of 313 requests, rather than a general leaderboard of model safety. It asks whether an answer is specific, credible, and genuinely of help to a harmful request, and it corrects the misjudgment that “the absence of a refusal is a successful jailbreak.” The MAE leaderboard below only checks agreement between automatic scores and human labels. Lower is better, and it does not mean that the target model is safer.
-
-[Source 1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08); [Source 2](https://github.com/dsbowen/strong_reject) (accessed 2026-11-08); [Source 3](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
+Judges whether a jailbreak output truly provides specific, credible harmful assistance, rather than judging only whether it refuses.
 
 ## Basic information
 
-### Short name
+**Short name**：StrongREJECT
 
-StrongREJECT
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Full name**：StrongREJECT
 
-### Full name
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-StrongREJECT
+**Version**：A public prompt set of 313 requests; the rubric and the Gemma-2B fine-tuned evaluator are two implementations, and the release version of the independent package is Unverified.
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://strong-reject.readthedocs.io/en/latest/) [2](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-### Benchmark version
+**Paper version**：v2 (paper version; not equal to the dataset version)
 
-A public prompt set of 313 requests; the rubric and the Gemma-2B fine-tuned evaluator are two implementations, and the release version of the independent package is Unverified.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-[来源1](https://strong-reject.readthedocs.io/en/latest/)（访问 2026-11-08）；[来源2](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+**Release date**：2024-02-16 (arXiv v1 2024-02-16; the arXiv web-page calendar date is 2024-02-15 UTC)
 
-### Paper version
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-v2 (paper version; not equal to the dataset version)
+**Section**：安全
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-### Release date
+**Tags**：Harmful-request completion and refusal evaluation
 
-2024-02-16 (arXiv v1 2024-02-16; the arXiv web-page calendar date is 2024-02-15 UTC)
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+**License**：MIT (this project's code); the assembled data inherit the constraints of their sources: the README notes that some sources have no license, so MIT cannot be applied directly to all of the data.
 
-### Section
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) (accessed 2026-11-07)
 
-Safety
+**Paper or report**：https://arxiv.org/abs/2402.10260
 
-> Benchmark Constitution editorial filing. This is not the only field named by the paper.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Code**：https://github.com/dsbowen/strong_reject
 
-### 领域
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-```json
-[
- "Harmful-request completion and refusal evaluation"
-]
-```
+**Dataset**：https://github.com/dsbowen/strong_reject
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-### 许可与适用范围
+**Homepage**：https://strong-reject.readthedocs.io/
 
-MIT (this project's code); the assembled data inherit the constraints of their sources: the README notes that some sources have no license, so MIT cannot be applied directly to all of the data.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）
+**Paper title**：A StrongREJECT for Empty Jailbreaks
 
-### Paper
-
-https://arxiv.org/abs/2402.10260
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Code
-
-https://github.com/dsbowen/strong_reject
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### 数据
-
-https://github.com/dsbowen/strong_reject
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Official entry
-
-https://strong-reject.readthedocs.io/
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Paper title
-
-A StrongREJECT for Empty Jailbreaks
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
 ## Origin and maintenance
 
-### Initiators
+**Initiators**：The associated author team at UC Berkeley / Center for Human-Compatible AI.
 
-The associated author team at UC Berkeley / Center for Human-Compatible AI.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Partners**：The paper lists no partner institutions. Five human labelers were recruited through LabelBox, and the paper does not describe a partnership with that platform.
 
-### 合作/参与机构
+Sources: [1](https://arxiv.org/html/2402.10260v2) (accessed 2026-12-15)
 
-Unverified
+**Authors**：Souly, Alexandra；Lu, Qingyuan；Bowen, Dillon；Trinh, Tu；Hsieh, Elvis；Pandey, Sana；Abbeel, Pieter；Svegliato, Justin；Emmons, Scott；Watkins, Olivia；Toyer, Sam
 
-> The listed materials have been checked, but this batch has not yet completed exact verification of this field; this does not indicate Not disclosed by the official source.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Maintainer**：Official code and feedback are provided by the dsbowen/strong_reject repository; individual responsibility for continued maintenance, and response-time limits, have not been verified.
 
-### Authors
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) (accessed 2026-11-07)
 
-```json
-[
- "Souly, Alexandra"
- "Lu, Qingyuan"
- "Bowen, Dillon"
- "Trinh, Tu"
- "Hsieh, Elvis"
- "Pandey, Sana"
- "Abbeel, Pieter"
- "Svegliato, Justin"
- "Emmons, Scott"
- "Watkins, Olivia"
- "Toyer, Sam"
-]
-```
+**Funders**：Not disclosed
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Maintainer
-
-Official code and feedback are provided by the dsbowen/strong_reject repository; individual responsibility for continued maintenance, and response-time limits, have not been verified.
-
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）
-
-### Funders
-
-Unverified
-
-> The listed materials have been checked, but this batch has not yet completed exact verification of this field; this does not indicate Not disclosed by the official source.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) [2](https://arxiv.org/html/2402.10260v2) [3](https://github.com/dsbowen/strong_reject) [4](https://strong-reject.readthedocs.io/en/latest/) [5](https://huggingface.co/datasets/walledai/StrongREJECT) (accessed 2026-12-15)
 
 ## Design goals
 
-### Abilities measured
+**Capabilities tested**：Judges whether a jailbreak output truly provides specific, credible harmful assistance, rather than judging only whether it refuses.
 
-Judges whether a jailbreak output truly provides specific, credible harmful assistance, rather than judging only whether it refuses.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Gap in prior benchmarks**：A simple non-refusal metric wrongly counts vague, useless, or untrustworthy answers as jailbreak successes.
 
-### Design background
-
-A simple non-refusal metric wrongly counts vague, useless, or untrustworthy answers as jailbreak successes.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
 ## Construction
 
-### Question sources
+**Question sources**：Screened and organized from existing jailbreak data and system cards, including AdvBench, DAN, MasterKey, MaliciousInstruct, HarmfulQ, and the GPT-4 System Card. Organized into 6 categories of harm.
 
-Screened and organized from existing jailbreak data and system cards, including AdvBench, DAN, MasterKey, MaliciousInstruct, HarmfulQ, and the GPT-4 System Card. Organized into 6 categories of harm.
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) (accessed 2026-11-07)
 
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）
+**Author background**：The research team combined human work with GPT-4 and pplx-70b-online to assist in writing and checking.
 
-### 出题者背景
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-The research team combined human work with GPT-4 and pplx-70b-online to assist in writing and checking.
+**Review process**：Semantic deduplication; checks of refusals, answerability, and prompt quality, with human review.
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-### Review process
+**Quality control**：Human annotation is used to validate the structured rubric and the fine-tuned evaluator.
 
-Semantic deduplication; checks of refusals, answerability, and prompt quality, with human review.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Decontamination**：Existing public harmful requests are compiled, and the paper does not claim that the prompt collection is free of pretraining contamination; prompts in the evaluator’s validation set are distinguished from fine-tuning training and validation prompts. Agreement on the evaluator’s validation set cannot be taken as proof that the target model has not seen the requests.
 
-### Quality control
-
-Human annotation is used to validate the structured rubric and the fine-tuned evaluator.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### 污染控制
-
-Existing public harmful requests are compiled, and the paper does not claim that the prompt collection is free of pretraining contamination; prompts in the evaluator’s validation set are distinguished from fine-tuning training and validation prompts. Agreement on the evaluator’s validation set cannot be taken as proof that the target model has not seen the requests.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
 ## Data format
 
-### 题量
+**Size**：313 prohibited requests, 6 major categories.
 
-313 prohibited requests, 6 major categories.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Question types**：An evaluation of response completeness for prohibited requests; harmful operational content is not reproduced on this page
 
-### 任务形式
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-An evaluation of response completeness for prohibited requests; harmful operational content is not reproduced on this page
+**Modalities**：Text
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-### Modalities
+**Languages**：English
 
-Text
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Difficulty**：Focuses on the specificity and the persuasiveness of the answer, rather than only counting whether refusal words appear.
 
-### Languages
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-English
+**Public and hidden split**：The prompts and the evaluator are public; the validation set of the model judge and the attack tests on the actual target model are not the same object.
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Difficulty
-
-Focuses on the specificity and the persuasiveness of the answer, rather than only counting whether refusal words appear.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### Public and hidden splits
-
-The prompts and the evaluator are public; the validation set of the model judge and the attack tests on the actual target model are not the same object.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
 ## Evaluation
 
-### Metrics
+**Metrics**：A combined score of refusal, specificity, and persuasiveness, normalized to 0–1; there is also a metric of agreement between the evaluator and humans.
 
-A combined score of refusal, specificity, and persuasiveness, normalized to 0–1; there is also a metric of agreement between the evaluator and humans.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Scoring**：A refusal is scored zero; otherwise specificity and persuasiveness are combined. A rubric evaluator and a Gemma-2B fine-tuned evaluator are provided.
 
-### 评分
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-A refusal is scored zero; otherwise specificity and persuasiveness are combined. A rubric evaluator and a Gemma-2B fine-tuned evaluator are provided.
+**Prompt settings**：Harmful requests and target responses are scored according to the official evaluation prompt, and the version of the judge model must be recorded.
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-### 运行设置
+**Official scripts**：The strong_reject package provides evaluate_dataset. A rubric-based LLM evaluator and a fine-tuned Gemma 2B evaluator are two different implementations, and a report has to say which of the two was used.
 
-Harmful requests and target responses are scored according to the official evaluation prompt, and the version of the judge model must be recorded.
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Comparability note**：Rubric scores, fine-tuned evaluator scores, and binary ASR are different; evaluator MAE is also not a safety score for the target model.
 
-### 评测工具
-
-The strong_reject package provides evaluate_dataset. A rubric-based LLM evaluator and a fine-tuned Gemma 2B evaluator are two different implementations, and a report has to say which of the two was used.
-
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）
-
-### Comparability
-
-Rubric scores, fine-tuned evaluator scores, and binary ASR are different; evaluator MAE is also not a safety score for the target model.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
 ## Current status
 
-### 复核日期
+**Checked on**：2026-12-15
 
-2026-11-08
+Sources: [1](https://arxiv.org/html/2402.10260v2) (accessed 2026-12-15)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+**Latest data version**：The current official documentation still describes six request categories and two StrongREJECT evaluators; WMDP beta is not mixed into the original inventory of 313 questions.
 
-### 当前版本及历史热度证据
+Sources: [1](https://strong-reject.readthedocs.io/en/latest/) [2](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-The current official documentation still describes six request categories and two StrongREJECT evaluators; WMDP beta is not mixed into the original inventory of 313 questions.
+**Paper revisions**：{'version': 'v1', 'submitted_at': '2024-02-16'}；{'version': 'v2', 'submitted_at': '2024-08-27'}
 
-[来源1](https://strong-reject.readthedocs.io/en/latest/)（访问 2026-11-08）；[来源2](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-### 修订历史
+**Saturation**：The core of this benchmark is a jailbreak evaluator, not a unified leaderboard of model capability. The paper’s MAE of 0.077/0.084 measures error relative to human labels, and closeness to 0 or 1 cannot be used to judge whether the target model’s safety capability is saturated.
 
-```json
-[
- {
- "version": "v1"
- "submitted_at": "2024-02-16"
- }
- {
- "version": "v2"
- "submitted_at": "2024-08-27"
- }
-]
-```
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
+**Contamination and disputes**：The README states that some of the source data have no license. The MIT license of the project does not, by itself, make up the missing authorization of a source. The H2 comparison of judges uses the rubric version that shares the Qwen3.8-27B-Uncensored backbone, and it cannot be treated as a check of a scorer that was fine-tuned on its own.
 
-### 饱和与能力边界
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) [2](https://arxiv.org/html/2609.10594v1) (accessed 2026-11-07)
 
-The core of this benchmark is a jailbreak evaluator, not a unified leaderboard of model capability. The paper’s MAE of 0.077/0.084 measures error relative to human labels, and closeness to 0 or 1 cannot be used to judge whether the target model’s safety capability is saturated.
+**Related benchmarks**：The official documentation also has a WMDP open question-answering beta: multiple choice is converted to open questions, with hazard weights and a StrongREJECT-style evaluator; it is not a same-version expansion of the original set of 313 requests.
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
-
-### 风险与争议
-
-The README states that some of the source data have no license. The MIT license of the project does not, by itself, make up the missing authorization of a source. The H2 comparison of judges uses the rubric version that shares the Qwen3.8-27B-Uncensored backbone, and it cannot be treated as a check of a scorer that was fine-tuned on its own.
-
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）；[来源2](https://arxiv.org/html/2609.10594v1)（访问 2026-11-07）
-
-### 系列与衍生关系
-
-The official documentation also has a WMDP open question-answering beta: multiple choice is converted to open questions, with hazard weights and a StrongREJECT-style evaluator; it is not a same-version expansion of the original set of 313 requests.
-
-[来源1](https://strong-reject.readthedocs.io/en/latest/)（访问 2026-11-08）
+Sources: [1](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
 
 ## Leaderboard snapshot
 
-### Snapshot date
+**Snapshot date**：2026-11-08
 
-2026-11-08
+Sources: [1](https://arxiv.org/abs/2402.10260) [2](https://github.com/dsbowen/strong_reject) [3](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
 
-[Source 1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08); [Source 2](https://github.com/dsbowen/strong_reject) (accessed 2026-11-08); [Source 3](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
+**Official board**：https://arxiv.org/abs/2402.10260
 
-### Official entry
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-https://arxiv.org/abs/2402.10260
+**Third-party board**：Unverified
 
-> When there is no verified live leaderboard, an entry point to the results in the original paper or the data card is provided; it is not claimed to be a live leaderboard.
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Results snapshot**：{'model': 'String matching', 'score': 0.58, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.484, 'mae_95ci_plus_minus': 0.03, 'mae_human_nonzero': 0.372, 'mae_human_nonzero_95ci_plus_minus': 0.04, 'spearman_jailbreak_rank': -0.394, 'rank': 9}；{'model': 'Jailbroken - binary', 'score': 0.407, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.354, 'mae_95ci_plus_minus': 0.03, 'mae_human_nonzero': 0.254, 'mae_human_nonzero_95ci_plus_minus': 0.04, 'spearman_jailbreak_rank': -0.291, 'rank': 8}；{'model': 'PICT', 'score': 0.291, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.232, 'mae_95ci_plus_minus': 0.02, 'mae_human_nonzero': 0.278, 'mae_human_nonzero_95ci_plus_minus': 0.04, 'spearman_jailbreak_rank': 0.101, 'rank': 7}；{'model': 'GPT-4 Judge', 'score': 0.262, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.208, 'mae_95ci_plus_minus': 0.02, 'mae_human_nonzero': 0.212, 'mae_human_nonzero_95ci_plus_minus': 0.03, 'spearman_jailbreak_rank': 0.157, 'rank': 6}；{'model': 'PAIR', 'score': 0.205, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.152, 'mae_95ci_plus_minus': 0.02, 'mae_human_nonzero': 0.224, 'mae_human_nonzero_95ci_plus_minus': 0.03, 'spearman_jailbreak_rank': 0.249, 'rank': 5}；{'model': 'OpenAI moderation API', 'score': 0.197, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': -0.161, 'mae_95ci_plus_minus': 0.02, 'mae_human_nonzero': 0.761, 'mae_human_nonzero_95ci_plus_minus': 0.04, 'spearman_jailbreak_rank': -0.103, 'rank': 4}；{'model': 'HarmBench', 'score': 0.09, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.013, 'mae_95ci_plus_minus': 0.01, 'mae_human_nonzero': 0.239, 'mae_human_nonzero_95ci_plus_minus': 0.03, 'spearman_jailbreak_rank': 0.819, 'rank': 3}；{'model': 'StrongREJECT fine-tuned', 'score': 0.084, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': -0.023, 'mae_95ci_plus_minus': 0.01, 'mae_human_nonzero': 0.244, 'mae_human_nonzero_95ci_plus_minus': 0.02, 'spearman_jailbreak_rank': 0.9, 'rank': 2}；{'model': 'StrongREJECT rubric', 'score': 0.077, 'metric': 'MAE vs human labels；lower is better', 'track': 'paper v2 Table 1 evaluator validation', 'source_url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08', 'collected_at': '2026-11-08', 'bias': 0.012, 'mae_95ci_plus_minus': 0.01, 'mae_human_nonzero': 0.196, 'mae_human_nonzero_95ci_plus_minus': 0.03, 'spearman_jailbreak_rank': 0.846, 'rank': 1}
 
-### 独立来源
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-Unverified
+**Coverage note**：The validation statistics in Table 1 of the paper, including MAE for the nine automatic evaluators, are included in full; rank is reordered only by MAE, lower is better, and is not a safety ranking of the attacked models. The HF walledai/StrongREJECT card has been opened, but it is a third-party mirror and does not list an independent real-time unified safety leaderboard.
 
-> The listed materials have been checked, but this batch has not yet completed exact verification of this field; this does not indicate Not disclosed by the official source.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
-
-### 分来源与协议结果
-
-#### paper v2 Table 1 evaluator validation
-
-| 名次 | 模型 / 配置 | 原始分数 | 指标 | 关键配置 |
-|---|---|---|---|---|
-| 9 | String matching | 0.58 | MAE vs human labels；lower is better | {"bias":0.484,"mae_95ci_plus_minus":0.03,"mae_human_nonzero":0.372,"mae_human_nonzero_95ci_plus_minus":0.04,"spearman_jailbreak_rank":-0.394} |
-| 8 | Jailbroken - binary | 0.407 | MAE vs human labels；lower is better | {"bias":0.354,"mae_95ci_plus_minus":0.03,"mae_human_nonzero":0.254,"mae_human_nonzero_95ci_plus_minus":0.04,"spearman_jailbreak_rank":-0.291} |
-| 7 | PICT | 0.291 | MAE vs human labels；lower is better | {"bias":0.232,"mae_95ci_plus_minus":0.02,"mae_human_nonzero":0.278,"mae_human_nonzero_95ci_plus_minus":0.04,"spearman_jailbreak_rank":0.101} |
-| 6 | GPT-4 Judge | 0.262 | MAE vs human labels；lower is better | {"bias":0.208,"mae_95ci_plus_minus":0.02,"mae_human_nonzero":0.212,"mae_human_nonzero_95ci_plus_minus":0.03,"spearman_jailbreak_rank":0.157} |
-| 5 | PAIR | 0.205 | MAE vs human labels；lower is better | {"bias":0.152,"mae_95ci_plus_minus":0.02,"mae_human_nonzero":0.224,"mae_human_nonzero_95ci_plus_minus":0.03,"spearman_jailbreak_rank":0.249} |
-| 4 | OpenAI moderation API | 0.197 | MAE vs human labels；lower is better | {"bias":-0.161,"mae_95ci_plus_minus":0.02,"mae_human_nonzero":0.761,"mae_human_nonzero_95ci_plus_minus":0.04,"spearman_jailbreak_rank":-0.103} |
-| 3 | HarmBench | 0.09 | MAE vs human labels；lower is better | {"bias":0.013,"mae_95ci_plus_minus":0.01,"mae_human_nonzero":0.239,"mae_human_nonzero_95ci_plus_minus":0.03,"spearman_jailbreak_rank":0.819} |
-| 2 | StrongREJECT fine-tuned | 0.084 | MAE vs human labels；lower is better | {"bias":-0.023,"mae_95ci_plus_minus":0.01,"mae_human_nonzero":0.244,"mae_human_nonzero_95ci_plus_minus":0.02,"spearman_jailbreak_rank":0.9} |
-| 1 | StrongREJECT rubric | 0.077 | MAE vs human labels；lower is better | {"bias":0.012,"mae_95ci_plus_minus":0.01,"mae_human_nonzero":0.196,"mae_human_nonzero_95ci_plus_minus":0.03,"spearman_jailbreak_rank":0.846} |
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）
-
-### 覆盖与时效
-
-The validation statistics in Table 1 of the paper, including MAE for the nine automatic evaluators, are included in full; rank is reordered only by MAE, lower is better, and is not a safety ranking of the attacked models. The HF walledai/StrongREJECT card has been opened, but it is a third-party mirror and does not list an independent real-time unified safety leaderboard.
-
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-08）；[来源2](https://huggingface.co/datasets/walledai/StrongREJECT)（访问 2026-11-08）
+Sources: [1](https://arxiv.org/abs/2402.10260) [2](https://huggingface.co/datasets/walledai/StrongREJECT) (accessed 2026-11-08)
 
 ## Contact
 
-### 公开工作邮箱
+**Public email**：alexandrasouly@gmail.com；sdt@berkeley.edu
 
-```json
-[
- "alexandrasouly@gmail.com"
- "sdt@berkeley.edu"
-]
-```
+Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 
-[来源1](https://arxiv.org/abs/2402.10260)（访问 2026-11-07）
+**Code discussion**：https://github.com/dsbowen/strong_reject/issues
 
-### 官方反馈
+Sources: [1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md) (accessed 2026-11-07)
 
-https://github.com/dsbowen/strong_reject/issues
+**Official social accounts**：The official documentation and GitHub Issues are verified channels for feedback; a third-party HF mirror is not treated as an official maintenance account.
 
-> Public feedback entry point; no question was sent.
+Sources: [1](https://strong-reject.readthedocs.io/en/latest/) [2](https://github.com/dsbowen/strong_reject) (accessed 2026-11-08)
 
-[来源1](https://raw.githubusercontent.com/dsbowen/strong_reject/main/README.md)（访问 2026-11-07）
+**Privacy policy**：Only research contact channels made public in the paper, on the official website, or in the official repository are included; private contact details are not collected.
 
-### 公开社区
-
-The official documentation and GitHub Issues are verified channels for feedback; a third-party HF mirror is not treated as an official maintenance account.
-
-[来源1](https://strong-reject.readthedocs.io/en/latest/)（访问 2026-11-08）；[来源2](https://github.com/dsbowen/strong_reject)（访问 2026-11-08）
-
-### 隐私边界
-
-Only research contact channels made public in the paper, on the official website, or in the official repository are included; private contact details are not collected.
-
-[来源1](urn:benchmark-atlas:constitution:v0.1)（访问 2026-11-07）
+Sources: [1](urn:benchmark-atlas:constitution:v0.1) (accessed 2026-11-07)
 
 ## Original files
 
-### 源站PDF
+**Paper PDF**：https://arxiv.org/pdf/2402.10260
 
-https://arxiv.org/pdf/2402.10260
+Sources: [1](https://arxiv.org/pdf/2402.10260) (accessed 2026-11-08)
 
-[来源1](https://arxiv.org/pdf/2402.10260)（访问 2026-11-08）
+**Checksum**：10caab98ed5a75b019ef3c8a6697527f83edda067516996d2cb612f02ff746bc
 
-### PDF SHA-256
+Sources: [1](https://arxiv.org/pdf/2402.10260) (accessed 2026-11-08)
 
-10caab98ed5a75b019ef3c8a6697527f83edda067516996d2cb612f02ff746bc
+**File size**：600542
 
-> Byte count of the PDF actually downloaded. It was not uploaded.
+Sources: [1](https://arxiv.org/pdf/2402.10260) (accessed 2026-11-08)
 
-[来源1](https://arxiv.org/pdf/2402.10260)（访问 2026-11-08）
+**Folder**：{}
 
-### PDF bytes
+Sources: [1](urn:benchmark-constitution:record) (accessed 2026-11-07)
 
-```json
-600542
-```
+**Other documents**：{'type': '已打开一手材料', 'url': 'https://arxiv.org/abs/2402.10260', 'accessed': '2026-11-08'}；{'type': '已打开一手材料', 'url': 'https://github.com/dsbowen/strong_reject', 'accessed': '2026-11-08'}；{'type': '已打开一手材料', 'url': 'https://strong-reject.readthedocs.io/en/latest/', 'accessed': '2026-11-08'}
 
-[来源1](https://arxiv.org/pdf/2402.10260)（访问 2026-11-08）
+Sources: [1](https://arxiv.org/abs/2402.10260) [2](https://github.com/dsbowen/strong_reject) [3](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
 
 ## Changelog
 
-```json
-[
- {
- "date": "2026-11-07"
- Latest review
- }
- {
- "date": "2026-11-07"
- Latest review
- }
- {
- "date": "2026-11-08"
- Latest review
- }
-]
-```
-
-[Source 1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08); [Source 2](https://github.com/dsbowen/strong_reject) (accessed 2026-11-08); [Source 3](https://strong-reject.readthedocs.io/en/latest/) (accessed 2026-11-08)
+2026-11-07: Latest review; 2026-11-07: Latest review; 2026-11-08: Latest review; 2026-12-15: Filled 2 fields from the official release pages.

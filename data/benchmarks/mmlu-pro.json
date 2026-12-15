@@ -143,15 +143,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.01574",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.01574",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -190,15 +193,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.01574",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.01574",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -259,15 +269,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.01574",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.01574",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -383,11 +396,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/TIGER-AI-Lab/MMLU-Pro/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.01574",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -8153,15 +8170,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2406.01574",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -8213,11 +8237,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文附录列有数据构建细节、5-shot CoT 提示示例、所研究的语言模型清单、计算资源、数据许可来源说明（MMLU、STEM 网站、TheoremQA 与 SciBench，数据集为 MIT 许可），以及错误分析案例。GitHub 仓库另含 LICENSE（Apache-2.0）、requirements.txt、cot_prompt_lib 与 eval_results 文件夹，以及评测与分析脚本。Hugging Face 数据卡链接了自动转换的 Parquet 分支、关于健康类别问题的合并说明（讨论 #36）和 GitHub 上缓存的模型预测结果。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2406.01574",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -8244,6 +8276,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

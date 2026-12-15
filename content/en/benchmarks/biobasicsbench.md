@@ -16,45 +16,45 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Paper version**：Unverified
+**Paper version**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 **Release date**：2026-11-06
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Tags**：null
+**Tags**：湿实验；实验数据判读
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**License**：Unverified
+**License**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Paper or report**：Unverified
+**Paper or report**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 **Homepage**：https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Paper title**：Unverified
+**Paper title**：No separate paper has been published. The official page is titled "Measuring how AI agents handle everyday wet-lab science" and is labeled "Publication".
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Origin and maintenance
 
@@ -62,29 +62,29 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Partners**：Unverified
+**Partners**：The collaborating organization is Ligo, which the page describes as a biotechnology company focused on enzyme design. The benchmark was developed by OpenAI with Ligo. The page lists no other partners.
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Authors**：Unverified
+**Authors**：OpenAI is the only author listed on the page. No individual authors or contributors are named.
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 **Maintainer**：OpenAI
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Design goals
 
-**What it measures**：Interpret raw experimental data, identify errors, and judge whether the evidence can support a conclusion.
+**Capabilities tested**：Interpret raw experimental data, identify errors, and judge whether the evidence can support a conclusion.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Gap in earlier benchmarks**：The page says benchmarks built from charts and images selected for papers can miss failed experiments, ambiguous images, and conflicting observations in wet-lab work.
+**Gap in prior benchmarks**：The page says benchmarks built from charts and images selected for papers can miss failed experiments, ambiguous images, and conflicting observations in wet-lab work.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
@@ -94,11 +94,11 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Who wrote the tasks**：The tasks were written by scientists. External review was done by a PhD-level scientist working in a wet lab.
+**Author background**：The tasks were written by scientists. External review was done by a PhD-level scientist working in a wet lab.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Review**：Each task had an internal review by a Ligo scientist who had not written it, an external review by a PhD-level wet-lab scientist, and a final internal review.
+**Review process**：Each task had an internal review by a Ligo scientist who had not written it, an external review by a PhD-level wet-lab scientist, and a final internal review.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
@@ -106,9 +106,9 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,17 +124,17 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 **Difficulty**：Tasks range from reading the molecular weight of a DNA sample in a gel to detailed assay analysis. The page says all of them are routine work a wet-lab scientist should be able to complete reliably.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,39 +150,39 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Comparability**：The scores on the page are reported by OpenAI, not by an independent re-evaluation.
+**Comparability note**：The scores on the page are reported by OpenAI, not by an independent re-evaluation.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
 ## Current status
 
-**Date checked**：2026-11-08
+**Checked on**：2026-12-15
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 **Latest data version**：The version described on the official page dated 6 Nov 2026
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Paper revisions**：Unverified
+**Paper revisions**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Saturation**：Unverified
+**Saturation**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The page does not mention contamination or decontamination checks. The limitations it lists are: an assumption overrode control-based interpretation, leading to the wrong colonies being selected in a colony PCR; a microscopy conclusion discounted contradictory observations; and colony counts on one plate were overcounted by about 12%. The scores are results OpenAI reported on its own page, and the page does not mention independent verification.
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Later benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,11 +194,11 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Snapshot results**：In the xhigh table on the page, GPT-6 Astra has a mean reward of 66.7% and GPT-5.6 Sol has 43.8%.
+**Results snapshot**：In the xhigh table on the page, GPT-6 Astra has a mean reward of 66.7% and GPT-5.6 Sol has 43.8%.
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
@@ -208,29 +208,29 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
 ## Original files
 
-**Paper PDF**：Unverified
+**Paper PDF**：Not disclosed
 
-Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
+Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-12-15)
 
-**File checksum**：Unverified
+**Checksum**：Unverified
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
@@ -242,10 +242,10 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Other files**：https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/
+**Other documents**：https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
 ## Changelog
 
-2026-11-08: First filing.
+2026-11-08: Latest review; 2026-12-15: Filled 23 fields from the official release pages.

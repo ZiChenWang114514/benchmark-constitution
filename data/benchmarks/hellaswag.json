@@ -146,15 +146,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方材料没有列出协作机构名单。论文致谢中提到 Google Cloud TPU 团队（并点名 Zak Stone）为计算基础设施提供帮助，另感谢参与数据收集的 Mechanical Turk 众包工作者。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/1905.07830v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "仅确认论文署名机构，不将所有署名单位自动认定为正式合作方"
+      ]
     },
     "authors": {
       "value": [
@@ -382,11 +380,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/1905.07830v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -423,23 +421,22 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://rowanzellers.com/hellaswag/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "是否饱和依赖具体split、工具和协议；下方分数仅为限定来源快照，不作整体饱和或SOTA判断"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "验证集普遍公开使用；对抗过滤是构建方式，不是防止未来训练污染的保证。",
@@ -492,15 +489,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 llm-stats.com（https://llm-stats.com/benchmarks/hellaswag）列有 28 个模型的 HellaSwag 结果，全部为自报且未经核验，分数以 0 到 1 的小数表示，页面未说明自报的含义和核验方式。Hugging Face 的 Open LLM Leaderboard v1（https://huggingface.co/docs/leaderboards/open_llm_leaderboard/archive）曾以 10-shot 和 acc_norm 指标评测 HellaSwag，该榜已于 2024 年 6 月归档，并由新版本取代。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/hellaswag",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/docs/leaderboards/open_llm_leaderboard/archive",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认AA/Epoch/LMArena有单独追踪该精确版本的可读榜；下列研究/厂商表仅补充，不冒充二级榜"
+      ]
     },
     "results": {
       "value": [
@@ -557,15 +556,13 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官方主页的 Contact 一节写明联系邮箱为 rowanz at cs.washington.edu（页面原文写法）。主页没有为本基准设立专门的项目邮箱。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://rowanzellers.com/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未从已核实官方材料收录专门联系邮箱；不猜测个人邮箱"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/rowanz/hellaswag/issues",
@@ -577,26 +574,31 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方主页没有为本基准单独设立社交账号。页面上链接的账号有 Twitter（https://twitter.com/rown）和 Instagram（https://instagram.com/rowanzellers），另有 GitHub 个人页（https://github.com/rowanz/），页面未说明这些账号是否为本基准的官方账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://rowanzellers.com/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://rowanzellers.com/hellaswag/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.07830",
-          "accessed": "2026-11-07"
+          "url": "https://rowanzellers.com/hellaswag/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Rowan/hellaswag",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -647,14 +649,17 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方主页列出 BibTeX 引用条目，并指向 GitHub 仓库的 data 目录作为数据位置。Hugging Face 数据卡还链接仓库中的 LICENSE 文件，标注为 MIT。主页另链接了 Grover 模型、ALUM 代码和 Rainier 论文，它们属于相关工作，不计为本基准的文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://rowanzellers.com/hellaswag/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Rowan/hellaswag",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -670,6 +675,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

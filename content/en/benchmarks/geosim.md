@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Code**：Unverified
+**Code**：There are two official code locations. The GitHub repository is https://github.com/sea-dragon1/geosim-plume; its README says it accompanies a manuscript submitted to Geoscientific Model Development, names Hailong Liu as copyright holder, and provides a reproduction guide for the GeoSim-Plume1 and GeoSim-Plume2 subsets. The code archive is Zenodo record v1.0.0, with DOI 10.5281/zenodo.24110606.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) (accessed 2026-12-15)
 
 **Dataset**：https://huggingface.co/datasets/irenier/GeoSim
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://huggingface.co/datasets/irenier/GeoSim) [4](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
 **Paper title**：GeoSim: Benchmarking Multi-Field Neural Operators for Geodynamics
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The official pages name no maintainer or contact person. The creator of both the Zenodo dataset record and the Zenodo code record is Hailong Liu of Tsinghua University, and the Hugging Face data card shows only the account irenier, with no contact information.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://zenodo.org/records/24051319) [2](https://zenodo.org/records/24110606) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://zenodo.org/records/24051319) [4](https://zenodo.org/records/24110606) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：The paper lists the eight authors with their affiliations but does not describe their backgrounds separately. The creator of the Zenodo dataset and code records, Hailong Liu, is affiliated with Tsinghua University.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The arXiv page shows no journal reference and no peer-review status, and the paper does not describe an external review or independent validation process. The GitHub README says the code accompanies a manuscript submitted to Geoscientific Model Development, titled “GeoSim: A Reproducible Benchmark Dataset and Multi-Field Graph Neural Operator for Mantle-Plume Dynamics”. The Zenodo dataset record instead says the journal manuscript is still in preparation and has no DOI yet.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
-**Quality control**：Unverified
+**Quality control**：Checkpoints are selected by validation MSE, early stopping does not use test data, no hyperparameter search was run, and no evaluated prediction became non-finite. A spot check of eight trajectories per training file found no non-finite values and strictly increasing timestamps, coordinate arrays were replaced with verified solver grid metadata, and the paper reports no grid-refinement or convergence study. Conservation checks show integrated fields preserved to float32-level error, with kinetic-energy ratios of 0.94 for Plume1 and 0.85 for Plume2. The sampler's outputs were recomputed and agree with the inputs that were kept, and reproducing the Sobol design depends on SciPy 1.10.1.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper and data card do not describe a decontamination or pretraining-corpus deduplication procedure. Two practices relate to preventing test leakage: the split is made at the trajectory level, and model selection uses only validation MSE rather than early stopping on the test set.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：The Hugging Face data card and the Zenodo dataset record both list English as the language. The data files consist of numerical arrays and coordinates, with no natural-language text.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/irenier/GeoSim) [2](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Predicting the velocity components is far harder than predicting the scalar fields, which the paper describes as a pronounced “scalar–velocity gap”. Scalar fields are reconstructed accurately, while velocity errors remain large. Long-horizon rollout stability is unsolved, and none of the evaluated models satisfies the stability criterion across the whole rollout.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/html/2611.04517) (accessed 2026-12-15)
 
 **Public and hidden split**：Splits are at the trajectory level, so frames from one simulation never cross training and evaluation; splits are fixed.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The benchmark involves no text prompts. Model inputs are normalized field histories, spatial coordinates, conditioning variables, and physical timestamps. Training uses the first 20 frames of each training trajectory, and the 21st frame is used for the time axis and the canonical evaluation.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Official evaluation scripts are released with the code. The reproduction guide in the GitHub repository https://github.com/sea-dragon1/geosim-plume offers three paths: regenerating tables and figures from the shipped results, re-evaluating the released checkpoints, and retraining from scratch. The Zenodo code record v1.0.0 contains evaluation and plotting scripts and 24 trained checkpoints.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) [3](https://arxiv.org/html/2611.04517) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：External baselines FNO, GNOT and Transolver use their own MSE objectives, while the graph models (the independent-field MPNN and MFGNO) use a per-field relative L2 objective, so cross-protocol comparisons are not isolated architecture effects. Plume1 results use three prespecified random seeds, and Plume2 uses a single seed that the paper treats as complementary evidence.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The Zenodo dataset record has version 1.0, DOI 10.5281/zenodo.24051319, and was published on November 8, 2026; its Versions list is empty. The Hugging Face data card gives no version number or changelog.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://zenodo.org/records/24051319) [2](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-03 08:43:06 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://zenodo.org/records/24051319) [4](https://github.com/sea-dragon1/geosim-plume) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://huggingface.co/datasets/irenier/GeoSim) [4](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -202,9 +202,9 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Coverage note**：Unverified
+**Coverage note**：No official leaderboard is published, so there is no leaderboard coverage note. The paper's comparisons cover Persistence, FNO, GNOT, Transolver, the independent-field MPNN and MFGNO, and report results for both GeoSim-Plume1 and GeoSim-Plume2. The controlled ablation compares an independent-field model, a joint model without the difference input, and the full MFGNO.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04517) [2](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
 ## Contact
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Code discussion**：Unverified
+**Code discussion**：The GitHub repository https://github.com/sea-dragon1/geosim-plume has Issues and Pull requests tabs, and the README does not explain how to use them.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://github.com/sea-dragon1/geosim-plume) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://github.com/sea-dragon1/geosim-plume) [4](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/irenier/GeoSim) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://zenodo.org/records/24051319) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Other documents**：Unverified
+**Other documents**：The Zenodo dataset record includes checksum files, split manifests and README files. The Zenodo code record includes a README and a PERMISSIONS file. arXiv also provides a TeX source archive at https://arxiv.org/src/2611.04517.
 
-Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
+Sources: [1](https://zenodo.org/records/24051319) [2](https://zenodo.org/records/24110606) [3](https://arxiv.org/abs/2611.04517) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 21 fields from the official release pages.

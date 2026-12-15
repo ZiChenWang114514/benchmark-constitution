@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2611.06911v1 (2026-11-04)
+**Paper version**：arXiv:2611.06911v1（2026-11-04）
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://arxiv.org/html/2611.06911v1) [3](https://github.com/HydroSophy/BEAKER) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://arxiv.org/html/2611.06911v1) [3](https://github.com/HydroSophy/BEAKER) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-12-15)
 
 **Latest data version**：The version described in arXiv:2611.06911v1
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://www.alphaxiv.org/abs/2611.06911) [2](https://arxiv.org/abs/2611.06911) [3](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md) (accessed 2026-12-15)
 
 **Results snapshot**：Example Overall scores: Claude Opus 4.7 59.2, GPT-5.4 57.2, Gemini 3.1 Pro Preview 55.5, GPT-5.5 55.4, Qwen3.5-397B-A17B 54.0; human experts 93.3.
 
@@ -210,19 +210,19 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 **Public email**：Contact emails given in the official code repository Contact section: feilin@ieee.org and zhangtengchao@ieee.org
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [2](https://github.com/HydroSophy/BEAKER) (accessed 2026-11-14)
 
 **Code discussion**：https://github.com/HydroSophy/BEAKER/issues
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official pages do not list any social media accounts such as X, LinkedIn or WeChat. The platform pages visible on the organization page are GitHub (https://github.com/HydroSophy) and Hugging Face (https://huggingface.co/HydroSophyTech).
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://github.com/HydroSophy) [2](https://huggingface.co/HydroSophyTech) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
+Sources: [1](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [2](https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md) [3](https://huggingface.co/HydroSophyTech) [4](https://github.com/HydroSophy) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,12 +242,10 @@ Sources: [1](https://arxiv.org/pdf/2611.06911) (accessed 2026-11-10)
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2611.06911; https://github.com/HydroSophy/BEAKER; https://huggingface.co/datasets/HydroSophyTech/BEAKER
+**Other documents**：https://arxiv.org/abs/2611.06911；https://github.com/HydroSophy/BEAKER；https://huggingface.co/datasets/HydroSophyTech/BEAKER
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
-
-2026-11-14: Added public contact emails.
+2026-11-10: Latest review; 2026-11-14: Latest review; 2026-12-15: Filled 4 fields from the official release pages.

@@ -225,23 +225,18 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://arxiv.org/html/2505.07889v4",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YuyangSunshine/bioprobench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -506,23 +501,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.07889",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2505.07889",
-          "accessed": "2026-11-08"
-        },
-        {
           "url": "https://arxiv.org/html/2505.07889v4",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2608.25286v1",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/YuyangSunshine/bioprobench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -573,23 +560,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文附录 F.2 在基础理解任务 PQA 上写道“plateau effect”（平台效应）。全文仅此一处使用这一说法。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://arxiv.org/html/2505.07889v4",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "当前论文正文及摘要均为 22,413 协议、523,784 实例；论文称评估 10 个主流 LLM，而当前 README 说 12 个。保留此版本口径差异，不擅自统一模型数量。",
@@ -816,23 +793,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/YuyangSunshine/bioprobench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YuyangSunshine/bioprobench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BioProBench/BioProBench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2505.07889",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/html/2505.07889v4",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -918,6 +898,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

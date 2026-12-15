@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Paper version**：arXiv:2611.14925v1 (2026-11-11)
+**Paper version**：arXiv:2611.14925v1（2026-11-11）
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) (accessed 2026-12-15)
 
 **Authors**：Milad Gholami, Brendan King, and Jeffrey Flanigan (the paper does not mark equal contribution or a corresponding author)
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Maintainer**：Unverified. The repository license scope names the three authors as copyright holders and does not list a separate maintainer role.
+**Maintainer**：The official pages list no maintainer or maintainer role. LICENSE_SCOPE.md states that the three authors hold the copyright, and the repository sits under the GitHub account milad621.
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) [2](https://github.com/milad621/ToolTurns/blob/main/CITATION.cff) [3](https://github.com/milad621/ToolTurns) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) [4](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) [5](https://github.com/milad621/ToolTurns/blob/main/CHANGELOG.md) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 ## Current status
 
-**Checked on**：2026-11-14
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) (accessed 2026-12-15)
 
 **Latest data version**：The paper’s availability link is pinned to repository release v1.0.0. The repository’s current version is 1.0.1, which states that the software fix does not change the preserved paper values. The evaluation input is the 2,620-problem file final_queries_march_27_2026.json.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) [4](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2611.14925v1) [2](https://github.com/milad621/ToolTurns) (accessed 2026-12-15)
 
 **Results snapshot**：All figures are author-reported from paper Tables 3 and 4, on nine models and a shared set of 2,620 problems, excluding dialogues and subtasks for which the judge returned an error. Claude Opus 4.8 has the highest task success and full-dialogue completion, at 69.6% and 39.8%. GPT-5.4-mini has the highest weighted dialogue-quality score, 0.817, but only 56.3% task success. Other task-success rates are Gemma 4-31B-IT 67.5%, GLM-5.2-744B 67.9%, GPT-4.1-mini 64.5%, Qwen3.6-27B 61.0%, Qwen3.5-397B-A17B 60.9%, GPT-4o-mini 57.0%, and GPT-OSS-120B 55.2%. The paper reports that task-success and dialogue-quality rankings correlate at only Spearman rho = 0.23. Table 4 shows that every model scores lower on both follow-ups than on the initial request, with drops of 2.1 to 16.2 points from the initial request to the second follow-up. The checker–fixer pipeline reduces detected defects by 41.2% on the 536 turns it rewrites, and blind human annotation prefers the revised turn in 76 of 120 pairs.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://github.com/milad621/ToolTurns) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (accessed 2026-11-14)
+Sources: [1](https://github.com/milad621/ToolTurns) [2](https://github.com/milad621/ToolTurns/blob/main/LICENSE) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14
 
 ## Changelog
 
-2026-11-14: Initial filing.
+2026-11-14: Latest review; 2026-12-15: Filled 7 fields from the official release pages.

@@ -71,14 +71,18 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.32575",
@@ -90,24 +94,40 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=PHYRD+theoretical+physics&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets?search=PHYRD",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
       "value": "https://arxiv.org/abs/2610.32575",
@@ -139,14 +159,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Qituan Zhang; Guo Chen; Linfeng Zhang; Wenlong Zhang",
@@ -158,24 +182,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -209,24 +241,26 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文没有介绍出题人的个人背景。题目取自已发表的论文，论文也没有按题目标注出题人。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "参考推导要对照原始来源核查，经过解析审阅，适用时再做计算检查。发布前要核验推导和约定，Discover 题还要确认修改后的模型定义良好。盲解用来检验题面、参考解和评分标准是否一致。每次更新也要复核理论前提、参考推导和评分标准。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "FormulaForest为任务配备参考解答和子题级量规。",
@@ -238,14 +272,14 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -287,14 +321,13 @@
       "status": "待核实"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文没有给出题目的难度等级或难度标定。题目取自已发表的论文。Discover 在原研究设定上扩展，不要求解决开放的物理问题。作者指出，研究级难度本身不能检验延展理论的能力。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "论文报告公开子题的分数，并写明将按新发表的研究追加带时间戳的题目。",
@@ -335,14 +368,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=PHYRD+theoretical+physics&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "论文自报的准确率区间不是独立机构的实时榜。",
@@ -356,11 +397,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -383,34 +428,40 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "作者提醒，训练时接触公开题目和解答会削弱评测的可靠性。局限性部分还提到，模型在训练时可能已接触过相关的已发表结果。论文没有报告具体的污染检测结果，也没有记载争议事件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文没有列出由 PHYRD 衍生的基准。论文另报告，用 FormulaForest 数据让 Qwen-35B-A3B 在 OpenAI 的 FrontierScience 基准上的准确率从 61% 提高到 72%。这是使用 FormulaForest 数据的实验，不是衍生基准。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -424,24 +475,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告五个模型在Reproduce上的整题准确率介于49.21%与68.25%，闭卷Discover介于18.60%与74.42%。",
@@ -473,34 +532,50 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=PHYRD+theoretical+physics&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.32575",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -542,14 +617,13 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 摘要页列出了附属文件，包括 CATALOG、MANIFEST、README 和 supertabular 文件。摘要页没有说明这些文件是否包含题目数据。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.32575",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -566,6 +640,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 20 个字段"
       }
     ],
     "sources": [

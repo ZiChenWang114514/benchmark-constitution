@@ -306,26 +306,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "论文以星号标注的主要作者 Peter Sharpe、Carmelo Gonzales；其余作者 Corey Adams、Mehdi Ataei、Sanjay Choudhry；通讯作者 Peter Sharpe",
@@ -779,23 +775,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-14",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -884,26 +876,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -950,26 +938,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "均为论文报告。在随机划分 full 的按案例尺度下，均匀来流参考的中位速度误差为来流速度的 11.0%。单种子运行中，无边界标记的 GeoTransolver 将该误差从参考的 11.0% 变为 76.9%，加上边界条件标记后降至 8.4%，并在 82% 的测试样本上优于参考。ISLA 四个种子的中位速度误差为 5.3%，近场速度误差 9.1%，压力误差 2.3%，在 98% 的样本上优于参考，中位误差比为 0.50；若训练时加入边界目标，中位速度误差为 5.2%。论文还报告，在共享测试样本上，留出形体族几乎不改变 ISLA 相对于均匀来流的误差，留出非盒子包围盒、横向出流或双入口布局则使其误差比分别升高 2.4 倍、5.5 倍与 9.2 倍。",
@@ -1037,70 +1021,57 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "AeroZoo 评分代码尚未收录于 PhysicsNeMo 仓库，仓库主页未见 AeroZoo。PhysicsNeMo 的问题区为 https://github.com/NVIDIA/physicsnemo/issues，讨论区为 https://github.com/NVIDIA/physicsnemo/discussions，页面显示有 45 个未关闭问题。仓库的贡献指南要求贡献者先在问题或讨论中沟通，且每个拉取请求都应对应一个未关闭的问题。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
-        },
-        {
           "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17152",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.17152.pdf",
-          "accessed": "2026-11-14"
+          "url": "https://arxiv.org/html/2611.17152v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/NVIDIA/physicsnemo",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1237,6 +1208,10 @@
       {
         "date": "2026-11-14",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

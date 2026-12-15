@@ -483,11 +483,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://critpt.com/",
-          "accessed": "2026-11-07"
+          "url": "https://critpt.com/index.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://critpt.com/example.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CritPt-Benchmark/CritPt/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark/CritPt",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -724,26 +740,56 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://critpt.com/",
-          "accessed": "2026-11-07"
+          "url": "https://critpt.com/index.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://critpt.com/example.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CritPt-Benchmark/CritPt/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark/CritPt",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://critpt.com/",
-          "accessed": "2026-11-07"
+          "url": "https://critpt.com/index.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://critpt.com/example.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CritPt-Benchmark/CritPt/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark/CritPt",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -820,6 +866,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

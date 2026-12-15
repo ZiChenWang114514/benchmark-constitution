@@ -62,21 +62,21 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
 **作者**：Tung Sum Thomas Kwok、Xiaotian Lin、Yuyu Luo（共3位作者）
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.18926) [2](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：每个任务须通过准入门槛：症状可复现，根因可由神谕求解，证据路径非平凡。可选的探索分区依赖一致性与清单验证器，不纳入冻结榜。论文附录 O.7 给出专家审核工具，但局限性部分称该工具只用模拟评分者测试过。
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18926) (访问 2026-12-15)
 
 **质量控制**：根因与证据路径由可执行的任务结构机械导出，无需人工标注。CoSE 是可选的生成–求解协议：外部验证器只承认可复现、可由神谕求解且证据路径非平凡的故障，并同时检查提交的答案与已查阅证据。
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：论文未描述去污染或泄漏检查流程。文中说明，咨询率衡量的是行为，而不是预训练阶段的暴露，并称预训练暴露没有被直接测量。
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18926) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,9 +124,9 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
 **难度**：任务在故障机制、图距离、症状类型、模态跨度和诱饵证据上变化。论文报告根因准确率随与症状的跳数增加而下降，在五跳处接近零。
 
@@ -160,13 +160,13 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：主页标注为 v1.0，论文 arXiv 仅有 v1。主页与论文均未列出其他数据版本。
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://hkustdial.github.io/datatrace/) [2](https://arxiv.org/abs/2611.18926) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-13 20:27:06 UTC。arXiv 注释与预印本标注为 KDD 2027 Datasets and Benchmarks Track（KDD ’27，2027 年 8 月，圣何塞）。
 
@@ -180,9 +180,9 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18926) [2](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://hkustdial.github.io/datatrace/) [2](https://hkustdial.github.io/datatrace/leaderboard/leaderboard.md) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测。摘要称七个专有模型的平均根因准确率为 48%，平均每模型条件未支持率为 18%。表 6 冻结榜（64 项任务×2 次重复）上，gpt-5.6-sol 的 RC@1 / RC@1^g / ER / LG / CUR / EG-Elo 为 0.688 / 0.586 / 0.816 / 0.102 / 0.148 / 1588；kimi-k3 为 0.641 / 0.531 / 0.741 / 0.109 / 0.171 / 1532；claude-sonnet-5 为 0.633 / 0.523 / 0.686 / 0.109 / 0.173 / 1524；glm-5.2 为 0.492 / 0.398 / 0.804 / 0.094 / 0.190 / 1396；deepseek-v4-flash 为 0.414 / 0.344 / 0.841 / 0.070 / 0.170 / 1340；grok-4.5 为 0.305 / 0.234 / 0.821 / 0.070 / 0.231 / 1229；gemini-3.5-flash 为 0.195 / 0.164 / 0.840 / 0.031 / 0.160 / 1157。在匹配留出批次上的环内训练中，有依据的正确诊断比例从 83.7% 升至 94.6%，根因准确率从 29.2% 升至 36.7%。
 
@@ -208,21 +208,21 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/html/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
 **代码讨论**：待核实
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://hkustdial.github.io/datatrace/) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ DataTrace 评测数据智能体能否在数据库产物图上定位被注入的�
 
 来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：主页还链接了语料清单文件 data/corpus_manifest.jsonl 与榜单文件 leaderboard/leaderboard.md。arXiv 页面另提供 TeX 源码包，地址为 https://arxiv.org/src/2611.18926。
 
-来源: [1](https://arxiv.org/abs/2611.18926) [2](https://arxiv.org/pdf/2611.18926) [3](https://hkustdial.github.io/datatrace/) (访问 2026-11-19)
+来源: [1](https://hkustdial.github.io/datatrace/) [2](https://arxiv.org/abs/2611.18926) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 14 个字段。

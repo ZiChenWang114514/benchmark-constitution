@@ -22,15 +22,17 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "官方代码仓库的最新标签为 v1.2.0（标签日期为 2025 年 11 月 10 日），此前依次为 v1.1.0（2025 年 4 月 4 日）、v1.0.1（2024 年 12 月 6 日）和 v1.0.0（2024 年 12 月 2 日）。这是软件仓库的版本号，不等同于数据版本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00568",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/PolymathicAI/the_well/tags",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PolymathicAI/the_well/releases/tag/v1.2.0",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "paper_version": {
       "value": "arXiv v2；提交于 2025-02-22 04:24:16",
@@ -399,23 +401,38 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://polymathic-ai.org/the_well/",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/PolymathicAI/the_well/tags",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PolymathicAI/the_well/releases/tag/v1.2.0",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "当前官方仓库提供viscoelastic_instability_v2并弃用旧viscoelastic_instability（仅保留向后比较）；整套数据统一语义版本号待核实，软件包版本不能代替数据版本。",
+      "value": "官方仓库、项目主页和 Hugging Face 组织页均未给出整套数据的统一版本号。官方仓库列出的 viscoelastic_instability_v2 是同一数据去除处理错误后的版本，旧版 viscoelastic_instability 因数据处理错误被弃用，仅保留用于向后比较。软件标签 v1.2.0 不代表数据版本。",
       "sources": [
         {
           "url": "https://github.com/PolymathicAI/the_well",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://polymathic-ai.org/the_well/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/polymathic-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PolymathicAI/the_well/releases/tag/v1.2.0",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": [
@@ -462,15 +479,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00568",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/PolymathicAI/the_well",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://polymathic-ai.org/the_well/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/polymathic-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2412.00568v3",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -3414,26 +3442,43 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "X/Twitter 账号 PolymathicAI（twitter.com/PolymathicAI）；GitHub 组织页 github.com/PolymathicAI。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00568",
-          "accessed": "2026-11-07"
+          "url": "https://polymathic-ai.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://polymathic-ai.org/the_well/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/polymathic-ai",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00568",
-          "accessed": "2026-11-07"
+          "url": "https://polymathic-ai.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://polymathic-ai.org/the_well/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PolymathicAI/the_well",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/polymathic-ai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -3474,11 +3519,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文附录 A 为数据卡式问答，目录包含 A.1 Motivation 至 A.7 Maintenance 等小节。官方文档站 polymathic-ai.org/the_well/ 与代码仓库的 docs 目录提供 API 参考和数据集教程。Hugging Face 组织页另列出数据集、模型以及名为“TheWell”的可视化 Space。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.00568v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://polymathic-ai.org/the_well/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/PolymathicAI/the_well",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/polymathic-ai",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -3505,6 +3562,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：论文、官方主页与代码仓库只列出复旦大学可信具身智能研究院这一个单位。官方主页展示复旦大学校徽与该研究院的标识，未列出其他协作机构。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE) (访问 2026-12-15)
 
 **作者**：Conghan Yue、Yuanjie Chen（二人同等贡献）、Yunyan Xiao、Zeyu Peng、Xingsong Ye、Ya Gao、Yanglin Huang、WeiYao Zhang、Yue Han；通讯作者 Zhineng Chen、Yu-Gang Jiang
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：Hugging Face 数据集页面显示的所属账号为 ccmoony。官方 README 与主页未单独列出维护人员，主页只说明社区榜单提交须经维护者审核后上线。论文通讯作者为 Zhineng Chen 与 Yu-Gang Jiang。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/ccmoony/PhyCoVE) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://phycove.github.io/) [4](https://arxiv.org/html/2611.29184) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://phycove.github.io/) [4](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**难度**：待核实
+**难度**：官方未给出难度等级或标签。论文称该任务“远未解决”，最好的模型只再现约七分之一的物理变化。插入类编辑比移除类更难，改变物理量类编辑是模型最难遵循的一类，模型也较难在指定执行帧施加编辑。官方主页称改变物理量类编辑的最高反事实保真度仅为0.019。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文附录称将按所述格式发布全部110段源视频、533段目标视频及评测代码；2026-11-25已在GitHub与Hugging Face上公开可访问
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face上的PhyCoVE数据集，与论文v1所述533例一致
 
@@ -176,13 +176,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**污染与争议**：待核实
+**污染与争议**：论文、官方 README 与 Hugging Face 数据卡均未单独说明污染或争议问题。论文结论指出，显式模拟只覆盖特定材料与运动。GitHub 仓库的 Issues 页面当前显示打开的 issue 为 0 个。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://github.com/Hammour-steak/PhyCoVE/issues) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://arxiv.org/html/2611.29184) (访问 2026-12-15)
 
 **结果快照**：论文表2报告七个模型的结果：人类偏好胜率最高为Seedance 2.5的59.4%，反事实保真度最高为MiniMax H3的0.134；Seedance 2.5的反事实保真度为0.126，Wan 3.0为0.113，Kling 4.0为0.107。作者写明即使最好的模型也只再现约七分之一的物理变化。上述数字均为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：官方 README 未说明代码讨论或问题反馈的规则。官方主页说明，榜单提交可通过预填的 GitHub Issue 或 JSON 拉取请求进行，经维护者审核后上线。GitHub 仓库的 Issues 页面当前显示打开的 issue 为 0 个。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://github.com/Hammour-steak/PhyCoVE) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE/issues) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://arxiv.org/html/2611.29184) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://arxiv.org/html/2611.29184) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：代码仓库顶层含 docs/、eval/、scripts/ 文件夹，以及 assets.json、requirements.txt、LICENSE 与 README.md。数据集目录含 benchmark_manifest.json 与 metadata.jsonl，以及 scenes/、splits/、real/ 文件夹。
 
-来源: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (访问 2026-11-25)
+来源: [1](https://github.com/Hammour-steak/PhyCoVE) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 11 个字段。

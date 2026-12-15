@@ -70,14 +70,21 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "代码仓库和 Hugging Face 数据集均未声明许可证。论文页面标注的是 arXiv 非独占分发许可证 v1.0，适用于论文本身。数据卡的许可证字段显示为“unknown”。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.04894",
@@ -89,24 +96,34 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "官方代码仓库为 https://github.com/antins-labs/VisSearch-Bench-v1，为公开仓库，包含推理与评测代码、示例配置、使用说明和离线测试。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "Hugging Face 数据集地址为 https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1，发布的是英文版，只有一个 test 划分，共 204 条记录。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
       "value": "https://arxiv.org/abs/2611.04894",
@@ -138,14 +155,21 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文只列出作者单位清华大学、蚂蚁集团和中国人民大学。项目主页和仓库页面没有另列协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "ZhengXian Wu; Qianhao Nie; Zhuohong Chen; Junjie Gao; Yuyao Zhang; Yunyao Yu; Hangrui Xu; Cheng Cheng; Guiyu Ma; Jin Zhang; Xingzhong Xu; Kai Yang; Haoqian Wang",
@@ -157,24 +181,39 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "项目主页列出的通讯作者为 Kai Yang 和 Haoqian Wang，论文以†标注通讯作者。仓库和项目主页没有声明当前维护方。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -208,14 +247,18 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "review_process": {
       "value": "自动检查和人工复核用来看来源是否可访问、答案是否一致，以及是否存在绕过视觉要求的捷径。",
@@ -236,14 +279,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -275,34 +322,51 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "发布的 Hugging Face 数据集为英文，题面字段为 question_en，原始图片中的文字保持原语言。英文版由中文版 VisBench-CN 翻译而来，二者的编号、类别、领域和图片顺序相同。论文附录 E.2 提到中文版本的题面字段为 question_zh，发布页未给出该中文版本的地址。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文和发布页没有定义难度等级。可见的难度指标是参考步骤数：全部 204 题共 3,593 步，平均 17.6 步，中位数 17.0 步，最多 61 步。各题族平均参考步骤从竞争性视觉消歧的 3.9 步到集合式视觉搜索的 23.9 步不等。参考步骤计入规划、检查和答案准备，不计工具调用。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "只有一个公开的 test 划分，共 204 条记录，没有单独的公开或隐藏划分。论文没有描述训练、验证或隐藏划分。论文称参考答案和评分规则不包含在被评测智能体的输入中，但发布的数据字段包含 answer 和 gold_trajectory。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -334,14 +398,13 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方仓库提供直接作答与 ReAct 的推理代码，以及准确率和过程分的评测代码，运行模块分别为 vissearch_bench.inference 和 vissearch_bench.evaluate。仓库还包含示例配置、使用说明和离线测试。README 称示例配置不能复现论文中每个模型的特定设置与重试策略。README 没有列出 DeerFlow 的推理代码。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
       "value": "26.47%来自论文自身实验，不是独立实时榜。",
@@ -355,11 +418,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -382,34 +453,68 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "官方页面没有记录污染或争议公告，论文也没有讨论训练数据污染。需要注意的是：参考答案和参考解已随数据公开，而论文称它们对被评测智能体保密。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文和官方页面没有列出基于本基准的其他衍生版本或衍生基准，英文版与中文版的关系见语言字段。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -423,14 +528,26 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "待核实",
@@ -463,44 +580,67 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "问题和反馈通过仓库的 Issues 页面提交。仓库页面没有提及 Discussions。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "url": "https://dingwu1021.github.io/VisSearch-Bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -542,14 +682,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 页面提供论文 PDF、实验性 HTML 版本和 TeX 源码。论文共 41 页、22 幅图，附录包括附录 F 的定性案例分析，均在同一论文内。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.04894",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -566,6 +709,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 21 个字段"
       }
     ],
     "sources": [

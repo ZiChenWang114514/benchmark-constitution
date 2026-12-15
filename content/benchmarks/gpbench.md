@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-11
+**核验日期**：2026-12-15
 
-来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-11-11)
+来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-12-15)
 
 **最新数据版本**：与 bioRxiv v1 对应；Hugging Face 数据集卡片指向 Benchmarkdata.zip，接口记录的最近修改时间为2026-02-08；完整物种数据另见 figshare 10.6084/m9.figshare.31007608
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-11-11)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-11-11)
+来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-11-11)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (访问 2026-11-11)
+来源: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) [4](https://psoerensen.github.io/gpct/) (访问 2026-12-15)
 
 **结果快照**：论文称，表1显示统计遗传学方法在大多数物种上具有稳定且有竞争力的预测表现，基于特征工程的方法尤其是树模型在多个评测维度与若干物种上取得靠前成绩，而基于序列的深度学习模型波动较大，稳健性与泛化仍然有限。表1中 rrBLUP 在牛数据集上的皮尔逊相关系数为0.781、一致性指数为0.482。敏感性实验在小麦、牛与玉米等代表数据集上改变样本量、特征维度、随机种子、位点噪声与缺失率。完整数值见论文表1与表2，此处不逐格转写
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-11：初次收录
+2026-11-11：最近复核；2026-12-15：按官方发布页补全 2 个字段。

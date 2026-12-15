@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
@@ -44,13 +44,13 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Dataset**：Unverified
+**Dataset**：The data is released in the data/ folder of the official GitHub repository. reference_standard.csv covers 617 trials, including the reference designs of 490 dose-finding trials, and structured_fields.csv lists the fields shown to models for the same 617 trials. Protocol excerpts are not redistributed and must be retrieved from ClinicalTrials.gov by each trial's NCT ID.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
 **Paper title**：TrialDesignBench: Benchmarking Language Models for Phase-I Trial Design Against Clinical Knowledge
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -102,13 +102,13 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Quality control**：Unverified
+**Quality control**：The reference standard was reviewed and validated by experienced trial methodologists and biostatisticians, then calibrated against case sets labeled by these experts, and the paper reports no inter-rater agreement. Each configuration was run three times, with 95% bootstrap intervals computed over trials and runs. Malformed responses were re-requested up to two more times, and 19 of the 46,275 outputs stayed unusable and were scored as incorrect. Model versions were pinned, and every model received identical prompts.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper reports no dedicated contamination check. To limit leakage, the prompts in Appendix H tell models to answer from the information given and not to identify the trial or look up related materials. The adopted design, reported results and design-revealing registry fields are redacted, and trials carry anonymized case IDs. The repository notes that design-name masking is incomplete and misses some spelling variants.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,17 +124,17 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper does not stratify difficulty. About 76% of the dose-finding trials in the reference standard fall in the BOIN class, and three other classes contain only one, one and four trials. The authors therefore state that balanced accuracy and macro-F1 are unstable and lead with class-wise accuracy.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：The paper describes no train and test split and no public and hidden split, and the 617 trials are used as one evaluation set. The reference standard file and the structured fields file are both released in the official repository, and the trial data come from the public AACT database.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,39 +150,39 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Official scripts**：Unverified
+**Official scripts**：The official repository's code/ folder provides the evaluation and run code. code/score.py reads results/per_cell.csv and recomputes all paper tables without model access, in about a minute, using a fixed bootstrap seed. code/run.py calls the models and requires the protocol excerpts and Databricks Model Serving access, with 15,425 model calls per full run, and the paper reports the mean of three runs. The README also lists prompts.py, tree_walker.py, labels.py and models.py among the other modules.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper and repository list several limits on comparability: each trial has only one reference design, although many trials admit several acceptable methods. Scoring choices matter: tree walks that do not reach an endpoint count as wrong, which lowers gpt-oss scores in configurations D and E, and scoring the method the model names instead would raise them. The system prompt's output example names BOIN, Llama often copies the example's top-three list, and output-token caps differ by model and configuration. No decoding parameters are set, so outputs vary between runs, and the skewed label distribution makes balanced accuracy and macro-F1 unstable.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/html/2611.12640) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The latest version is v2.0, tagged on December 13, 2026, and it matches the revised manuscript; the earlier v1.0 is kept under the Git tag v1.0, which the page dates October 23, 2026. v2.0 grows the dose-finding set from 475 to 490 trials, gives 93 combination labels, sets the late-onset accrual cut-off to 3, and removes the separate 3+3 label in favor of BOIN for Class 1. Prompts now mask design names and registry identifiers, and the evaluation adds three runs per model and configuration, bootstrap intervals and a non-dose-finding detection task.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench/tags) [2](https://github.com/hanktang-research/TrialDesignBench) [3](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-09 16:15:57 UTC.
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Saturation**：Unverified
+**Saturation**：The paper states that no model matches the reference standard, and the introduction describes a substantial performance gap. The conclusion says the benchmark still leaves clear headroom.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) (accessed 2026-12-15)
 
 **Contamination and disputes**：The limitations note that many trials admit several acceptable designs while the benchmark gives one reference design, mitigated by grouping design methods into classes.
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) [2](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run on five models (Claude Opus 5, GPT-5, OpenAI o3, gpt-oss-120b, Llama 4 Maverick). In configuration E, with the richest information, Claude Opus 5 has the highest class-wise accuracy at 0.955. Ablations identify two bottlenecks: recovering unrecorded latent design information from source text (+0.22 class-wise balanced accuracy when supplied) and structured decision reasoning.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：The correspondence footnote under the title lists three author emails: hanktang@engineering.upenn.edu for Yihan Hank Tang, yi.lian@pennmedicine.upenn.edu for Yi Lian, and qlong@pennmedicine.upenn.edu for Qi Long.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12640) (accessed 2026-12-15)
 
 **Code discussion**：Issues page of the official code repository: https://github.com/hanktang-research/TrialDesignBench/issues
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Other documents**：Unverified
+**Other documents**：The repository also contains results/per_cell.csv, which has one row per model output and 46,275 rows in total (5 models, 5 configurations, 617 trials and 3 runs), and a prompts/ folder of prompt templates. It provides a BibTeX entry with the key tang2026trialdesignbench and marks the NeurIPS 2026 WMHS workshop paper as non-archival. arXiv also offers an HTML version and TeX source for the paper.
 
-Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
+Sources: [1](https://github.com/hanktang-research/TrialDesignBench) [2](https://arxiv.org/abs/2611.12640) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 20 fields from the official release pages.

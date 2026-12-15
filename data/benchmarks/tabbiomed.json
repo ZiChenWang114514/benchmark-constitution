@@ -362,30 +362,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/abs/2611.23779",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Pau Mateo-Bernadó、Saivenkata Nagavyjayanthi Polapragada、David Bonet、Pol Arbiol Rakuljic、Laia Mogas Pladevall、Marçal Comajoan Cara、Jesus Gonzalez-Ferrer、Jordi Abante、Daniel Mas Montserrat、David Haussler、Alexander G. Ioannidis；前三名作者贡献等同",
@@ -413,30 +405,25 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "官方页面没有单独列出维护人员。GitHub 仓库位于 AI-sandbox 组织下，Hugging Face 数据集与排行榜位于 TabBioMed 组织下。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "Marçal Comajoan Cara 在项目部分阶段获 “la Caixa” 基金会奖学金（编号 100010434，代码 B006360）；工作还得到美国国家精神卫生研究所资助（U24MH132628，授予 David Haussler）；作者声明此外无其他直接外部资助",
@@ -745,30 +732,17 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文未给出难度等级或难度评分。它把生物医学表格数据的特点作为基准的设计动机。引言指出，这类数据的样本量与特征维度差异很大，缺失值普遍存在，类别不平衡，并受各模态特有的测量过程影响。正文还提到，部分默认与调参评测因超时、内存不足或崩溃而未能完成。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "各数据集提供训练、验证、测试划分，或五折外层划分；官方评测使用发布的测试划分或全部五个外层折",
@@ -925,27 +899,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/abs/2611.23779",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1050,30 +1016,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1128,30 +1090,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告：在21个模型、94个数据集的汇总比较中，TabDPT 的平均归一化分数最高，为0.865（94/94）；TabICLv2 的平均排名最好，为8.011（93/94，平均归一化分数0.836）；RealTabPFNv2.5 平均排名8.048（84/94），TabM 为8.170且平均归一化分数0.861（94/94）。树模型中 CatBoost 平均归一化分数为0.823。在调参配置下，RealTabPFNv2.5 与 TabPFNv2.5 的 Elo 点估计最高。结果为作者自测",
@@ -1256,56 +1214,48 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard/blob/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/AI-sandbox/TabBioMed/blob/main/CONTRIBUTING.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.23779v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1411,30 +1361,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，GitHub 仓库的 docs 目录提供模型、数据集、评测与分析等说明文档，并附有 datasets.tsv 与 pca.md；根目录另有 CONTRIBUTING.md、LICENSE 与 pyproject.toml。Hugging Face 数据集另有 references_datasets.bib 与包含全部 Croissant 文件的 croissants.zip，每个子数据集文件夹内还附 NOTICE.md、LICENSES 目录与 metadata.json 等文件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23779",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23779",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/AI-sandbox/TabBioMed/tree/main/docs",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/AI-sandbox/TabBioMed",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/spaces/TabBioMed/leaderboard",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1467,6 +1408,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

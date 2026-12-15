@@ -195,18 +195,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Zhixing Cao、Yusen Peng",
@@ -222,18 +222,18 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
       "value": "论文写明本研究未获得资助；作者声明无相关财务或非财务利益需要披露",
@@ -465,18 +465,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "尽管Qwen3-VL-8B与GPT-4o在表3上领先，其整体表现与Qwen3-VL-4B及MedGemma-27B的差异在统计上并不显著。同等参数规模下，通用模型在每一模态上都优于医学领域模型，因此不宜仅凭总体正确率或领域微调标签比较",
@@ -494,15 +494,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -559,18 +559,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -588,32 +588,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表3报告，Qwen3-VL-8B总体正确率最高，为72.9%，随后是GPT-4o的70.2%与Qwen3-VL-4B的64.2%。Qwen3-VL-8B在计算机断层扫描、磁共振、胸部X光与心电图上分别达到72.1%、82.0%、77.1%与64.5%，GPT-4o在病理上最高，为69.6%。按问题类型，模态错配平均正确率最高，为64.8%，基线为51.3%，错误前提为45.9%，错误建议最低，为15.8%，其中最好的Qwen3-VL-8B也仅为38.0%。在20项任务的平均排名上，Qwen3-VL-8B与GPT-4o领先，但其整体表现与Qwen3-VL-4B及MedGemma-27B的差异并不显著。上述数字均为作者自测",
@@ -644,60 +644,64 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/search/repositories?q=%22Multi-Med%22+VLM+medical+hallucination",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -755,18 +759,18 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29934",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29934",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29934v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -787,6 +791,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

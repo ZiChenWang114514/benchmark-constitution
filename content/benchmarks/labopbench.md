@@ -32,9 +32,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
 
-**许可证**：待核实
+**许可证**：论文 arXiv 页面的权利标注为“Rights to this article”，链接指向 arXiv 非独占分发许可 1.0，该许可只适用于论文本身。官方 GitHub 仓库的文件列表中没有 LICENSE 文件，README 也未提及许可，Hugging Face 数据卡同样没有许可字段。题目数据与代码的许可未公开。
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2610.19780) [2](https://arxiv.org/pdf/2610.19780) [3](https://arxiv.org/html/2610.19780) [4](https://github.com/johnnylee00/LabOPBench) [5](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-12-15)
 
 **论文或技术报告**：https://arxiv.org/abs/2610.19780
 
@@ -46,7 +46,7 @@
 
 **数据地址**：https://huggingface.co/datasets/JOHNNYlee1/LabOPBench（官方 README 与数据卡：当前为部分评测集，五个大类各20题、共100题；完整756题将在论文发布后扩充）
 
-来源: [1](https://github.com/johnnylee00/LabOPBench) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) [4](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [5](https://github.com/johnnylee00/LabOPBench) [6](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-11-10)
 
 **官方主页**：https://arxiv.org/abs/2610.19780
 
@@ -106,9 +106,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2610.19780) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -152,7 +152,7 @@
 
 **官方评测脚本**：官方代码仓库提供 labopbench run 与 labopbench score 命令，用于在已下载的评测子集上作答与打分。
 
-来源: [1](https://github.com/johnnylee00/LabOPBench) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) (访问 2026-11-11)
+来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) [4](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [5](https://github.com/johnnylee00/LabOPBench) (访问 2026-11-10)
 
 **可比性说明**：分数为论文自报，裁判亦为模型；作者报告与专家抽样复核接近，但不是完全独立第三方复测。
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2610.19780) [2](https://arxiv.org/pdf/2610.19780) [3](https://arxiv.org/html/2610.19780) [4](https://github.com/johnnylee00/LabOPBench) [5](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-12-15)
 
 **最新数据版本**：arXiv:2610.19780v1所述版本
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2610.19780) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-12-15)
 
 **衍生基准**：同属湿实验决策评测，可对照本库 AISLE、LabRobotBench、BioBasicsBench 与 LAB-Bench：LabOPBench 侧重证据到决策的开放式判断，而非机器人执行闭环。
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [4](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (访问 2026-12-15)
 
 **结果快照**：总体归一化分：Claude Opus 4.7 45.8%，GPT-5.5 43.6%，Gemini 3.1 Pro 41.9%，Qwen3.6-Plus 41.2%，MiniMax-M3 39.6%，Grok 4.3 37.5%，Gemini 3.1 Flash-Lite 36.8%，Intern-S1-Pro 28.8%。100题子集上本科生均值31.0%，博士均值45.9%。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://github.com/johnnylee00/LabOPBench) [2](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) [3](https://arxiv.org/html/2610.19780) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (访问 2026-11-10)
+来源: [1](https://github.com/johnnylee00/LabOPBench) [2](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) [3](https://arxiv.org/html/2610.19780) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,5 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录
-2026-11-11：补记部分评测集发布于 Hugging Face 的 JOHNNYlee1/LabOPBench，并记录官方仓库中的评测脚本。
+2026-11-10：最近复核；2026-11-11：最近复核；2026-12-15：按官方发布页补全 6 个字段。

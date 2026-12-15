@@ -94,21 +94,21 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：任务由标注团队编写，该团队由本文作者组成。论文未描述作者的专业背景或既往研究经历。
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17955) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：标注人员在专用界面中写下任务意图、选择涉及的网站并起草评分细则。随后由 LLM 辅助分诊剔除首次尝试即能解出的任务，再由第二名标注人员在真实应用上审阅，确认可行性、定稿评分条目并确认难度标签。人类审阅者做最终接受决定，未通过任一检查的任务不予发布，论文未报告编写环节的标注者一致性。
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17955) (访问 2026-12-15)
 
 **质量控制**：任务通过专用标注界面编写，先由大语言模型辅助分诊标出看似不可行或过于简单的候选，再由人类审阅做最终接受决定，从而在扩展编写的同时把质量建立在人类判断上。
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/html/2611.17955) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://webarena-pro.github.io) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：数据卡的语言标签为英语。论文未声明语言政策，所示任务意图与示例均为英文。
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) [2](https://arxiv.org/html/2611.17955) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未定义难度等级或分档，也未说明难度标签的取值与判据。审阅人员确认每项任务的难度标签，LLM 辅助分诊会剔除首次尝试即能解出的任务。论文按单站与跨站、文本或视觉与音频或视频、以及领域分别报告结果，并称跨站任务的成功率普遍低于单站任务。论文附录称，开发集任务比测试集更容易解出。
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17955) (访问 2026-12-15)
 
 **公开与隐藏划分**：项目页、代码与数据集已公开。论文将 300 项任务称为测试集，用于主实验。
 
@@ -160,9 +160,9 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17955) (访问 2026-12-15)
 
 **最新数据版本**：主数据集 WebArena-Pro/WebArena-Pro 在 2026-11-19 标注许可为 MIT；同组织还发布了若干站点数据与轨迹子集。
 
@@ -180,9 +180,9 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/html/2611.17955) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://webarena-pro.github.io) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -216,13 +216,13 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17955) [2](https://webarena-pro.github.io) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17955) [2](https://webarena-pro.github.io) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ WebArena-Pro 是面向网络智能体的可复现多模态基准，含 300 项�
 
 来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：代码仓库 README 链接的指南包括 Getting started、Evaluators、Media 与 Resets，并提到仓库中的 AGENTS.md，该文件说明开发环境搭建与验证命令。数据卡链接了 GitHub 上的任务配置指南，并说明网站媒体、数据库快照与容器镜像另行分发，相关网站资源数据集链接至 Hugging Face 的 WebArena-Pro 组织页。
 
-来源: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-11-19)
+来源: [1](https://github.com/McGill-NLP/webarena-pro) [2](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 9 个字段。

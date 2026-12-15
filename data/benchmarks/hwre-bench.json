@@ -139,32 +139,40 @@
       ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets?search=HWRE-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=HWRE-Bench&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?",
@@ -221,32 +229,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -331,18 +339,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -494,15 +502,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets?search=HWRE-Bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=HWRE-Bench&type=repositories",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -559,18 +575,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -588,32 +604,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告试点：智能体可自行构建版图抽取器，并在经过清洗的版图上达到与网表相当的审计可靠性，轮次约多27%。无密钥且保持等价的混淆既未改变通过率，也未改变缺陷修复分数。提供方安全过滤器中止了其中一个智能体在审计任务上16%的运行。案例中，Claude Opus 5.5 仅根据 GDSII 在十分钟内为经过清洗的7纳米 softmax 加速器写出在超过25万仿真周期上周期精确匹配的寄存器传输级模型，但按本基准规则该任务会因转录网表也能通过等价检查而被拒绝。表2中各条件的有效运行通过率从0.00到0.80。",
@@ -657,46 +673,42 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/search?q=HWRE-Bench&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -754,18 +766,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文之外，未见本基准自身的其他公开文件。论文称阶段标注规则与抽取脚本已放出供审核，但未给出获取地址。附录 A 为阶段标注规则，附录 B 为种子任务细节，均收在论文内。arXiv 页面另列出论文的 TeX 源码与音频摘要，属于论文的附带内容。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30422",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30422",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -786,6 +797,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

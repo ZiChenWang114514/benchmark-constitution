@@ -136,15 +136,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢部分感谢 Hugging Face 提供计算实例，并感谢 BigCode 全体成员的一般支持。致谢中还点名了几位个人协助者：Rodrigo Garcia 负责 Rust 翻译，Dimitry Ageev 与 Calum Bird 协助 GPT-4 评测，Lewis Tunstall 协助 OASST 数据。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.07124",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2308.07124",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -367,15 +365,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.07124",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://github.com/bigcode-project/octopack",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2308.07124",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -473,240 +467,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "SOTA2 聚合站页面“Code Repair on HumanEvalFix (test)”，网址 https://www.sota2.com/research/sota/code-repair-on-humanevalfix-test 。第一表为各语言的 success rate，条目日期标为 2023.12，其中多数行标注为自报结果；第二表为 Pass@1 与 token 数，条目日期标为 2026.06，页面未说明两表如何对应。页面写“Updated 6mo ago”，未给绝对日期。",
       "sources": [
         {
-          "url": "https://github.com/bigcode-project/octopack",
-          "accessed": "2026-11-07"
+          "url": "https://www.sota2.com/research/sota/code-repair-on-humanevalfix-test",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "47.0",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Python",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "WizardCoder",
-          "score": "31.8",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Python",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "OctoCoder",
-          "score": "30.4",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Python",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "48.2",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / JavaScript",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "WizardCoder",
-          "score": "29.5",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / JavaScript",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "OctoCoder",
-          "score": "28.4",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / JavaScript",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "50.0",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Java",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "WizardCoder",
-          "score": "30.7",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Java",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "OctoCoder",
-          "score": "30.6",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Java",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "50.6",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Go",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "WizardCoder",
-          "score": "30.4",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Go",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "OctoCoder",
-          "score": "30.2",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Go",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "47.6",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / C++",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "OctoCoder",
-          "score": "26.1",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / C++",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "WizardCoder",
-          "score": "18.7",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / C++",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "43.3",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Rust",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "OctoCoder",
-          "score": "16.5",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Rust",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "WizardCoder",
-          "score": "13.0",
-          "metric": "zero-shot pass@1 (%)",
-          "track": "原论文表2 HumanEvalFixTests / Rust",
-          "source_url": "https://arxiv.org/pdf/2308.07124",
-          "result_type": "作者论文历史基线；列出的三模型子集内排序，非当前全榜",
-          "source_date": "论文v2；实际API运行日待核实",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "model": "ScienceIDE 4B SFT 训练设置（精确检查点待核实）",
-          "result": "HumanEvalFix JavaScript 相对提升 10.98 个百分点",
-          "metric": "论文报告相对改善，不是绝对得分",
-          "benchmark_version": "HumanEvalFix JS",
-          "result_type": "H2 学术实验",
-          "source_date": "2026-09-16",
-          "collected_at": "2026-11-07",
-          "track": "ScienceIDE H2学术实验（相对改善，非绝对榜分）",
-          "snapshot_date": "2026-11-07 （历史证据保留，未复开此文）",
-          "rank": null
-        }
-      ],
+      "value": "论文表2给出零样本 pass@1（%）。表中可见的 HumanEvalFix 结果：GPT-4 在 Python、JavaScript、Java、Go、C++、Rust 上分别为 47.0、48.2、50.0、50.6、47.6、43.3，平均 47.8；WizardCoder 分别为 31.8、29.5、30.7、30.4、18.7、13.0，平均 25.7；OctoCoder 分别为 30.4、28.4、30.6、30.2、26.1、16.5，平均 27.0。正文把带单元测试的版本作为主设置，docstring 版本作为较易的变体，表2标题未注明变体，docstring 版本的结果在附录K。第三方聚合站 SOTA2 另列有不同指标的结果，此处不合并。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2308.07124",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2308.07124",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2609.19134v1",
-          "accessed": "2026-11-08"
+          "url": "https://www.sota2.com/research/sota/code-repair-on-humanevalfix-test",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "补入原作者论文表2的精确分语言FixTests基线；未找到独立实时官方总榜。ScienceIDE相对改善保留旧采集日并单列，不转换为绝对pass@1；FixDocs不得混入本轨。",
@@ -745,26 +525,35 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "BigCode 项目页面链接的 Twitter 账号为 @BigCodeProject，网址 https://twitter.com/BigCodeProject 。这是 BigCode 项目整体的账号，不是本基准专用账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.07124",
-          "accessed": "2026-11-07"
+          "url": "https://www.bigcode-project.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/bigcode",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.07124",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/bigcode-project/octopack",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/bigcode",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.bigcode-project.org/",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -808,14 +597,17 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub README 链接了作者 Niklas Muennighoff 制作的 5 分钟论文介绍视频，网址 https://www.youtube.com/watch?v=vtsQ294gkJ4&t=13s&ab_channel=NiklasMuennighoff 。论文的 HTML 渲染版全文位于 https://arxiv.org/html/2308.07124 ，它不是原始 PDF。",
       "sources": [
         {
           "url": "https://github.com/bigcode-project/octopack",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.07124",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -840,6 +632,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

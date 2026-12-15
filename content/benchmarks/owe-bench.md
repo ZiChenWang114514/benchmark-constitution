@@ -62,21 +62,21 @@ OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任�
 
 来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 **作者**：Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei
 
 来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：代码仓库与数据集分别由 Mercor 的 GitHub 组织 Mercor-Intelligence 与 Hugging Face 组织 mercor 持有，页面未列出具体维护人员。
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [3](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任�
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/html/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，并与 Hugging Face 数据集 mercor/OpenWorldEngineer 同期发布
 
@@ -180,9 +180,9 @@ OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任�
 
 来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30017) [2](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [3](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [4](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -212,17 +212,17 @@ OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任�
 
 来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：代码讨论通过 GitHub 仓库 Mercor-Intelligence/OpenWorldEngineer 的 Issues 与 Pull requests 标签页进行，页面显示这两个标签页存在，但未显示数量。数据集页面另有 Hugging Face 社区讨论区，显示有 2 条讨论。
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30017) [2](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [3](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [4](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ OWE-Bench（OpenWorldEngineer-Bench）由领域专家撰写26项长程工程任�
 
 来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，代码仓库根目录含 README.md、LICENSE、NOTICE、THIRD_PARTY_NOTICES.md、DATA_PROVENANCE.md 与 LICENSES 文件夹，数据集仓库根目录同样列有 LICENSE、THIRD_PARTY_NOTICES.md、DATA_PROVENANCE.md 与 LICENSES 文件夹。官方还提供方法说明页 how-it-works，以及 OpenWorld-harness 仓库中的复现指南 docs/reproducing-openworldengineer.md。主页未列出 PDF、数据表或幻灯片。
 
-来源: [1](https://arxiv.org/abs/2611.30017) [2](https://arxiv.org/pdf/2611.30017) [3](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [4](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [5](https://openworldengineer.mercor.com) (访问 2026-11-25)
+来源: [1](https://github.com/Mercor-Intelligence/OpenWorldEngineer) [2](https://huggingface.co/datasets/mercor/OpenWorldEngineer) [3](https://openworldengineer.mercor.com) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 8 个字段。

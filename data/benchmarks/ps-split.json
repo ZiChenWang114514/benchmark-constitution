@@ -305,26 +305,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24672",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://neurips.cc/virtual/2026/poster/139811",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Christian Lange、Joakim Bruslund Haurum、Bingchen Zhao、Oisin Mac Aodha",
@@ -779,23 +775,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24672",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://neurips.cc/virtual/2026/poster/139811",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -949,26 +941,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://neurips.cc/virtual/2026/poster/139811",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告：在 PS-SPLIT-Small 上，方法可达到聚类精度0.78，而使用真 K* 的上限约为0.93至0.94。视觉-only 骨干的聚类精度约在0.65至0.77；在 Transformer K 估计器下，拼接 SINR 与 DINOv2 特征是最强配置，SelEx+SINR 的 Transformer 达到聚类精度0.78、仅拆分精度0.72。调参式 K 估计在该基准上偏弱，并严重高估总 K。结果为作者自测",
@@ -1015,26 +1003,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24672",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/PS-SPLIT/PSSPLIT/issues",
@@ -1058,48 +1046,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/PS-SPLIT",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://neurips.cc/virtual/2026/poster/139811",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24672",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1189,26 +1169,25 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库中另有 LICENSE（代码为 MIT 许可）、THIRD_PARTY_NOTICES.md（上游代码的许可说明）、CITATION.cff（引用信息）与 croissant_rai.json（含责任 AI 字段的 Croissant 元数据）。数据集通过 Kaggle 下载。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24672",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.24672",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/PS-SPLIT/PSSPLIT",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/croissant_rai.json",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1237,6 +1216,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

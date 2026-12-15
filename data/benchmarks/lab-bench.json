@@ -196,23 +196,26 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2407.10362",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2407.10362v3",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2407.10362",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2407.10362",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Future-House/LAB-Bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -491,15 +494,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2407.10362v3",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2407.10362",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Future-House/LAB-Bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -536,14 +547,13 @@
       "note": "arXiv原始UTC时间已转换为；不等于数据集版本变更。"
     },
     "saturation": {
-      "value": "原论文结果显示图表/序列子任务能力分布不均，不能以TableQA高分宣布整个套件饱和；仅取得作者历史基线，当前全量实时SOTA仍待核实。",
+      "value": "论文未称该基准饱和或接近上限，并称人类专家总体上明显优于模型。例外出现在 TableQA，Claude 3.5 Sonnet 的准确率为 0.83，接近人类的 0.84；在 SeqQA 的 ORF-transeff 精确率上，它的精确率为 0.92，高于人类的 0.75。按类别列出人类准确率与最佳模型准确率（Table 2，三次平均）：LitQA2 为 0.70 对 0.35（Llama-3-70B），SuppQA 为 0.85 对 0.20（Llama-3-70B），FigQA 为 0.77 对 0.46（Claude 3.5 Sonnet），TableQA 为 0.84 对 0.83（Claude 3.5 Sonnet），ProtocolQA 为 0.79 对 0.52（Claude 3 Opus），CloningScenarios 为 0.60 对 0.28（Claude 3.5 Sonnet 与 GPT-4o 并列）。这些是论文发布时的历史数字，不代表当前的最新水平。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2407.10362",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2407.10362v3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "contamination_and_issues": {
       "value": "约20%私有留出监控训练污染，公开部分加入canary；仍不保证每模型过滤成功。多选干扰项可能允许猜测而不具备真实工作能力；部分任务依赖实时外部数据库/工具权限。",
@@ -559,23 +569,21 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "LAB-Bench 的官方论文、GitHub 仓库和 Hugging Face 数据卡都未列出衍生数据集。后续工作 LABBench2（arXiv:2604.09554）在论文中称自己是 LAB-Bench 的演进版本，大体上是对 LAB-Bench 的延续，并在图 1 与第 3.1 节直接对比两者结果。其中 LitQA3 有一部分题目由 LitQA2 移植并改写，FigQA2 与 TableQA2 的题目全部为新写，DbQA2 也不是把 DbQA 简单改成开放回答。该论文的作者中，Jon M. Laurent、Andrew D. White 与 Samuel G. Rodriques 同时是 LAB-Bench 的作者，作者单位列有 Edison Scientific 与 FutureHouse。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2407.10362",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.09554v2",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2407.10362",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/Future-House/LAB-Bench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2407.10362v3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -758,23 +766,25 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "论文、GitHub 仓库和 Hugging Face 数据卡都没有列出该基准专属的社交账号。发起机构 FutureHouse 的官网列出了 X 账号（https://x.com/futurehousesf）和 LinkedIn 账号（https://www.linkedin.com/company/futurehouse/），这两个是机构账号，不是该基准的专属账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2407.10362",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2407.10362",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2407.10362v3",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Future-House/LAB-Bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/lab-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -830,11 +840,11 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库中的其他文档有 CHANGELOG.md（更新日志）、LICENSE（许可证，为 CC BY-SA 4.0）和 CITATION.cff（引用信息文件），另有 pyproject.toml 与 uv.lock 等项目配置和依赖锁定文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/Future-House/LAB-Bench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -861,6 +871,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

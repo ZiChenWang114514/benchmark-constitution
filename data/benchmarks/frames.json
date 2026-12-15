@@ -88,15 +88,30 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/2025.naacl-long.243/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-deepmind/frames-benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/google/frames-benchmark",
@@ -138,15 +153,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位列为 Harvard University、Google DeepMind 和 Meta。Satyapriya Krishna 署名 Harvard University，并注明工作完成于 Google DeepMind；Kalpesh Krishna、Anhad Mohananey、Steven Schwarcz、Adam Stambler 和 Shyam Upadhyay 署名 Google DeepMind；Manaal Faruqui 署名 Meta。致谢部分只列出三位个人，未列出合作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -179,15 +192,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -342,15 +358,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark/tree/main",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "模型得分依赖索引、网页版本、检索器、检索轮数和上下文；oracle已给证据，不等价于真实搜索。",
@@ -364,11 +387,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07 （资料快照日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/google/frames-benchmark",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/2025.naacl-long.243/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-deepmind/frames-benchmark",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -408,15 +447,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文第 3.2 节写道，经五轮检索迭代后，多步检索的性能（0.66）接近 oracle 性能（0.73）。论文未直接讨论饱和。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "论文明确承认预训练数据污染可能抬高分数；公开金答案及Wikipedia素材不能充当隐藏无污染测试。HF YAML还有异常pretty_name/size_categories，规模按论文及正文824题而非n>1T。",
@@ -432,15 +469,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/google/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -464,15 +508,17 @@
       "note": "未有已核实实时榜时提供原始论文/数据卡结果入口；不宣称是实时排行榜。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜有两个。llm-stats.com 的 FRAMES 页面列出 3 个模型：Kimi K2-Thinking-0905 为 0.870，Seed 2.0 Mini 为 0.805，DeepSeek-V3 为 0.733。三条都标注为自报且未验证，页面最近更新日期为 2026-12-15。benchmarklist.com 的 FRAMES 页面列出 10 条 Exact Match 结果，条目标注来源为“Imported”，导入自 ar5iv.labs.arxiv.org/html/2409.12941，日期为 2026-05-28，页面未标注自报或已验证。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/frames",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchmarklist.com/benchmarks/frames/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -563,26 +609,36 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/google/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-deepmind/frames-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.12941",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -670,6 +726,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

@@ -22,26 +22,35 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "数据集版本记录在更新日志中。最早的公开版为 v8（2026年4月28日），含 99 题。当前最新为 v11（2026年7月6日），题数改为 90 题，其中 73 题为 human-solvable，17 题为 human-difficult；这一版删除了 9 题，并修改了 24 题。",
       "sources": [
         {
-          "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview/blob/main/CHANGELOG.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/biomysterybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-04-29（Anthropic介绍文章日期）",
@@ -92,37 +101,61 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/biomysterybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/biomysterybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview/tree/main",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "数据集位于 Hugging Face。完整集 https://huggingface.co/datasets/Anthropic/BioMysteryBench-full 含 90 题，访问前需接受条件，且仅限评测与基准测试使用。预览集 https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview 含 5 题，原文给出的数据链接即指向该预览页。",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "official_homepage": {
       "value": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
@@ -134,15 +167,22 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/biomysterybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -160,15 +200,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": "Anthropic Science / discovery团队（文章介绍研究者Brianna，未补写未给出的姓氏）",
@@ -197,15 +240,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -266,15 +312,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -320,15 +369,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "human-difficult是最多5名领域专家未解，不等同已证明人类不可解。",
@@ -340,15 +392,17 @@
       ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "数据卡只描述一个完整集，未说明公开与隐藏的划分。目前可见两个版本：5 题的预览集，以及 90 题的完整集，完整集需接受访问条件后才能获取。",
       "sources": [
         {
-          "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     }
   },
   "evaluation": {
@@ -392,15 +446,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "原版每题5次、按76/23两个子集分别统计；Vals为3次完整运行均值、Terminus 2及另一裁判。两种协议不得合并排名；模型能答对不等于其分析链已通过科研或临床有效性验证。",
@@ -418,11 +479,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-preview/blob/main/CHANGELOG.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -448,26 +513,27 @@
       "note": "热度A沿用候选分级；证据性质逐项标明，多URL不自动等于多个独立采纳方，也不把当前可见当作近期首发。"
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方文章未给出饱和度的正式判断。文章称专家组没有解出 human-difficult 子集中的题目，表现最好的 Claude Mythos Preview 在该子集上解出约 30%，并指出作者无法确定这些题究竟是不可解还是极难。",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "验证notebook说明信号存在，但不保证从零可解；Vals终答裁判不验证完整科研正确性或新发现有效性。",
@@ -483,15 +549,25 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "官方未公开衍生基准。第三方的移植版本包括：safer-ai 发布的 Inspect AI 实现，代码以 MIT 许可发布，并说明其代码最初写在 UK AI Security Institute 的 inspect_evals 分支中；以及 Harbor 框架的 BioMysteryBench 适配器，对应的 PR 113 目前仍是未合并状态。这些都不是官方发布的版本。",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/safer-ai/biomysterybench-inspect",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/adapters/pull/113",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -619,50 +695,56 @@
       "note": "文章公开科研反馈邮箱，不假定为专门技术支持。"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官方没有公开代码仓库，因此没有官方 GitHub 议题区。数据集的讨论区位于 Hugging Face 数据集页面的 Discussions 标签页。",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "该基准没有单独的社交账号。文章页面列出的社交链接属于 Anthropic 公司，包括 X（https://x.com/AnthropicAI）、LinkedIn（https://www.linkedin.com/company/anthropicresearch）和 YouTube（https://www.youtube.com/@anthropic-ai）。",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.anthropic.com/research/Evaluating-Claude-For-Bioinformatics-With-BioMysteryBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/biomysterybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Anthropic/BioMysteryBench-full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -732,6 +814,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 19 个字段"
       }
     ],
     "sources": [

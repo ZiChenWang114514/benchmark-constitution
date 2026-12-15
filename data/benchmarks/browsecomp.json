@@ -142,15 +142,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方页面未列出协作机构。OpenAI 官方博客页的致谢名单列出三位个人：Josh Tobin、Shunyu Yao 和 Vitchyr Pong。论文 HTML 全文没有致谢部分，也未点名任何合作机构。",
       "sources": [
         {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.12516",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "authors": {
       "value": "Jason Wei、Zhiqing Sun、Spencer Papay、Scott McKinney、Jeffrey Han、Isa Fulford、Hyung Won Chung、Alex Tachard Passos、William Fedus、Amelia Glaese",
@@ -171,15 +173,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2504.12516",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -380,11 +389,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.12516",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -660,15 +673,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2504.12516",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.12516",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/openai/simple-evals/issues",
@@ -680,26 +704,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "OpenAI 官方网站页脚列出了该公司的社交账号：X（https://x.com/OpenAI）、YouTube（https://www.youtube.com/OpenAI）、LinkedIn（https://www.linkedin.com/company/openai）、GitHub（https://github.com/openai）、Instagram（https://www.instagram.com/openai/）、TikTok（https://www.tiktok.com/@openai）和 Discord（https://discord.gg/openai）。页面未列出本基准专属的社交账号。",
       "sources": [
         {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "OpenAI 官方页面页脚的“Terms & Policies”栏目下有“Privacy Policy”链接，指向 https://openai.com/policies/privacy-policy/。页面未列出本基准专属的隐私政策。",
       "sources": [
         {
           "url": "https://openai.com/index/browsecomp/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
@@ -773,6 +793,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

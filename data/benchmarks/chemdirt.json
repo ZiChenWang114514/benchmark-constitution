@@ -22,15 +22,26 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v1；最近论文日期 2026-08-21",
@@ -143,15 +154,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -177,15 +191,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -246,14 +267,22 @@
       ]
     },
     "decontamination": {
-      "value": "有继承公开任务与分子库，不能将提示改写视为已去预训练污染；独立模型训练语料审计待核实。",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -379,28 +408,43 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -465,15 +509,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -496,15 +547,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -588,26 +642,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2608.21504",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2608.21504v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -648,11 +708,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "仓库另有 data/README.md，说明两份规范 CSV 的字段结构、题面渲染规则与图像生成步骤；根目录有 requirements.txt 依赖清单，config/ 目录下有 models.json 模型配置。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/data/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -683,6 +751,10 @@
       {
         "date": "2026-11-09",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 10 个字段"
       }
     ],
     "sources": [

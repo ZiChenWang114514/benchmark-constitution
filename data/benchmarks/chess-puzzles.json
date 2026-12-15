@@ -39,15 +39,22 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research/chess-puzzles-mirror",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2025-12-10（初始发布）；v2于2026-10-14发布。",
@@ -80,26 +87,36 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research/chess-puzzles-mirror",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/LICENSE",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/epoch-research/chess-puzzles-mirror",
@@ -145,15 +162,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -167,26 +187,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方页面提到独立基准审计机构 Generality Labs 于2026年10月审计了本基准。页面还提到 Stockfish 引擎用于判定正确着法，但未将其列为合作方。",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "authors": {
-      "value": "待核实",
+      "value": "官方引用格式的作者字段只写机构 Epoch AI，页面未列出个人作者名单，也未给出作者人数。",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "maintainer": {
       "value": "Epoch AI",
@@ -198,15 +214,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/bench/task/chess_puzzles/CHANGELOG.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -447,11 +470,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research/chess-puzzles-mirror",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -500,15 +531,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方称本基准未饱和：截至2025年12月10日首次发布时，前沿模型的最高分低于40%。页面还说，随着模型能力提高，可以生成更难的样本。",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "Stockfish生成版本因作者记录不足仍不可核实；2.1.0放宽记法，纠正少量2.0.x有效着法误判；题目与答案已公开，不能对后续模型保证无污染。",
@@ -565,15 +594,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方平台 Pydantic 托管的 Chess Puzzles 榜单，网址为 https://pydantic.dev/models/benchmarks/chess/。页面署名创建方为 Epoch AI，分数来源也注明为 Epoch AI，结果日期标注为2026年12月9日，共列出86个模型的最佳分数。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "url": "https://pydantic.dev/models/benchmarks/chess/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -692,26 +719,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官方隐私声明页称，隐私相关问题可发送至 ops@epoch.ai。官方联系页只提供表单，未给出邮箱地址。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/contact",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "镜像仓库的 Issues 标签页位于 https://github.com/epoch-research/chess-puzzles-mirror/issues。仓库页面未显示 Discussions 标签页。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/epoch-research/chess-puzzles-mirror",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "official_social": {
       "value": "https://github.com/epoch-research",
@@ -731,28 +758,33 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Epoch Artificial Intelligence, Inc. 的隐私声明，页面标题为“Privacy Notice | Epoch AI”，标注日期为2025年1月18日。基准主页页脚有“Privacy policy”链接，指向 /privacy。隐私声明中另列有电话，以及旧金山数据保护官的邮寄地址。",
       "sources": [
         {
+          "url": "https://epoch.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/chess-puzzles",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -823,6 +855,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 13 个字段"
       }
     ],
     "sources": [

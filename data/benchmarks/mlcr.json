@@ -39,15 +39,30 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=%22Medical+Long+Context+Reasoning%22+MLCR&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-06-18首发；2026-08-31 v1.1",
@@ -90,15 +105,30 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=%22Medical+Long+Context+Reasoning%22+MLCR&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
@@ -136,15 +166,30 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=%22Medical+Long+Context+Reasoning%22+MLCR&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -197,15 +242,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -327,15 +383,26 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "原MLCR六层：Easy、Medium、Hard、Expert、Multi-part Compound、Compound Hallucination Check。AA当前页称使用最难两类expert/compound；v1.1博客称three difficult tiers，口径冲突照录，不强行统一。",
@@ -421,11 +488,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/Wisedocs-AI/medical-long-context-reasoning/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/search/?query=%22Medical+Long+Context+Reasoning%22+MLCR&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -704,15 +787,29 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "Wisedocs 政策页列出两个隐私事务邮箱：privacy@wisedocs.com 与 privacyofficer@wisedocs.com。GitHub 仓库、Hugging Face 数据卡、Wisedocs 博客和 AA 评测页均未列出基准专用的邮箱地址。",
       "sources": [
         {
+          "url": "https://www.wisedocs.ai/policies",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/mlcr-aa",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/Wisedocs-AI/medical-long-context-reasoning/issues",
@@ -724,39 +821,54 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Wisedocs 博客页面列出三个官方社交账号：X（https://x.com/wisedocsai）、LinkedIn（https://www.linkedin.com/company/wisedocs-ai/?originalSubdomain=ca）和 Instagram（https://www.instagram.com/wisedocsai/）。",
       "sources": [
         {
-          "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Wisedocs 政策页（https://www.wisedocs.ai/policies）载有隐私政策（Privacy Policy）正文，同页还列出 Cookie Policy、Terms of Service、AI Schedule、SaaS Agreement 和 Data Security Agreement。该隐私政策面向 Wisedocs 公司整体，并非 MLCR 专属。",
       "sources": [
         {
-          "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "url": "https://www.wisedocs.ai/policies",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=%22Medical+Long+Context+Reasoning%22+MLCR&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/mlcr-v1-1-calibrating-llm-judges-for-long-context-medical-reasoning",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -836,6 +948,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

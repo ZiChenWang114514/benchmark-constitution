@@ -195,22 +195,26 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench/tree/main/docs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?",
@@ -249,22 +253,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25360v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Sanjari Srivastava、Manpreet Kaur、Cheng Chang、Sofía Ramos Antón、Oumaima Essamadi、Rishu Garg、Alejandro Lavale Jiménez、Marcos Caballero Yus、Mercedes García Martínez、Peng Qi",
@@ -284,40 +284,39 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "论文与 GitHub 仓库均未写明维护方。代码仓库位于 GitHub 组织 sanjari-orb 下，评测数据集位于 Hugging Face 组织 Uniphore 下。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench/tree/main/docs",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25360v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -636,19 +635,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sanjari-orb/appsci-bench/tree/main/docs",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -721,22 +724,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -758,40 +757,31 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "官方榜单为 GitHub 仓库 README 的“Results”部分中的内嵌表格，仓库地址为 https://github.com/sanjari-orb/appsci-bench，未提供独立的榜单网站。表中列出各模型的七项任务平均 MMS@3，每个模型取其在各工具框架中的最佳设置，首位为 Claude Opus 5，为 59.1%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25360",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表2报告七项三次最低平均分。全部工具框架对照中，Claude Opus 5 加 Claude Code（启用优化）总体59.1%；同一模型在AppSciAgent上关闭优化为55.7%，启用优化为44.7%。GPT-5.5 加 Codex（关闭优化）为33.3%。在AppSciAgent最佳设置下，Opus 4.8 为39.9%，Kimi K3 为31.3%，Sonnet 4.6 为11.9%，Haiku 4.5 与 GPT-OSS-120B 为0%。论文还称Opus 5.0 的需求引出率仅为65%。这些数字均为作者自测",
@@ -864,40 +854,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -971,22 +953,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，GitHub 仓库根目录另有 LICENSE（代码，Apache 2.0）、LICENSE-DATA（数据，CC BY-NC 4.0）和 THIRD_PARTY_NOTICES.md（第三方来源的署名说明）。Hugging Face 数据集另有 slides_generator 任务的 PDF、PPTX、DOCX、XLSX 二进制附件，这些附件不在数据集副本中，改由 GitHub 仓库通过 Git LFS 提供。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25360",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/sanjari-orb/appsci-bench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Uniphore/appsci-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1011,6 +988,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 10 个字段"
       }
     ],
     "sources": [

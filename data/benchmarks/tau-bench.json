@@ -136,15 +136,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位仅标注 Sierra，第一作者 Shunyu Yao 的脚注说明该工作是在实习期间完成的。致谢部分感谢 Clay Bavor、Honghua Dong 和 Yangjun Ruan 对论文早期草稿的反馈，并感谢 Nate White 协助配置实验所用的各 LLM API，三人均为个人致谢，未列出机构。官方博客也未点名其他协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.12045",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.12045",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -170,15 +172,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2406.12045",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2406.12045",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://taubench.com",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -361,11 +374,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2406.12045",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -444,494 +461,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "leaderboard.steel.dev 上的 tau-bench 榜单，页头为 Steel leaderboards，页脚链接 Steel.dev。页面同时标有 2026-09-04 与 Dec 5, 2026 两个更新日期，并以 pass^k 为主要指标，但多数条目未注明 k 值。页面称部分条目为独立评测、部分为厂商自报，个别条目提到 telecom，部分条目使用 airline 切分。这些条目混有不同切分与设置，不能直接等同于原版 retail 和 airline 结果。",
       "sources": [
         {
-          "url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-07"
+          "url": "https://leaderboard.steel.dev/leaderboards/tau-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.46,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.326,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.263,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.225,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.42,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.273,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.22,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.2,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.36,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 4
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.224,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 4
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.169,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 4
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.139,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 5
-        },
-        {
-          "model": "gpt-4o-mini",
-          "score": 0.225,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 6
-        },
-        {
-          "model": "gpt-4o-mini",
-          "score": 0.14,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 6
-        },
-        {
-          "model": "gpt-4o-mini",
-          "score": 0.11,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 6
-        },
-        {
-          "model": "gpt-4o-mini",
-          "score": 0.1,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 6
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.365,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "Act",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.217,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "Act",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 5
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.16,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "Act",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 5
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.14,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "Act",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 4
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.325,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Airline / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "ReAct",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 5
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.233,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Airline / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "ReAct",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.185,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Airline / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "ReAct",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.16,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Airline / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Airline",
-          "settings": "ReAct",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.692,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Retail / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.576,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Retail / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.509,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Retail / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "claude-3-5-sonnet-20241022",
-          "score": 0.462,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Retail / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.604,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Retail / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.491,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Retail / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.43,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Retail / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "gpt-4o",
-          "score": 0.383,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Retail / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 3
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.626,
-          "metric": "Pass^1 (0–1)",
-          "track": "官方README旧版 Retail / Pass^1",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.506,
-          "metric": "Pass^2 (0–1)",
-          "track": "官方README旧版 Retail / Pass^2",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.435,
-          "metric": "Pass^3 (0–1)",
-          "track": "官方README旧版 Retail / Pass^3",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "claude-3-5-sonnet-20240620",
-          "score": 0.387,
-          "metric": "Pass^4 (0–1)",
-          "track": "官方README旧版 Retail / Pass^4",
-          "source_url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "原始τ-bench / Retail",
-          "settings": "TC",
-          "source_date": "待核实（README未标该表更新时间）",
-          "rank": 2
-        }
-      ],
+      "value": "官方 GitHub README 中的旧版表格，未标注结果日期。表格分 Airline 与 Retail 两个领域，列 Pass^1 到 Pass^4，策略为 TC（工具调用）、Act 与 ReAct；共 14 组系统与策略，其中 9 组有数值（Airline 6 组、Retail 3 组），共 36 个数值。其余 5 组以 ?? 标为未知，未补零。Airline 最高 Pass^1 为 claude-3-5-sonnet-20241022 在 TC 下的 0.460，Retail 最高 Pass^1 为同一设置下的 0.692。",
       "sources": [
         {
           "url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "完整转录README所有有数值的9组系统×4个Pass^k共36行；??明确为未知，不补零。各领域和k分轨，策略保留；原版已被官方标记过时，此表不是τ³最新榜。",
@@ -945,15 +490,21 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "research@sierra.ai 是 taubench.com 页面上的反馈联系邮箱，页面以 Cloudflare 混淆链接给出。论文与 GitHub 仓库页面均未列出邮箱。",
       "sources": [
         {
+          "url": "https://taubench.com",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau-bench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2406.12045",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/sierra-research/tau-bench/issues",
@@ -966,26 +517,35 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Sierra 的 X 账号 @SierraPlatform，以及 Sierra 在 LinkedIn 上的一篇帖子，二者由 tau2-bench 仓库 README 的 Twitter 与 LinkedIn 徽章链接。tau-bench 原仓库页面未列出社交账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.12045",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sierra-research/tau-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/sierra-research/tau-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://taubench.com",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2406.12045",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1026,14 +586,25 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文 PDF 之外的官方材料包括：arXiv HTML 版全文（arxiv.org/html/2406.12045），这是 HTML 版本，不是原始 PDF。GitHub 仓库 README 标注许可证为 MIT 并指向 LICENSE 文件，给出两条 BibTeX 引用，一条为本文，另一条为 τ²-bench 论文 arXiv:2506.07982。Sierra 官方博客文章发布于 2025 年 6 月 10 日，介绍的是 τ²-bench；tau2-bench README 中标为 tau-bench 的博客徽章指向这篇文章。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2406.12045",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/sierra-research/tau-bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sierra-research/tau2-bench/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -1058,6 +629,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

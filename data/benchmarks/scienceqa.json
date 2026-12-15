@@ -229,19 +229,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2209.09513",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2209.09513",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/ScienceQA",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://scienceqa.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -314,19 +321,30 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2209.09513",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2209.09513",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/ScienceQA",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://scienceqa.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scienceqa.github.io/leaderboard.html",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -503,11 +521,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2209.09513",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2209.09513",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/ScienceQA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scienceqa.github.io/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -3987,11 +4017,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文 NeurIPS 检查表称补充材料包含100条数据示例和数据可视化工具。项目主页列出的补充材料有领域分布、GPT-3提示词和预测示例的图，并提供Explore与Visualize页面和BibTeX引用条目。GitHub仓库另有固定版本号的requirements.txt、Hugging Face数据集演示notebook demos/Hugging_Face_Dataset_demo.ipynb，以及data/captions.json预生成的图像描述。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2209.09513",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scienceqa.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lupantech/ScienceQA",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -4018,6 +4056,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

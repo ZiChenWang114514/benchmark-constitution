@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Paper version**：arXiv:2611.04087v1 (2026-11-02)
+**Paper version**：arXiv:2611.04087v1（2026-11-02）
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
@@ -58,13 +58,13 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 ## Origin and maintenance
 
-**Initiators**：UniPat AI and Elorian AI
+**Initiators**：UniPat AI、Elorian AI
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-12-15)
 
 **Authors**：Core contributors Tianyi Ma and Jing Gu (equal contribution); project leaders Haozhe Zhao and Liang Chen; corresponding authors Andrew Dai and Kuan Li; other authors include Yunfan Zhang, Haijun Su, Jialong Wu, Le Xue, Arnav Das, Dustin Tran, Yinfei Yang, and contributors including Liangkun He and Zihao Guo
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) [4](https://huggingface.co/datasets/UnipatAI/ScienceVision) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 ## Current status
 
-**Checked on**：2026-11-11
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-12-15)
 
 **Latest data version**：Corresponds to arXiv:2611.04087v1; the code repository requires downloading the dataset at the revision pinned in resources/dataset.json, not from a branch
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The official pages list no derivative benchmark or follow-up version of ScienceVision. The blog outlook says the team will widen the range of disciplines covered and explore extending evaluation to real production settings, without naming a specific follow-up benchmark. The evaluation harness in the code repository is a duplicate of the eval-baseline branch of UniPat-AI/BabyVision-v2.
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://www.unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) [3](https://arxiv.org/html/2611.04087v1) [4](https://huggingface.co/datasets/UnipatAI/ScienceVision) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 4 (same 250 tasks, 12 models, three access settings): under Harness + 3D, GPT-6 Astra 0.5291, GPT-6.1 Sol 0.4893, Claude Fable 5.1 0.4619, Claude Opus 5.5 0.4539 and Gemini 4 Argon 0.4256; under Harness + 3D + MCP the same models score 0.5282, 0.5110, 0.4631, 0.4343 and 0.4283; under Harness + 2D, Claude Fable 5.1 leads at 0.2965 and Astra scores 0.2498. Harness + 3D exceeds Harness + 2D for every model by 7.73 to 28.49 percentage points. By domain under Harness + 3D, Astra is highest in Architecture, Chemistry and Mechanical CAD, Claude Fable 5.1 scores 0.6500 in Biology, and Claude Opus 5.5 scores 0.3994 in Medical Imaging
 
@@ -220,9 +220,9 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
+Sources: [1](https://www.unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) [3](https://huggingface.co/datasets/UnipatAI/ScienceVision) [4](https://arxiv.org/html/2611.04087v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 ## Changelog
 
-2026-11-11: Initial filing
+2026-11-11: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

@@ -188,15 +188,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/pdf/1803.05457",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1803.05457",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/allenai/arc-solvers",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://allenai.org",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未逐项核实论文致谢及当前运营资助；机构归属不等于资金来源"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -375,11 +390,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/pdf/1803.05457",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1803.05457",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/allenai/arc-solvers",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://allenai.org",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -649,26 +680,38 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "论文、GitHub 仓库 README 和 Hugging Face 数据卡均未列出 ARC 专门的社交账号。Ai2 首页页脚列出的研究所账号包括：X（https://x.com/allen_ai）、LinkedIn（https://www.linkedin.com/company/allen-ai/）、Bluesky（https://bsky.app/profile/ai2.bsky.social）、Reddit（https://www.reddit.com/r/allenai/）、Discord（https://discord.gg/ai2）、GitHub（https://github.com/allenai）和 Hugging Face（https://huggingface.co/allenai）。这些是研究所账号，并非专属本基准的账号。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/1803.05457",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/allenai/arc-solvers",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://allenai.org",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "本基准没有专门的隐私条款。Ai2 发布的是全机构隐私声明，适用于 www.allenai.org 网站、其他网站和移动应用，以及链接到该声明的服务。该声明不针对某个数据集或基准。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1803.05457",
-          "accessed": "2026-11-07"
+          "url": "https://allenai.org/privacy-policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://allenai.org",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      ]
     }
   },
   "drive_pdf": {
@@ -719,14 +762,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，论文说明一并发布的还有 ARC 语料库，约1400万句科学句子，约1.4GB 文本，使用为可选。AristoMini 语料另在 allenai.org/data.html 单独提供。三个基线模型 DecompAttn、BiDAF、DGEM 也一并发布，代码在 arc-solvers 仓库。Hugging Face 仓库中另有数据卡 README.md。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/pdf/1803.05457",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/allenai/arc-solvers",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -742,6 +792,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

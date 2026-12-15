@@ -71,18 +71,29 @@
       ]
     },
     "license": {
-      "value": "代码 MIT（当前仓库 LICENSE）；本次原始HF Verified数据卡没有license元数据，数据许可适用范围待核实，不能把代码MIT自动外推到原issue、补丁及第三方软件。",
+      "value": "代码仓库采用 MIT 许可证，LICENSE 文件版权年份为 2023 年，持有人为 Carlos E Jimenez、John Yang、Alexander Wettig、Shunyu Yao、Kexin Pei、Ofir Press 和 Karthik R Narasimhan。Hugging Face 数据卡没有许可证字段，也没有许可声明。swebench.com 页脚只有版权声明“© 2026 SWE-bench Team. All rights reserved.”，OpenAI 公告页也未对 Verified 数据、人工标注结果或标注规则给出许可证。arXiv 论文页显示论文的许可标识为 CC BY 4.0，页面未对数据集另作许可声明。",
       "sources": [
         {
           "url": "https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-swe-bench-verified/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2310.06770",
@@ -354,11 +365,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://www.swebench.com/verified",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-swe-bench-verified/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -471,15 +498,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Epoch AI 的 SWE-bench Verified 页面（https://epoch.ai/benchmarks/swe-bench-verified）是第三方结果页，结果来自 Epoch 自行运行的评测，使用 484 题（比官方 500 题少 16 题），页面称这些样本已在其基础设施上验证。默认脚手架是模型动作与输出的简单循环，页面另外报告了通过 Inspect-SWE 运行的 Claude Code 与 Codex 两类第三方脚手架。页面将该基准标注为“Flawed”。本次抓取的页面文本没有可读的排行数据，因此未能确认当前领先模型与分数；页面还说明，与其他开发者公布的数字比较时存在样本数差异。",
       "sources": [
         {
-          "url": "https://www.swebench.com/verified",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/swe-bench-verified",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -4724,26 +4749,47 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方社交与社区渠道包括 GitHub、Twitter、YouTube、Slack 和 Hugging Face 合集。对应网址依次为 GitHub 仓库 https://github.com/swe-bench/SWE-bench、Twitter 账号 https://twitter.com/SWEbench、YouTube 频道 https://www.youtube.com/@SWE-bench、Slack 邀请链接 https://join.slack.com/t/swe-bench/shared_invite/zt-3rljl10bn-WED_gNRuFQu6YcILJMgeSw，以及 Hugging Face 合集 https://huggingface.co/collections/SWE-bench/benchmarks-68113bc99eb3a64a91ea33c9。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2310.06770",
-          "accessed": "2026-11-07"
+          "url": "https://www.swebench.com/verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/contact.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://www.swebench.com/contact.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2310.06770",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -4784,14 +4830,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "OpenAI 公告页提供全部 SWE-bench 测试样本的人工标注结果压缩包（swe-bench-annotation-results.zip），并给出标注规则 PDF（swe-b-annotation-instructions.pdf）。GitHub 仓库另有 docs 目录，内含评测指南、数据收集指南、推理参考和 Docker 评测报告，并附有 CHANGELOG.md。论文在 OpenReview 上的论坛编号为 VTF8yNQM66。",
       "sources": [
         {
-          "url": "https://www.swebench.com/verified",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-swe-bench-verified/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cdn.openai.com/introducing-swe-bench-verified/swe-b-annotation-instructions.pdf",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -4816,6 +4869,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

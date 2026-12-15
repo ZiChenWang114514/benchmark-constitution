@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**官方代码**：待核实
+**官方代码**：官方代码有两处。GitHub 仓库为 https://github.com/sea-dragon1/geosim-plume，README 称其伴随一篇投稿至 Geoscientific Model Development 的稿件，版权所有人为 Hailong Liu，内容是覆盖 GeoSim-Plume1 与 GeoSim-Plume2 两个子集的复现指南。代码归档为 Zenodo 记录 v1.0.0，DOI 为 10.5281/zenodo.24110606。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) (访问 2026-12-15)
 
 **数据地址**：https://huggingface.co/datasets/irenier/GeoSim
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://huggingface.co/datasets/irenier/GeoSim) [4](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
 **论文题名**：GeoSim: Benchmarking Multi-Field Neural Operators for Geodynamics
 
@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：官方页面未写明维护方或联系人。Zenodo 数据集记录与代码记录的创建人均为 Hailong Liu，所属清华大学；Hugging Face 数据卡只显示账号 irenier，没有联系信息。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://zenodo.org/records/24051319) [2](https://zenodo.org/records/24110606) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://zenodo.org/records/24051319) [4](https://zenodo.org/records/24110606) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**出题人背景**：待核实
+**出题人背景**：论文只列出 8 位作者及其所属单位，没有单独介绍作者背景。Zenodo 数据集与代码记录的创建人 Hailong Liu 所属清华大学。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：arXiv 页面没有显示期刊引用，也未标注同行评审；论文没有描述外部审核或独立验证流程。GitHub README 称该代码伴随一篇投稿至 Geoscientific Model Development 的稿件，题为“GeoSim: A Reproducible Benchmark Dataset and Multi-Field Graph Neural Operator for Mantle-Plume Dynamics”。Zenodo 数据集记录则称该期刊稿件仍在准备中，尚无 DOI。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
-**质量控制**：待核实
+**质量控制**：检查点按验证集 MSE 选择，不依据测试数据早停，也未做超参数搜索；评测中没有出现非有限预测值。对每个训练文件抽查八条轨迹，未发现非有限值，时间戳严格递增；坐标数组改用已核验的求解器网格元数据；论文未做网格加密或收敛性研究。守恒检验显示积分场保持到单精度浮点误差量级，动能比值为 Plume1 0.94、Plume2 0.85。采样器输出已重新推导，与保留的输入相符，复现 Sobol 设计依赖 SciPy 1.10.1。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) (访问 2026-12-15)
 
-**去污染**：待核实
+**去污染**：论文和数据卡中未描述去污染或预训练语料去重流程。与防止测试泄露相关的做法有两条：划分按轨迹整体进行，模型选择只依据验证集 MSE，不依据测试集早停。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**语言**：待核实
+**语言**：Hugging Face 数据卡与 Zenodo 数据集记录的语言标签均为英文（English）。数据文件由数值数组和坐标组成，不含自然语言文本。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/irenier/GeoSim) [2](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：速度分量比标量场难得多，论文称之为明显的“标量与速度差距”。标量场能被准确重建，速度误差仍然很大。长时自主推演的稳定性尚未解决，没有任何评测模型在完整推演中满足稳定性标准。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/html/2611.04517) (访问 2026-12-15)
 
 **公开与隐藏划分**：按轨迹整体划分，同一模拟的帧不会同时出现在训练与评测集中；划分固定。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：本基准不涉及文本提示。模型输入为归一化后的场历史、空间坐标、条件变量与物理时间戳。训练使用每条训练轨迹的前 20 帧，第 21 帧用于时间轴与标准评测。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：官方评测脚本随代码一并发布。GitHub 仓库 https://github.com/sea-dragon1/geosim-plume 的复现指南提供三条路径：从随附结果重新生成表格与图，重新评测已发布的检查点，以及从头训练。Zenodo 代码记录 v1.0.0 含评测与绘图脚本以及 24 个训练好的检查点。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) [3](https://arxiv.org/html/2611.04517) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：外部基线 FNO、GNOT 与 Transolver 使用各自的 MSE 目标，图模型（独立场 MPNN 与 MFGNO）使用逐场相对 L2 目标，因此跨协议比较并非单纯的架构效应。Plume1 的结果使用三个预先设定的随机种子，Plume2 只用一个种子，论文将其视为补充证据。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://github.com/sea-dragon1/geosim-plume) [2](https://zenodo.org/records/24110606) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：Zenodo 数据集记录的版本号为 1.0，DOI 为 10.5281/zenodo.24051319，发布于 2026 年 11 月 8 日，其“Versions”列表为空。Hugging Face 数据卡未写版本号或更新日志。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://zenodo.org/records/24051319) [2](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-03 08:43:06 UTC。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://zenodo.org/records/24051319) [4](https://github.com/sea-dragon1/geosim-plume) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://huggingface.co/datasets/irenier/GeoSim) [4](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -202,9 +202,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**覆盖说明**：待核实
+**覆盖说明**：官方没有公开榜单，因此没有榜单覆盖说明。论文中的比较覆盖 Persistence、FNO、GNOT、Transolver、独立场 MPNN 与 MFGNO，并同时报告 GeoSim-Plume1 与 GeoSim-Plume2 的结果。受控消融比较独立场模型、无差分输入的联合模型与完整 MFGNO。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.04517) [2](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
 ## 联系方式
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**代码讨论**：待核实
+**代码讨论**：GitHub 仓库 https://github.com/sea-dragon1/geosim-plume 设有 Issues 与 Pull requests 页签，README 未说明这些页签的使用方式。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://github.com/sea-dragon1/geosim-plume) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.04517) [2](https://huggingface.co/datasets/irenier/GeoSim) [3](https://github.com/sea-dragon1/geosim-plume) [4](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/irenier/GeoSim) [2](https://github.com/sea-dragon1/geosim-plume) [3](https://zenodo.org/records/24051319) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
 
-**其他文件**：待核实
+**其他文件**：Zenodo 数据集记录含校验和文件、划分清单和说明文件（README）。Zenodo 代码记录含 README 与 PERMISSIONS 文件。arXiv 另提供 TeX 源文件，地址为 https://arxiv.org/src/2611.04517。
 
-来源: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (访问 2026-11-16)
+来源: [1](https://zenodo.org/records/24051319) [2](https://zenodo.org/records/24110606) [3](https://arxiv.org/abs/2611.04517) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-16：初次收录。
+2026-11-16：最近复核；2026-12-15：按官方发布页补全 21 个字段。

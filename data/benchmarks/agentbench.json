@@ -138,15 +138,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方README未点名任何合作机构或赞助方。论文致谢提到智谱AI（Zhipu AI）承担全部GPU与API费用，并提供科研经费。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.03688",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/THUDM/AgentBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.03688v3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -375,11 +377,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://github.com/THUDM/AgentBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.03688v3",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -480,15 +486,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://github.com/THUDM/AgentBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.03688",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -1076,15 +1085,18 @@
       "note": "官方仓库展示的团队账号链接；未访问X内容。"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/THUDM/AgentBench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2308.03688",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1126,14 +1138,29 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库docs目录下有英文与中文说明文档：Introduction_en.md与Introduction_cn.md介绍八个任务环境和框架结构；Config_en.md说明基于YAML的配置体系；Extension_en.md说明如何通过Task接口添加新任务，并说明从v0.1迁移的方法。另有论文的arXiv HTML全文 https://arxiv.org/html/2308.03688v3 ，这是论文的网页版本，不是PDF。",
       "sources": [
         {
-          "url": "https://github.com/THUDM/AgentBench",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/THUDM/AgentBench/blob/main/docs/Introduction_en.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/THUDM/AgentBench/blob/main/docs/Introduction_cn.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/THUDM/AgentBench/blob/main/docs/Config_en.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/THUDM/AgentBench/blob/main/docs/Extension_en.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.03688v3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -1158,6 +1185,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

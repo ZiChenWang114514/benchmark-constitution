@@ -48,9 +48,9 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25360) [2](https://github.com/sanjari-orb/appsci-bench) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) (访问 2026-12-15)
 
 **论文题名**：AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?
 
@@ -62,21 +62,21 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25360v1) [2](https://github.com/sanjari-orb/appsci-bench) (访问 2026-12-15)
 
 **作者**：Sanjari Srivastava、Manpreet Kaur、Cheng Chang、Sofía Ramos Antón、Oumaima Essamadi、Rishu Garg、Alejandro Lavale Jiménez、Marcos Caballero Yus、Mercedes García Martínez、Peng Qi
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：论文与 GitHub 仓库均未写明维护方。代码仓库位于 GitHub 组织 sanjari-orb 下，评测数据集位于 Hugging Face 组织 Uniphore 下。
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://arxiv.org/abs/2611.25360) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/html/2611.25360v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25360) [2](https://github.com/sanjari-orb/appsci-bench) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -180,9 +180,9 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：官方榜单为 GitHub 仓库 README 的“Results”部分中的内嵌表格，仓库地址为 https://github.com/sanjari-orb/appsci-bench，未提供独立的榜单网站。表中列出各模型的七项任务平均 MMS@3，每个模型取其在各工具框架中的最佳设置，首位为 Claude Opus 5，为 59.1%。
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://github.com/sanjari-orb/appsci-bench) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://huggingface.co/datasets/Uniphore/appsci-bench) [3](https://arxiv.org/abs/2611.25360) (访问 2026-12-15)
 
 **结果快照**：论文表2报告七项三次最低平均分。全部工具框架对照中，Claude Opus 5 加 Claude Code（启用优化）总体59.1%；同一模型在AppSciAgent上关闭优化为55.7%，启用优化为44.7%。GPT-5.5 加 Codex（关闭优化）为33.3%。在AppSciAgent最佳设置下，Opus 4.8 为39.9%，Kimi K3 为31.3%，Sonnet 4.6 为11.9%，Haiku 4.5 与 GPT-OSS-120B 为0%。论文还称Opus 5.0 的需求引出率仅为65%。这些数字均为作者自测
 
@@ -216,13 +216,13 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ AppSci-Bench 用七个企业智能体构建任务考查模型能否引出需求�
 
 来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，GitHub 仓库根目录另有 LICENSE（代码，Apache 2.0）、LICENSE-DATA（数据，CC BY-NC 4.0）和 THIRD_PARTY_NOTICES.md（第三方来源的署名说明）。Hugging Face 数据集另有 slides_generator 任务的 PDF、PPTX、DOCX、XLSX 二进制附件，这些附件不在数据集副本中，改由 GitHub 仓库通过 Git LFS 提供。
 
-来源: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (访问 2026-11-22)
+来源: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://huggingface.co/datasets/Uniphore/appsci-bench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 10 个字段。

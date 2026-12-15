@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://gradient-dynamics.com) (访问 2026-12-15)
 
 **作者**：James Sadler、Rotimi Alabi、Kotub Uddin（共3位作者；通讯作者为 James Sadler）
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：数据集归 Gradient Dynamics 组织所有（Hugging Face 命名空间 GradientDynamics）。数据集卡在引用中将其列为作者，卡片未列出个人维护者。该组织页面列出的团队成员只有 James Sadler 一人。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/GradientDynamics) (访问 2026-12-15)
 
 **资助方**：论文数据集说明写明由 Gradient Dynamics 创建并资助
 
@@ -94,13 +94,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文未附作者简历。James Sadler 与 Rotimi Alabi 所在单位为伦敦的 Gradient Dynamics，Kotub Uddin 所在单位为伦敦的 AESC。论文第 3 节称，真值数据由 Gradient Dynamics 自有的设计与仿真软件生成。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21707) [2](https://arxiv.org/html/2611.21707) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：生成阶段设有门禁：题目须能由仅依赖题面的参考方法解出，须能挫败快捷捷径，并在结果与题族之间保持平衡，证据类题目在生成时即接受检查。仿真须收敛并通过质量、流量与能量平衡检查，不合格的运行被剔除而非修补。论文另用独立的 OpenFOAM 计算对 25 个工况做比对，误差均未超过各题容差，并以常数与随机基线做捷径审计。划分按几何进行，私有集用于检测污染。论文未提及领域专家逐题审核。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) (访问 2026-12-15)
 
 **质量控制**：仿真须收敛并通过质量、流量与能量平衡检查才成为答案。测试集设计在本发布前未公开。计分题清单及其 SHA-256 随发布提供。官方分数使用 1,000 次百分位自助法给出 95% 区间。
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文报告，十个前沿模型的宏观分数介于 0.36 至 0.71，其中 GPT-6 Astra 最高为 0.710，作者称没有模型接近上限。在 228 道计分题中，有 24 题十个模型均未答对，21 题十个模型均答对。包络类任务对每个模型都是最容易的一族。数据集卡称 v0.1 的难度字段未设置。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-12-15)
 
 **公开与隐藏划分**：测试集为官方基准划分并冻结；训练与验证用于微调，来自未进入评测划分的设计。计分使用测试集中固定的 228 题，全部 272 题的分数不是官方基准分。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：系统提示以“你是一名经验丰富的热工工程师”开头（附录 B）。单轮题要求返回指定字段的 JSON 对象，评测程序解析回复中最后一个 JSON 对象；证据类题为多轮循环，每轮一次 JSON 工具调用，可用 get_run_result 揭示存档运行，最多三次，并以 submit 提交，至多八轮。API 模型每题作答一次，采用高推理强度，回复上限为 128,000 词元（DeepSeek V4.1 Flash 与 Muse Spark 1.3 为 131,072 词元）。Qwen3.5-9B 自部署并开启思考，温度 0.6，top-p 0.95，top-k 20，回复上限 65,536 词元，每题作答四次，超出上限被截断的回复计 0 分。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-12-15)
 
 **官方评测脚本**：https://huggingface.co/datasets/GradientDynamics/EJBench （发布含 eval/ 评测程序与 leaderboard/）
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：每次运行都记录推理强度、是否开启思考以及题集哈希，因此不同题集的分数不会混用。榜单使用固定的 228 道计分题，对全部 272 题计分的结果不是官方基准分；提交须用发布的评测程序回答全部计分题，并报告所用设置。不同厂商的推理强度含义不同，置信区间只反映题目选择的不确定性，不反映重复运行的波动。训练与验证使用较易的格式，与测试集不可比；Qwen 的两行成绩为四次运行的平均。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://gradient-dynamics.com) (访问 2026-12-15)
 
 **最新数据版本**：v0.1（测试集冻结；训练与验证可能重建）
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：论文称 v0.1 为该基准的第一套件。训练与验证划分可能随仿真完成而重建，数据集另提供合并文件 train_val.csv 供微调。作者用训练题对 Qwen3.5-9B 做 LoRA 与强化学习所得的模型属于模型，不是基准。另有一套以同样方式构建、未发布的私有留出集，新测试抽样将以新版本发布。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：数据集卡未链接 GitHub 仓库或议题跟踪器，评测程序随数据集仓库一同发布。讨论在 Hugging Face 数据集页的 Discussions 标签页进行，目前页面只有通用欢迎页，没有 EJBench 相关话题。
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/datasets/GradientDynamics/EJBench/discussions) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://huggingface.co/GradientDynamics) [4](https://gradient-dynamics.com) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/GradientDynamics) [3](https://gradient-dynamics.com) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 11 个字段。

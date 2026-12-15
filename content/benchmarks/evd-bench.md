@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **数据地址**：基准建立在已有THINGS-EEG2数据之上；本协议的单独发布地址待核实
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **论文题名**：EVD-Bench: A Comprehensive Benchmark for EEG-to-Image Decoding
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **作者**：Kieren Yu、Qian Zhang、Ziyang Liu、Chang Huang、Jintai Chen、Kaishun Wu
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **资助方**：待核实
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **可比性说明**：不同论文中的同一正确率可能对应不同被试权限、试次平均或视觉目标；无标签目标校准与严格留一被试外分开报告；本基准为离线检索，覆盖10名被试
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **最新数据版本**：建立在THINGS-EEG2上的论文v1协议
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 **结果快照**：论文表1报告，Visual Blur在被试内平均最高正确率为58.65%±4.91，领先于ATS的34.92%与AlignVis的34.73%；AlignVis在联合被试体制上平均为45.17%，并在13个方法中按联合最高正确率排名第一。严格留一被试外显著下降：Visual Blur为12.91%，ATS为10.49%，Brain-HIVE为10.21%，UBP为9.57%。上述数字均为作者按统一协议复现或评测所得
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：除 PDF 外，arXiv 摘要页还列出 HTML 全文（arxiv.org/html/2611.30061v1）和 TeX 源文件（arxiv.org/src/2611.30061）。
 
-来源: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30061) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 13 个字段。

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**Paper version**：arXiv:2611.12014v1 (2026-11-09)
+**Paper version**：arXiv:2611.12014v1（2026-11-09）
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
@@ -32,7 +32,7 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**License**：The paper is distributed on arXiv under the arXiv non-exclusive distribution license; no license has been published for the data or code
+**License**：The paper is posted on arXiv under the arXiv non-exclusive distribution license; the data and code licenses are not stated
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (accessed 2026-12-15)
 
 **Paper title**：Benchmarking language models and agents for scientific reasoning in evolving materials laboratories
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (accessed 2026-12-15)
 
 **Comparability note**：Results depend on the specific deployment configuration and answer-generation cost, excluding grading cost; in M2, 12 cases keep the full question and 8 use selected-question projections, so input scope differs
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 ## Current status
 
-**Checked on**：2026-11-12
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://github.com/dddxs/MatScope) [3](https://github.com/dddxs) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -212,13 +212,13 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://github.com/dddxs/MatScope) [2](https://github.com/dddxs) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12014) (accessed 2026-12-15)
 
 **Privacy policy**：Unverified
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.12014) [2](https://arxiv.org/pdf/2611.12
 
 ## Changelog
 
-2026-11-12: Initial filing.
+2026-11-12: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

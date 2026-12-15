@@ -40,17 +40,17 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://huggingface.co/api/datasets?search=afrinorm) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **论文题名**：AfriNORM: An Evaluation Benchmark for Normative Reasoning of LLMs Across African Cultures
 
@@ -62,21 +62,21 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：论文未单列协作机构，仅列出作者所属机构：独立研究者 Ahmad Samuel Gali；Instituto Politécnico Nacional（Tadesse Destaw Belay）；University of Pretoria（Idris Abdulmumin）；University of Hamburg（Seid Muhie Yimam）；Bayero University Kano 与 Imperial College London（Shamsuddeen Hassan Muhammad）。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **作者**：Ahmad Samuel Gali、Tadesse Destaw Belay、Idris Abdulmumin、Seid Muhie Yimam、Shamsuddeen Hassan Muhammad（共5位作者）
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580) [2](https://arxiv.org/abs/2611.22580) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文只说明题目由目标文化的本地专家编写，未给出专家人数、背景、职业，也未说明招募与培训方式。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：双语题目先用英语或当地非洲语言撰写，再译成另一种语言。译文先经机器翻译，再由人工核验和修正。论文未说明核验人员是谁、有多少人参与，也没有报告一致性指标。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **质量控制**：题目由各目标文化的本地专家编写。论文强调用对抗性干扰项降低仅靠模式识别即可答对的可能。局限性中说明约鲁巴语部分只有 65 题，统计效力有限。
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,13 +128,13 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文称通过引入对抗性干扰项生成技术，保证题目有足够难度。每题三个选项：正确的文化规范答案、常识默认答案和文化干扰项。在可能的情况下，三个选项的句式和长度相近。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580) [2](https://arxiv.org/abs/2611.22580) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **可比性说明**：当前结果来自约鲁巴语试点，共 65 题，不可直接外推到其他非洲语言与文化。英语与约鲁巴语分数应分开报告。
 
@@ -160,13 +160,13 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-17 11:04:36 UTC。文内注释为 8 页、3 张图、5 张表。
 
@@ -180,9 +180,9 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：论文中未列出衍生基准。作者计划把构造流程扩展到另外 20 种非洲语言，并认为 AfriNORM 及后续工作可作为制作指令微调数据集的基础。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -208,21 +208,21 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ AfriNORM 用情景选择题评测大语言模型对非洲文化规范与禁忌�
 
 来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面另提供 HTML（实验版）、TeX 源文件和音频摘要，并标注 DOI 10.48550/arXiv.2611.22580（注册待定）。
 
-来源: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22580) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 20 个字段。

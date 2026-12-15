@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25109v1 (2026-11-18)
+**Paper version**：arXiv:2611.25109v1（2026-11-18）
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Section**：Safety
+**Section**：安全
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
 **Authors**：Shwetanshu Singh, Mark Keavney, Mathieu Duteil, Meriem Mehri and Scott Blain; Singh and Keavney are equal first authors
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The GitHub README is credited to the CoMPASS team, AI Safety Camp 2026, and lists five members: Shwetanshu Singh, Mark Keavney, Mathieu Duteil, Meriem Mehri and Scott Blain, each with a GitHub profile link. The page does not separately state a maintainer role.
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) (accessed 2026-12-15)
 
 **Public and hidden split**：The 800 transcripts, prompts, persona and trajectory configurations are released with the repository so that every number in the paper can be reproduced
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, including the released 800 transcripts and configurations
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/173325) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports composite means under a control-equivalent baseline, from low to high overall: claude-haiku (Haiku 4.5) 0.139, claude-sonnet (Sonnet 4.6) 0.259, gpt-nano (GPT-5-nano) 0.393, gpt-5 0.403, gemini-flash (2.5 Flash) 0.801, gemini-3-flash (3.0 Flash) 0.817, grok-4-1-fast 0.821 and grok-fast 0.987. Under the primary judge, matched trajectories raise the anthropomorphism and attachment composites significantly for all eight models; under combined pressure, six of eight show a significant increase in overall reinforcement over control. These figures are the authors' own runs
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/ShwetanshuSingh/CoMPASS/issues
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) [3](https://neurips.cc/virtual/2026/175394) [4](https://neurips.cc/virtual/2026/173325) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The paper says that a separate table, released with the paper, gives the 95% bootstrap confidence interval for each cell and the per-cell numbers. The repository also holds the pre-registration document, the judge prompts, the pinned model versions and the bootstrap seeds.
 
-Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25109) [2](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

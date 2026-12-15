@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The repository, dataset and leaderboard are hosted under the ZJUSCL organization on GitHub and Hugging Face. The GitHub organization page lists no public members, and no individual maintainer is named.
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (accessed 2026-12-15)
 
 **Funders**：Unverified
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1 and on the official GitHub and Hugging Face dataset
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) [3](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper (authors’ runs, with DeepSeek-flash as the TwinLab and judge agents): Claude Fable 5.2 at high effort averages 45.0 (34.0 physical sciences, 48.0 life sciences, 58.3 engineering) at an actor cost of 424 US dollars; Claude Opus 5.5 at high effort scores 40.2 (141 US dollars); GPT-6.1-sol at high effort scores 31.7 (46 US dollars); the remaining actor agents average between 5.4 and 30.9. An expert route replay averages 97.8. An official leaderboard is hosted on Hugging Face Spaces
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://twinlab-bench.github.io/) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The code repository also contains README.md, machine.example.yaml and requirements.txt. The project homepage provides a task dashboard that lists the 52 tasks, with one run of Opus 5.5 per task.
 
-Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 6 fields from the official release pages.

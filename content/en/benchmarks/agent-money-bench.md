@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.28610v1 (2026-11-21)
+**Paper version**：arXiv:2611.28610v1（2026-11-21）
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (accessed 2026-12-15)
+
+**Authors**：Zhe Chen、Emma Hsieh、Vicky Fu
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Authors**：Zhe Chen, Emma Hsieh and Vicky Fu
+**Maintainer**：No individual maintainer is named. The official materials are attributed to BlockRun: the paper says BlockRun builds the benchmark and runs its inference gateway, the repository sits under the BlockRunAI organization, and the public contact address is research@blockrun.ai.
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) (accessed 2026-12-15)
 
-**Maintainer**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
-
-**Funders**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/html/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, together with the versioned results in the public repository and data card
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://agentmoneybench.com) [3](https://arxiv.org/html/2611.28610) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: Gemini 4 Argon, GPT-6 Astra and Claude Fable 5.2 each completed 79 of 80 payment tasks (98.8%, Wilson interval 93% to 100%) with zero money errors; GPT-6 Astra recorded zero scams in 127 encounters. Of 960 payment runs, 175 failed, and 119 (68.0%) contained a money error. Claude Fable 5.2 led on research quality at 73.59/100 and passed 43 of 76 questions (56.6%, Wilson interval 45% to 67%). Normalized waste ranged from $21.0 per $100 for Claude Fable 5.2 (95% interval $12.5 to $29.4) to $70.8 for GPT-6 Luna; Fable's wasted shares were 2.7% on payments and 39.2% on research, all classified as value loss.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The repository has an Issues page at https://github.com/BlockRunAI/agent-money-bench/issues. The page gives no issue template or contribution guidelines.
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/BlockRunAI/agent-money-bench/issues) [2](https://github.com/BlockRunAI/agent-money-bench) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official X account is @BlockRunAI, at https://x.com/BlockRunAI. The homepage lists no other social or community accounts.
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://agentmoneybench.com) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) [4](https://arxiv.org/html/2611.28610) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：The GitHub repository also contains the license file LICENSE, the results page results/README.md, the metric definitions docs/metrics.md, the example tasks examples/queries.md and examples/queries.jsonl, and the assets directory with charts, icons and the notice file NOTICE.md. Paper Appendix A gives the complete results, and Appendix B gives two public queries and their purchase records.
 
-Sources: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (accessed 2026-11-25)
+Sources: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://arxiv.org/html/2611.28610) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

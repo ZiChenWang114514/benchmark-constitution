@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.06911) [2](https://arxiv.org/html/2611.06911v1) [3](https://github.com/HydroSophy/BEAKER) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2611.06911) [2](https://arxiv.org/html/2611.06911v1) [3](https://github.com/HydroSophy/BEAKER) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-12-15)
 
 **最新数据版本**：arXiv:2611.06911v1所述版本
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://www.alphaxiv.org/abs/2611.06911) [2](https://arxiv.org/abs/2611.06911) [3](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [4](https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md) (访问 2026-12-15)
 
 **结果快照**：总分示例：Claude Opus 4.7 59.2，GPT-5.4 57.2，Gemini 3.1 Pro Preview 55.5，GPT-5.5 55.4，Qwen3.5-397B-A17B 54.0；人类专家93.3。
 
@@ -210,19 +210,19 @@
 
 **公开邮箱**：官方代码仓库“Contact”一节给出的联系邮箱：feilin@ieee.org、zhangtengchao@ieee.org
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [2](https://github.com/HydroSophy/BEAKER) (访问 2026-11-14)
 
 **代码讨论**：https://github.com/HydroSophy/BEAKER/issues
 
 来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方页面未列出 X、LinkedIn、微信等社交媒体账号。组织页上可见的平台主页有 GitHub（https://github.com/HydroSophy）和 Hugging Face（https://huggingface.co/HydroSophyTech）。
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://github.com/HydroSophy) [2](https://huggingface.co/HydroSophyTech) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (访问 2026-11-10)
+来源: [1](https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md) [2](https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md) [3](https://huggingface.co/HydroSophyTech) [4](https://github.com/HydroSophy) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,6 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
-
-2026-11-14：补充公开联系邮箱。
+2026-11-10：最近复核；2026-11-14：最近复核；2026-12-15：按官方发布页补全 4 个字段。

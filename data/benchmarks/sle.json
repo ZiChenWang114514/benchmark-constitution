@@ -67,26 +67,30 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/contribute",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-11-06",
@@ -179,26 +183,30 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/contribute",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/Gen-Verse/Science-Last-Exam",
@@ -371,26 +379,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aitonomy.org/projects/sle",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -523,26 +535,29 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "官方页面没有单独的去污染流程说明。相关隔离措施包括：参考解与隐藏资源不进入智能体环境，封存的参考解与独立校验器分开保存，README 写明网络搜索与网页抓取被禁用。假设发现的结论以截止日期之后发表的研究来检验。污染标记 canary GUID 为 dd6a4d3e-c5be-5676-a5ef-46e6c568624b，2026-10-30 的命名修订保留了原有污染标记。",
       "sources": [
         {
-          "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Gen-Verse/Science-Last-Exam/blob/main/docs/releases/v1.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aitonomy.org/projects/sle",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -782,23 +797,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/contribute",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -866,26 +885,29 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "官方页面未列出勘误或争议。已公开的问题包括：湿实验执行仍在建设，无可运行任务且不计分；端到端科研对所列模型均记0分，其评分规则尚不判断结论的科学正确性。Claude Opus 5.5 与 GPT-6 Astra 尚未评测，官方页面称供应商的生物安全防护可能限制生物研究流程；Gemini 4 Argon 的假设发现评测仍在进行，榜单页将其结果标为临时值，数据卡则称尚未报告综合分。预构建镜像中109道题目目前为私有，桌面虚拟机镜像不分发，4道假设发现题因需单独数据库授权未纳入预构建镜像。",
       "sources": [
         {
-          "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/leaderboard",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Gen-Verse/Science-Last-Exam/blob/main/docs/releases/v1.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "同属湿实验与科研智能体方向，可对照本库AISLE、BioBasicsBench与LAB-Bench：AISLE侧重真实湿实验闭环决策，BioBasicsBench侧重原始数据判读，LAB-Bench侧重生物学研究能力问答，SLE则把实验观察计入v1并规划湿实验执行。",
@@ -953,26 +975,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "url": "https://sciences-last-exam.org/leaderboard",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "综合分：GPT-6.1 Sol约44.66，Claude Opus 5约37.50，Kimi K3.1 Pro约28.92，DeepSeek V4.1 Flash约26.83，MiMo-V2.6-Pro约26.40。实验观察通过率最高为Gemini 4 Argon的50，其次GPT-6.1 Sol约46.67。湿实验执行v1未计分。",
@@ -1061,26 +1075,29 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "aitonomy.org 的 SLE 项目页在社交媒体项下列出 GitHub 组织 aitofound（AItonomy 基金会）。SLE 主页、文档和 GitHub README 未列出社交账号。",
       "sources": [
         {
-          "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
+          "url": "https://aitonomy.org/projects/sle",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "url": "https://github.com/aitofound",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
       "value": "https://sciences-last-exam.org/privacy",
@@ -1106,26 +1123,30 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://sciences-last-exam.org/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://aitonomy.org/projects/sle",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sciences-last-exam.org/docs",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sciences-last-exam.org/contribute",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Gen-Verse/Science-Last-Exam",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -1241,6 +1262,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

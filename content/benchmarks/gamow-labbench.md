@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/privacy) (访问 2026-12-15)
 
 **最新数据版本**：v1；基准页最新记分卡约2026-10-08
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：官方未做正式的污染分析，博文称题目取自实验室内部记录，作者认为不易从公开互联网直接回忆。博文报告，一句提示使 GPT-6 Astra 在五道核心决策失败的题目上得分提高，每道提示题仅运行一次。基准页称，Claude Fable 5.2 有 52 道（共 182 道）因安全防护拒绝改由 Opus 完成，这些结果仍计为 Fable 5.2 的成绩。基准页记分卡标注为 182 道任务与 13 个配置，博文描述的是 20 道持有任务，两者的对应关系在所查页面中未说明，两处的分数也不相同。
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions.html) [3](https://gamowlabs.com/benchmarks) (访问 2026-12-15)
 
 **衍生基准**：与 FutureHouse LAB-Bench（本库 id lab-bench）名称易混，但来源与题型不同。可对照 AISLE、LabRobotBench、BioBasicsBench。
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：目前能找到的第三方收录页是 Stubbi 聚合站上的 Gamow Labs LabBench 条目，地址为 https://stubbi.ai/people/gamow-labs。该条目描述为测试智能体能否从真实湿实验记录中选出下一步实验，页面未列出分数或更新日期。Stubbi 称其内容取自公开论文和项目页，且并非由 Gamow Labs 创建或背书。
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://stubbi.ai/people/gamow-labs) (访问 2026-12-15)
 
 **结果快照**：博文：GPT-6 Astra 40.8%（中位约5分钟/题），Claude Opus 5.5 40.5%（约35分钟），Grok 4.7 29.6%，Muse Spark 1.3 28.2%，Gemini 3.8 Flash 18.4%。406条量规中182条无一模型通过。
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：公开邮箱为 daniel@gamowlabs.com。官网的通用联系、合作和工作咨询入口均指向该地址，隐私问题也发送至此。
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/privacy) (访问 2026-12-15)
 
 **代码讨论**：待核实
 
 来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方 X 账号为 https://x.com/gamowlabs，首页与基准页均链接到该账号。
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/benchmarks) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：隐私声明位于 https://gamowlabs.com/privacy，生效日期为 2026 年 10 月 21 日。其适用范围为公开网站 gamowlabs.com 及经联系、招聘链接发来的邮件，不包括独立的研究或临床服务。网站不使用 Cookie、分析工具或广告追踪器，托管方 Vercel 会收到 IP 地址、浏览器信息和请求网址等技术数据，并按其自身政策保留请求与安全日志。查询、更正或删除个人信息可发邮件至 daniel@gamowlabs.com。
 
-来源: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (访问 2026-11-10)
+来源: [1](https://gamowlabs.com/privacy) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 5 个字段。

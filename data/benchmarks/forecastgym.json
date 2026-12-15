@@ -153,18 +153,18 @@
       "status": "待核实"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "ForecastGym: A Live, Controlled, and Replayable Benchmark for Forecasting Agents",
@@ -195,18 +195,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Yicheng Tao、Yuante Li、Zipei Fan（共3位作者）",
@@ -222,32 +222,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -293,32 +293,26 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文未描述人工出题者或人工标注者。题目取自 Polymarket 与 Kalshi 上的公开预测市场，筛选与诊断标注由大语言模型完成，其中诊断标注使用能看到结果的 Gemini 3.8 Flash。论文只列出作者单位：Yicheng Tao 与 Yuante Li 来自卡内基梅隆大学，Zipei Fan 来自吉林大学。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/abs/2611.23045",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "审核由大语言模型完成：一位大语言模型审阅者去掉规则含糊或结果难以核验的问题。每个现实事件至多保留一道题，结果取自提出该问题的预测平台，有争议或含糊的结果会被排除。论文未描述人工复核。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "用大语言模型审阅去除规则含糊或结果难以核验的问题；选择时平衡期限与领域。评测前，论文还用该批次检验搜索来源差异、证据随时间变化，以及页面日期能否界定当时可知信息。",
@@ -388,46 +382,46 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/abs/2611.23045",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/abs/2611.23045",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/abs/2611.23045",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "evaluation": {
@@ -500,31 +494,30 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "论文只报告首个发布，即 150 道问题、614 个证据状态与 13.1 万条搜索结果。论文称每个完成的批次会冻结为带版本的快照，但未给出具体版本号。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": "arXiv 仅有 v1，v1 提交于2026-11-17 16:44:38 UTC。",
@@ -566,18 +559,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/abs/2611.23045",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -595,18 +588,18 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "待核实",
@@ -664,46 +657,46 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.23045v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -761,18 +754,13 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除 PDF 外，arXiv 摘要页列出实验性 HTML 版本与 TeX 源码两种格式，链接分别为 https://arxiv.org/html/2611.23045v2 与 https://arxiv.org/src/2611.23045。页面上未见其他附件或补充材料。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -793,6 +781,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 16 个字段"
       }
     ],
     "sources": [

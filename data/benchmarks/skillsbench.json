@@ -285,15 +285,17 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "数据卡的 language 字段只标注英文（en）。论文附录B.3写明，87个任务中有85个用pytest加CTRF格式输出做验证，其余2个直接运行一个Python检查脚本。每个任务的 test.sh 都会把奖励写入 /logs/verifier/reward.txt，附录中的示例是bash脚本。数据卡的任务结构示例里，有一处注释写明pytest runner并写入reward.txt。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/skillsbench",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/benchflow/skillsbench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2602.12670",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "difficulty": {
       "value": "专家工作流、需组合技能；官方目标为2个以上技能组合，但目标不是已证实所有模型成绩低于50%的结论。",
@@ -368,11 +370,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2602.12670",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/benchflow/skillsbench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2602.12670",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -2514,15 +2520,26 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/skillsbench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2602.12670",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/skillsbench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/benchflow/skillsbench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.skillsbench.ai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -2629,6 +2646,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

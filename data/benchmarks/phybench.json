@@ -559,11 +559,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.16074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.16074v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/phybench-official/phybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Eureka-Lab/PHYBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://phybench-official.github.io/phybench-demo/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -621,23 +637,30 @@
       "note": "补核HF公开100份完整解答/400份仅题干的边界；保留前轮独立审计来源及原访问日，未重新为其背书。官网人类EED71.4与数据卡70.4存在冲突。"
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.16074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2504.16074",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2504.16074v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/phybench-official/phybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Eureka-Lab/PHYBench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://phybench-official.github.io/phybench-demo/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -660,23 +683,30 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.16074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2504.16074",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2504.16074v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/phybench-official/phybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Eureka-Lab/PHYBench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://phybench-official.github.io/phybench-demo/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -1556,23 +1586,30 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.16074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2504.16074",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2504.16074v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/phybench-official/phybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Eureka-Lab/PHYBench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://phybench-official.github.io/phybench-demo/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -1627,11 +1664,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文 arXiv v2 的 HTML 版含附录 A 至 H，依次涉及现有基准的局限、评分指标、统计分析、实验设置、测试时扩展、PP 与 RR 误差案例、思维链扰动协议和示例题。GitHub 仓库另有 EED 评分的完整实现目录，并以 MIT 许可证发布。Hugging Face 数据卡列出三个数据文件：PHYBench-questions_v1.json 为全部 500 题，PHYBench-fullques_v1.json 为 100 题完整解答，PHYBench-onlyques_v1.json 为 400 题仅含题干与标签。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2504.16074v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/phybench-official/phybench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Eureka-Lab/PHYBench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1658,6 +1703,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

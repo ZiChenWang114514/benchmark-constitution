@@ -144,15 +144,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文没有单列协作机构。署名单位为 Google 与 Yale University，其中 Jeffrey Zhou 的脚注注明工作完成于 Google。致谢部分感谢 Tom Kwiatkowski 与 Olivier Bachem 的建设性建议，并感谢 Hongkun Yu 与 Melvin Johnson 对项目的支持。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.07911v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -182,15 +180,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2311.07911v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/IFEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -251,15 +256,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2311.07911v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/IFEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -367,15 +379,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2311.07911v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -464,121 +472,26 @@
       "note": "未有已核实实时榜时提供原始论文/数据卡结果入口；不宣称是实时排行榜。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜为 Hugging Face 上的 Open LLM Leaderboard，地址是 https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard。google/IFEval 数据卡称该数据集是 Open LLM Leaderboard 使用的核心基准之一。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/google/IFEval",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "76.89",
-          "metric": "prompt-level strict accuracy (%)",
-          "track": "作者论文表3 / prompt-level strict",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "PaLM 2 S",
-          "score": "43.07",
-          "metric": "prompt-level strict accuracy (%)",
-          "track": "作者论文表3 / prompt-level strict",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "83.57",
-          "metric": "instruction-level strict accuracy (%)",
-          "track": "作者论文表3 / instruction-level strict",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "PaLM 2 S",
-          "score": "55.76",
-          "metric": "instruction-level strict accuracy (%)",
-          "track": "作者论文表3 / instruction-level strict",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "79.30",
-          "metric": "prompt-level loose accuracy (%)",
-          "track": "作者论文表3 / prompt-level loose",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "PaLM 2 S",
-          "score": "46.95",
-          "metric": "prompt-level loose accuracy (%)",
-          "track": "作者论文表3 / prompt-level loose",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-4",
-          "score": "85.37",
-          "metric": "instruction-level loose accuracy (%)",
-          "track": "作者论文表3 / instruction-level loose",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "PaLM 2 S",
-          "score": "59.11",
-          "metric": "instruction-level loose accuracy (%)",
-          "track": "作者论文表3 / instruction-level loose",
-          "source_url": "https://arxiv.org/pdf/2311.07911",
-          "result_type": "历史API基线；GPT-4 2023年11月、PaLM 2 S 2023年8月，具体checkpoint未列明",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "model": "Hunyuan-A13B（报告命名）",
-          "score": 84.7,
-          "unit": "%",
-          "metric": "IF-Eval，报告表3原标签",
-          "scope": "Hunyuan-A13B 技术报告，slow-thinking；厂商自报，未明确对应本条四指标中的哪一个，不能与论文 prompt-strict 直接混比",
-          "evaluation_date": "报告日期2026-09-23；精确运行日期待核实",
-          "snapshot_date": "2026-11-07 （保留历史证据；未复开厂商报告）",
-          "track": "Hunyuan-A13B厂商技术报告（四指标映射未知）",
-          "rank": null
-        }
-      ],
+      "value": "作者论文表3给出 GPT-4 与 PaLM 2 S 的四项指标（单位为百分比）。GPT-4 的 prompt-level strict 为 76.89，instruction-level strict 为 83.57，prompt-level loose 为 79.30，instruction-level loose 为 85.37；PaLM 2 S 对应为 43.07、55.76、46.95 和 59.11。论文说明两个模型的参数量差异很大，不能直接比较。另有厂商技术报告 Hunyuan-A13B（arXiv 2609.27284v1，报告日期为 2026 年 9 月 23 日）在表3慢思考模式中给出 IF-Eval 为 84.7，在表4快思考模式中给出 84.4；该报告为厂商自报，未说明这一数字对应四项指标中的哪一项。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2311.07911",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2311.07911v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "补回原作者论文四套精确指标基线，不用一个未说明strict/loose的厂商IF-Eval数字替代它们。原项目README是评测程序入口，不是实时SOTA排行榜；保留旧厂商报告但不跨轨排名。",
@@ -616,15 +529,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2311.07911",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/IFEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -676,11 +596,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库 data 目录页面列出两个文件：input_data.jsonl（输入提示）和 input_response_data_gpt4_20231107_145030.jsonl（示例 GPT-4 响应）。README 称该目录包含一个输入提示文件和一个示例 GPT-4 响应文件。页面另有“View all files”链接，我没有逐一核对是否还有其他文件，文件大小和行数在页面上未显示。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval/data",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -707,6 +631,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

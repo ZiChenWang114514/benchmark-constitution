@@ -22,36 +22,45 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/home",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/methodology",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=MedCode+Vals+ICD-10-CM&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
-      "value": "最迟于2026-02-23已发布（当日官方博客称recently released）；精确首次上线日期待核实。",
+      "value": "官方页面未给出精确发布日期。Vals AI于2026年2月23日发布的官方博客称这两个基准近期已发布，因此MedCode不晚于该日已经发布。",
       "sources": [
         {
           "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "section": {
       "value": "生物与医学",
@@ -75,48 +84,68 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=MedCode+Vals+ICD-10-CM&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/vals-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/valsai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/vals-ai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "official_homepage": {
       "value": "https://www.vals.ai/benchmarks/medcode",
@@ -128,15 +157,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=MedCode+Vals+ICD-10-CM&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -163,15 +195,18 @@
       ]
     },
     "authors": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "maintainer": {
       "value": "Vals AI",
@@ -183,15 +218,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -296,15 +334,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "覆盖整个住院过程的主要与次要诊断编码；需结合出院总结、进展与会诊记录以及人口/地域信息执行CMS ICD-10-CM编码规则。官方按章节、诊断主次及码精度分析错误，不提供统一易/中/难分档。",
@@ -316,18 +357,17 @@
       ]
     },
     "public_hidden_split": {
-      "value": "官方发布成绩来自私有test set（Vals专有基准通用方法明确保持私有）；该条目具体公共验证集下载地址、train/validation人数及分割比例待核实，不能从通用的most benchmarks有公共验证集推断此条一定公开。",
+      "value": "Vals方法论规定，专有基准发布的成绩只使用始终私有的测试集，目的是防止数据泄漏到基础模型训练中。方法论称多数专有基准附带公开验证集，并另有规模更大的私有验证集授权给企业做内部验证。MedCode页面标注为专有基准，但未说明是否有公开验证集，也未给出各划分的人数或比例。",
       "sources": [
         {
           "url": "https://www.vals.ai/methodology",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -359,15 +399,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/valsai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "医疗编码成绩不代表诊断能力或临床可部署性；章节、码粒度和主要/次要诊断分项不能混比。",
@@ -381,44 +428,44 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/home",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/methodology",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": {
-        "version": "MedCode（榜单更新2026-10-29；数据语义版本号待核实）",
-        "heat_confidence": "B",
-        "evidence_2026_h2": [
-          {
-            "url": "https://www.vals.ai/benchmarks/medcode",
-            "date": "2026-10-29",
-            "note": "Vals当前107模型榜；热度主要来自单一评测机构，不称广泛采纳。"
-          }
-        ]
-      },
+      "value": "官方页面未给出数据版本号。页面标注的更新日期为2026年12月3日，并写明截至该日Claude Opus 5排名第一。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=MedCode+Vals+ICD-10-CM&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "saturation": {
       "value": "当前官方最高Accuracy为63.57%；官方分析表明主要诊断优于次要诊断，漏掉参考诊断比主次标签混淆更常见。保留明显提升空间，不将63.57%解释为完整住院记录全部编码正确的比例。",
@@ -447,15 +494,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/blogs/measuring-healthcare-ai-where-it-actually-works",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/vals-ai",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -478,15 +532,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Clinical Benchmarks（clinicalbenchmarks.ai/benchmarks/medcode）汇编Vals AI公布的MedCode榜单结果，由Arcophos运营，页面称Vals AI自行运行所有模型。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "url": "https://clinicalbenchmarks.ai/benchmarks/medcode",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "results": {
       "value": [
@@ -640,61 +692,86 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "MedCode页面未列邮箱。Vals AI官网“关于”页面的联系区域列出contact@vals.ai，这是公司级地址，不是MedCode专用邮箱。",
       "sources": [
         {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/vals-ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/valsai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Vals AI官网“关于”页面列出的公司级社交账号为X（https://x.com/ValsAI）和LinkedIn（https://www.linkedin.com/company/vals-ai/posts/?feedView=all）。MedCode页面未单列社交账号。",
       "sources": [
         {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://www.vals.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/home",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/search/?query=MedCode+Vals+ICD-10-CM&searchtype=all",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/medcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -774,6 +851,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 22 个字段"
       }
     ],
     "sources": [

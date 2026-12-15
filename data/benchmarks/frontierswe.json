@@ -71,15 +71,13 @@
       "note": "编辑标签"
     },
     "license": {
-      "value": "README仅声明任务及测试harness供评测使用，并要求逐任务检查上游归属；统一开源许可证待核实。",
+      "value": "README 的 License 一节没有指定具体的许可证名称，只写明任务内容与测试框架供评测使用，并说明各任务目录会注明上游项目与数据集的归属。",
       "sources": [
         {
           "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "根目录LICENSE请求返回404；不能由公开仓库推定MIT/Apache授权。",
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://www.frontierswe.com/blog/v2",
@@ -200,15 +198,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://www.frontierswe.com/blog/v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -273,14 +278,22 @@
       ]
     },
     "decontamination": {
-      "value": "防作弊措施包括隐藏变体、独立验证器及轨迹审查；任务内容公开，这些防作弊措施不构成预训练去污染证明，训练污染程度待核实。",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.frontierswe.com/blog/v2",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.frontierswe.com/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -400,11 +413,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -506,15 +519,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Epoch AI 收录的基准页为 https://epoch.ai/benchmarks/frontierswe。该页面称成绩取自官方公开榜，但页面本身不列出逐模型分数，只是对基准的介绍。",
       "sources": [
         {
-          "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/frontierswe",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -662,15 +673,13 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官网贡献页写明，问题请发送至 rishyanth@proximal.so。",
       "sources": [
         {
-          "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "url": "https://www.frontierswe.com/contribute",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/Proximal-Labs/frontier-swe-v2/issues",
@@ -682,15 +691,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.frontierswe.com/blog/v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "https://proximal.ai/privacy",
@@ -704,15 +720,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.frontierswe.com/",
-          "accessed": "2026-11-07"
+          "url": "https://www.frontierswe.com/blog/v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Proximal-Labs/frontier-swe-v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -790,6 +809,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

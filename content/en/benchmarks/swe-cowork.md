@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Section**：Code
+**Section**：代码
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20218) [2](https://tokenwave-ai.github.io/swe-cowork-page) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The official repository README says that the release directory contains check tools for confirming that the baseline fails every F2P node while keeping every P2P node passing. Before launch, the runner checks each task's files against its pinned runtime, and FILES.sha256 covers the whole release. The README and the project page do not describe the task authoring process or any human review process.
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://github.com/TokenWave-AI/swe-cowork-bench) [2](https://tokenwave-ai.github.io/swe-cowork-page) (accessed 2026-12-15)
 
 **Quality control**：Each task has a complete Oracle-Spec document enumerating the requirements encoded by the same executable contract. Test nodes are used as a private verifier at evaluation time.
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://tokenwave-ai.github.io/swe-cowork-page) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：The official README lists 11 programming languages with their task counts: JavaScript 21, Python 19, TypeScript 10, PHP 10, Ruby 9, C# 9, Java 8, Go 6, C++ 4, Rust 4, and Kotlin 1, for 101 tasks in total. The paper also reports that 11 tasks involve substantive changes in more than one programming language.
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://github.com/TokenWave-AI/swe-cowork-bench) [2](https://arxiv.org/html/2611.20218) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The official sources give no difficulty rating. The paper reports these scale measures: the median solution adds 2,955 lines of production code across 60 files (excluding tests, docs, and config), and each task has a median of 32 verifier test nodes. The README states that each assignment has 16 to 32 requirements (median 28) and an 8-hour execution budget.
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) (accessed 2026-12-15)
 
 **Public and hidden split**：Official code and data are public at https://github.com/TokenWave-AI/swe-cowork-bench and https://huggingface.co/datasets/Tokenwave-AI/swe-cowork. Verifier tests remain private from the evaluated agent.
 
@@ -146,9 +146,9 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper evaluates eleven models at max effort in the CoWork setting, and the colleagues are driven by GPT-5.6 Terra at high reasoning effort. GPT-6 Astra uses a Codex scaffold, while the other ten models use Claude Code scaffolds. The agent starts with a short team note at /task/README.md and the repository at /app/code, and it has a terminal plus 17 workplace tools served through one MCP server. The README's example Claude Code settings are claude-opus-5-5 with effort max, and each assignment has an 8-hour execution budget. The full system prompt and per-step timeouts are not given in the parts of the paper, README and project page that were read.
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) (accessed 2026-12-15)
 
 **Official scripts**：Official evaluation code: https://github.com/TokenWave-AI/swe-cowork-bench. Project page: https://tokenwave-ai.github.io/swe-cowork-page.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
 **Latest data version**：The Hugging Face dataset Tokenwave-AI/swe-cowork was labeled pretty_name SWE-CoWork Bench on 2026-11-19, with license other and a default tasks config whose split is test.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/TokenWave-AI/swe-cowork-bench/issues ; on 2026-11-19 the GitHub API reported open_issues_count=0 (this field can include open pull requests).
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://tokenwave-ai.github.io/swe-cowork-page) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://tokenwave-ai.github.io/swe-cowork-page) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The project page offers these additional materials: a demo video (assets/swe-cowork-demo.mp4); four screenshots (mempool-board.png, mempool-clarification.png, mempool-patch.png, mempool-checks.png); figures fig01.webp to fig10.webp and three analysis figures (usage_medians_vs_f2p.webp, tool_compaction_vs_f2p.webp, workplace_exploration_vs_f2p.webp); a data file (static/data/workplace-medians.json); and an interactive analysis page (original/index.html) with #usage and #workplace anchors. The project page also links the evaluation harness repository cowork-bench-harness.
 
-Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
+Sources: [1](https://tokenwave-ai.github.io/swe-cowork-page) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 12 fields from the official release pages.

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2607.23704v2 (2026-07-29)
+**Paper version**：arXiv:2607.23704v2（2026-07-29）
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -32,9 +32,9 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**License**：Pending verification
+**License**：The paper page is labelled under the arXiv.org perpetual non-exclusive license, which covers only the article itself. The GitHub README only says the project follows a license file in the repository if one exists, and the repository root has no LICENSE file, so no license for the data or code is stated.
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2607.23704
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) [3](https://github.com/Su-ISE-2001/LabRobFail) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -98,17 +98,17 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Review process**：Pending verification
+**Review process**：Semantic annotation in LabRobFail-Sim is done by GPT-5.4, since manual labelling of temporal and semantic labels is impractical at scale, and the labels are then checked by rule-based filtering and human sampling. Appendix A states that a random sample of the leftover annotations is inspected by hand, that QA pairs failing inspection are regenerated, and that a rule-based filter checks answers against the simulation metadata. The paper reports no sampling proportion, error rate or inter-annotator agreement. The arXiv comments field lists the paper as “Under review.”
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) (accessed 2026-12-15)
 
 **Quality control**：Automated failure injection produces annotated trajectories balancing successful executions with diverse failure modes.
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Decontamination**：Pending verification
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2607.23704) [2](https://arxiv.org/abs/2607.23704) [3](https://github.com/Su-ISE-2001/LabRobFail) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) (accessed 2026-12-15)
 
 **Latest data version**：LabRobFail-Data / Bench as reported in arXiv:2607.23704v2.
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Paper revisions**：arXiv:2607.23704v2, 2026-07-29.
+**Paper revisions**：arXiv:2607.23704v2，2026-07-29。
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -176,9 +176,9 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Contamination and disputes**：Pending verification
+**Contamination and disputes**：The paper discloses no decontamination step and no check for overlap with the pretraining data of the evaluated models. The conclusion and limitations section says the model is trained only on synthetic data, which leaves a visual gap to real-world deployment. The paper also states that robustness under compound distribution shifts remains an open challenge, and the appendix notes that some semantic outputs cannot be mapped directly to low-level robot actions.
 
-Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2607.23704) (accessed 2026-12-15)
 
 **Related benchmarks**：Comparable benchmarks include AISLE, LabRobotBench, SciHorizon-eLab, BioLab Bench, and LabOPBench.
 
@@ -190,11 +190,11 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Official board**：Not public
+**Official board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -208,7 +208,7 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 ## Contact
 
-**Public email**：dongzhan.zhou@gmail.com; guoweiyu96@gmail.com; zhwang@dlut.edu.cn; wlouyang@ie.cuhk.edu.hk
+**Public email**：dongzhan.zhou@gmail.com；guoweiyu96@gmail.com；zhwang@dlut.edu.cn；wlouyang@ie.cuhk.edu.hk
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -216,11 +216,11 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
@@ -238,14 +238,14 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2607.23704; https://github.com/Su-ISE-2001/LabRobFail
+**Other documents**：https://arxiv.org/abs/2607.23704；https://github.com/Su-ISE-2001/LabRobFail
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

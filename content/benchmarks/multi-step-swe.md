@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (访问 2026-12-15)
 
 **作者**：Xiangkai Zeng、Zheng Liu、Zihao Lin（同等贡献）
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-12
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 与代码仓库所述的69项任务版本
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-12-15)
 
 **结果快照**：论文表5（解出率，%）：Claude Opus 5.5 18.5（Pass@4 31.9，步骤通过率56.8）；Claude Fable 5.1 17.8；Gemini 4 Argon 10.1；GPT-6.1 Sol 10.1；GPT-6 Astra 6.9；DeepSeek V4.1 Flash 6.5；Qwen 3.8 Max 4.0；MiMo 2.6 Pro 2.9；Grok 4.7 1.4
 
@@ -218,11 +218,11 @@
 
 **官方社交账号**：维护方 Klavis AI 官网列出的账号：X 账号 @Klavis_AI（https://x.com/Klavis_AI）；LinkedIn 公司页 https://www.linkedin.com/company/klavis-ai/
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://www.klavis.ai/) (访问 2026-11-14)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/privacy-policy) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,6 +248,4 @@
 
 ## 变更记录
 
-2026-11-12：初次收录。
-
-2026-11-14：补充维护方公开社交账号。
+2026-11-12：最近复核；2026-11-14：最近复核；2026-12-15：按官方发布页补全 5 个字段。

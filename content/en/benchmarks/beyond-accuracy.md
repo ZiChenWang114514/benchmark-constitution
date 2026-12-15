@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.29467v1 (2026-11-22)
+**Paper version**：arXiv:2611.29467v1（2026-11-22）
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The official pages do not list a separate maintainer. The repository sits under the schwallergroup account, and only the paper authors Ryo Kuroki, Amin Mansouri and Philippe Schwaller are named in the repository and on the homepage.
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) [3](https://schwallergroup.github.io/beyond-accuracy/) (accessed 2026-12-15)
 
 **Funders**：Swiss National Science Foundation Starting Grant No. 226509 (Philippe Schwaller and Amin Mansouri)
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Difficulty**：Unverified
+**Difficulty**：Neither the paper nor the official homepage gives a difficulty level or rating. The paper states that the candidate mechanisms share coarse kinetic behavior and differ only in specific elementary steps, so discriminating them from limited time-series observations is nontrivial.
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29467) [2](https://schwallergroup.github.io/beyond-accuracy/) (accessed 2026-12-15)
 
 **Public and hidden split**：The 200 synthetic samples are released on Hugging Face; the paper does not describe a separate hidden test split
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) [3](https://schwallergroup.github.io/beyond-accuracy/) (accessed 2026-12-15)
 
 **Latest data version**：HypothesisDrivenExperimentPlanningBench on Hugging Face, matching paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29467) [2](https://github.com/schwallergroup/beyond-accuracy-bench) [3](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) [4](https://schwallergroup.github.io/beyond-accuracy/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://github.com/schwallergroup/beyond-accuracy-bench) [3](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-12-15)
 
 **Results snapshot**：The official results table, which matches Figure 3 in the paper, reports iteration-5 mechanism identification accuracy of 61.0% (54.0%–68.0%) for Gemini 3.1 Pro, 57.5% (50.5%–64.5%) for Gemini 2.5 Pro and 52.0% (45.0%–59.0%) for Claude Opus 4.7, all above the Maximin Latin hypercube baseline at 46.5% and Bayesian optimization at 42.5%. Qwen3-32B scores 39.5%. The tool-based expected-information-gain reference attains the highest accuracy among the evaluated methods and is described as an optimistic tool-assisted reference rather than a formal upper bound. These figures are the authors' own runs
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://schwallergroup.github.io/beyond-accuracy/) [3](https://github.com/schwallergroup/beyond-accuracy-bench) [4](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：The code repository has an Issues tab for code questions. The README gives no instructions for reporting problems and does not mention repository Discussions. The dataset page has a separate Community discussion tab.
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://schwallergroup.github.io/) [3](https://github.com/schwallergroup/beyond-accuracy-bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
+Sources: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) [3](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 8 fields from the official release pages.

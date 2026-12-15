@@ -346,48 +346,47 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "论文、GitHub README 与项目主页都没有写明维护方。GitHub 仓库挂在账号 ZhanGHanG9991 下，页面没有把这个账号说明为维护方。论文作者栏列有作者邮箱，但未说明维护职责。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -627,26 +626,17 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文与数据卡都没有给出任务难度等级，也没有难度标定。能看到的是与难度相关的设置：HotpotQA 使用 hard 级问题，MuSiQue 每题由两到四个相连的单跳问题组合而成，CWQ 的问题最多需要四跳。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "智能体可使用各任务提供的训练或开发数据做迭代，最终分数来自隐藏测试问题；五个留出回答模型仅用于最终评测",
@@ -779,23 +769,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -884,26 +874,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -950,26 +936,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25582",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表2按五个留出回答模型平均后的九项总分排序：GPT-6.1 Sol（Codex CLI）平均56.08，并在七项任务上最高；GPT-6 Sol（Codex CLI）54.10；参考检索增强系统46.42；复合人工现有最佳44.43；朴素BM25为36.66，闭卷为25.30。在七项任务上从人工设计系统出发时，GPT-6.1 Sol（Codex CLI）平均再提高16.6分。这些数字均为作者自测",
@@ -1058,48 +1040,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1189,26 +1163,25 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文页面提供 PDF、HTML 全文、TeX 源码与 BibTeX 引用。GitHub 仓库的 docs 目录含协议、智能体配置与数据卡，materials/README_fixed.md 规定任务契约与预算，baselines/README.md 介绍基线，另有 data_manifest.json、split_manifest.json、hidden_manifest.json 与 SHA256SUMS.txt 等数据清单。项目主页提供 GPT-6.1 Sol 在九项任务上的时间戳运行轨迹。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25582",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.25582",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1237,6 +1210,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

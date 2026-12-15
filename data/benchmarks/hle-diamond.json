@@ -157,15 +157,25 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官网与发布文章的署名为 Center for AI Safety 与 Scale AI，引用作者字段另列 HLE Contributors Consortium。原HLE论文称其题目来自近1000位学科专家贡献者，隶属500多个机构、分布于50个国家。官网按机构列出“Dataset Contributors”与“Late Contributors”两组贡献者，页面没有单独的协作机构名单。",
       "sources": [
         {
           "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.14249",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle-diamond",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "authors": {
       "value": "Center for AI Safety、Scale AI 与 HLE Contributors Consortium；Diamond清洗工作感谢研究社区与题目贡献者。",
@@ -186,15 +196,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle-diamond",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/hle",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.14249",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -316,18 +341,25 @@
       ]
     },
     "languages": {
-      "value": "公开数据卡说明所有列沿用HLE格式；AA使用官方英文HLE系统提示。完整逐题语种统计待核实，不能据此声称全部单语。",
+      "value": "原HLE论文要求题目使用清晰的英文，并配精确的技术术语，必要时支持 LaTeX 记号。HLE-Diamond 的发布文章、数据卡和评测页均未单独说明题目语种。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2501.14249",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://lastexam.ai/blog/hle-diamond",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/cais/hle-diamond",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "专家级知识与推理各500题；官方high无工具Astra在reasoning得74.2%、knowledge得45.6%，两个分区不能简单解释为同一种难度等级。",
@@ -412,15 +444,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2501.14249",
-          "accessed": "2026-11-08"
+          "url": "https://lastexam.ai/blog/hle-diamond",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-08"
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.14249",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle-diamond",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -577,113 +617,17 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "GPT-6 Astra",
-          "score": "59.9",
-          "metric": "Accuracy (%)",
-          "track": "官方high，无工具",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Gemini 4 Argon",
-          "score": "56.9",
-          "metric": "Accuracy (%)",
-          "track": "官方high，无工具",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Opus 5.5",
-          "score": "54.6",
-          "metric": "Accuracy (%)",
-          "track": "官方high，无工具",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-6 Astra",
-          "score": "82.9",
-          "metric": "Accuracy (%)",
-          "track": "官方high，web+code",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Opus 5.5",
-          "score": "73.9",
-          "metric": "Accuracy (%)",
-          "track": "官方high，web+code",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Fable 5.1",
-          "score": "72.3",
-          "metric": "Accuracy (%)",
-          "track": "官方high，web+code",
-          "source_url": "https://lastexam.ai/blog/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "score": "69.1",
-          "metric": "pass@1 (%)",
-          "track": "AA独立无工具，1000题，GPT-5.6 Luna medium judge",
-          "source_url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": "67.9",
-          "metric": "pass@1 (%)",
-          "track": "AA独立无工具，1000题，GPT-5.6 Luna medium judge",
-          "source_url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 4 Carbon (Medium)",
-          "score": "67.4",
-          "metric": "pass@1 (%)",
-          "track": "AA独立无工具，1000题，GPT-5.6 Luna medium judge",
-          "source_url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-          "source_date": "待核实（各模型运行日期未列明；官方发布文章日期为2026-09-22）",
-          "snapshot_date": "2026-11-08"
-        }
-      ],
+      "value": "官方发布页分三组。无工具、reasoning high、输出上限128k的主表为 Claude Fable 5.2 74.3%、GPT-6.3 Astra 66.3%、Gemini 4 Neon 65.2%、Gemini 4 Carbon 63.6%、GPT-6.2 Sol 58.3%、Claude Opus 5.5 54.6%、Muse Wonder 34.7%、Claude Sonnet 5.5 33.1%、Kimi K3.1 Pro 29.5%、Grok 4.7 22.8%；带工具（web+code，reasoning high）的对照表按“无工具/带工具”列出 GPT-6 Astra 59.9%/82.9%、Claude Opus 5.5 54.6%/73.9%、GPT-6.1 Sol 53.2%/69.1%、Claude Fable 5.1 51.6%/72.3%、Claude Opus 5 38.1%/68.9%、GPT-6 Sol 32.8%/65.0%、Muse Spark 1.3 24.6%/55.4%。Artificial Analysis 独立评测页为无工具、1000题、pass@1、GPT-5.6 Luna（medium）裁判，综合分前三为 Claude Fable 5.2（Max, Default Fallback）80.2%、Claude Fable 5.2（Xhigh, Default Fallback）75.8%、GPT-6.3 Astra（Persistent）74.6%。页面未列出各模型的运行日期。",
       "sources": [
         {
           "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/hle-diamond",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://github.com/centerforaisafety/hle/blob/main/docs/evaluation-with-tools.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "读取AA直接评测页，不再用指数文章中取整的68%等数字冒充精确榜分；保留官方high无工具、官方high web+code、AA独立无工具三轨。",
@@ -722,26 +666,48 @@
       "note": "关联HLE仓库反馈入口；不是独立Diamond仓库。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle-diamond",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/hle",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://lastexam.ai",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://lastexam.ai/blog/hle-diamond",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/hle-diamond",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/hle",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -823,6 +789,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

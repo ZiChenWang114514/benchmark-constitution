@@ -239,26 +239,22 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "ClosureBench: A Benchmark for Reasoning under Closure Assumptions",
@@ -305,26 +301,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Francesco Belardinelli、Flavio Corradini、Matteo Leonesi；通讯作者 Matteo Leonesi",
@@ -348,48 +336,39 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "论文没有维护方声明。GitHub 代码仓库属于账号 MatteoLeonesi，论文通讯作者为 Matteo Leonesi；Hugging Face 数据集属于账号 ML0037，数据集卡片未写明维护方。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -629,26 +608,21 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文和 GitHub 仓库没有给出整体难度等级。论文称局部封闭世界假设（LCWA）是最难的设置，因为模型只需对声明为完备的谓词执行封闭。摘要指出，总体准确率可能掩盖封闭错误，且 LCWA 下会出现较大差异。在 ClosureShift 扩展中，较难的是约定收窄之后仍能保持正确判断。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "论文指出，面向未来的模型选择或宜使用留出测试划分；当前报告的基础与Ask/Act结果覆盖全部960题",
@@ -781,23 +755,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -886,26 +856,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -931,48 +897,40 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告（温度为0、三次运行）：Llama Maverick 总体准确率99.86%±0.06%、封闭切换99.59%±0.18%、核心切换99.31%±0.30%；Mistral Medium 总体95.59%±0.37%，但局部封闭世界闭合范围准确率仅56.95%±2.17%；DeepSeek Pro 总体93.61%±0.21%，核心切换77.43%±0.30%；Llama Scout 总体71.18%±0.53%，核心切换18.23%±1.04%。在Ask/Act中，Llama Maverick动作准确率为100.00%，Llama Scout过度询问为45.60%±2.01%。这些数字均为作者自测",
@@ -1061,48 +1019,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26335",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26335",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26335",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/MatteoLeonesi/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1239,6 +1189,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 10 个字段"
       }
     ],
     "sources": [

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.29775v1 (2026-11-22)
+**Paper version**：arXiv:2611.29775v1（2026-11-22）
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
 **Paper title**：ComplexIF: A Challenging Multi-Turn, Multi-Constraint Instruction-Following Benchmark
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1; public data release is unverified
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29775v1) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29775v1) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) [3](https://llm-stats.com/benchmarks/complexif) [4](https://benchmarklist.com/benchmarks/complexif/) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: Gemini 3.1 Pro has the highest verifiable task-level pass rate at 48.4%, with a 14-model average of 25.1% and a mean constraint-level pass rate of 37.5%. On the rubric split, models satisfy 90.6% of individual rubric items, more than twice the verifiable constraint rate; Claude Opus 4.6 leads on the rubric split, and no model leads on both. The best open-weight model, Qwen3.6 27B, already matches both Sonnet models.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：The repository's Issues tab opens, and it listed 0 open issues when checked. The README does not say how to ask questions or report problems.
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark/issues) [2](https://raw.githubusercontent.com/zhichaoxu-shufe/ComplexIF-Benchmark/main/README.md) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (accessed 2026-11-25)
+Sources: [1](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) [2](https://arxiv.org/abs/2611.29775) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

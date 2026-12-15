@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/html/2611.11794v1) [2](https://huggingface.co/datasets?search=cheminsight) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 **论文题名**：ChemInsight: A Comprehensive Benchmark for Evaluating and Diagnosing Chemistry Understanding and Reasoning in Large Language Models
 
@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -132,9 +132,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/html/2611.11794v1) [2](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (访问 2026-12-15)
 
 **可比性说明**：大模型裁判对开放式答案的评分存在不确定性，偏离参考答案的正确推理可能被误判；广度分与深度分归一化分母不同，且两者之和不以100为上限
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-12
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本：基准集203题与诊断集50题
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/html/2611.11794v1) [2](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) [3](https://huggingface.co/datasets?search=cheminsight) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 **结果快照**：论文表1（8次运行平均）：Gemini 3 Pro 广度0.278、深度0.107；GPT-5 广度0.215、深度0.069；Gemini 2.5 Pro 广度0.212、深度0.059；DeepSeek-V3.2-Speciale 广度0.208、深度0.067；DeepSeek-V3.2 广度0.181、深度0.047；DeepSeek-V3.1（非思考）广度0.116、深度0.024；人类专家广度分36.3%
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面另提供 HTML 实验版（https://arxiv.org/html/2611.11794v1）、TeX 源文件（https://arxiv.org/src/2611.11794）和 DOI（https://doi.org/10.48550/arXiv.2611.11794）。论文附录引用了 examples/essence.txt 与 examples/ordinary.txt 两个文件名，但没有给出这两个文件的获取地址。
 
-来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (访问 2026-11-12)
+来源: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-12：初次收录。
+2026-11-12：最近复核；2026-12-15：按官方发布页补全 14 个字段。

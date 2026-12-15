@@ -139,15 +139,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文未列出协作机构。人工评估的五名标注者经 LabelBox 招募，论文未说明与该平台存在合作关系。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2402.10260",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2402.10260v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -180,15 +178,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2402.10260",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2402.10260v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/dsbowen/strong_reject",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://strong-reject.readthedocs.io/en/latest/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/walledai/StrongREJECT",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -363,11 +376,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2402.10260",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2402.10260v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -772,6 +785,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

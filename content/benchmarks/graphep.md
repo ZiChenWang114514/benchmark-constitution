@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：论文致谢中列出的计算资源提供方为 TaccLab 与 DAWN。Zenodo 记录把 Stefania Fresca 列为导师，单位为米兰理工大学（Politecnico di Milano）。
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (访问 2026-12-15)
 
 **作者**：Matteo Baldan、Chiara D’Ercoli、James Rowbottom、Pietro Liò、Stefania Fresca
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/html/2611.26551v1) [3](https://zenodo.org/records/24085325) [4](https://zenodo.org/records/24085325/files/README.md?download=1) (访问 2026-12-15)
 
 **资助方**：Horizon Europe 项目 TROPHY 与 CHARM（James Rowbottom）；美国国家科学基金会动态系统人工智能研究所（项目号 2624398）；欧盟 Next-Generation EU 支持的意大利国家恢复与韧性计划下国家基因治疗与 RNA 药物中心（项目 CN00000041，CUP B93D21010860004，Spoke 2 “Cancer”，资助 Matteo Baldan）；计算资源由 TaccLab 与 DAWN 提供
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (访问 2026-12-15)
 
 **公开与隐藏划分**：样本互斥的训练、验证、测试划分（513/146/73）保存在冻结清单中；全部20个解剖跨越三个划分，故划分不是解剖互斥
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (访问 2026-12-15)
 
 **最新数据版本**：Zenodo v1.2.0（DOI 10.5281/zenodo.24085325）；该版本在 v1.1.0 的十个数据分片与冻结划分保持字节一致的基础上增加富集归档与最佳检查点
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) (访问 2026-12-15)
 
 **结果快照**：论文报告：在完整轨迹基准、最多4,000次优化更新下，GAP2 ODE 测试均方误差为424.8±406.6毫伏平方、平均绝对误差为10.21±4.62毫伏、局部激活时间误差为103.2±124.5毫秒；HGT-Lag 的90%复极动作电位时程误差为375.9±130.0毫秒、复极时间误差为291.2±115.4毫秒，在恢复形态上领先。局部消息传递基线 GATv2 的平均绝对误差为35.33±4.29毫伏。结果为作者自测，数值为73个留出仿真的均值±样本标准差
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26551v1) [2](https://zenodo.org/records/24085325) [3](https://zenodo.org/records/24085325/files/README.md?download=1) [4](https://neurips.cc/virtual/2026/162340) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26551) [2](https://zenodo.org/records/24085325) [3](https://neurips.cc/virtual/2026/162340) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26551) [2](https://zenodo.org/records/24085325) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：Zenodo v1.2.0 记录另附 README.md，说明下载、解包、校验与 GAP2ODE 检查点重放；zenodo_package_manifest.json 为文件清单。另有 GAP2ODE 最佳检查点 graphep-lv-v1.2.0-gap2ode-best_model.pt、重放归档 graphep-lv-v1.2.0-gap2ode-replay.tar、v1.1.0 源码归档 graphep-lv-v1.1.0-source.tar，以及几何与热图两组图件（各有 PDF、PNG、SVG 三种格式，共六个文件）。README 称审计报告、冻结划分与替换清单也随发布附上，但未给出文件名。
 
-来源: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (访问 2026-11-22)
+来源: [1](https://zenodo.org/records/24085325) [2](https://zenodo.org/records/24085325/files/README.md?download=1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 9 个字段。

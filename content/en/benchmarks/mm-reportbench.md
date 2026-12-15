@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://github.com/search?q=2611.22514&type=repositories) [4](https://github.com/search?q=MM-ReportBench&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://huggingface.co/datasets?search=MM-ReportBench) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 **Paper title**：MM-ReportBench: A Comprehensive Benchmark for Multimodal Report Generation from Tables
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 **Authors**：Teng Lin and Nan Tang (2 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,9 +94,9 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper does not describe the annotators' backgrounds and states only their roles. Two independent domain experts and one senior expert evaluated the candidate queries. Two annotators selected the best candidate for each report and refined it together, and a senior expert resolved disagreements. In a reproducibility audit, three separate annotators independently re-derived 50 tasks, reaching a Fleiss' κ of 0.85 with the original references.
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 **Review process**：Tables were manually reviewed; reference reports were curated and verified by human experts after Monte Carlo tree search generated candidates.
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,13 +128,13 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper defines no formal difficulty levels and compares only by domain. It states that Finance and Healthcare are consistently harder than Retail and IT Operations. For DeepSeek-R1, the score is 72.5 in Retail and 61.8 in Healthcare, a gap of over 10 points. The paper attributes the healthcare gap to hallucinated values, including adverse events misattributed, and the finance gap to structural confusion in multi-table reports.
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -146,13 +146,13 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The appendix gives the full text of the cross-modal consistency (CMC) prompt, the numerical verification question generation prompt, and the V-Judge prompt. Structural completeness (SC) and novelty analysis (NA) appear only as snippets. Reports are limited to a maximum of 4096 tokens of text and up to 8 visualizations. The judge LLMs for T-Judge and V-Judge scoring run at temperature 0.2 to maximize reproducibility.
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 **Comparability note**：Overall scores use the dual-judge protocol; the paper shows that a single judge inflates scores by 8–12 points, so single-judge numbers should not be mixed with them. The human baseline of 92.3 should be reported alongside model scores.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://github.com/search?q=2611.22514&type=repositories) [4](https://github.com/search?q=MM-ReportBench&type=repositories) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-17 10:06:56 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://huggingface.co/spaces?search=MM-ReportBench) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run, 20 models. DeepSeek-R1 has the highest overall score at 68.9, ahead of the strongest vision-language model Gemini-2.5-Pro at 66.8, but still below the human baseline of 92.3. An ablation that removes visualizations drops the overall score from 66.8 to 38.2. The paper also reports that the aesthetics dimension reaches a maximum of 76.0.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://github.com/search?q=MM-ReportBench&type=repositories) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv page provides an HTML version at https://arxiv.org/html/2611.22514v1 and TeX source at https://arxiv.org/src/2611.22514. No download entry for data files or other supplementary materials was seen.
 
-Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 20 fields from the official release pages.

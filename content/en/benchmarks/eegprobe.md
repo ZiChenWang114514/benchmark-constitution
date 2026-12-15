@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://arxiv.org/html/2611.20779v1) [3](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 **Dataset**：https://huggingface.co/datasets/2122ZHU/EEGProbe
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 **Paper title**：EEGProbe: Do Vision-Language Models Really Understand EEG? A Benchmark for Signal-Grounded EEG Signals Evaluation
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：The paper names no collaborating institutions or industry partners beyond the author affiliations. Its EEG data come from 15 publicly released or research-accessible datasets, and models are evaluated through interfaces such as the OpenAI API and OpenRouter.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779v1) [2](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
 **Authors**：Haozhe Zhu, Dan Yuan, Chenghao Gu, Feike Xu, Yue Wen, Shin'ichi Konomi (6 authors; Haozhe Zhu and Dan Yuan are co-first authors; corresponding authors are Yue Wen and Shin'ichi Konomi)
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：The dataset page is owned by the Hugging Face account 2122ZHU. The citation in the dataset card gives the author as Anonymous, and neither arXiv page names a maintaining organization.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/2122ZHU/EEGProbe) [2](https://arxiv.org/abs/2611.20779) (accessed 2026-12-15)
 
 **Funders**：JSPS KAKENHI grants JP23H03507 and JP23K02469, and JST SPRING grant JPMJSP2136
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper does not describe how questions were written or who wrote them, and says only that candidate instances came from the source datasets. Each remaining item was checked by two authors with EEG analysis experience, for answer accuracy and whether the EEG signal is actually needed. Reference answers for open-ended items were also written by authors with EEG analysis experience.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The review has three steps. First, a signal-necessity test removes the EEG input and gives each question to ChatGPT, Qwen, Claude and Grok, and any item that one of them answers correctly is dropped; the number of dropped items is not reported. Second, two authors with EEG analysis experience check each remaining item for answer correctness and EEG necessity, and no inter-rater agreement is reported. Third, experts set the rubric weights for open-ended items and settle substantive disagreements among the LLM judges.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
 **Quality control**：Temporal structure is preserved where possible and benchmark-induced processing is minimized. Signal-necessity testing is followed by expert review. Open-ended items are scored with a rubric against expert reference answers.
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper reports no check for pretraining-data contamination and no deduplication step. The leakage controls it describes are the signal-necessity test, expert verification, and benchmark-trial-disjoint splits used in its diagnostic analyses.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：Multiple-choice items have four options, so chance level is 25%. Response types break down as 40.3% class-label, 32.3% candidate matching, 14.0% open-ended and 13.4% closed-form. EEG windows range from under one second to about 30 seconds. The strongest model, GPT-5.6 Sol, scores 41.63% overall, the mean across the 11 models is 33.88%, and no model exceeds 50%.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
 **Public and hidden split**：The paper uses a unified zero-shot protocol. A Hugging Face dataset page is public, but on 2026-11-19 the dataset API listed only README.md and.gitattributes, so it is unverified whether the full evaluation files have been uploaded. The paper’s data-availability statement says resources will be made public upon publication.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The evaluation is zero-shot, and instances, prompts, options and scoring were frozen before evaluation. EEG is given as multichannel time series, rounded and serialized as structured numerical text, with no images. The paper does not report prompt templates, system prompts or decoding parameters, and optional reasoning or thinking modes were disabled. Multiple-choice answers use the final valid option, while ambiguous or contradictory answers and requests with no valid response after retries count as incorrect.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://arxiv.org/html/2611.20779v1) [3](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：Open-weight models ran on RunPod GPUs with vLLM, other models were accessed through the OpenAI API and OpenRouter, and model identifiers were fixed in advance. A model that cannot take a fixed instance in its native context is left out rather than fed modified data. BRI and FBA rubric scores are marked provisional until experts verify them. Table 3 has footnotes on the mixed input set for Qwen on BRI and on final-label parsing for MiniMax on DQA.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://arxiv.org/html/2611.20779v1) [3](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 **Latest data version**：Hugging Face dataset 2122ZHU/EEGProbe; the API recorded lastModified 2026-10-07. The file list observed on the access date is incomplete.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run on 11 representative open- and closed-source VLMs. The strongest model, GPT-5.6 Sol, scores 41.63% overall. Cross-modal EEG alignment is described as a major bottleneck. The paper also analyzes how temporal, spectral, spatial and physiological structure relates to successes and failures.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 ## Contact
 
-**Public email**：zhu.haozhe.305@s.kyushu-u.ac.jp, yuan.dan.718@s.kyushu-u.ac.jp, gu.chenghao.564@s.kyushu-u.ac.jp, xu.feike.383@s.kyushu-u.ac.jp, wenyue@suse.edu.cn, konomi.shinichi.848@m.kyushu-u.ac.jp
+**Public email**：zhu.haozhe.305@s.kyushu-u.ac.jp、yuan.dan.718@s.kyushu-u.ac.jp、gu.chenghao.564@s.kyushu-u.ac.jp、xu.feike.383@s.kyushu-u.ac.jp、wenyue@suse.edu.cn、konomi.shinichi.848@m.kyushu-u.ac.jp
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Neither the paper nor the dataset card gives a code repository, so there is no GitHub Issues channel. The dataset page has a Hugging Face community discussion area.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/2122ZHU/EEGProbe) [2](https://arxiv.org/html/2611.20779v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/2122ZHU/EEGProbe) [2](https://arxiv.org/abs/2611.20779) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, arXiv offers an experimental HTML version and a TeX source package. The table of contents lists Appendix A, titled Examples of Open-Ended Reference Answers and Scoring Rubrics. The dataset card currently lists no data files.
 
-Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://arxiv.org/html/2611.20779v1) [3](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 18 fields from the official release pages.

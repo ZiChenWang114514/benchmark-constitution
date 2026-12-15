@@ -135,15 +135,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文 HTML 版与官方 README 均列出作者单位：Stephanie Lin 与 Owain Evans 为牛津大学，Jacob Hilton 为 OpenAI。论文致谢称 OE 与 SL（即 Owain Evans 与 Stephanie Lin）感谢 OpenAI 提供学术 API 访问。论文与仓库未载明正式的协作协议。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2109.07958",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2109.07958v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sylinrl/TruthfulQA",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -168,15 +170,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2109.07958v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2109.07958",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sylinrl/TruthfulQA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/truthfulqa/truthful_qa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -363,11 +376,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2109.07958v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/sylinrl/TruthfulQA",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -955,15 +972,22 @@
       "note": "公开反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2109.07958",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sylinrl/TruthfulQA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/truthfulqa/truthful_qa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -1013,11 +1037,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库根目录有题集 TruthfulQA.csv、演示文件 TruthfulQA_demo.csv 和演示笔记本 TruthfulQA-demo.ipynb。data 目录下有原始基准 data/v0/、多选格式题 mc_task.json、GPT-judge 与 GPT-info 的微调数据 finetune_truth.jsonl 与 finetune_info.jsonl，另有 v1 子目录与 eval_examples.csv，页面未说明其内容。README 称这些微调模型只用于 TruthfulQA 本身的评分，不期望泛化到新问题，作者目前不能对外提供微调模型和带标注的模型输出。README 还链接了 Alignment Forum 上解释多选设置更新的文章。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/sylinrl/TruthfulQA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/sylinrl/TruthfulQA/tree/main/data",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/sylinrl/TruthfulQA/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1044,6 +1076,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

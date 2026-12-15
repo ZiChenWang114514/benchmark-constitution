@@ -98,9 +98,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
 
-**审核流程**：待核实
+**审核流程**：论文未描述外部同行评审、独立验证或标注复核流程。作者声明已审阅 AI 辅助工作的内容，并对最终稿件负责。提交成绩的审核由维护者负责：接受提交之前，维护者会复核模型设置，并依据已保存的预测重新计算分数。
 
-来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) (访问 2026-12-15)
 
 **质量控制**：按基因、调控元件、位点或序列家族分组划分评测集；以重复测量构建实验参照；对生物学单元做块自助法估计置信区间
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) (访问 2026-12-15)
 
 **最新数据版本**：arXiv:2611.03806v1 所述版本
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://machinelearninglifescience.github.io/BEND2) (访问 2026-12-15)
 
 **结果快照**：论文表1：剪接效应 Spearman，AlphaGenome 线性头0.650、SpliceAI 0.674、NTv3 650M 后训练0.564；组织识别准确率 AlphaGenome 原生输出68.6%，实验参照99.0%
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://machinelearninglifescience.github.io/BEND2) [4](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-11-10)
+来源: [1](https://github.com/machinelearninglifescience/BEND2) [2](https://machinelearninglifescience.github.io/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 4 个字段。

@@ -205,15 +205,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文未列出协作机构，所列作者的所属机构均为 Scale AI。致谢点名感谢 Karmini Sampath、Emily Chan、Neel Guha 与 Jerry Xu 四人。另感谢其他人员在数据验证与质量控制方面的贡献。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/prbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -267,15 +269,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/scaleapi/PRBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/PRBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/prbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -336,22 +349,17 @@
       ]
     },
     "decontamination": {
-      "value": "论文公开1,100个对话，另外保留私有held-out集监测未来模型污染；私有集规模待核实。公开数据含canary字段，不能据此认定已完成训练语料排除。",
+      "value": "论文公开了用于评测的全部 1,100 段对话，并保留一个私有 held-out 集，用于监测未来模型发布中的潜在数据污染。论文未给出私有集的规模，也未说明公开题目如何避免进入训练语料。Hugging Face 数据卡的元数据中声明了 canary 字段，但没有给出取值或说明。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2511.11562",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2511.11562",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ScaleAI/PRBench/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -524,31 +532,30 @@
       ]
     },
     "comparability_warning": {
-      "value": "当前网页Performance Comparison未明确标注Full/Hard，原样保存显示分数，不根据数值倒推口径。论文Hard的0–1分数另轨；Rank(UB)为1加上置信区间下界高于本模型上界的模型数。HF卡18,692条rubric标准与论文/README 19,356冲突，不能静默统一。 当前榜Full/Hard范围待核实。",
+      "value": "排行榜页面有 Finance 与 Legal 两个标签页，正文称完整集为 1,100 题（金融 600 题、法律 500 题），Hard 子集为 550 题（金融 300 题、法律 250 题）；性能对比表未说明使用哪个题集，表中各行也未标注 Full 或 Hard。性能对比图为 0 到 100 的绝对尺度，正文给出的 Hard 结果为 0 到 1 的尺度，页面未解释二者的换算关系。论文称每次评估重复三次，工具搜索与代码解释器的表格为单次运行；GPT-5、O3 与 Grok-4 的推理模式设为 High，每个模型的超时统一为 60 分钟。Rank (UB) 的定义为 1 加上置信区间下界高于本模型置信区间上界的模型数。",
       "sources": [
         {
           "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/ScaleAI/PRBench/raw/main/README.md",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/scaleapi/PRBench/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/prbench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -666,536 +673,39 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/scaleapi/PRBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/PRBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/prbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Muse Spark 1.3",
-          "score": 59.54,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.66,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 2,
-          "model": "Muse Wonder 1.0",
-          "score": 58.67,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.69,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 3,
-          "model": "Muse Spark 1.1",
-          "score": 55.01,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.14,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 4,
-          "model": "claude-fable 5",
-          "score": 53.86,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.14,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 5,
-          "model": "claude-opus-4-6 (Non-Thinking)",
-          "score": 53.28,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.18,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 6,
-          "model": "Muse Spark",
-          "score": 52.44,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.06,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 7,
-          "model": "gpt-5",
-          "score": 51.32,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.17,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 8,
-          "model": "gpt-5-pro",
-          "score": 51.06,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.59,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 9,
-          "model": "Fable 5.1",
-          "score": 50.8,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.22,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 10,
-          "model": "gpt-5.6-sol (max)",
-          "score": 50.45,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.33,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 11,
-          "model": "Gemini 4 Argon",
-          "score": 49.9,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.42,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 12,
-          "model": "Gemini 3.8 Flash",
-          "score": 49.51,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.66,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 13,
-          "model": "o3-pro",
-          "score": 49.08,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.79,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 14,
-          "model": "gpt-5.1-thinking",
-          "score": 48.01,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.09,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 15,
-          "model": "o3",
-          "score": 47.69,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.45,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 16,
-          "model": "GPT 6 Astra",
-          "score": 47.54,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.69,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 17,
-          "model": "Deepseek V4p1 Flash 1017",
-          "score": 47.15,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.61,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 18,
-          "model": "kimi-k2.5",
-          "score": 46.51,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.34,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 19,
-          "model": "gpt-5.2-pro-2025-12-11",
-          "score": 46.34,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.73,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 20,
-          "model": "GPT 6.1 Sol",
-          "score": 46.21,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.72,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 21,
-          "model": "claude-opus-4-5-20251101-thinking",
-          "score": 46.16,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.27,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 22,
-          "model": "Minimax M3p1 Flash",
-          "score": 45.65,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.44,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 23,
-          "model": "gpt-5.4 (High)",
-          "score": 45.63,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.56,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 24,
-          "model": "gpt-oss-120b",
-          "score": 43.8,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.96,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 25,
-          "model": "claude-sonnet-4-5-20250929",
-          "score": 43.79,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.4,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 26,
-          "model": "kimi-k2-thinking",
-          "score": 43.41,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.23,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 27,
-          "model": "gemini-3.1-pro",
-          "score": 41.87,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.22,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 28,
-          "model": "mistral-medium-latest",
-          "score": 39.35,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.75,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 29,
-          "model": "o4-mini",
-          "score": 39.22,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.51,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 30,
-          "model": "gemini-3-pro-preview",
-          "score": 39.18,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.51,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 31,
-          "model": "qwen.qwen3-235b-a22b-2507-v1:0",
-          "score": 39.14,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.38,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 32,
-          "model": "gemini-2.5-pro",
-          "score": 38.92,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.48,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 33,
-          "model": "gemini-2.5-flash",
-          "score": 38.41,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.62,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 34,
-          "model": "kimi-k2-instruct",
-          "score": 38.34,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.42,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 35,
-          "model": "claude-opus-4-1-20250805",
-          "score": 35.15,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 1.27,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 36,
-          "model": "deepseek-v3p1",
-          "score": 35.09,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.15,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 37,
-          "model": "gpt-4.1",
-          "score": 34.32,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.26,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 38,
-          "model": "deepseek-r1-0528",
-          "score": 32.67,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.64,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 39,
-          "model": "gpt-4.1-mini",
-          "score": 30.45,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.42,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 40,
-          "model": "llama4-maverick-instruct-basic",
-          "score": 22.36,
-          "metric": "网页显示加权rubric分数（百分尺度；数据范围见可比性说明）",
-          "track": "官方当前网页 / Finance",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08",
-          "displayed_ci_plus_minus": 0.42,
-          "date_note": "网页未注明独立更新日；不以采集日代替运行日。"
-        },
-        {
-          "rank": 1,
-          "model": "GPT-5 Pro",
-          "score": 0.39,
-          "metric": "Hard加权rubric分数（0–1）",
-          "track": "官方页面正文 / 历史Finance-Hard",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "GPT-5",
-          "score": 0.39,
-          "metric": "Hard加权rubric分数（0–1）",
-          "track": "官方页面正文 / 历史Finance-Hard",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "o3 (High)",
-          "score": 0.35,
-          "metric": "Hard加权rubric分数（0–1）",
-          "track": "官方页面正文 / 历史Finance-Hard",
-          "source_url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "source_date": null,
-          "collected_at": "2026-11-08"
-        }
-      ],
+      "value": "排行榜页面列出 61 行，指标为百分尺度的加权 rubric 分数，并附显示的置信区间（±）。前三名为 Muse Spark 1.3 xhigh（59.28，±0.33）、Muse Wonder 1.0 xhigh（57.68，±0.53）与 Claude Fable 5.1 xhigh（57.43，±0.38），页面未注明更新日期。正文给出的 Hard 子集结果为：Finance 中 GPT-5 Pro 与 GPT-5 各 0.39、o3 (High) 为 0.35；Legal 中 GPT-5 Pro 为 0.37、GPT-5 为 0.36、o3 (High) 为 0.35。",
       "sources": [
         {
           "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "采集当前网页全部40行，以及正文3条历史Hard结果，严格分轨。网页Rank(UB)与模型显示名原样保留；置信区间不当标准差使用。正文历史最高分未随当前榜更新。",
@@ -1229,15 +739,30 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2511.11562",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/scaleapi/PRBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/PRBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/prbench-finance",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/prbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文与官方项目明确公开的研究联系渠道，不收集私人资料。",
@@ -1337,6 +862,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

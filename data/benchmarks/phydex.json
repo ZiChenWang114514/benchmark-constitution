@@ -126,32 +126,34 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "官方代码仓库为 GitHub 上的 voanhhao3830/PhyDEX，项目页给出的代码链接指向该仓库。README 写明该版本提供仿真任务与自主数据生成，代码基于 Isaac Sim、Isaac Lab、RoboCasa、GraspGen-X、cuRobo 与 LeRobot 构建。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "数据集托管在 Hugging Face，地址为 https://huggingface.co/datasets/haov3830/PhyDEX，项目页与 GitHub README 均指向该地址。数据卡目前为空。页面显示约 35.4k 个回合，帧率 10 fps，3 路相机，视频为 352×256 的 AV1 编码。论文写明成功轨迹以 LeRobot 标准格式保存。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/haov3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.26565",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
       "value": "论文给出项目页 https://uark-aicv.github.io/PhyDEX/",
@@ -222,32 +224,35 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "页面未说明维护方。代码仓库属主为 GitHub 账号 voanhhao3830，数据集属主为 Hugging Face 个人账号 haov3830。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/haov3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26565",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -412,18 +417,18 @@
       ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26565",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/haov3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "evaluation": {
@@ -467,18 +472,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26565",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "论文给出的项目页 https://uark-aicv.github.io/PhyDEX/ 在2026-11-22查阅时返回404，相关 GitHub 探测亦为404，官方代码与数据发布地址待核实；摘要写作成功率低于3%，引言另有低于10%的表述，主表总体平均为0.9%、0.2%与2.4%，引用时应标明来源表",
@@ -496,15 +501,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -561,18 +566,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26565",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -590,18 +595,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/haov3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "待核实",
@@ -646,60 +655,63 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码仓库 https://github.com/voanhhao3830/PhyDEX 开放了 Issues 页面，目前没有开放中的问题单。README 未说明如何提交问题或发起讨论。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX/issues",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -757,18 +769,25 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，arXiv 另提供 TeX 源码包 https://arxiv.org/src/2611.26565 与 HTML 版 https://arxiv.org/html/2611.26565v1。项目页与 GitHub README 各给出一条 BibTeX 引用条目。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26565",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26565",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26565v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://uark-aicv.github.io/PhyDEX/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/voanhhao3830/PhyDEX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -789,6 +808,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 13 个字段"
       }
     ],
     "sources": [

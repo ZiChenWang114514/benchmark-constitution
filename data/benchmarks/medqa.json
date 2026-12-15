@@ -22,15 +22,22 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v1（2020-09-28 14:07:51 ）",
@@ -183,15 +190,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -378,24 +392,39 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/jind11/MedQA/master/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2009.13081",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/medqa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -484,15 +513,18 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "https://www.vals.ai/benchmarks/medqa",
@@ -505,207 +537,42 @@
       "note": "Vals独立执行的2000题USMLE来源评测，已归档；不是原始官方1273题test。"
     },
     "results": {
-      "value": [
-        {
-          "rank": null,
-          "model": "BioBERT-Large",
-          "score": 36.7,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "原论文表7/8 / USMLE test1273 / 英文",
-          "source_url": "https://arxiv.org/pdf/2009.13081",
-          "accessed": "2026-11-08",
-          "result_type": "原始历史基线；教材检索+reader"
-        },
-        {
-          "rank": null,
-          "model": "BioBERT-Large",
-          "score": 42,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "原论文表7/8 / TWMLE test1413 / 繁中翻译英语",
-          "source_url": "https://arxiv.org/pdf/2009.13081",
-          "accessed": "2026-11-08",
-          "result_type": "原始历史基线；教材检索+reader"
-        },
-        {
-          "rank": null,
-          "model": "RoBERTa-Large-WWM-ext",
-          "score": 70.1,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "原论文表7/8 / MCMLE test3426 / 简中",
-          "source_url": "https://arxiv.org/pdf/2009.13081",
-          "accessed": "2026-11-08",
-          "result_type": "原始历史基线；教材检索+reader"
-        },
-        {
-          "rank": 1,
-          "model": "o1",
-          "score": 96.52,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 2,
-          "model": "GPT 5.1",
-          "score": 96.38,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 3.1 Pro Preview (02/26)",
-          "score": 96.37,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 4,
-          "model": "GPT 5",
-          "score": 96.32,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 5,
-          "model": "GPT 5.4 (xhigh)",
-          "score": 96.09,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 6,
-          "model": "o3",
-          "score": 96.06,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 7,
-          "model": "GPT 5 Mini",
-          "score": 96.06,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 8,
-          "model": "Gemini 3 Pro (11/25)",
-          "score": 96.03,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 9,
-          "model": "o4 Mini",
-          "score": 96.02,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": 10,
-          "model": "Claude Opus 4.5 (Thinking)",
-          "score": 95.88,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Vals归档评测 / USMLE来源2000题抽样及偏见研究",
-          "source_url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08",
-          "source_date": "2026-04-16",
-          "result_type": "独立机构评测；具体表行对应无偏/偏见聚合口径待核实"
-        },
-        {
-          "rank": null,
-          "model": "AMR (GPT-4o)",
-          "score": 93.2,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "AMR论文 / 官方USMLE test / train检索冻结",
-          "source_url": "https://arxiv.org/html/2608.19029v1",
-          "accessed": "2026-11-08",
-          "source_date": "2026-08-19",
-          "settings": "GPT-4o具体API快照、完整样本清单待核实",
-          "result_type": "论文作者自报"
-        }
-      ],
+      "value": "原论文历史基线：BioBERT-Large在USMLE（英文）1273题测试集上为36.7%，在TWMLE（繁体中文题目译为英文）1413题测试集上为42.0%；RoBERTa-Large-WWM-ext在MCMLE（简体中文）3426题测试集上为70.1%。三者分别是各语言测试集上的最佳基线，方法均为教材检索加阅读器。Vals归档页（2026年4月16日更新）为对USMLE来源MedQA题目的2000题随机抽样评测，前十名依次为o1 96.52%、GPT 5.1 96.38%、Gemini 3.1 Pro Preview (02/26) 96.37%、GPT 5 96.32%、GPT 5.4 (xhigh) 96.09%、o3 96.06%、GPT 5 Mini 96.06%、Gemini 3 Pro (11/25) 96.03%、o4 Mini 96.02%和Claude Opus 4.5 (Thinking) 95.88%。AMR论文（arXiv 2608.19029，2026年8月19日提交）自报其完整方法在MedQA上的准确率为93.2%，底层模型为GPT-4o，未给出具体快照版本，也未说明评测题数。",
       "sources": [
         {
           "url": "https://arxiv.org/pdf/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2608.19029v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.19029",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
-      "value": "三条互不混排来源：原论文三语历史基线、Vals归档榜前10、AMR论文自报。Vals方法说明2000题抽样及五类偏见注入，和原USMLE test1273不同；表行究竟对应无偏基线还是多组聚合尚待核实，因此保留来源原Accuracy标签与该边界。不能把Vals归档当持续实时官方榜。",
+      "value": "快照把三类来源分开保存：原论文在三语测试集上的历史基线、Vals归档页的前十名和AMR论文的自报结果。Vals评测使用USMLE来源的2000题抽样，并含五类种族偏见注入阶段，因此与1273题的原始USMLE测试集不同。Vals表格未标注每行对应的是无偏基线还是偏见注入阶段。Vals页面已归档，不是持续更新的官方榜单。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2009.13081",
-          "accessed": "2026-11-08"
+          "url": "https://www.vals.ai/benchmarks/medqa",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.vals.ai/benchmarks/medqa",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2608.19029v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -735,26 +602,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/jind11/MedQA/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2009.13081",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -800,11 +673,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文PDF附录包含补充材料：数据来源网站（表A.11）、各选项正确答案分布（表A.12）、IR的BM25参数（表B.13）、MetaMap示例（表C.14）和检索失败案例（表D.15）。官方仓库另含IR基线代码（textsearch_logIR.py、pmi.py、pmi_exe.py）以及英文与简体中文的教材语料，论文称将按仅限研究使用的许可协议释放教材。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/jind11/MedQA",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -831,6 +708,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

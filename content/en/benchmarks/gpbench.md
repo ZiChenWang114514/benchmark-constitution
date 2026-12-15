@@ -24,7 +24,7 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
@@ -160,9 +160,9 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 ## Current status
 
-**Checked on**：2026-11-11
+**Checked on**：2026-12-15
 
-Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
+Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-12-15)
 
 **Latest data version**：Corresponds to bioRxiv v1; the Hugging Face dataset card points to Benchmarkdata.zip, with the API last-modified time 2026-02-08; the full species data are also at figshare 10.6084/m9.figshare.31007608
 
@@ -180,9 +180,9 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
+Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
+Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://huggingface.co/datasets/xw97/GPBench) [3](https://github.com/xwzhang2118/GPBench) [4](https://psoerensen.github.io/gpct/) (accessed 2026-12-15)
 
 **Results snapshot**：The paper reports that Table 1 shows statistical genetics methods to be stable and competitive on most species, that feature-engineering methods, especially tree models, rank near the top on several dimensions and species, and that sequence-based deep learning models vary substantially, with limited robustness and generalization. In Table 1, rrBLUP attains a Pearson correlation of 0.781 and a consistency index of 0.482 on the cattle dataset. Sensitivity experiments vary sample size, feature dimension, random seeds, locus-level noise and missingness on representative datasets including wheat, cattle and maize. Full cell values are in Tables 1 and 2 of the paper and are not transcribed cell by cell here
 
@@ -208,7 +208,7 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 ## Contact
 
-**Public email**：zhangxiaowei@mail.sdu.edu.cn; gxyu@sdu.edu.cn
+**Public email**：zhangxiaowei@mail.sdu.edu.cn；gxyu@sdu.edu.cn
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
@@ -242,10 +242,10 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
-**Other documents**：https://doi.org/10.6084/m9.figshare.31007608; https://huggingface.co/datasets/xw97/GPBench
+**Other documents**：https://doi.org/10.6084/m9.figshare.31007608；https://huggingface.co/datasets/xw97/GPBench
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
 ## Changelog
 
-2026-11-11: Initial filing
+2026-11-11: Latest review; 2026-12-15: Filled 2 fields from the official release pages.

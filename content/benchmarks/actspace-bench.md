@@ -70,13 +70,13 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：官方代码仓库归 GitHub 账号 Xiwei-web 所有，项目页未单独注明维护方。
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/html/2611.31215v1) [3](https://github.com/Xiwei-web/ActSpace) [4](https://xiwei-web.github.io/actspace-bench/) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，与 Hugging Face 数据集 Belmont111/ActSpace-Bench 同期发布
 
@@ -180,9 +180,9 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md) [2](https://github.com/Xiwei-web/ActSpace) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://arxiv.org/abs/2611.31215) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (访问 2026-12-15)
 
 **结果快照**：论文表2报告（百分制）：主动主设定中 Claude Opus 5.5 为74.0（相对随机游走加3.9，距先知路线差11.6），GPT-6.1 Sol 为68.7（加6.9，差21.0），Claude Sonnet 5.5 为61.2。先知路线上 GPT-6.1 Sol 为89.7、GPT-6.1 Terra 为86.9、Claude Opus 5.5 为85.6；被动40步上 Sol 为82.6。人类参考（先知视图）为82.5。随机猜测约为26.2至28.0。主动设定重排了模型：Sol 与 Terra 在被动与先知路线上领先，但自主收集视图时由 Opus 领先。
 
@@ -208,21 +208,21 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) [4](https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：代码仓库设有 Issues 与 Pull requests 页签，页面未说明问题与贡献的处理方式。
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://github.com/Xiwei-web/ActSpace) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://xiwei-web.github.io/actspace-bench/) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://github.com/Xiwei-web/ActSpace) [2](https://xiwei-web.github.io/actspace-bench/) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ ActSpace-Bench 在72个真实扫描室内场景中设置994道问题与234个探
 
 来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：代码仓库的 docs 目录提供评测协议文档 evaluation_protocol.md（含全部提示模板）、数据构建文档 data_construction.md（步骤 0 到 10 与人工检查点），以及 docs/models 下的开源模型仓库、版本、服务设置与逐文件 SHA-256 清单。标注包标为“即将发布”，将另行提供，许可条款与源数据集许可兼容，具体条款待定。arXiv 另提供 HTML 版与 TeX 源码。
 
-来源: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (访问 2026-11-25)
+来源: [1](https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md) [2](https://github.com/Xiwei-web/ActSpace) [3](https://arxiv.org/abs/2611.31215) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 9 个字段。

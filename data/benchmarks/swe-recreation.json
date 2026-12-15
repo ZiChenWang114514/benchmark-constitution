@@ -195,22 +195,22 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "SWE-Recreation: Benchmarking Coding Agents for Software Recreation",
@@ -249,22 +249,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Zhiyao Xu、Zhanjie Ding、Hongyao Yu、Jingyu Xiao；Xu、Ding与Yu为共同第一作者",
@@ -284,40 +280,31 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "GitHub 仓库 nologistic/recreate-anything 的所有者账号为 nologistic，贡献者列表为空。论文未指定维护方，论文由 Jingyu Xiao 于 2026 年 11 月 19 日提交至 arXiv。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -426,22 +413,13 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "论文未描述去污染或防泄漏流程。附录A指出，实时目标缺少确定性重置，且可能已出现在预训练数据中。论文另称，工作流集合 W 从不向智能体透露，复现件使用公开的虚构素材，不需要真实用户数据。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -497,22 +475,17 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "论文未说明应用或界面的自然语言。论文称安卓复现件面向一个固定的原生技术栈，但未点名。仓库 README 写明运行环境为 Python 3.12，并称安卓流水线生成的工程为 Kotlin 加 Compose。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "不同应用与工作流差异明显：论文举例称Trello的36条需求中有26条涉及自动化，Desmos Geometry的均分为0.203、极差仅0.066，显示分数普遍偏低",
@@ -638,19 +611,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -723,22 +696,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -760,40 +729,40 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文在42个目标的应用宏平均上报告：Kimi Code加Kimi K3 加权保真0.530、完全得分22.9%；DeepSeek Harness加V4.1-Flash为0.472；ZCode加GLM-5.3-Flash为0.362；Codex加GPT-6-Sol为0.352；Claude Code加Opus 4.8为0.277。Kimi的组合视觉相似度为0.295、探索动作比为0.535。这些数字均为作者自测",
@@ -866,40 +835,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.26311v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -973,22 +934,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "代码仓库另有 README.zh-CN.md、USAGE.md、AGENTS.md，以及 docs 目录（含架构、API 契约、评测契约、指标、安卓平台与安全模型等说明），并附带 review_specs 评审清单、android_targets 安卓目标登记、android_apks 目标安装包、android_seeds 种子材料、sample_apps 示例应用与 schemas 模式定义。arXiv 摘要页另给出论文的 TeX 源文件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26311",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/nologistic/recreate-anything",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.26311",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1013,6 +969,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

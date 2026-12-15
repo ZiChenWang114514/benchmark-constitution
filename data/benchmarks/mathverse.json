@@ -454,11 +454,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://mathverse-cuhk.github.io/",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/mathverse",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -571,15 +571,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 LLM Stats 的 MathVerse 页面为 https://llm-stats.com/benchmarks/mathverse 。页面列出 2 个模型，Seed 2.1 Pro 为 0.897，Seed 2.1 Turbo 为 0.892，两条结果均为自报且未经验证，页面标注更新于 2026-12-15。页面未写明数据集划分，也未点名指标，不能与官方 testmini 表直接对照。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/mathverse",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次打开AA评测目录，未确认该原始基准的独立追踪页。AA追踪MMMU-Pro不等于追踪MMMU原版；不拿LMArena偏好Elo或其他基准分数替代。Epoch/LMArena的同口径结果仍待逐项核实。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -1416,19 +1414,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2403.14624",
-          "accessed": "2026-11-07"
+          "url": "https://mathverse-cuhk.github.io/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mathverse-cuhk.github.io/",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ZrrSkywalker/MathVerse",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVerse",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本批尚未完成此字段的精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "仅记录官方公开项目反馈渠道，不收集或推测私人联系方式。",
@@ -1483,11 +1484,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方公开的数据与模板文件有：GitHub 仓库 data 目录下的 testmini.json 与 testmini_text_only.json，以及 output_templates 目录下的 output_testmini.json 与 output_testmini_text_only.json 输出模板。Hugging Face 数据集仓库另有 testmini.parquet（167 MB）、testmini_text_only.parquet（323 kB）、images.zip（136 MB，PNG 图像）、testmini.json（5.13 MB）和 testmini_text_only.json（1.28 MB）。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ZrrSkywalker/MathVerse",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ZrrSkywalker/MathVerse/tree/main/data",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVerse/tree/main",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1514,6 +1523,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

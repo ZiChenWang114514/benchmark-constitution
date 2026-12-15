@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
@@ -44,9 +44,9 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-12-15)
 
 **Homepage**：https://inclusionmed.ai/
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Affiliation 1 is InclusionMed, and all 9 members of the project team belong to it. The 61 collaborators are mapped to affiliations 2 through 29, including Stanford, Harvard, Ant Group and the Shanghai Artificial Intelligence Laboratory. The advisory committee has 4 members: Benyou Wang, Yu Qiao, Zhongyu Wei and Zuyi Zhu. Organizations may propose partnerships, which are confirmed once scope, roles, time and credit are agreed.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
 **Authors**：The InclusionMed Collaboration (corresponding authors Junjun He and Yuanfeng Ji; the appendix lists names in a project team, collaborators and an advisory committee, alphabetically by first name within each group. The project team is Guangkun Nie, Huanze Tang, Juncheng Yang, Sihan Wang, Tianbin Li, Xinyan Deng, Xinyuan Zhu, Yifan Zhou and Yuhao Shen)
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper and the GitHub repository name no maintainer, and the repository's contributors section is empty. The contribution guide refers only in general terms to “the team” and to reviewers. The contact address is info@inclusionmed.ai. The paper's corresponding authors are Junjun He and Yuanfeng Ji.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://github.com/panuvi/inclusionmed) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) [3](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper does not say who wrote the questions for each benchmark. Appendix D lists only participants' names and affiliations, with no biographies or credentials.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Candidate benchmarks first go through structured review against six criteria: healthcare relevance, trustworthiness, availability and permitted use, complementary coverage, timeliness and data independence, and discriminative capacity, with human review ahead of independent reproduction. Only 104 of the 388 candidates had enough materials for direct reproduction, human review ran through the whole audit, and the team checked the audit agent's exclusion decisions against the original materials. For DxFiles, case information was checked against the source reports during preparation. Community contributions are submitted through a form or by email, the team follows up to settle scope, and accepted benchmarks are released with their scope, limitations and contributor credits.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
 **Quality control**：Candidates underwent structured audits, and included public benchmarks were independently reproduced. Benchmarks were excluded if at least three models scored 85 or above, or if the sample standard deviation was 4 or below. Scoring logic for the public benchmarks was taken from the original evaluation code or documentation.
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The audit checks documented safeguards against contamination and leakage, along with evidence that test material was exposed. Timeliness and data independence are one of the six benchmark criteria. For DxFiles, the published final diagnosis, pathology findings and expert discussion were kept out of model inputs.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：The paper reports that English accounts for 87.89% of the 388 candidate benchmarks. Among the 1034 tasks in the portfolio the paper calls current, English makes up 93.23%, and the rest cover eight other languages, most often Portuguese, Estonian and Spanish.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no formal difficulty tiers. DxFiles cases span several specialties and pose complex diagnostic problems. On HealthBench Professional, systemic and multisystem tasks have the lowest median score, at 42.2.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
 **Public and hidden split**：The four public benchmarks follow their original data and splits. InclusionMed-DxFiles is private and its items are not released.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper does not report system prompts or sampling temperatures, and the evaluation setup did not explicitly change any other generation parameters. Retry limits were 10 for HealthBench Professional and 3 for ALE-CLI, while PhysicianBench and CHI-Bench retried until each sample produced a valid run. The ALE-CLI time limit was typically 7200 seconds. HealthBench Professional and DxFiles were run through direct API requests, PhysicianBench ran an EHR agent inside a FHIR environment, and CHI-Bench and ALE-CLI relied on Codex, Gemini CLI or Claude Code, with versions listed in Table S2. HealthBench Professional was judged by GPT-5.4 at low reasoning effort, and DxFiles was graded by GPT-6.1 Sol.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
 **Official scripts**：https://github.com/panuvi/inclusionmed
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Comparability note**：Unverified
+**Comparability note**：The overall score only summarizes performance within this benchmark set, and differences in content and scoring limit direct comparison across categories. Cost estimates do not represent total deployment spending, since judge, tool and platform charges are excluded. Suitability for a specific clinical deployment still needs validation in the intended setting.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-12-15)
 
 **Latest data version**：Technical report version 0.5; first-release Index over five benchmarks
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper kept four public benchmarks or their subsets. The ALE-CLI part is the Health and Medicine portion of version 1.0 of that benchmark. The private benchmark DxFiles was reworked from the Massachusetts General Hospital Case Records.
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run or independently reproduced results for 22 models. The highest overall Index is Gemini 4 Argon at 49.1, followed by Claude Opus 5.5 and Fable 5.1 (both 48.9), GPT-6 Astra at 45.1 and GPT-6.1 Sol at 44.5; the lowest overall score is 17.5. By role, Claude Opus 5.5 leads for healthcare professionals at 55.6. The paper also reports that GPT-6 Luna ranks eighth in reasoning and fourth for healthcare administration professionals. All of the top ten models scored higher on patient communication than on clinical decision-making.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://github.com/panuvi/inclusionmed) [2](https://arxiv.org/html/2611.21218) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (accessed 2026-11-19)
+Sources: [1](https://github.com/panuvi/inclusionmed) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3]
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 15 fields from the official release pages.

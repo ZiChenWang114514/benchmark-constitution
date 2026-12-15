@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25360v1 (2026-11-19)
+**Paper version**：arXiv:2611.25360v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://github.com/sanjari-orb/appsci-bench) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) (accessed 2026-12-15)
 
 **Paper title**：AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/html/2611.25360v1) [2](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-12-15)
+
+**Authors**：Sanjari Srivastava、Manpreet Kaur、Cheng Chang、Sofía Ramos Antón、Oumaima Essamadi、Rishu Garg、Alejandro Lavale Jiménez、Marcos Caballero Yus、Mercedes García Martínez、Peng Qi
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Authors**：Sanjari Srivastava, Manpreet Kaur, Cheng Chang, Sofía Ramos Antón, Oumaima Essamadi, Rishu Garg, Alejandro Lavale Jiménez, Marcos Caballero Yus, Mercedes García Martínez and Peng Qi
+**Maintainer**：Neither the paper nor the GitHub repository names a maintainer. The code repository sits under the GitHub organization sanjari-orb, and the evaluation dataset sits under the Hugging Face organization Uniphore.
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://arxiv.org/abs/2611.25360) (accessed 2026-12-15)
 
-**Maintainer**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
-
-**Funders**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/html/2611.25360v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://github.com/sanjari-orb/appsci-bench) [3](https://huggingface.co/datasets/Uniphore/appsci-bench) [4](https://github.com/sanjari-orb/appsci-bench/tree/main/docs) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：The official leaderboard is an inline table in the Results section of the GitHub README at https://github.com/sanjari-orb/appsci-bench. No separate leaderboard website is provided. The table lists each model's mean MMS@3 over the 7 tasks, using its best setting across harnesses, and the top entry is Claude Opus 5 at 59.1%.
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://huggingface.co/datasets/Uniphore/appsci-bench) [3](https://arxiv.org/abs/2611.25360) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper reports mean-minimum score at 3 on seven tasks. In the all-harness comparison, Claude Opus 5 with Claude Code and optimisation on scores 59.1% overall; the same model scores 55.7% in AppSciAgent with optimisation off and 44.7% with it on. GPT-5.5 with Codex and optimisation off scores 33.3%. Under each model's best AppSciAgent setting, Opus 4.8 scores 39.9%, Kimi K3 31.3%, Sonnet 4.6 11.9%, and Haiku 4.5 and GPT-OSS-120B 0%. The paper also says Opus 5.0 elicits requirements only 65% of the time. These figures are the authors' own runs
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://huggingface.co/datasets/Uniphore/appsci-bench) [2](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the GitHub repository root contains LICENSE (code, Apache 2.0), LICENSE-DATA (data, CC BY-NC 4.0) and THIRD_PARTY_NOTICES.md (attributions for third-party sources). The slides_generator task also has binary attachments (PDF, PPTX, DOCX, XLSX) that are not in the Hugging Face copy of the dataset and are instead provided through Git LFS in the GitHub repository.
 
-Sources: [1](https://arxiv.org/abs/2611.25360) [2](https://arxiv.org/pdf/2611.25360) [3](https://github.com/sanjari-orb/appsci-bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/sanjari-orb/appsci-bench) [2](https://huggingface.co/datasets/Uniphore/appsci-bench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

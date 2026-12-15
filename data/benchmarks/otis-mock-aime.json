@@ -43,33 +43,43 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
-        }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
-    },
-    "release_date": {
-      "value": "2024试卷封面日期为2023-12-22；2025 I/II试卷封面为2024-12-20。Epoch将三份合成45题评测的首发日期仍待核实。",
-      "sources": [
-        {
-          "url": "https://web.evanchen.cc/exams/OTIS-Mock-AIME-2024.pdf",
-          "accessed": "2026-11-08"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://web.evanchen.cc/exams/OTIS-Mock-AIME-2025-I.pdf",
-          "accessed": "2026-11-08"
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "未公开"
+    },
+    "release_date": {
+      "value": "2024版试卷：作者博客2023年12月22日的文章称该试卷已经发布，文中设定的截止日为1月15日，页面未写年份，并请求截止前不公开讨论题目。2025版I、II两套试卷：作者博客2024年12月6日的文章写明题目于12月19日上线，开放到2025年1月20日。Epoch基准页未给出本基准的首发日期。",
+      "sources": [
+        {
+          "url": "https://blog.evanchen.cc/oime-2024/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://blog.evanchen.cc/dec-2024/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "section": {
       "value": "数学",
@@ -92,26 +102,51 @@
       "note": "编辑标签；空列表表示尚未补充细分标签。"
     },
     "license": {
-      "value": "待核实",
+      "value": "Hugging Face数据集EpochAI/otis-mock-aime-24-25的元数据标注许可证为apache-2.0，README正文除该标识外没有许可证文字。Epoch基准页和Evan Chen的试卷页都未写许可条款。Epoch基准总览页另写明其数据可在注明来源和作者的前提下按知识共享署名许可（CC BY）使用，并称基准题目与答案归各自创作者所有。",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
@@ -157,15 +192,26 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -179,15 +225,21 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "Epoch基准页点名的外部方只有xAI。它为2025年7月Grok 4这次评测付费并提供compute credits，Epoch称自己未签保密协议且保持完全编辑独立。页面未列出其他协作机构。OTIS试卷页与作者博客也未列合作方或赞助方。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://blog.evanchen.cc/dec-2024/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "authors": {
       "value": "OTIS项目学生（逐题作者见原始试卷，未补写）",
@@ -257,15 +309,29 @@
       ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "已打开的官方页面都未说明题目的审阅或校验流程。作者博客2023年12月22日的文章写明，2024版是从学生投稿中挑出15题组成试卷，但没有写审阅人或校验方式。2024年12月6日的文章和Epoch基准页同样未说明审阅流程。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://blog.evanchen.cc/oime-2024/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://blog.evanchen.cc/dec-2024/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "quality_control": {
       "value": "2025年9月由看真值的LLM判断改成不看真值的答案提取后精确匹配，减少空白答案误判。",
@@ -418,11 +484,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -489,15 +567,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -520,15 +609,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "BenchmarkList聚合站（https://benchmarklist.com/benchmarks/otis_mock_aime_2024_2025/）收录了本基准的结果表，共38个模型，分“每个模型的最佳结果”和“开源模型（10个）”两个视图，每行附标准误。页面标注结果为从neosignal.io导入，更新于2026年5月6日，但未说明收集方法，也未写明维护方。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://benchmarklist.com/benchmarks/otis_mock_aime_2024_2025/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "results": {
       "value": [
@@ -3282,26 +3369,30 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码页是GitHub Gist，页面下方只有评论区，需登录GitHub才能发言，页面未指向任何Issues或代码仓库。Epoch基准页列出的GitHub链接是账号页（https://github.com/epoch-research），没有指向本基准的Issues。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Epoch基准页列出的账号有X（https://x.com/EpochAIResearch）、Substack（https://substack.com/@epochai）、Bluesky（https://bsky.app/profile/epochai.bsky.social）、GitHub（https://github.com/epoch-research）和LinkedIn（https://www.linkedin.com/company/epochai），并附电子邮件订阅页https://epochai.substack.com/subscribe。试卷页列出的是组织该试卷的Evan Chen的账号：博客、Instagram、YouTube、Twitch、Discord、GitHub和Ko-fi。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -3315,15 +3406,26 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/faf4681e154be2e4c8a6579d67aca7d3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -3401,6 +3503,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

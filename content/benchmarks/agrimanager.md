@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/croissant.json) (访问 2026-12-15)
 
 **资助方**：本工作得到AIFARMS国家人工智能研究所资助（美国农业部国家食品与农业研究所奖项编号2020-67021-32799），以及伊利诺伊大学数字农业中心支持；计算使用ACCESS项目下的Delta系统，该项目由美国国家科学基金会资助，编号2138259、2138286、2138307、2137603与2138296
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/croissant.json) (访问 2026-12-15)
 
 **最新数据版本**：论文v1与已发布的冻结测试套件；套件在2026年7月25日至27日冻结，三个Cycles套件于2026年9月26日重建
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://agrimanager-framework.github.io/docs/test-suite.html) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28844) [2](https://agrimanager-framework.github.io/results.html) [3](https://agrimanager-framework.github.io/docs/test-suite.html) [4](https://agrimanager-framework.github.io/docs/models-data.html) [5](https://github.com/AgriManager-Framework/AgriManager) (访问 2026-12-15)
 
 **结果快照**：在固定模式下，带显式推理的Qwen3-4B强化学习在天气、作物与价格三类迁移的全部种子与划分上都高于未训练模型，且每一推理种子都高于每一神经网络近端策略优化种子。天气迁移上，推理策略在每一划分上领先近端策略优化1.16至3.54利润当量吨每公顷。价格迁移上，推理与不推理策略均达到1.07，高于近端策略优化的0.99。在组合模式迁移中，仅在其他组件组合上训练的统一策略在DSSAT上得分为0.81±0.13，对照同情景专项策略的0.94±0.11，约为专项增益的86%；在WOFOST与Cycles利润目标上则低于未训练模型。上述数字均为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：代码仓库 AgriManager-Framework/AgriManager 设有 Issues 和 Pull requests 两个页签，但 README 没有说明是否接受 issue，也没有说明如何提交。CONTRIBUTING.md 要求错误报告写明失败的命令、所用模拟器及其路径变量，并附上该命令打印的日志文件。提交拉取请求前，每次实验运行都要保持为 experiments/<setting>/run_*.sh 固定脚本，生成的数据、结果、日志和模拟器运行时不纳入 git，并对改动运行 python tools/release_identity_scan.py。
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://github.com/AgriManager-Framework/AgriManager) [2](https://github.com/AgriManager-Framework/AgriManager/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://agrimanager-framework.github.io/) [2](https://huggingface.co/AgriManager-Framework) [3](https://arxiv.org/html/2611.28844) [4](https://github.com/AgriManager-Framework/AgriManager) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28844) [2](https://agrimanager-framework.github.io/) [3](https://github.com/AgriManager-Framework/AgriManager/blob/main/CONTRIBUTING.md) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 6 个字段。

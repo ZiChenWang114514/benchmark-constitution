@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
-**Paper version**：arXiv:2611.15049v1 (2026-11-11)
+**Paper version**：arXiv:2611.15049v1（2026-11-11）
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 ## Current status
 
-**Checked on**：2026-11-14
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
+Sources: [1](https://github.com/UniPat-AI/SPU) [2](https://huggingface.co/datasets/UnipatAI/SPU) [3](https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md) [4](https://arxiv.org/html/2611.15049) [5](https://arxiv.org/abs/2611.15049) (accessed 2026-12-15)
 
 **Latest data version**：The Hugging Face dataset UnipatAI/SPU currently contains the 100 public tasks; the card records last modification on 2026-11-13. The 16 private tasks are not included in this release.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
+Sources: [1](https://github.com/UniPat-AI/SPU) [2](https://huggingface.co/datasets/UnipatAI/SPU) [3](https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md) [4](https://arxiv.org/html/2611.15049) [5](https://arxiv.org/abs/2611.15049) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -220,9 +220,9 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
+Sources: [1](https://github.com/UniPat-AI/SPU) [2](https://github.com/UniPat-AI/SPU/blob/main/CONTRIBUTING.md) [3](https://huggingface.co/datasets/UnipatAI/SPU) [4](https://unipat.ai/blog/SciencePredictionUniverse) [5](https://arxiv.org/html/2611.15049) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 ## Changelog
 
-2026-11-14: Initial filing.
+2026-11-14: Latest review; 2026-12-15: Filled 2 fields from the official release pages.

@@ -300,22 +300,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.06911",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.06911v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/HydroSophy/BEAKER",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -634,19 +638,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.06911",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.06911v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/HydroSophy/BEAKER",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -772,22 +780,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://www.alphaxiv.org/abs/2611.06911",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.06911",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/HydroSophy/BEAKER",
-          "accessed": "2026-11-10"
+          "url": "https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "总分示例：Claude Opus 4.7 59.2，GPT-5.4 57.2，Gemini 3.1 Pro Preview 55.5，GPT-5.5 55.4，Qwen3.5-397B-A17B 54.0；人类专家93.3。",
@@ -856,40 +868,39 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方页面未列出 X、LinkedIn、微信等社交媒体账号。组织页上可见的平台主页有 GitHub（https://github.com/HydroSophy）和 Hugging Face（https://huggingface.co/HydroSophyTech）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06911",
-          "accessed": "2026-11-10"
+          "url": "https://github.com/HydroSophy",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/HydroSophy/BEAKER",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/HydroSophyTech",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06911",
-          "accessed": "2026-11-10"
+          "url": "https://raw.githubusercontent.com/HydroSophy/BEAKER/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/HydroSophy/BEAKER",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER/raw/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/HydroSophyTech/BEAKER",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/HydroSophyTech",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/HydroSophy",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -990,6 +1001,10 @@
       {
         "date": "2026-11-14",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://huggingface.co/api/datasets?search=ENC-QA) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 **论文题名**：ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：论文没有单列合作机构名单。署名单位为明尼苏达大学双城分校与橡树岭国家实验室，计算服务器由Neural Signals and Computations实验室提供。
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 **作者**：Jiyoon Pyo、Jacob Arndt、Yao-Yi Chiang、Dalton Lunga
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 **资助方**：手稿由UT-Battelle根据美国能源部合同DE-AC05-00OR22725撰写；作者还感谢提供计算服务器的实验室，该服务器部分由美国国家科学基金会CAREER奖2340338（负责人Adam Charles）与美国国立卫生研究院生物医学成像与生物工程研究所项目R01EB037653资助
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) [2](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (访问 2026-12-15)
 
 **可比性说明**：没有单一模型在所有子任务上持续领先；类别级正确率会掩盖符号识别上接近零的细粒度失败；即使同时提供感知与空间证据，变更关键性仍只有81.0%
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (访问 2026-12-15)
 
 **最新数据版本**：论文v1所述版本
 
@@ -176,13 +176,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**污染与争议**：待核实
+**污染与争议**：论文未讨论模型预训练语料的污染问题。论文的LLM使用声明写的是GPT-6，评判模型则写作GPT-5.6 Sol，论文未说明二者的关系。
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) [2](https://huggingface.co/api/datasets?search=ENC-QA) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 **结果快照**：论文表1报告十个开源权重模型的零样本结果。符号识别正确率接近零，例如Qwen3.8-27B在孤立符号识别上为0.2%。变更关键性最高为Ovis2.6-30B-A3B的62.7%，多数模型接近50%随机基线。应用类平均正确率最高为LLaVA-OneVision-7B的65.6%，空间推理类平均最高为Qwen3.8-27B的59.4%。在递进子集上，同时提供感知与空间证据使变更关键性正确率提高23.5个百分点至81.0%，无关证据则下降7.8个百分点。上述数字均为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) [2](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：论文附录B.1脚注3提到补充材料中有一个render_validation文件夹，内含原始US4FL1WK ENC矢量数据及其在评测比例尺下的渲染图。论文没有说明该文件夹是否对外公开，也未描述其他补充文件。
 
-来源: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27858v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 14 个字段。

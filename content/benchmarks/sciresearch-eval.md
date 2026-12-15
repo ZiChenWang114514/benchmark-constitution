@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：论文致谢中提到 LivIT 团队的 John Lee 与 Justin Weeks，感谢其提供 Amazon Bedrock 模型支持。主页致谢 Eight Arcminutes 团队报告并修复了第 1 号 issue。除此之外，页面未列出其他协作机构。
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.21541v1) [2](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-12-15)
 
 **作者**：Brian T. Weston（通讯作者）、Alondra Torres Contreras、Aldair E. Gongora
 
 来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：官方页面未写明当前维护方。代码仓库挂在 GitHub 账号 Btwestyo 名下，论文的通讯作者为 Brian T. Weston。
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://arxiv.org/html/2611.21541v1) (访问 2026-12-15)
 
 **资助方**：美国能源部劳伦斯利弗莫尔国家实验室合同DE-AC52-07NA27344；该实验室指导研究与发展计划项目27-SI-001
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.21541v1) [2](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-12-15)
 
 **最新数据版本**：论文v1所述冻结留出划分，校验和已公布
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.21541v1) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://btwestyo.github.io/sciresearch-eval/) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://arxiv.org/html/2611.21541v1) (访问 2026-12-15)
 
 **结果快照**：论文表3在38项物理错误任务、默认设置下报告：Claude Fable 5.2区间分数0.020、覆盖率99%；GPT-6 Astra为0.037与94%；Claude Sonnet 5.5为0.75与56%；Claude Opus 5.5为0.77与62%。Astra在最大努力下可至0.018，Opus在xhigh下可至0.028。在模拟器缺失物理时，默认设置下多数模型覆盖率为20%至62%，Astra为94%，Fable 5.2为99%。上述数字均为作者自测；官方主页另有按设置列出的榜单
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：代码讨论通过 GitHub 仓库的 Issues 页签进行。README 写明，若要在留出划分上评测模型，可以开 issue 或联系作者。主页列出的第 1 号 issue 涉及计算预算的侧信道，由 Eight Arcminutes 团队报告并修复。
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://btwestyo.github.io/sciresearch-eval/) [3](https://arxiv.org/html/2611.21541v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.21541) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (访问 2026-11-25)
+来源: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://btwestyo.github.io/sciresearch-eval/) [3](https://arxiv.org/html/2611.21541v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 7 个字段。

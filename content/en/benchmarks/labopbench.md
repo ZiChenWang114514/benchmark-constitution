@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2610.19780v1 (2026-10-14)
+**Paper version**：arXiv:2610.19780v1（2026-10-14）
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
@@ -32,9 +32,9 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**License**：Unverified
+**License**：The arXiv page labels the rights to the paper as 'Rights to this article', linked to the arXiv non-exclusive distribution license 1.0, which covers only the paper. The official GitHub repository has no LICENSE file and its README does not mention a license, and the Hugging Face dataset card has no license field. No license for the benchmark data or code is disclosed.
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://arxiv.org/pdf/2610.19780) [3](https://arxiv.org/html/2610.19780) [4](https://github.com/johnnylee00/LabOPBench) [5](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2610.19780
 
@@ -46,7 +46,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 **Dataset**：https://huggingface.co/datasets/JOHNNYlee1/LabOPBench (official README and dataset card: a partial evaluation set of 100 questions, 20 from each of five major categories; the full 756-question benchmark is to be expanded after the paper is released)
 
-Sources: [1](https://github.com/johnnylee00/LabOPBench) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) [4](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [5](https://github.com/johnnylee00/LabOPBench) [6](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-11-10)
 
 **Homepage**：https://arxiv.org/abs/2610.19780
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2610.19780) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-12-15)
 
 ## Data format
 
@@ -152,7 +152,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 **Official scripts**：The official code repository provides the labopbench run and labopbench score commands for answering and grading the downloaded evaluation subset.
 
-Sources: [1](https://github.com/johnnylee00/LabOPBench) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) [4](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [5](https://github.com/johnnylee00/LabOPBench) (accessed 2026-11-10)
 
 **Comparability note**：Scores are author-reported and use model judges; the authors report close agreement with expert spot checks, but this is not a fully independent third-party retest.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://arxiv.org/pdf/2610.19780) [3](https://arxiv.org/html/2610.19780) [4](https://github.com/johnnylee00/LabOPBench) [5](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-12-15)
 
 **Latest data version**：The version described in arXiv:2610.19780v1
 
@@ -176,9 +176,9 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2610.19780) [2](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [3](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-12-15)
 
 **Related benchmarks**：Related wet-lab decision benchmarks already filed here include AISLE, LabRobotBench, BioBasicsBench, and LAB-Bench. LabOPBench focuses on evidence-to-decision open-ended judgment rather than closed-loop robot execution.
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md) [4](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) (accessed 2026-12-15)
 
 **Results snapshot**：Overall normalized scores: Claude Opus 4.7 45.8%, GPT-5.5 43.6%, Gemini 3.1 Pro 41.9%, Qwen3.6-Plus 41.2%, MiniMax-M3 39.6%, Grok 4.3 37.5%, Gemini 3.1 Flash-Lite 36.8%, Intern-S1-Pro 28.8%. On the 100-question subset, undergraduates averaged 31.0% and PhD participants 45.9%.
 
@@ -208,7 +208,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 ## Contact
 
-**Public email**：johnnylee@sjtu.edu.cn; peiyu.zhang@xtalpi.com; panminting, zhangweinan, and zhoudongzhan at pjlab.org.cn
+**Public email**：johnnylee@sjtu.edu.cn；peiyu.zhang@xtalpi.com；panminting、zhangweinan、zhoudongzhan @pjlab.org.cn
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://github.com/johnnylee00/LabOPBench) [2](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) [3](https://arxiv.org/html/2610.19780) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
+Sources: [1](https://github.com/johnnylee00/LabOPBench) [2](https://huggingface.co/datasets/JOHNNYlee1/LabOPBench) [3](https://arxiv.org/html/2610.19780) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,11 +242,10 @@ Sources: [1](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2610.19780; https://github.com/johnnylee00/LabOPBench
+**Other documents**：https://arxiv.org/abs/2610.19780；https://github.com/johnnylee00/LabOPBench
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing
-2026-11-11: Recorded the partial evaluation set at Hugging Face dataset JOHNNYlee1/LabOPBench and the official repository evaluation scripts.
+2026-11-10: Latest review; 2026-11-11: Latest review; 2026-12-15: Filled 6 fields from the official release pages.

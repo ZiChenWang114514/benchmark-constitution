@@ -365,11 +365,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/epoch-research/MirrorCode/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://epoch.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/mirrorcode",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://substack.com/@epochai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bsky.app/profile/epochai.bsky.social",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.linkedin.com/company/epochai",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -764,26 +780,42 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Epoch AI 官网页脚列出五个平台账号：X（@EpochAIResearch）、Substack（@epochai）、Bluesky（epochai.bsky.social）、GitHub（epoch-research）和 LinkedIn（company/epochai）。这些均为 Epoch AI 的机构账号，官网 MirrorCode 页面中未列出 MirrorCode 专属账号。",
       "sources": [
         {
+          "url": "https://epoch.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/mirrorcode",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://substack.com/@epochai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://bsky.app/profile/epochai.bsky.social",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.linkedin.com/company/epochai",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "隐私声明由 Epoch Artificial Intelligence, Inc 发布，页面位于 https://epoch.ai/privacy，落款日期为 2025 年 1 月 18 日，未写单独的生效日期或修订日期。声明涵盖访问网站及通过销售、营销和活动与其互动时处理的个人信息，包括邮箱地址、IP 地址、设备与浏览器信息、位置、使用与日志数据、Cookie（含 Google Analytics）以及求职时提交的职业信息。声明称不处理敏感个人信息。隐私问题可发送至 ops@epoch.ai，或寄至 28 Geary St ste 650 1917, San Francisco, CA 94108, United States（数据保护负责人），电话为 +1 (484) 739-0991，也可通过 https://epoch.ai/contact 联系。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/mirrorcode",
-          "accessed": "2026-11-08"
+          "url": "https://epoch.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
@@ -861,6 +893,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

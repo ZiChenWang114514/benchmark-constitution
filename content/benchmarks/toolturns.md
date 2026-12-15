@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) (访问 2026-12-15)
 
 **作者**：Milad Gholami、Brendan King、Jeffrey Flanigan（论文未标注同等贡献或通讯作者）
 
 来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
 
-**当前维护方**：待核实。仓库许可证范围写明版权归上述三位作者；未另列维护者职务。
+**当前维护方**：官方未列出维护方或维护者职务。LICENSE_SCOPE.md 写明版权归三位作者所有，仓库所在的 GitHub 账号为 milad621。
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) [2](https://github.com/milad621/ToolTurns/blob/main/CITATION.cff) [3](https://github.com/milad621/ToolTurns) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) [4](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) [5](https://github.com/milad621/ToolTurns/blob/main/CHANGELOG.md) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-14
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) (访问 2026-12-15)
 
 **最新数据版本**：论文可用性链接固定为仓库发布 v1.0.0；仓库当前版本为 1.0.1，说明该软件修订不改变已保存的论文数值。评测输入为 2,620 道题的 final_queries_march_27_2026.json。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/html/2611.14925v1) [3](https://github.com/milad621/ToolTurns) [4](https://github.com/milad621/ToolTurns/blob/main/LICENSE_SCOPE.md) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/html/2611.14925v1) [2](https://github.com/milad621/ToolTurns) (访问 2026-12-15)
 
 **结果快照**：均为论文表 3 与表 4 所报告的作者自测，评测九个模型、共享 2,620 道题，并排除裁判返回错误的对话与子任务。任务成功与整段对话完成率最高的是 Claude Opus 4.8，分别为 69.6% 与 39.8%；加权对话质量最高的是 GPT-5.4-mini，为 0.817，其任务成功仅为 56.3%。其余任务成功为：Gemma 4-31B-IT 67.5%，GLM-5.2-744B 67.9%，GPT-4.1-mini 64.5%，Qwen3.6-27B 61.0%，Qwen3.5-397B-A17B 60.9%，GPT-4o-mini 57.0%，GPT-OSS-120B 55.2%。论文称任务成功与对话质量排名的斯皮尔曼相关系数仅为 0.23。表 4 显示所有模型在两次后续请求上的成功分数都低于初始请求，从初始请求到第二次后续请求的降幅为 2.1 至 16.2 个百分点。检查修正流水线在被改写的 536 条回合上使检出缺陷减少 41.2%，盲法人工标注在 120 对中有 76 对偏向修订稿。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.14925) [2](https://github.com/milad621/ToolTurns) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.14925) [2](https://arxiv.org/pdf/2611.14925.pdf) [3](https://github.com/milad621/ToolTurns) (访问 2026-11-14)
+来源: [1](https://github.com/milad621/ToolTurns) [2](https://github.com/milad621/ToolTurns/blob/main/LICENSE) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-14：初次收录。
+2026-11-14：最近复核；2026-12-15：按官方发布页补全 7 个字段。

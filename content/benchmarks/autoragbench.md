@@ -70,13 +70,13 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：论文、GitHub README 与项目主页都没有写明维护方。GitHub 仓库挂在账号 ZhanGHanG9991 下，页面没有把这个账号说明为维护方。论文作者栏列有作者邮箱，但未说明维护职责。
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,9 +128,9 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文与数据卡都没有给出任务难度等级，也没有难度标定。能看到的是与难度相关的设置：HotpotQA 使用 hard 级问题，MuSiQue 每题由两到四个相连的单跳问题组合而成，CWQ 的问题最多需要四跳。
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md) (访问 2026-12-15)
 
 **公开与隐藏划分**：智能体可使用各任务提供的训练或开发数据做迭代，最终分数来自隐藏测试问题；五个留出回答模型仅用于最终评测
 
@@ -160,9 +160,9 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本；与已获取的GitHub仓库说明一致
 
@@ -180,9 +180,9 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 **结果快照**：论文表2按五个留出回答模型平均后的九项总分排序：GPT-6.1 Sol（Codex CLI）平均56.08，并在七项任务上最高；GPT-6 Sol（Codex CLI）54.10；参考检索增强系统46.42；复合人工现有最佳44.43；朴素BM25为36.66，闭卷为25.30。在七项任务上从人工设计系统出发时，GPT-6.1 Sol（Codex CLI）平均再提高16.6分。这些数字均为作者自测
 
@@ -216,13 +216,13 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ AutoRAGBench 让智能体在单张H800与六小时预算下从零开发九类检
 
 来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：论文页面提供 PDF、HTML 全文、TeX 源码与 BibTeX 引用。GitHub 仓库的 docs 目录含协议、智能体配置与数据卡，materials/README_fixed.md 规定任务契约与预算，baselines/README.md 介绍基线，另有 data_manifest.json、split_manifest.json、hidden_manifest.json 与 SHA256SUMS.txt 等数据清单。项目主页提供 GPT-6.1 Sol 在九项任务上的时间戳运行轨迹。
 
-来源: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 8 个字段。

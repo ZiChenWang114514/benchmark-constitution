@@ -360,11 +360,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://hazyresearch.stanford.edu/legalbench/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hazyresearch.stanford.edu/legalbench/news/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/HazyResearch/legalbench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.11462",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -458,15 +470,26 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://hazyresearch.stanford.edu/legalbench/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hazyresearch.stanford.edu/legalbench/news/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/HazyResearch/legalbench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.11462",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次官网与README主要指向外部评测；尚未核实一份项目自营实时总榜，不将“未找到”写成“官方不维护”。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "https://www.vals.ai/benchmarks/legal_bench",
@@ -639,26 +662,52 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://hazyresearch.stanford.edu/legalbench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hazyresearch.stanford.edu/legalbench/contact/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hazyresearch.stanford.edu/legalbench/news/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/HazyResearch/legalbench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nguha/legalbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://hazyresearch.stanford.edu/legalbench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hazyresearch.stanford.edu/legalbench/contact/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/HazyResearch/legalbench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nguha/legalbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -738,6 +787,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

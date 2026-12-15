@@ -76,7 +76,7 @@
 
 **资助方**：官方代码仓库称项目由非营利组织 AI MMLab Club 运营，由全球学术机构合作方共同维护和支持，且治理、运营、资金、赞助、算力与硬件等均不涉及商业公司；仓库未逐一列出具体资助机构
 
-来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
+来源: [1](https://github.com/RoboDojo-Benchmark/RoboDojo) (访问 2026-11-16)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
+来源: [1](https://robodojo-benchmark.com/doc/) (访问 2026-12-15)
 
 **最新数据版本**：评测协议2026.11.03
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
 
-**衍生基准**：待核实
+**衍生基准**：官方文档站的“Future Extensions”一节列出四条计划中的扩展基准线，与 RoboDojo 共用同一套统一评测流程，分别为移动操作、灵巧操作、触觉操作和人形机器人。文档站未列出已发布的衍生基准。XPolicyLab 是配套基础设施项目，不属于衍生基准。
 
-来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
+来源: [1](https://robodojo-benchmark.com/doc/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -210,15 +210,15 @@
 
 **公开邮箱**：官方代码仓库“Affiliations”一节给出的合作与资源支持咨询邮箱：RoboDojoCommittee@gmail.com；一般问题与建议可联系 Tianxing Chen 或 Yue Chen（仓库链接至二人个人主页）
 
-来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
+来源: [1](https://github.com/RoboDojo-Benchmark/RoboDojo) (访问 2026-11-16)
 
 **代码讨论**：https://github.com/RoboDojo-Benchmark/RoboDojo/issues
 
 来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方文档站的社区一节列出四个交流渠道：微信、Discord、飞书和 QQ，分别链接到社区页的对应锚点。文档站与 GitHub 仓库均未列出 X 等社交媒体账号。
 
-来源: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (访问 2026-11-10)
+来源: [1](https://robodojo-benchmark.com/doc/) [2](https://github.com/RoboDojo-Benchmark/RoboDojo) (访问 2026-12-15)
 
 **隐私政策**：待核实
 
@@ -248,6 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
-
-2026-11-16：补充公开联系邮箱；补充资助方说明。
+2026-11-10：最近复核；2026-11-16：最近复核；2026-11-16：最近复核；2026-12-15：按官方发布页补全 2 个字段。

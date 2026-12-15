@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.26311v1 (2026-11-19)
+**Paper version**：arXiv:2611.26311v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Section**：Code
+**Section**：代码
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 **Paper title**：SWE-Recreation: Benchmarking Coding Agents for Software Recreation
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) (accessed 2026-12-15)
 
 **Authors**：Zhiyao Xu, Zhanjie Ding, Hongyao Yu and Jingyu Xiao; Xu, Ding and Yu are equal first authors
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The GitHub repository nologistic/recreate-anything is owned by the account nologistic, and its contributors list is empty. The paper does not name a maintainer. Jingyu Xiao submitted the paper to arXiv on 19 November 2026.
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/abs/2611.26311) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper describes no decontamination or leakage-prevention procedure. Appendix A notes that live targets have no deterministic reset and could already be present in pretraining data. The paper also states that the workflow set W is never revealed to the agent, and that replicas use public fictional assets so no real user data is needed.
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26311v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,9 +124,9 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Languages**：Unverified
+**Languages**：The paper does not state the natural language of the apps or interfaces. It says the Android replicas target a fixed native stack without naming it. The repository README specifies Python 3.12 for the environment and says the Android pipeline generates Kotlin and Compose projects.
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 **Difficulty**：Difficulty varies by application and workflow: the paper notes that 26 of 36 Trello requirements concern automation, while Desmos Geometry has a mean of 0.203 and a range of only 0.066, indicating uniformly low scores
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26311v1) [2](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/html/2611.26311v1) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper on the 42-target application-macro comparison: Kimi Code with Kimi K3 reaches 0.530 WFS and 22.9% full credit; DeepSeek Harness with V4.1-Flash scores 0.472; ZCode with GLM-5.3-Flash 0.362; Codex with GPT-6-Sol 0.352; and Claude Code with Opus 4.8 0.277. Kimi has the highest combined visual similarity (0.295) and exploration-action ratio (0.535). These figures are the authors' own runs
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/html/2611.26311v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/html/2611.26311v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The repository also contains README.zh-CN.md, USAGE.md and AGENTS.md, plus a docs directory with notes on architecture, API contract, evaluation contract, metrics, Android platform and security model. It also includes review_specs for review checklists, android_targets for the Android target registry, android_apks for target packages, android_seeds for seed materials, sample_apps, and schemas. The arXiv abstract page also links the TeX source of the paper.
 
-Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
+Sources: [1](https://github.com/nologistic/recreate-anything) [2](https://arxiv.org/abs/2611.26311) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 12 fields from the official release pages.

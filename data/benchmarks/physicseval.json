@@ -30,18 +30,22 @@
       "note": "使用官方名称；未有已核实全称扩展时保留原名，不把论文标题误当基准全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v2",
@@ -181,19 +185,22 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2508.00079",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -216,34 +223,44 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2508.00079",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2508.00079",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2508.00079",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -438,27 +455,39 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2508.00079",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": "Submission history From: Syed Rifat Raiyan [ view email ] [v1] 2025-08-01 03:12:51 (159 KB) [v2] 2025-11-05 16:50:45 (156 KB)",
@@ -496,19 +525,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2508.00079",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1451,19 +1483,18 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2508.00079",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -1518,11 +1549,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub 仓库 README 给出为 IJCNLP-2025 制作的海报 PhysicsEval_Poster.pdf，位于 main 分支根目录；同一 README 还链接了 YouTube 报告视频 https://youtu.be/oNVfQxuRmL0。ACL Anthology 论文页另列出视频文件 https://aclanthology.org/2025.findings-ijcnlp.43.mp4。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/2025.findings-ijcnlp.43/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1549,6 +1584,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

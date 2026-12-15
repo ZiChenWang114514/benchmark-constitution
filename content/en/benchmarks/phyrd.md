@@ -28,25 +28,25 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Tags**：null
+**Tags**：理论物理；推导复现；改条件发现
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**License**：Unverified
+**License**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2610.32575
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) [3](https://github.com/search?q=PHYRD+theoretical+physics&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) [3](https://huggingface.co/datasets?search=PHYRD) (accessed 2026-12-15)
 
 **Homepage**：https://arxiv.org/abs/2610.32575
 
@@ -62,29 +62,29 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 **Authors**：Qituan Zhang; Guo Chen; Linfeng Zhang; Wenlong Zhang
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) [2](https://arxiv.org/abs/2610.32575) (accessed 2026-12-15)
 
 ## Design goals
 
-**What it measures**：Reproduce derivations of published theoretical results, and derive consequences when theoretical conditions are modified.
+**Capabilities tested**：Reproduce derivations of published theoretical results, and derive consequences when theoretical conditions are modified.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Gap in earlier benchmarks**：The paper says competition problems and scientific-programming evaluations do not check the assumptions and completeness of a theoretical-physics derivation, or whether computational evidence supports a general conclusion.
+**Gap in prior benchmarks**：The paper says competition problems and scientific-programming evaluations do not check the assumptions and completeness of a theoretical-physics derivation, or whether computational evidence supports a general conclusion.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Who wrote the tasks**：Unverified
+**Author background**：The paper does not describe the personal background of the problem writers. The problems are drawn from published papers, and the paper does not name a writer for each problem.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) [2](https://arxiv.org/abs/2610.32575) (accessed 2026-12-15)
 
-**Review**：Unverified
+**Review process**：Reference derivations are checked against their source, reviewed analytically, and verified computationally where applicable. Before release, derivations and conventions are verified, and Discover tasks also confirm that the modified model is well defined. Blind solving tests whether the problem statement, reference solution and scoring criteria agree. Each update repeats the checks on theoretical premises, reference derivations and scoring criteria.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 **Quality control**：FormulaForest supplies reference solutions and subquestion-level rubrics.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty grades or difficulty calibration for the problems. The problems are drawn from published papers. Discover builds on the source setting and does not require solving an open physics problem. The authors argue that difficulty at the research level does not by itself measure whether a model can extend a theory.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 **Public and hidden split**：The paper reports scores on public subquestions and says timestamped additions will be drawn from newly published research.
 
@@ -150,19 +150,19 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) [2](https://arxiv.org/abs/2610.32575) [3](https://github.com/search?q=PHYRD+theoretical+physics&type=repositories) (accessed 2026-12-15)
 
-**Comparability**：The accuracy ranges reported in the paper are not a live board from an independent organization.
+**Comparability note**：The accuracy ranges reported in the paper are not a live board from an independent organization.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 ## Current status
 
-**Date checked**：2026-11-08
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 **Latest data version**：arXiv:2610.32575, submitted on 23 Oct 2026
 
@@ -172,17 +172,17 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Saturation**：Unverified
+**Saturation**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) [2](https://arxiv.org/abs/2610.32575) (accessed 2026-12-15)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The authors warn that training on public questions and their solutions can weaken the evaluation. The limitations section adds that models may already have seen related published results in training. The paper reports no specific contamination test results and records no disputes.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
-**Later benchmarks**：Unverified
+**Related benchmarks**：The paper lists no benchmarks derived from PHYRD. The paper also reports that FormulaForest data raised the accuracy of Qwen-35B-A3B on OpenAI's FrontierScience benchmark from 61% to 72%. This is an experiment with FormulaForest data, not a derivative benchmark.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,19 +190,19 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
+
+**Third-party board**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
+
+**Results snapshot**：The paper reports whole-problem accuracy from 49.21% to 68.25% on Reproduce, and from 18.60% to 74.42% on closed-book Discover, across five models.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Third-party board**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
-
-**Snapshot results**：The paper reports whole-problem accuracy from 49.21% to 68.25% on Reproduce, and from 18.60% to 74.42% on closed-book Discover, across five models.
-
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
-
-**Coverage note**：The figures come from the paper’s own experiments, not from an independent live board.
+**Coverage note**：The figure comes from the paper’s own experiments, not from an independent live board.
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) [3](https://github.com/search?q=PHYRD+theoretical+physics&type=repositories) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) [2](https://arxiv.org/html/2610.32575) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/html/2610.32575) [2](https://arxiv.org/abs/2610.32575) (accessed 2026-12-15)
 
 ## Original files
 
@@ -230,7 +230,7 @@ Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/pdf/2610.32575) (accessed 2026-11-08)
 
-**File checksum**：30160e5fdef6fd846de8e638914f02257d7c5c46a999121af5891ca745a5bfca
+**Checksum**：30160e5fdef6fd846de8e638914f02257d7c5c46a999121af5891ca745a5bfca
 
 Sources: [1](https://arxiv.org/pdf/2610.32575) (accessed 2026-11-10)
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/pdf/2610.32575) (accessed 2026-11-10)
 
 Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
 
-**Other files**：Unverified
+**Other documents**：The arXiv abstract page lists ancillary files named CATALOG, MANIFEST, README, and supertabular files. The page does not say whether these files contain problem data.
 
-Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-11-08)
+Sources: [1](https://arxiv.org/abs/2610.32575) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-08: First filing.
+2026-11-08: Latest review; 2026-12-15: Filled 20 fields from the official release pages.

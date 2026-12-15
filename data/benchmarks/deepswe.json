@@ -137,15 +137,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "正式材料不足以确认独立研究合作方；工具提供者、模型厂商和上游仓库不能据此当作合作机构。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -171,15 +182,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核对论文/官方报告的作者、合作与致谢信息；未确认可列入该项目的直接资助方，不从机构隶属或合作协议推定。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -377,11 +399,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -558,15 +592,25 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "维护方Datacurve在其公司官网公开的联系邮箱为contact@datacurve.ai。DeepSWE官网、论文和GitHub仓库未另列专用邮箱。",
       "sources": [
         {
+          "url": "https://datacurve.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.07946",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所查正式论文、README、官网链接中，未定位可确认对应维护方的这一公开联系渠道；不猜测邮箱或政策路径。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/datacurve-ai/deep-swe/issues",
@@ -578,26 +622,43 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "维护方Datacurve在其公司官网公开的社交账号为X（https://x.com/datacurve）和LinkedIn（https://www.linkedin.com/company/datacurveai）。DeepSWE官网和GitHub仓库未列出单独的社交账号。",
       "sources": [
         {
+          "url": "https://datacurve.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所查正式论文、README、官网链接中，未定位可确认对应维护方的这一公开联系渠道；不猜测邮箱或政策路径。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://deepswe.datacurve.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://datacurve.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/datacurve/deep-swe",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所查正式论文、README、官网链接中，未定位可确认对应维护方的这一公开联系渠道；不猜测邮箱或政策路径。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -679,7 +740,11 @@
         "date": "2026-11-07",
         "change": "最近复核"
       },
-      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。"
+      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。",
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
+      }
     ],
     "sources": [
       {

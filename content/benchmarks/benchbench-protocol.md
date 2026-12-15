@@ -32,9 +32,9 @@
 
 来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
 
-**许可证**：待核实
+**许可证**：未公开
 
-来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (访问 2026-12-15)
 
 **论文或技术报告**：https://arxiv.org/abs/2608.23898
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@
 
 来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [5](https://github.com/benchling) (访问 2026-12-15)
 
 **可比性说明**：分数来自作者论文，不是第三方独立复测；任务基于 Benchling 平台真实修改。
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (访问 2026-12-15)
 
 **最新数据版本**：论文报告149道任务（arXiv:2608.23898v1）。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 4 个字段。

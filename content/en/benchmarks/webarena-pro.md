@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Tasks are written by an annotator team made up of the paper's authors. The paper does not describe the authors' professional backgrounds or prior research experience.
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17955) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Annotators write each task's intent, select the sites involved and draft the scoring rubric in a dedicated interface. LLM-assisted triage then removes tasks that the agent solves on its first attempt, and a second annotator reviews each remaining task on the live application to confirm feasibility, finalize the rubric items and confirm the difficulty label. Human reviewers make the final acceptance decision, tasks that fail any check are not released, and the paper reports no inter-annotator agreement for task authoring.
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17955) (accessed 2026-12-15)
 
 **Quality control**：Tasks are authored through a dedicated annotator interface, filtered by LLM-assisted triage that flags candidates that appear infeasible or trivial, and finally validated by human reviewers before acceptance, keeping quality grounded in human judgment while using LLM assistance to scale authoring.
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/html/2611.17955) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://webarena-pro.github.io) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：The dataset card lists the language as English. The paper states no language policy, and all task intents and examples it shows are in English.
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) [2](https://arxiv.org/html/2611.17955) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper defines no difficulty levels or tiers and does not describe the values or criteria of its difficulty labels. A reviewer confirms each task's difficulty label, and LLM-assisted triage removes tasks that the agent solves on its first attempt. Results are reported separately by single-site versus cross-site tasks, by text or vision versus audio or video, and by domain, and the paper states that cross-site tasks consistently have lower success rates than single-site tasks. An appendix states that the dev set is easier to solve than the test tasks.
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17955) (accessed 2026-12-15)
 
 **Public and hidden split**：The project page, code, and datasets are public. The paper refers to the 300 tasks as the test set used in the main experiments.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17955) (accessed 2026-12-15)
 
 **Latest data version**：The main dataset WebArena-Pro/WebArena-Pro was labeled MIT on 2026-11-19; the same organization also published several site-data and trajectory subsets.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/html/2611.17955) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://webarena-pro.github.io) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://webarena-pro.github.io) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://webarena-pro.github.io) [3](https://github.com/McGill-NLP/webarena-pro) [4](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The README's linked guides include Getting started, Evaluators, Media and Resets, and it mentions AGENTS.md in the repository, which covers development setup and validation commands. The dataset card links to a task configuration guide on GitHub and states that website media, database snapshots and container images are distributed separately, with the website asset datasets linked from the WebArena-Pro organization page on Hugging Face.
 
-Sources: [1](https://arxiv.org/abs/2611.17955) [2](https://arxiv.org/pdf/2611.17955) [3](https://webarena-pro.github.io) [4](https://github.com/McGill-NLP/webarena-pro) [5](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-11-19)
+Sources: [1](https://github.com/McGill-NLP/webarena-pro) [2](https://huggingface.co/datasets/WebArena-Pro/WebArena-Pro) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

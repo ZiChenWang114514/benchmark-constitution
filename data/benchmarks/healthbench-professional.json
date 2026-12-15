@@ -146,15 +146,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "致谢部分列有13位研究合作者（只列姓名）和14位医生合作者，其中11人注明所属机构，例如Sanford Health Clinic和McGill University Health Centre。另有一份同意具名的医生贡献者名单，多数列出所属机构。论文称共有190名医生参与，并称该基准是“与医生密切合作设计”的。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "authors": {
       "value": "Rebecca Soskin Hicks、Mikhail Trofimov、Dominick Lim、Rahul K. Arora 等（完整作者见论文）",
@@ -175,15 +173,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/healthbench-professional",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -372,11 +377,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -425,15 +430,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文没有给出本基准饱和程度的测量结果。论文表示希望本基准成为聚焦、高质量且未饱和的评测，并指出其他基准已被近期前沿模型饱和。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "Epoch于2026-09-10评审判为Flawed；该目录未说明具体错误，不臆测。另需注意模型裁判、难度富集和长度校正的外推限制。",
@@ -465,15 +468,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/healthbench-professional",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "https://artificialanalysis.ai/evaluations/healthbench-professional",
@@ -552,37 +562,55 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "本基准没有专属的代码讨论渠道。官方参考实现位于openai/simple-evals仓库，该仓库仍保留Issues页面，但README写明维护者不再主动维护，也不监控PR和Issues，且README未提及HealthBench Professional。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/openai/simple-evals",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/healthbench-professional",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未发现本基准专属的社交账号。OpenAI官网页脚列有通用账号，包括X、YouTube、LinkedIn、Instagram、TikTok和Discord。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/openai-for-healthcare/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未见本基准专门的隐私政策。OpenAI官网页脚的通用隐私政策位于https://openai.com/policies/privacy-policy/。论文没有说明会话数据的去标识化处理。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.27470",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/openai-for-healthcare/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/making-chatgpt-better-for-clinicians/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.27470",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/healthbench-professional",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -671,6 +699,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

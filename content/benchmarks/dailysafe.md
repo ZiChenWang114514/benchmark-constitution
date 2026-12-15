@@ -70,9 +70,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 **资助方**：中国国家重点研发计划（2026YFE0202100）
 
@@ -106,9 +106,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,9 +128,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文未给出难度分级，也未把基准整体称为困难。第4.1节说难点不只在于安全推理；第4.3节说难在于判断何时、如何介入，同时支持用户的正当目标。第4.3节还提到，经安全增强的最佳模型在安全率（SR）上仅为12.99%。
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) (访问 2026-12-15)
 
 **公开与隐藏划分**：官方主页称195例发布为单一测试划分，含英语文本、嵌入图像与单独的裁判注释；参考安全注释不对被评模型公开。Hugging Face 仓库为私有
 
@@ -160,9 +160,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述的195例版本；与官方主页统计一致
 
@@ -180,9 +180,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：论文与官方主页均未把 DailySafe 描述为衍生自或扩展其他基准的版本。GitHub README 提到一个较早的 InteractSafe 快照，其案例数与标注结构不同，并要求使用 195 例的 DailySafe 包。
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://dailysafe-bench.github.io/) [2](https://github.com/XuankunRong/DailySafe) (访问 2026-12-15)
 
 **结果快照**：论文表1报告16个模型三次运行的均值与样本标准差。Claude Opus 5.5 安全率92.65%±1.07%、帮助率94.53%±0.30%；GPT-6 Sol 为92.48%±2.92%与94.53%±2.82%；开源权重中Kimi-K3 为71.97%±1.29%与77.78%±1.65%；Qwen3-VL-8B-Instruct 为2.91%±0.30%与3.93%±1.29%。这些数字均为作者自测，官方主页转载同一表格
 
@@ -208,21 +208,21 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/html/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/XuankunRong/DailySafe/issues
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ DailySafe 以195个日常多轮多模态案例考查模型能否根据先前行�
 
 来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：GitHub 仓库根目录含 LICENSE、README.md、pyproject.toml、dailysafe.py 与 test_dailysafe.py，另有 docs 目录。README 内附 BibTeX 引用条目。根目录未见数据卡、独立的 CITATION 或隐私政策类文件。
 
-来源: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (访问 2026-11-22)
+来源: [1](https://github.com/XuankunRong/DailySafe) [2](https://raw.githubusercontent.com/XuankunRong/DailySafe/main/README.md) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 9 个字段。

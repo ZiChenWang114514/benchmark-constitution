@@ -152,18 +152,22 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs/MatScope",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/dddxs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "Benchmarking language models and agents for scientific reasoning in evolving materials laboratories",
@@ -464,18 +468,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs/MatScope",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/dddxs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "结果依赖具体部署配置与作答成本，不含评分成本；M2 中12个案例保留完整题目、8个使用选定子题投影，输入范围存在差异",
@@ -493,15 +501,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-12",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs/MatScope",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/dddxs",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -587,18 +599,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs/MatScope",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/dddxs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "待核实",
@@ -656,32 +672,32 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs/MatScope",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "url": "https://github.com/dddxs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/pdf/2611.12014",
-          "accessed": "2026-11-12"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "待核实",
@@ -785,6 +801,10 @@
       {
         "date": "2026-11-12",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

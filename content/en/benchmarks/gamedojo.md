@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30771v1 (2026-11-23)
+**Paper version**：arXiv:2611.30771v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The publisher is THUSI-Lab (Tsinghua Spatial Intelligence Lab), which publishes the Hugging Face dataset, and the code repository is hosted under the THUSI-Lab GitHub organization. The official pages do not list a separate individual maintainer.
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/html/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30771) [2](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, released together with the Hugging Face dataset THUSI-Lab/GameDojo and the model THUSI-Lab/GameDojo-4B
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30771) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.30771) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: at medium difficulty with time paused, GPT-6.1-Sol has an average win rate and progress of 4.6% and 44.8%; in real time its win rate is 0.0% and progress about 2.7%. On the computer-use interface, after supervised fine-tuning on 240 hours of trajectories, GameDojo-4B raises time-paused average win rate from 0.09% to 21.39% and progress from 3.04% to 42.92%, 0.83 points above GPT-6.1-Sol in win rate and 2.36 points below in progress; in real time it has the best progress at every difficulty, 26.26%, 8.18% and 2.48% on easy, medium and hard. Action-format validity rises from 8.94%–11.88% before fine-tuning to 99.96%–99.98% after. The boss-specific script reaches 99.8% win rate and 100.0% progress at medium difficulty in real time.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The code repository github.com/THUSI-Lab/GameDojo has Issues and Pull requests tabs. The README does not describe rules for issue reports or discussion and gives no other contact channel.
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://github.com/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://gamedojo-benchmark.github.io/) [2](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [3](https://github.com/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://github.com/THUSI-Lab/GameDojo) [2](https://gamedojo-benchmark.github.io/) [3](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Appendices A to C include Tables S1 to S4, and separate supplementary material records the reasoning settings and output limits. The paper is available on arXiv as PDF, HTML (experimental), and TeX source. The environments directory of the Hugging Face dataset repository contains LICENSE, THIRD_PARTY_NOTICES.md (third-party notices), and README.md (setup guide). Under the dataset directory, each episode recording contains replay.json, report.json, and a video.
 
-Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/html/2611.30771) [3](https://github.com/THUSI-Lab/GameDojo) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@
 
 来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
+来源: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (访问 2026-12-15)
 
 **最新数据版本**：SciVLABench 300 道认证任务（随 arXiv:2609.30971v1 发布）。
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：论文和 GitHub README 均未讨论数据污染或去污染处理。论文报告 300 道认证任务（含 15 道人机协同任务），GitHub README 报告 305 道认证任务（含 49 道人机协同任务），两处数字不一致。在 100 条任务指令的审计中，58% 首轮通过认证，经自动修复后累计 81% 通过；论文称其余 19% 超出当前自动修复范围，README 称其余任务每个需约 1 到 2 分钟人工修正。README 还称，仓库中已实现的任务只覆盖规划的一部分，规划文档与代码之间的逐任务对应关系仍在整理。
 
-来源: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (访问 2026-11-10)
+来源: [1](https://arxiv.org/html/2609.30971v1) [2](https://arxiv.org/html/2609.30971) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (访问 2026-12-15)
 
 **衍生基准**：与 AISLE、LabRobotBench、LAB-Bench、Gamow LabBench、BioBasicsBench 等同属湿实验或实验室智能体评测可对照。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 3 个字段。

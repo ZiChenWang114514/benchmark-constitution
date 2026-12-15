@@ -31,15 +31,30 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "v0.1.0：2026-08-26 19:24:33 （GitHub published_at）；公告日另为2026-08-27，不混为同一事件。",
@@ -86,15 +101,30 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/harbor-framework/terminal-bench-science",
@@ -124,15 +154,30 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -374,11 +419,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -396,15 +457,30 @@
       ]
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "saturation": {
       "value": "AA固定0.1.0 / 70题最高64.8%；此为统一mini-swe-agent平均单次成功率，不能与官网不同CLI系统或main86题混比。",
@@ -463,54 +539,13 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 64.8,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 0.1.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "0.1.0 / 70 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（网页未标各结果运行日期）",
-          "rank": 1
-        },
-        {
-          "model": "GPT-6 Astra (Max)",
-          "score": 63.3,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 0.1.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "0.1.0 / 70 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（网页未标各结果运行日期）",
-          "rank": 2
-        },
-        {
-          "model": "Gemini 4 Carbon (Medium)",
-          "score": 62.4,
-          "metric": "pass@1 (%)",
-          "track": "AA统一harness / 0.1.0",
-          "source_url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "0.1.0 / 70 tasks",
-          "settings": "mini-swe-agent；3 repeats/task",
-          "source_date": "待核实（网页未标各结果运行日期）",
-          "rank": 3
-        }
-      ],
+      "value": "tbench.ai 官方新闻页（2026年8月27日，署名 Steven Dillmann）给出 Terminal-Bench-Science 0.1（70 题）的解决率：Claude Opus 5（Claude Code）30.0%，GPT-5.6 Sol（Codex）22.4%，Claude Fable 5（Claude Code）21.4%，Claude Opus 4.8（Claude Code）10.5%，GPT-5.6 Terra（Codex）8.6%，GLM 5.3（Claude Code）8.1%，Kimi K3（Claude Code）7.1%，Grok 4.6（Grok Build）7.1%，GPT-5.6 Luna（Codex）3.3%。每个模型对全部 70 题中的每道题各独立运行三次。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations/terminal-bench-science",
-          "accessed": "2026-11-08"
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "AA页面明确报出的前三名；官网首屏未返回CLI系统分数。固定0.1.0的70题，main86题与筹备中的2.0不参与本快照；未发现官方链接的独立arXiv论文，软件DOI不冒充论文PDF。",
@@ -553,28 +588,50 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.harborframework.com/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://terminal-bench-science.ai/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/releases/tag/v0.1.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.tbench.ai/news/terminal-bench-science-0-1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -644,6 +701,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

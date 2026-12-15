@@ -16,15 +16,15 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Paper version**：Unverified
+**Paper version**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://arxiv.org/search/?query=LabRobotBench&searchtype=all) (accessed 2026-12-15)
 
 **Release date**：2026-10-19
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
@@ -32,21 +32,21 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**License**：Unverified
+**License**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/tasks) [3](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
-**Paper or report**：Unverified
+**Paper or report**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://arxiv.org/search/?query=LabRobotBench&searchtype=all) (accessed 2026-12-15)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://github.com/search?q=LabRobotBench&type=repositories) [3](https://github.com/gamow-labs) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/tasks) [2](https://gamowlabs.com/tasks/05_lab_environments/pf400_el406_cellendpoint_001) [3](https://huggingface.co/datasets?search=LabRobotBench) (accessed 2026-12-15)
 
 **Homepage**：https://gamowlabs.com/lab-robot-bench-v0-1
 
@@ -62,11 +62,11 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-12-15)
 
-**Authors**：Ben Reilly; Jeff Hsu
+**Authors**：Ben Reilly；Jeff Hsu
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
@@ -74,9 +74,9 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -98,17 +98,17 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Review process**：Unverified
+**Review process**：The official benchmarks page says the scoring rubric was chosen after the runs and counts work inherited at handover. The November 20 Gemini reruns ran through the Antigravity CLI with the Gemini Developer API, and nine of their grades matched an independent replay. The page describes no other formal review process.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/benchmarks) (accessed 2026-12-15)
 
 **Quality control**：The benchmarks page shows fully reviewed configurations and scorecards; LabRobotBench is labeled a research preview V0.1 with 3 tasks.
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-12-15)
 
 ## Data format
 
@@ -150,9 +150,9 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://github.com/search?q=LabRobotBench&type=repositories) [3](https://github.com/gamow-labs) (accessed 2026-12-15)
 
 **Comparability note**：Scores are Gamow Labs research-preview self-reports, not an independent third-party retest; configurations and task sets follow the official pages.
 
@@ -160,25 +160,25 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://arxiv.org/search/?query=LabRobotBench&searchtype=all) (accessed 2026-12-15)
 
 **Latest data version**：V0.1; the benchmarks page lists a selected scorecard dated 2026-10-29.
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Paper revisions**：Unverified
+**Paper revisions**：The official site publishes no paper revision history. Its blog has a separate LabRobotBench V0.2 post dated October 30, 2026, and the pages do not state how that post relates to V0.1.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/blog) [2](https://gamowlabs.com/lab-robot-bench-v0-2) (accessed 2026-12-15)
 
 **Saturation**：Not saturated. Held-out mean scores: GPT 6.1 Sol 46.7%, Opus 5.5 23.0%, Gemini 4 Argon 20.9%.
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The official pages report no data contamination. They note that the scoring rubric was chosen after the fact and counts work inherited at handover, and that Gemini 4 Hydrogen received only partial credit when the 40-minute run clock expired on the dose-response task. The November 21 scorecard lists Gemini 4 Argon at 12.3%, while the homepage reported 20.9% on October 19. The page says all six models passed 0 of 3 strict tasks, yet the scorecard lists seven configurations.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/benchmarks) [2](https://gamowlabs.com/lab-robot-bench-v0-1) (accessed 2026-12-15)
 
 **Related benchmarks**：Related wet-lab agent benchmarks already filed here include AISLE, SLE, and BioBasicsBench. LabRobotBench focuses on robot operation and interrupted-experiment recovery, while AISLE focuses on closed-loop experimental decisions.
 
@@ -194,9 +194,9 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Third-party board**：Unverified
+**Third-party board**：https://stubbi.ai/rankings/labrobotbench (the third-party rankings site Stubbi lists LabRobotBench v0.1 with a link back to the official page and shows no model scores)
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://stubbi.ai/rankings/labrobotbench) (accessed 2026-12-15)
 
 **Results snapshot**：Held-out mean scores: GPT 6.1 Sol (Codex) 46.7%, Claude Opus 5.5 (Claude Code) 23.0%, Gemini 4 Argon (Gemini CLI) 20.9%. The benchmarks page likewise lists 3/3-task configurations.
 
@@ -208,27 +208,27 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：The homepage and privacy page list daniel@gamowlabs.com as the contact address. The homepage's partnership button also points to this address.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://github.com/search?q=LabRobotBench&type=repositories) [2](https://github.com/gamow-labs) [3](https://gamowlabs.com/lab-robot-bench-v0-1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official social account is https://x.com/gamowlabs, the only social account link on the homepage.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：The privacy policy is at https://gamowlabs.com/privacy and took effect October 21, 2026. It covers the public website and emails sent through its contact and careers links, but not separate research or clinical services. The policy says the site has no account registration or patient-data upload forms, sets no cookies, and uses no browser-storage IDs, advertising trackers or analytics trackers. The site is hosted by Vercel, which gets technical details of each request, including the visitor's IP address and browser. Privacy questions go to daniel@gamowlabs.com.
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
 ## Original files
 
-**Paper PDF**：Unverified
+**Paper PDF**：Not disclosed
 
-Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://arxiv.org/search/?query=LabRobotBench&searchtype=all) (accessed 2026-12-15)
 
 **Checksum**：Unverified
 
@@ -242,10 +242,10 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.c
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Other documents**：https://gamowlabs.com/lab-robot-bench-v0-1; https://gamowlabs.com/benchmarks
+**Other documents**：https://gamowlabs.com/lab-robot-bench-v0-1；https://gamowlabs.com/benchmarks
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 18 fields from the official release pages.

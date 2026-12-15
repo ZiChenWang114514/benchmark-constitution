@@ -22,34 +22,36 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
-        }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
-    },
-    "paper_version": {
-      "value": "待核实",
-      "sources": [
-        {
-          "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "实际阅读评测页、首发文章与方法页；所读材料未链接独立原始论文，不由此断言论文不存在。",
-      "status": "待核实"
+      "status": "未公开"
+    },
+    "paper_version": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-08-10（官方首发文章日；页面未提供精确时刻）",
@@ -83,37 +85,43 @@
       ]
     },
     "license": {
-      "value": "Stirrup运行框架MIT；题目、参考答案与输入文件明确不公开；正式评测数据许可待核实，不能将框架许可外推。",
-      "sources": [
-        {
-          "url": "https://github.com/ArtificialAnalysis/Stirrup/blob/main/LICENSE",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
-        }
-      ],
-      "status": "待核实"
-    },
-    "paper_url": {
-      "value": "待核实",
+      "value": "基准题目、参考答案与源文件的许可证，在评测页和首发文章中均未说明。开源 harness Stirrup 在 README 中写明采用 MIT 许可证，LICENSE 文件的版权行为 Copyright (c) 2025 Artificial Analysis。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup/blob/main/LICENSE",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "实际阅读评测页、首发文章与方法页；所读材料未链接独立原始论文，不由此断言论文不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/ArtificialAnalysis/Stirrup",
@@ -145,23 +153,22 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "实际阅读评测页、首发文章与方法页；所读材料未链接独立原始论文，不由此断言论文不存在。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -175,26 +182,32 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "maintainer": {
       "value": "Artificial Analysis",
@@ -206,15 +219,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -319,18 +335,17 @@
       ]
     },
     "languages": {
-      "value": "公开示例题与运行/评分提示为英语；完整私有题库语种分布待核实。",
+      "value": "官方页面未说明私有题目与参考答案的语种。评测页与首发文章为英文页面，两道公开示例题的题面为英文，文中未提及其他语种。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "不以学历分级；覆盖来源查找诊断、筛选汇总、比率/趋势/敏感性、损益模型、现金/资产负债表/估值五种工作流。",
@@ -401,11 +416,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -444,23 +467,18 @@
       "note": "近期热门证据取自候选研究与重开页面；B级：主要为单一机构在用，不代表行业广泛采纳。"
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "实际阅读评测页、首发文章与方法页；所读材料未链接独立原始论文，不由此断言论文不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "saturation": {
       "value": "官网pass^5最高60.0%，pass@1最高71.3%、pass@5最高86.3%；不同指标榜首不同，不把一次答对视为稳定解决。",
@@ -485,15 +503,14 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -527,106 +544,13 @@
       "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Gemini 3.7 Flash (High)",
-          "score": 60,
-          "metric": "五次全对任务比例 (%)",
-          "track": "pass^5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 57.5,
-          "metric": "五次全对任务比例 (%)",
-          "track": "pass^5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Fable 5.1 (Max, Default Fallback)",
-          "score": 57.5,
-          "metric": "五次全对任务比例 (%)",
-          "track": "pass^5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 1,
-          "model": "Inkling 2 Small",
-          "score": 71.3,
-          "metric": "平均尝试正确率 (%)",
-          "track": "pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Gemini 3.7 Flash (High)",
-          "score": 70.5,
-          "metric": "平均尝试正确率 (%)",
-          "track": "pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 69.5,
-          "metric": "平均尝试正确率 (%)",
-          "track": "pass@1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 1,
-          "model": "Inkling 2 Small",
-          "score": 86.3,
-          "metric": "至少一次正确任务比例 (%)",
-          "track": "pass@5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "GPT-6 Luna (Max)",
-          "score": 85,
-          "metric": "至少一次正确任务比例 (%)",
-          "track": "pass@5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Haiku 5.5 (Max)",
-          "score": 83.8,
-          "metric": "至少一次正确任务比例 (%)",
-          "track": "pass@5",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        }
-      ],
+      "value": "2026年12月15日打开评测页时的快照，页面未给出榜单更新时间，图表覆盖65个模型中的27个。pass^5 前三（按页面顺序，页面未标注名次，前两名并列）：GPT-6.2 Astra (Max) 62.5%、GPT-6.2 Astra (Xhigh) 62.5%、GPT-6.2 Astra (High) 61.3%。pass@1 前三：Inkling 2 Small 71.3%、Inkling 2 Mini 71.0%、Gemini 3.7 Flash (High) 70.5%。pass@5 前三：Inkling 2 Mini 91.3%、Inkling 2 Small 86.3%、GPT-6 Luna (Max) 85.0%。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重读公开HTML摘要确认三个分轨；各模型实际运行时间及榜单整体更新时间待核实。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "AA 为基准创建者，无独立复测；采集日2026-11-07，27/52模型展示。pass@1 第一为 Inkling 2 Small 71.3%。",
@@ -640,15 +564,18 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/contact",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/ArtificialAnalysis/Stirrup/issues",
@@ -684,23 +611,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-analyst-agent",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#aa-analyst-agent",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "实际阅读评测页、首发文章与方法页；所读材料未链接独立原始论文，不由此断言论文不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -792,6 +714,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 14 个字段"
       }
     ],
     "sources": [

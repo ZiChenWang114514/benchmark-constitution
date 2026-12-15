@@ -160,9 +160,9 @@ Science Prediction Universe 含100项公开任务（源自85篇 Nature Portfolio
 
 ## 最新情况
 
-**核验日期**：2026-11-14
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (访问 2026-11-14)
+来源: [1](https://github.com/UniPat-AI/SPU) [2](https://huggingface.co/datasets/UnipatAI/SPU) [3](https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md) [4](https://arxiv.org/html/2611.15049) [5](https://arxiv.org/abs/2611.15049) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face 数据集 UnipatAI/SPU 当前发布含100项公开任务；卡片记录最近修改时间为2026-11-13。16项私有任务未随该发布提供。
 
@@ -180,9 +180,9 @@ Science Prediction Universe 含100项公开任务（源自85篇 Nature Portfolio
 
 来源: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (访问 2026-11-14)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (访问 2026-11-14)
+来源: [1](https://github.com/UniPat-AI/SPU) [2](https://huggingface.co/datasets/UnipatAI/SPU) [3](https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md) [4](https://arxiv.org/html/2611.15049) [5](https://arxiv.org/abs/2611.15049) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -220,9 +220,9 @@ Science Prediction Universe 含100项公开任务（源自85篇 Nature Portfolio
 
 来源: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (访问 2026-11-14)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (访问 2026-11-14)
+来源: [1](https://github.com/UniPat-AI/SPU) [2](https://github.com/UniPat-AI/SPU/blob/main/CONTRIBUTING.md) [3](https://huggingface.co/datasets/UnipatAI/SPU) [4](https://unipat.ai/blog/SciencePredictionUniverse) [5](https://arxiv.org/html/2611.15049) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@ Science Prediction Universe 含100项公开任务（源自85篇 Nature Portfolio
 
 ## 变更记录
 
-2026-11-14：初次收录。
+2026-11-14：最近复核；2026-12-15：按官方发布页补全 2 个字段。

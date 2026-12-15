@@ -361,30 +361,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30989",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Xinyang Zhou、Qi Li；通讯作者 Xinchao Wang",
@@ -412,56 +408,47 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "GitHub 仓库与 Hugging Face 数据集都挂在账号 xyangzhou 下。页面未另列维护机构或维护人员。通讯作者为 Xinchao Wang。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://xyangzhou.github.io/WorldLeague",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30989",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://xyangzhou.github.io/WorldLeague",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -618,30 +605,30 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30989",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://xyangzhou.github.io/WorldLeague",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -925,27 +912,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30989",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1025,56 +1008,50 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文与项目主页未提及数据污染或去污染检查。GitHub 仓库 README 称，早期指令协议曾公开评分规则，当前协议 task_instructions_v3 向策略提供任务目标与终局问题。README 还注明，records/ 目录下的示例轨迹未经验证。GitHub Issues 中没有未关闭的 issue，Hugging Face 讨论区可见的一条为自动转换 Parquet 格式的机器人帖子，未见公开争议记录。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/xyangzhou/WorldLeague",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/xyangzhou/WorldLeague/issues",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague/discussions",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30989",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "官方页面未列出基于 WorldLeague 改编的衍生基准。同一账号下的仓库 WorldHarness 与 WorldLeague 配套使用，其 README 将它描述为 WorldLeague 中 R1 机器人的视觉语言模型接口，并依赖 WorldLeague 提供的任务与评分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/xyangzhou/WorldHarness",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -1129,30 +1106,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告：在13个代表性系统中，Claude Fable 5.2 平均交互分数为28.58，并达成13项（共60项）物理目标，在四个维度上领先；GPT-6.1-Sol 与 GPT-6-Astra 在规则遵循任务上并列第一。在全部系统共享的59项任务上，Fable 达成12项、Sol 八项、Astra 七项；13个系统合计达成16项目标。即使视觉语言模型正确回答全部终局问题，仍有71.8%的此类回合交互分数为零。",
@@ -1232,82 +1201,49 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "README 的贡献说明请用户先开 issue 讨论想法，或提交附带简短运行示例的 pull request。Issues 页面地址为 https://github.com/xyangzhou/WorldLeague/issues，检查时没有未关闭的 issue。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/xyangzhou/WorldLeague/issues",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/abs/2611.30989",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/xyangzhou/WorldLeague",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1413,30 +1349,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除 PDF 外，arXiv 摘要页还提供 HTML（实验版）与 TeX 源码。项目主页另有一项结果下载，标注为 JSON，检查时未能取得其链接地址。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30989",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30989",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xyangzhou.github.io/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1469,6 +1392,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

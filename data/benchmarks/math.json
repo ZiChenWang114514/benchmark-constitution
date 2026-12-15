@@ -190,15 +190,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2103.03874",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2103.03874",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qwedsacf/competition_math",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未逐项核实论文致谢及当前运营资助；机构归属不等于资金来源"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -377,11 +388,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2103.03874",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2103.03874",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/hendrycks/math",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qwedsacf/competition_math",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -477,15 +500,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2103.03874",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qwedsacf/competition_math",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未确认独立持续更新的官方榜；论文实验不冒充官方实时榜"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "https://artificialanalysis.ai/evaluations/math-500",
@@ -578,26 +608,36 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2103.03874",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2103.03874",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/qwedsacf/competition_math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2103.03874",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -648,14 +688,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库根目录包含 README.md、LICENSE（MIT 许可证）、dataset_comparison.png 数据集对比图和 setup.py。data_file_lists/ 目录含 12 个文件清单和一个说明用的 README.md，清单对应 AMPS 中 Mathematica 部分的代数、微积分、计数与统计、几何、线性代数和数论六类题目，各分有步骤与无步骤两组。modeling/ 目录含数据加载器，并使用这些清单。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math/tree/main/data_file_lists",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hendrycks/math/blob/main/LICENSE",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -671,6 +718,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

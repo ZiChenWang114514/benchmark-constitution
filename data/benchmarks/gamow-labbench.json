@@ -495,15 +495,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://gamowlabs.com/privacy",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -547,18 +547,21 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "官方未做正式的污染分析，博文称题目取自实验室内部记录，作者认为不易从公开互联网直接回忆。博文报告，一句提示使 GPT-6 Astra 在五道核心决策失败的题目上得分提高，每道提示题仅运行一次。基准页称，Claude Fable 5.2 有 52 道（共 182 道）因安全防护拒绝改由 Opus 完成，这些结果仍计为 Fable 5.2 的成绩。基准页记分卡标注为 182 道任务与 13 个配置，博文描述的是 20 道持有任务，两者的对应关系在所查页面中未说明，两处的分数也不相同。",
       "sources": [
         {
           "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gamowlabs.com/benchmarks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "与 FutureHouse LAB-Bench（本库 id lab-bench）名称易混，但来源与题型不同。可对照 AISLE、LabRobotBench、BioBasicsBench。",
@@ -602,18 +605,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "目前能找到的第三方收录页是 Stubbi 聚合站上的 Gamow Labs LabBench 条目，地址为 https://stubbi.ai/people/gamow-labs。该条目描述为测试智能体能否从真实湿实验记录中选出下一步实验，页面未列出分数或更新日期。Stubbi 称其内容取自公开论文和项目页，且并非由 Gamow Labs 创建或背书。",
       "sources": [
         {
-          "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://stubbi.ai/people/gamow-labs",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": "博文：GPT-6 Astra 40.8%（中位约5分钟/题），Claude Opus 5.5 40.5%（约35分钟），Grok 4.7 29.6%，Muse Spark 1.3 28.2%，Gemini 3.8 Flash 18.4%。406条量规中182条无一模型通过。",
@@ -644,18 +642,17 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "公开邮箱为 daniel@gamowlabs.com。官网的通用联系、合作和工作咨询入口均指向该地址，隐私问题也发送至此。",
       "sources": [
         {
           "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://gamowlabs.com/privacy",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "待核实",
@@ -672,32 +669,26 @@
       "status": "待核实"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方 X 账号为 https://x.com/gamowlabs，首页与基准页均链接到该账号。",
       "sources": [
         {
           "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://gamowlabs.com/benchmarks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "隐私声明位于 https://gamowlabs.com/privacy，生效日期为 2026 年 10 月 21 日。其适用范围为公开网站 gamowlabs.com 及经联系、招聘链接发来的邮件，不包括独立的研究或临床服务。网站不使用 Cookie、分析工具或广告追踪器，托管方 Vercel 会收到 IP 地址、浏览器信息和请求网址等技术数据，并按其自身政策保留请求与安全日志。查询、更正或删除个人信息可发邮件至 daniel@gamowlabs.com。",
       "sources": [
         {
-          "url": "https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://gamowlabs.com/assets/labbench-preprint.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://gamowlabs.com/privacy",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -788,6 +779,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

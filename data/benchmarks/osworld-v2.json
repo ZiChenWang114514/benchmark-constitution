@@ -386,11 +386,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://github.com/xlang-ai/OSWorld-V2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld-V2/main/docs/PUBLIC_EVALUATION_GUIDELINE_v2.1.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld-V2/main/benchmark_releases/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2606.29537",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2606.29537",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -2868,15 +2884,29 @@
       "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库的 docs 目录提供公开评测指南 PUBLIC_EVALUATION_GUIDELINE_v2.1.md（说明结果如何核验）、从 OSWorld 1.0 迁移的清单，以及 Docker 与 AWS 供应商的环境配置和代理配置文档。benchmark_releases 目录为 osworld-v2.1、osworld-v2-2026.08.08 和 osworld-v2-2026.06.24 三个版本各提供一份清单，记录固定的组件引用、验证结果和已知限制，并附一份版本矩阵说明。论文正文附录 A 到 H 分别包括贡献者与致谢、OSWorld 1.0 与 2.0 的对比、环境与网站细节、外部访谈、评测协议与安全结果、行为标注细节、补充分析和案例研究。论文摘要称另有独立的安全报告审计安全敏感执行，但未给出发布位置。",
       "sources": [
         {
           "url": "https://github.com/xlang-ai/OSWorld-V2",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld-V2/main/docs/PUBLIC_EVALUATION_GUIDELINE_v2.1.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld-V2/main/benchmark_releases/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2606.29537",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.29537",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "drive_pdf": {
@@ -2897,6 +2927,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

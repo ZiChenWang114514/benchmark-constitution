@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Paper version**：arXiv:2612.15352v1 (2026-12-09)
+**Paper version**：arXiv:2612.15352v1（2026-12-09）
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
@@ -44,9 +44,9 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Dataset**：Unverified
+**Dataset**：The Hugging Face dataset page is https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam, and the Harbor Hub dataset page is https://hub.harborframework.com/datasets/robot-daily-exam/robot-daily-exam. The Harbor page lists version 4.0.0, while the README run commands use the v1204 tag.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) [2](https://hub.harborframework.com/datasets/robot-daily-exam/robot-daily-exam) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
 **Homepage**：https://github.com/tapeo-ai/robot-daily-exam
 
@@ -58,25 +58,25 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 ## Origin and maintenance
 
-**Initiators**：Unverified
+**Initiators**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/html/2612.15352v1) [3](https://www.robot-daily-exam.com/) (accessed 2026-12-15)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://arxiv.org/abs/2612.15352) (accessed 2026-12-15)
 
-**Authors**：Unverified
+**Authors**：Jiaji Deng (Alibaba Token Foundry), Hao Chen (Tencent), Yue Wu (Alibaba Token Foundry and UCAS), Zhaoyang Liu (Alibaba Token Foundry, corresponding author) and Bolin Ding (Alibaba Token Foundry). Deng, Chen and Wu contributed equally. There are five authors in total.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper and README do not name a maintainer. The code is hosted under the GitHub organization tapeo-ai, problems are reported as GitHub issues, and the paper's corresponding author is Zhaoyang Liu.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://github.com/tapeo-ai/robot-daily-exam) [2](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://arxiv.org/abs/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -90,25 +90,25 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 ## Construction
 
-**Question sources**：Unverified
+**Question sources**：Scenes, characters, objects and robot models were adapted from open-source 3D assets, including GRScenes, InteriorAgent, Microsoft Rocketbox, Google Scanned Objects, YCB, Poly Haven, BEHAVIOR-1K and MuJoCo Menagerie. The paper does not describe how the daily subtasks were written or where they came from.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：For each workplace, an oracle reference solution is checked for solvability: it must finish all grading units within one workday and reach a score of 100%. The paper describes no review process beyond this check, and the README does not mention peer review.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Quality control**：Unverified
+**Quality control**：Official scores are computed by an isolated physical verifier from the global physical state of the simulated world. The verifier also logs drops, breakages and the user simulator's judgments, and those judgments never enter the official score.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://arxiv.org/abs/2612.15352) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) [3](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,45 +124,45 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Languages**：Unverified
+**Languages**：The Hugging Face dataset card carries the language tag English and has no separate language section. The paper and README do not state the language of the subtasks or the agent prompts.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) [2](https://arxiv.org/html/2612.15352v1) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives the average motors-mode score of eight models for each workplace: Office 16.8%, Supermarket 12.7%, Home 10.3%, Restaurant 8.6%, Library 7.8% and Hospital 3.1%. The paper calls Hospital the most demanding workplace overall. In Restaurant and Library, models other than GPT-6.2 Astra and GPT-6.2 Sol score close to zero.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：The Harbor Hub page lists the dataset as Public. The Hugging Face card has a single test split and mentions no public or hidden division. The paper's hidden context refers to 42 workplace constraints disclosed at explicit, vague or implicit levels, and it is not a data split.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://hub.harborframework.com/datasets/robot-daily-exam/robot-daily-exam) [2](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) [3](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
 ## Evaluation
 
-**Metrics**：Unverified
+**Metrics**：The main metric is the 10-day mean physical score for each workplace, and the overall score is the unweighted mean of the six workplaces, reported with 95% bootstrap confidence intervals from 2,000 resamples. Secondary metrics are the count of physically verified subtask completions, the late-period gain Δ6-10 (mean of Days 6 to 10 minus mean of Days 1 to 5), drops per pick (Drop/Pick), and API cost in USD per day ($/Day) and per completed subtask ($/Completed).
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
-**Scoring**：Unverified
+**Scoring**：The score is the share of subtasks completed (called requests in the README), judged by an isolated physical verifier against the global physical state of the simulated world, and the user simulator's judgments are not part of the official score. A model's full score consists of six runs, one per workplace, of 10 days each. The Harbor page describes the score as 100 times the daily verifier reward averaged over all 60 days of a mode, while the README says the leaderboard script reports every day and gives no average, which does not match the averaging in the paper and on Harbor.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://hub.harborframework.com/orgs/robot-daily-exam/datasets/robot-daily-exam/latest/leaderboard) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Prompt settings**：Unverified
+**Prompt settings**：All models run in the same Codex harness with its default system prompt and reasoning effort set to high, and the README also supports running through Claude Code. The daily agent budget is 120 minutes (180 minutes for Supermarket) and excludes simulation and rendering, and each workplace day is split into 3 to 5 consecutive periods of 1,200 seconds of robot time each. Each morning the scene resets and the agent starts a new session with no dialogue history, while workspace files such as NOTES.md and skills/grasp.py and the simulated users' memories of past robot behavior persist across days. The two control modes are motors (low-level motor control) and nav (high-level navigation and end-effector pose control).
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The official repository tapeo-ai/robot-daily-exam provides setup.sh, which pulls three prebuilt images (the 1204-world, 1204-render and 1204-agent tags of ghcr.io/haochen2115/rde), and the 17 exam packages under envs/robot-daily-exam/. Exams run through the Harbor CLI, which the project website pins to harbor==0.20.0, and evals/leaderboard.py summarizes the results. The same dataset can also be run from Harbor Hub without local packages.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://github.com/tapeo-ai/robot-daily-exam) [2](https://www.robot-daily-exam.com/) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：All experiments use the same harness, the same scoring procedure and the same user simulator language model, DeepSeek V4.1 Flash. The ablations used only GPT-6.2 Astra and DeepSeek V4.1 Flash, and only in Restaurant and Supermarket under nav. The README says counted exams use only the Galaxea R1 Pro, while the one-request mini-v2 exam adds Dexmate Vega-1, Unitree G1 (with Dex3 hands), Mobile ALOHA and Franka Mobile.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-12-11
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) [2](https://hub.harborframework.com/datasets/robot-daily-exam/robot-daily-exam) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
 **Latest data version**：arXiv:2612.15352v1
 
@@ -172,17 +172,17 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Saturation**：Unverified
+**Saturation**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) [3](https://www.robot-daily-exam.com/) (accessed 2026-12-15)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper, README and dataset card do not mention contamination or decontamination. Table 1 lists 60 tasks for this benchmark, while the Table 2 totals are 58 items and 66 grading units, and the paper does not explain the difference.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper and README list no derivative benchmarks. The README also states that version 2.0 is being developed on the 2.0.0-dev branch, and that outside contributions are submitted as one new folder under envs/contrib/.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://github.com/tapeo-ai/robot-daily-exam) [2](https://arxiv.org/html/2612.15352v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Official board**：Unverified
+**Official board**：The official website https://www.robot-daily-exam.com/ hosts the leaderboard and a submission form, showing motors results by default with nav available for comparison. The Harbor Hub leaderboard is at https://hub.harborframework.com/orgs/robot-daily-exam/datasets/robot-daily-exam/latest/leaderboard and was last updated on December 9, 2026, with 8 entries.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://www.robot-daily-exam.com/) [2](https://hub.harborframework.com/orgs/robot-daily-exam/datasets/robot-daily-exam/latest/leaderboard) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://arxiv.org/html/2612.15352v1) [2](https://github.com/tapeo-ai/robot-daily-exam) [3](https://www.robot-daily-exam.com/) (accessed 2026-12-15)
 
 **Results snapshot**：This filing read the first page and abstract and did not transcribe a model score table
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：The README's authors and contact section lists dengjiaji@gmail.com. The project website publishes no contact email.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://github.com/tapeo-ai/robot-daily-exam) [2](https://www.robot-daily-exam.com/) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/tapeo-ai/robot-daily-exam/issues
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://www.robot-daily-exam.com/) [2](https://github.com/tapeo-ai/robot-daily-exam) [3](https://arxiv.org/abs/2612.15352) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://www.robot-daily-exam.com/) [2](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15
 
 Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
 
-**Other documents**：Unverified
+**Other documents**：The repository also includes ASSETS.md (sources and changes of third-party assets), CONTRIBUTING.md (contribution guide) and evals/README.md (step-by-step evaluation guide). The arXiv page also offers the TeX source, a DOI and an audio summary.
 
-Sources: [1](https://arxiv.org/abs/2612.15352) [2](https://arxiv.org/pdf/2612.15352) [3](https://github.com/tapeo-ai/robot-daily-exam) (accessed 2026-12-11)
+Sources: [1](https://github.com/tapeo-ai/robot-daily-exam) [2](https://arxiv.org/abs/2612.15352) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing; 2026-12-15: Filled 28 fields from the official release pages.

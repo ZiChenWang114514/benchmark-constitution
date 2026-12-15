@@ -139,15 +139,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文称HealthBench与262名医生合作开发，这些医生的执业经历覆盖60个国家，且医生队伍中每位成员都获得了报酬。医生名单中部分人员列有所属机构，如哈佛大学全球健康交付项目、斯坦福大学、麦吉尔大学、牛津大学、多伦多大学等。论文署名单位为OpenAI。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2505.08775",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "authors": {
       "value": "Rahul K. Arora、Jason Wei、Rebecca Soskin Hicks、Preston Bowman等；完整名单见论文。",
@@ -168,15 +170,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08775",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/simple-evals/HEAD/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -353,11 +366,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2505.08775",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -398,15 +415,21 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文和OpenAI发布页都表示，基准仍有较大改进空间，离饱和还有相当距离。论文摘要称HealthBench Hard当前最高分为32%；论文第6.5节（按样本的得分分布）称其噪声上限较高，距离饱和还有相当大的空间。发布页称，HealthBench Hard为下一代模型留出了充足的提升空间。两处材料均未给出之后的饱和判定。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08775",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "作者用canary和私有同分布集检查训练污染风险；公开集不可据此宣称无污染。论文讨论医生对rubric解释和容错偏好存在分歧；模型裁判得分不是临床真实获益或患者安全的直接证明。",
@@ -561,26 +584,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "发布页未列HealthBench专属社交账号。页脚的无标签图标链接指向OpenAI公司账号：x.com/OpenAI、youtube.com/OpenAI、linkedin.com/company/openai、github.com/openai、instagram.com/openai、tiktok.com/@openai、discord.gg/openai；页面未列Bluesky账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "发布页未设HealthBench专属隐私政策。发布页页脚“Terms & Policies”栏列有“Privacy Policy”链接，页头“Safety”栏另有“Security & Privacy”链接。核查时打开的OpenAI隐私政策页面标题为“Korea privacy policy”（韩国版），最近更新于2026年9月10日。该页面内容为OpenAI网站与服务的通用个人数据政策，未提及HealthBench。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08775",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/healthbench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/policies/privacy-policy/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -658,6 +681,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

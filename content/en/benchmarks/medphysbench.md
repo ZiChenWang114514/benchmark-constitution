@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/me
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2611.05340v1 (2026-11-03)
+**Paper version**：arXiv:2611.05340v1（2026-11-03）
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
@@ -44,9 +44,9 @@ Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/me
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Dataset**：The 600-item development split can be reproduced from the generators and public seeds in the code repository (https://github.com/onusrat/medphysbench). The 1,200-item test split is generated from an unpublished key, is not in the repository, and can be scored by the authors on request. The evaluation environment is omar/medphysbench (v1.0.1) on the Prime Intellect Environments Hub.
+**Dataset**：The 600-item development split can be reproduced from the generators and public seeds in the code repository (https://github.com/onusrat/medphysbench); the 1,200-item test split is generated from an unpublished key, is not in the repository, and can be scored by the authors on request. The evaluation environment is omar/medphysbench (v1.0.1) on the Prime Intellect Environments Hub.
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://raw.githubusercontent.com/onusrat/medphysbench/main/README.md) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://raw.githubusercontent.com/onusrat/medphysbench/main/README.md) [4](https://github.com/onusrat/medphysbench) [5](https://arxiv.org/abs/2611.05340) [6](https://arxiv.org/pdf/2611.05340) (accessed 2026-11-10)
 
 **Homepage**：https://github.com/onusrat/medphysbench
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/me
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://app.primeintellect.ai/dashboard/environments/omar/medphysbench) (accessed 2026-12-15)
 
 **Latest data version**：v1.0 (environment version 1.0.1)
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Paper revisions**：v1 (2026-11-03)
+**Paper revisions**：v1（2026-11-03）
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/me
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) [3](https://app.primeintellect.ai/dashboard/environments/omar/medphysbench) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/me
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
+Sources: [1](https://github.com/onusrat/medphysbench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,11 +242,10 @@ Sources: [1](https://arxiv.org/pdf/2611.05340v1) (accessed 2026-11-10)
 
 Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
 
-**Other documents**：Unverified
+**Other documents**：The arXiv page also offers the TeX source and an ancillary file, llms.txt. The code repository has a paper directory with revisions v1 through v9 of the preprint, each with its changelog. Its release directory holds commitments.json, with SHA-256 commitments to test-item identifiers, parameter hashes and packages, and the targeted_test directory holds the prompts, responses and grades of the targeted test. The file paper/generated_v2/outcomes_test.jsonl gives per-item test outcomes under hashed identifiers.
 
-Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2611.05340) [2](https://github.com/onusrat/medphysbench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-10: Initial filing
-2026-11-11: Recorded that the development split is released with the code repository and public seeds, and that the test split is generated from an unpublished key.
+2026-11-10: Latest review; 2026-11-11: Latest review; 2026-12-15: Filled 4 fields from the official release pages.

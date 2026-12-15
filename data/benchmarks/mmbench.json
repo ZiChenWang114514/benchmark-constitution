@@ -230,19 +230,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.06281",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2307.06281v5",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mmbench.opencompass.org.cn/",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2307.06281",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本批尚未完成此字段的精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -315,19 +314,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.06281",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2307.06281v5",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mmbench.opencompass.org.cn/",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/open-compass/MMBench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本批尚未完成此字段的精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -467,11 +465,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/open-compass/MMBench/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2307.06281v5",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2307.06281",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -528,19 +530,18 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.06281",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2307.06281v5",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mmbench.opencompass.org.cn/",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2307.06281",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本批尚未完成此字段的精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "README、论文及下载表题量冲突；EN/CN、dev/test、旧版/新文件和单次/CircularEval不能混比。MMVistaReason采用CompassVerifier，不能默认为官方CircularEval等价。",
@@ -590,15 +591,17 @@
       "note": "本次抓取页面无可读榜单行；当前官方排名待核实，不改用研究论文伪装官方排名。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜有两个：Leaderboard.cn 的 MMBench EN-DEV v1.1 页面（https://leaderboard.cn/en/benchmarks/mmbenchen）列出8个模型的分数。BenchmarkList 的 MMBench-EN 列（https://benchmarklist.com/benchmarks/mmbench/）列出7个模型，结果更新于2026年5月27日。两页的版本标注不同，数值不能直接比较。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://leaderboard.cn/en/benchmarks/mmbenchen",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchmarklist.com/benchmarks/mmbench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次打开AA评测目录，未确认该原始基准的独立追踪页。AA追踪MMMU-Pro不等于追踪MMMU原版；不拿LMArena偏好Elo或其他基准分数替代。Epoch/LMArena的同口径结果仍待逐项核实。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -780,11 +783,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库除论文外还提供 README.md 说明文档和 samples/README.md 数据样例可视化说明。样例说明列出 CCBench 与 MMBench 中英文的样例类别，每个样例配有图像、问题、选项和正确答案。数据文件以 TSV 形式列在 README 的数据集部分，不计为文档。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/open-compass/MMBench/blob/main/samples/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/open-compass/MMBench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -811,6 +818,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

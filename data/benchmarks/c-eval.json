@@ -22,15 +22,21 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "官方 GitHub README 与 Hugging Face 数据卡均未给出数据集版本号。可以核实的时间节点有两个：论文 arXiv v3 提交于 2023 年 11 月 6 日；README 新闻记录 2025 年 7 月 27 日已向社区发布完整测试集。",
       "sources": [
         {
+          "url": "https://raw.githubusercontent.com/hkust-nlp/ceval/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ceval/ceval-exam",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2305.08322",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "paper_version": {
       "value": "arXiv v3",
@@ -142,15 +148,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢只感谢匿名审稿人，并写明作者 Yuzhuo Bai 受国家重点研发计划（编号 2020AAA0106502）和清华大学 Guo Qiang Institute 支持。论文中约 2000 道模拟题取自维普网站（kaoyan.cqvip.com），作者称已获得授权使用。GitHub README 未列出协作机构或赞助方。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2305.08322",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2305.08322v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hkust-nlp/ceval/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -366,11 +374,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/hkust-nlp/ceval/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ceval/ceval-exam",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2305.08322",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -408,15 +424,13 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文摘要称，在其评测中只有 GPT-4 的平均准确率超过 60%。引言称 GPT-4 的 66.4% 准确率说明当前大模型仍有很大的提升空间。论文没有专门的饱和或基准寿命分析。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2305.08322",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2305.08322v3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "官方README与HF卡2025-07-27公告完整test已公开，旧Data段“标签不公开”是文档时效冲突；公开标签后继续关注污染。题源规避和去重不能证明所有被测模型训练无泄漏。",
@@ -685,11 +699,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，GitHub README 还链接了中文教程、一篇讲述为何做 C-Eval 及如何构建的中文 Notion 文章、学科映射文件 subject_mapping.json，以及 Hugging Face 上的数据压缩包。论文附录 A 到 H 包含在同一 PDF 中，论文未列出单独的数据表（datasheet）或其他补充文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/hkust-nlp/ceval/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.08322v3",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -716,6 +734,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

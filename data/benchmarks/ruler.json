@@ -135,15 +135,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位均标注为 NVIDIA，未列出其他协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.06654",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2404.06654",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -173,15 +171,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2404.06654",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2404.06654v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2404.06654",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hsiehjackson/RULER",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -364,11 +373,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.06654",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2404.06654",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -455,15 +464,25 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "官方 README 只给出作者维护的结果表，未链接第三方榜单。第三方页面可见 llm-stats.com 的 RULER 页面（https://llm-stats.com/benchmarks/ruler），列有 5 个模型的分数，按 0 到 1 计：Nemotron 3 Ultra 0.947、Nemotron 3 Super 0.917、Qwen3 14B 0.901、Phi-3.5-MoE-instruct 0.871、Phi-3.5-mini-instruct 0.841。这些分数标注为未核实且为自报，页面注明末次更新为 2026 年 12 月 15 日。同站的 RULER 8k 与 RULER 32k 子页各列 0 个模型。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.06654",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/hsiehjackson/RULER",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/ruler",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/ruler-8k",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/ruler-32k",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1520,15 +1539,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2404.06654",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2404.06654",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/hsiehjackson/RULER",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/NVIDIA/RULER/tree/rulerv2-ns",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -1579,11 +1609,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库 hsiehjackson/RULER 除论文外，列有 Apache-2.0 许可证（LICENSE）、docker 目录（含 Dockerfile 与依赖文件）、run.sh、config_models.sh、config_tasks.sh 与 synthetic.yaml 等运行和配置文件。仓库在 scripts/data/synthetic/json/ 下提供数据下载脚本，用于获取 Paul Graham 文章、SQuAD 与 HotpotQA 数据。README 还列出已弃用的 Docker 镜像 cphsieh/ruler:0.2.0。NVIDIA/RULER 的 rulerv2-ns 分支另含 README.md、run_example.sh、LICENSE、.gitignore 与 .gitattributes。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/hsiehjackson/RULER",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/NVIDIA/RULER/tree/rulerv2-ns",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1610,6 +1644,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

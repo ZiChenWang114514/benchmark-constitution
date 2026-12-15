@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The official pages do not name a maintainer separately. The project homepage says the maintainers grade submissions on the hidden test, and it lists corresponding authors and a contact email. Section 6 of the paper also says the maintainers inspected benchmark results when selecting design choices.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) (accessed 2026-12-15)
 
 **Funders**：The acknowledgements list the DARPA MATHBAC program (HR0011-26-3-E152), the US National Science Foundation (DMS-2533878, DMS-2053746, DMS-2134209, ECCS-2328241, CBET-2347401, OAC-2311848) and the US Department of Energy Office of Science
 
@@ -98,9 +98,9 @@ Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
 
-**Review process**：Unverified
+**Review process**：The paper and homepage do not describe a human review or peer-review process; case generation keeps stable identifiers and template lineage, and keeps public and evaluator views separate. Prior to any model run, early fixed solvers, built from runs that lasted two hours, solved every one of the 1001 cases in the expanded release, using 2,856 sandboxed solves and no model calls; templates that every strong probe solved were hardened for the benchmark, and templates marked with an asterisk have harder numbers because every strong probe solved all of their calibration variants. Ten templates had no earlier solver, so baseline runs calibrated them. The paper states that the fixed probes only inform calibration and hardening, and do not change the acceptance tolerance for an individual entrant.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (accessed 2026-12-15)
 
 **Quality control**：Reference generation and thresholds are fixed independently; analytic references are sampled on the scoring grid and numerical references use refinement and convergence checks; one frozen evaluator checks all programs in a setting.
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：The paper and homepage do not state a natural language for the task or prompts. The prose does not name a programming language, and Python appears only in the homepage commands and file names. Entrants write a solve(problem) interface.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no single difficulty grade. It says that hiding both the equation family and the coefficients makes solver construction harder, and Hard-OOD tests generalization to unseen templates and shifted coefficient ranges. The Noisy setting takes the 200 cases that fixed calibration probes found easiest, so that observation robustness can be separated from baseline numerical difficulty. The homepage lists templates from hardest to easiest and shows the pass rate of each template and probe.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (accessed 2026-12-15)
 
 **Public and hidden split**：Three settings. Full: each template gives 1 training, 1 validation and 5 hidden test cases (42/42/210). Noisy: 200 cases, 160 of them test, with Gaussian noise at 50% of clean-signal RMS. Hard-OOD: 188 cases from unseen templates and 90 with shifted coefficients.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper and homepage do not list the text of the prompt templates. Every round gives the agent the current program, its policy and memory, the recent history, public diagnostics and the remaining resources, and allows at most two analyses and three proposal attempts. The homepage says the loop runs for no more than 30 rounds, and each round is one gated validation submission. In the native-harness baselines, Claude models ran under Claude Code and GPT models under Codex, and the two harnesses differ in tools and prompting.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The homepage lists the commands python scripts/bench.py run, score and report. Setup means cloning the repository, running pip install -e ., setting PDE_RSI_PROJECT_ROOT, and running on a GPU node with bubblewrap. The paper says the standard gate is in src/pde_rsi/evaluator.py, and one frozen evaluator checks all reported programs for a given setting. The homepage says the maintainers score submissions on the hidden test, while the paper describes an independent evaluator that scores the frozen program on hidden cases. The data and code availability statement lists case-generation routines, reference solutions, evaluation code and the RSI-PDE harness as release contents.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) [3](https://arxiv.org/html/2611.14949) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper cautions that comparisons should account for unequal replication and output allowances, and most harness cells contain a single run; the native harnesses and RSI-PDE share resource ceilings and the evaluator, but their tools and prompting differ. The paper says the differences are descriptive rather than significance results, and the Full, Noisy and Hard-OOD pass rates describe different case populations rather than estimates of one shared case distribution. The paper calls the Noisy setting a diagnostic test rather than a fresh secret holdout, and says the Hard-OOD feasibility filter limits the population its results generalize to; Section 6 also notes that maintainers inspected benchmark results when choosing design options, so the current record is developmental rather than an untouched holdout estimate. The paper says the current results do not establish universal transfer behavior, and the model call and cost comparison does not mean every model or setting costs less.
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.14949v1) [2](https://arxiv.org/html/2611.14949) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (accessed 2026-11-16)
+Sources: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) (accessed 2026-12-15)
 
 **Latest data version**：The paper's numbers use a frozen website snapshot dated 2026-11-07.
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 7 fields from the official release pages.

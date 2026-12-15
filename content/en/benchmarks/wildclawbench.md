@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The official repository and the Hugging Face dataset card name Shuangrui Ding as project lead. The official homepage is credited to “WildClawBench Team”. The code repository sits under the InternLM organization.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://internlm.github.io/WildClawBench/) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://internlm.github.io/WildClawBench/) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,17 +94,17 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：The paper says 8 researchers spent two weeks on task authoring, reference answer construction, filtering, and revision. It does not describe each researcher's background.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) (accessed 2026-12-15)
 
 **Review process**：A four-stage pipeline; experts write a reference answer or verifiable grading points for VLM or LLM judges before model evaluation, then filter tasks by reviewing prompts, references, grading outputs, transcripts, runtime logs and failures, redesigning tasks whose difficulty came from ambiguity, brittle grading, hidden leakage or unreproducible environments.
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Quality control**：Unverified
+**Quality control**：Candidate tasks first went through a pilot run on a subset of frontier models, and only tasks whose largest pairwise score gap was at least 0.2 were kept. Experts then reviewed the retained tasks. The paper also checks GPT-5.4 grading against human grading on five tasks (Appendix H), with deviations generally below 3 points.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) (accessed 2026-12-15)
 
 **Decontamination**：Each task runs in an isolated Docker container; ground truth and grading resources are mounted only after the agent exits, preventing leakage during execution.
 
@@ -124,17 +124,17 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：Tasks are written in two languages, English and Chinese, with 36 English tasks and 24 Chinese tasks.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Each task has a time budget of 300 to 1200 seconds, with a mean of 881 seconds. The abstract says a task takes about 8 minutes and more than 20 tool calls, while the main text reports an observed average of about 8.5 minutes and 26 tool calls for Claude Opus 4.6. The paper reports that for most models multimodal tasks score lower than pure-text tasks, for example GPT-5.4 scores 40.2% on multimodal tasks and 58.0% on pure-text tasks.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://arxiv.org/abs/2605.10912) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://internlm.github.io/WildClawBench/) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -146,13 +146,13 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Each task is a Markdown file with YAML metadata (identifier, category, and time budget), an agent-facing prompt, expected behavior, readable grading rubrics, a workspace path, and optional skills or environment variables. Within one harness, tool schemas, system prompts, and context-management policies are kept fixed, and all models are called through a unified OpenRouter endpoint. The task prompts are kept in the official GitHub repository, whose tasks directory provides a new-task template.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：In the official repository, script/prepare.sh downloads YouTube videos, extracts archives, and fetches SAM3 weights. script/run.sh runs the full suite for one harness, with the argument openclaw, claudecode, codex, or hermesagent. eval/check_setup.py checks the setup, and eval/run_batch.py runs batches. Results are written to output/<harness>/<category>/<task_id>/ and summarized in output/summary_all.json, and the repository also gives harbor run commands for the Harbor-format version.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://github.com/InternLM/WildClawBench) [2](https://huggingface.co/datasets/internlm/WildClawBench) (accessed 2026-12-15)
 
 **Comparability note**：Unverified
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://internlm.github.io/WildClawBench/) (accessed 2026-12-15)
 
 **Latest data version**：In 2026-05 the official repository released a version supporting OpenClaw, Claude Code, Codex CLI and Hermes Agent, and in 2026-08 released WildClawBench-Harbor in Harbor format.
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Third-party board**：Unverified
+**Third-party board**：The third-party aggregator llm-stats.com lists 7 models on its WildClawBench page, scored on a 0 to 1 scale, all self-reported and unverified. The top score is 0.710 for Qwen3.8 Omni Flash and the lowest is 0.430 for MiMo-V2.5-Pro. The page calls the benchmark an agentic coding benchmark from InternLM/Claw-Eval, its model set differs from the official leaderboard, and it shows a last-updated date of December 15, 2026.
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://llm-stats.com/benchmarks/wildclawbench) (accessed 2026-12-15)
 
 **Results snapshot**：Technical report snapshot: across 19 frontier models under OpenClaw, Claude Opus 4.7 is best at 62.2%, every other model is below 60%, and scores range from 19.3% to 62.2%. Official repository OpenClaw model leaderboard (accessed 2026-11-16): GPT-5.6 Sol 67.2%, Claude Opus 4.8 64.7%, Claude Opus 4.7 62.2%, Claude Fable 5 62.0%, GPT-5.5 58.2%.
 
@@ -210,19 +210,19 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 **Public email**：The official code-repository README asks that evaluation results be sent to wildclawbench@proton.me
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/InternLM/WildClawBench/main/README.md) [2](https://github.com/InternLM/WildClawBench) (accessed 2026-11-19)
 
 **Code discussion**：Issues page of the official code repository: https://github.com/InternLM/WildClawBench/issues
 
 Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://internlm.github.io/WildClawBench/) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) [4](https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580) (accessed 2026-11-16)
+Sources: [1](https://internlm.github.io/WildClawBench/) [2](https://github.com/InternLM/WildClawBench) [3](https://huggingface.co/datasets/internlm/WildClawBench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,6 +248,4 @@ Sources: [1](https://arxiv.org/abs/2605.10912) [2](https://github.com/InternLM/W
 
 ## Changelog
 
-2026-11-16: Initial filing.
-
-2026-11-19: Added public contact email.
+2026-11-16: Latest review; 2026-11-19: Added public contact emails; 2026-12-15: Filled 12 fields from the official release pages.

@@ -52,18 +52,17 @@
       ]
     },
     "release_date": {
-      "value": "原始论文初稿 2025-05-21；v2.1独立发布日期待核实",
+      "value": "原始论文 v1 于 2025 年 5 月 20 日（UTC 18:22）提交至 arXiv。官方榜页写有“Updated 12/11/2026”，图表中 v2.1 标注为“Dec 11, 2026”，页面没有说明这是否为 v2.1 的独立发布日期。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2508.00828",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "section": {
       "value": "Agent",
@@ -185,15 +184,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文称作者与金融行业七位领域专家合作，专家来自银行、对冲基金和初创公司，论文未点名任何合作机构。已归档的 v1 数据卡称与斯坦福研究人员、一家全球系统重要性银行和行业专家合作。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2508.00828v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/finance_agent_benchmark",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "authors": {
       "value": "原始论文：Antoine Bigeard、Rayan Krishnan、Shirley Wu、Langston Nashold；不把旧论文作者名单当v2.1完整人员名单。",
@@ -214,15 +215,13 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "论文的致谢与资助声明写明，本报告由 Vals AI 资助，并称 Vals AI 是一家专注于评测大语言模型的初创公司。论文未列出外部拨款。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2508.00828v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     }
   },
   "design_goals": {
@@ -325,18 +324,21 @@
       ]
     },
     "languages": {
-      "value": "官方README的公开问题与论文示例为英语；完整v2.1私有集的语言分布待核实",
+      "value": "官方榜页和论文均未明文声明题目语言。公开的示例问题为英语，README 中的示例为“What was Apple's revenue in 2023?”，论文称题目基于近期的 SEC 申报文件。",
       "sources": [
         {
           "url": "https://github.com/vals-ai/finance-agent-v2/blob/main/README.md",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/abs/2508.00828",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/fabv2-1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "跨多文档、更严格数字容差和需要隐含洞察的分析。",
@@ -418,11 +420,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07 （资料快照日期）",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2508.00828",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -518,15 +524,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/finance-agent-v2/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2508.00828",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/finance_agent_benchmark",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -609,15 +626,30 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/fabv2-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/finance-agent-v2/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -704,6 +736,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

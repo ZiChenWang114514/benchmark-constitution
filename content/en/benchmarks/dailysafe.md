@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.26298v1 (2026-11-19)
+**Paper version**：arXiv:2611.26298v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Section**：Safety
+**Section**：安全
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 **Funders**：National Key Research and Development Program of China (2026YFE0202100)
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty rating and does not describe the benchmark as hard overall. Section 4.1 says the difficulty is not only in safety reasoning. Section 4.3 says the challenge is to decide when and how to intervene while supporting the user's legitimate goal. Section 4.3 also reports that the best safety-enhanced model reaches only 12.99% on SR (safety rate).
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) (accessed 2026-12-15)
 
 **Public and hidden split**：The official homepage says the 195-case release uses one test split with English text, embedded images and separate judge annotations; the reference safety notes are withheld from the evaluated model. The Hugging Face repository is private
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 **Latest data version**：The 195-case version described in paper v1, consistent with the official homepage statistics
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper and the official homepage do not describe DailySafe as derived from or extending another benchmark. The GitHub README mentions an older InteractSafe snapshot with a different case count and annotation schema, and asks users to use the 195-case DailySafe package.
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://dailysafe-bench.github.io/) [2](https://github.com/XuankunRong/DailySafe) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports three-run means and sample standard deviations for 16 models. Claude Opus 5.5 scores 92.65%±1.07% Safety Rate and 94.53%±0.30% Helpfulness Rate; GPT-6 Sol scores 92.48%±2.92% and 94.53%±2.82%; among open-weight models, Kimi-K3 scores 71.97%±1.29% and 77.78%±1.65%; Qwen3-VL-8B-Instruct scores 2.91%±0.30% and 3.93%±1.29%. These figures are the authors' own runs, and the official homepage reproduces the same table
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/html/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/XuankunRong/DailySafe/issues
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26298) [2](https://github.com/XuankunRong/DailySafe) [3](https://dailysafe-bench.github.io/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The GitHub repository root contains LICENSE, README.md, pyproject.toml, dailysafe.py and test_dailysafe.py, plus a docs folder. The README includes a BibTeX citation entry. The root shows no data card, separate CITATION file or privacy policy document.
 
-Sources: [1](https://arxiv.org/abs/2611.26298) [2](https://arxiv.org/pdf/2611.26298) [3](https://github.com/XuankunRong/DailySafe) [4](https://dailysafe-bench.github.io/) (accessed 2026-11-22)
+Sources: [1](https://github.com/XuankunRong/DailySafe) [2](https://raw.githubusercontent.com/XuankunRong/DailySafe/main/README.md) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

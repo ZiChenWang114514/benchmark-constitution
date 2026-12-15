@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：官方页面未单独列出维护方。仓库位于 schwallergroup 账号下，仓库与主页仅署名论文作者 Ryo Kuroki、Amin Mansouri 与 Philippe Schwaller。
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) [3](https://schwallergroup.github.io/beyond-accuracy/) (访问 2026-12-15)
 
 **资助方**：瑞士国家科学基金会起始资助226509（Philippe Schwaller与Amin Mansouri）
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
 
-**难度**：待核实
+**难度**：论文与官方主页均未给出难度等级或难度评分。论文称，各候选机理共享粗略的动力学行为，只在具体基元步骤上有所不同，因此仅凭有限的时间序列观测区分它们并非易事。
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29467) [2](https://schwallergroup.github.io/beyond-accuracy/) (访问 2026-12-15)
 
 **公开与隐藏划分**：200个合成样本已在Hugging Face发布；论文未另设隐藏测试划分
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) [3](https://schwallergroup.github.io/beyond-accuracy/) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face上的HypothesisDrivenExperimentPlanningBench，与论文v1一致
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29467) [2](https://github.com/schwallergroup/beyond-accuracy-bench) [3](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) [4](https://schwallergroup.github.io/beyond-accuracy/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://github.com/schwallergroup/beyond-accuracy-bench) [3](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-12-15)
 
 **结果快照**：官方结果表（与论文图3一致）报告第5次迭代机理识别正确率：Gemini 3.1 Pro为61.0%（54.0%–68.0%），Gemini 2.5 Pro为57.5%（50.5%–64.5%），Claude Opus 4.7为52.0%（45.0%–59.0%），均高于Maximin拉丁超立方基线46.5%与贝叶斯优化基线42.5%。Qwen3-32B为39.5%。有工具的期望信息增益参考在所评方法中正确率最高，被作者称为乐观的工具辅助参考而非形式上界。上述数字为作者自测
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29467) [2](https://schwallergroup.github.io/beyond-accuracy/) [3](https://github.com/schwallergroup/beyond-accuracy-bench) [4](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：代码仓库设有 Issues 标签页，可用于提交代码问题。README 未给出提交问题的说明，也未提及仓库 Discussions。数据集页面另设 Community 讨论区。
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://github.com/schwallergroup/beyond-accuracy-bench) [2](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://schwallergroup.github.io/) [3](https://github.com/schwallergroup/beyond-accuracy-bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (访问 2026-11-25)
+来源: [1](https://schwallergroup.github.io/beyond-accuracy/) [2](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) [3](https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 8 个字段。

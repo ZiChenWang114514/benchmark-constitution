@@ -71,18 +71,29 @@
       ]
     },
     "license": {
-      "value": "母仓库Zapier原创部分为MIT；LICENSE对第三方API结构表示不主张原创版权，且不授予第三方IP权；AA私有657题的独立数据许可待核实。",
+      "value": "母仓库 zapier/AutomationBench 的 LICENSE 为 MIT 许可证，版权声明为 Copyright (c) 2026 Zapier, Inc.。该文件声明 Zapier 不对第三方 API 的功能结构主张原创作者权利，并且许可证不授予任何第三方知识产权。论文 arXiv 页面标注为 CC BY 4.0，该许可针对文章本身。AA 评测页与方法论页均未说明 657 题私有评测集的许可条件，该集为未公开发布的保留测试集。",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/LICENSE",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking#automation-bench-aa",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2604.18934",
@@ -192,15 +203,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2604.18934",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -395,11 +413,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2604.18934",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -511,116 +545,17 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "score": 77.8,
-          "metric": "AutomationBench-AA Score (%)",
-          "track": "AA官方现榜：657私有任务 / guardrail-gated objective credit",
-          "source_url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-          "accessed": "2026-11-07",
-          "benchmark_version": "AutomationBench 1.0.6 / AA private 657",
-          "source_type": "AA实施方独立评测网页快照",
-          "source_date": "待核实（网页未注明逐模型运行/榜表更新日期）"
-        },
-        {
-          "rank": 2,
-          "model": "Gemini 4 Carbon (Medium)",
-          "score": 77.6,
-          "metric": "AutomationBench-AA Score (%)",
-          "track": "AA官方现榜：657私有任务 / guardrail-gated objective credit",
-          "source_url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-          "accessed": "2026-11-07",
-          "benchmark_version": "AutomationBench 1.0.6 / AA private 657",
-          "source_type": "AA实施方独立评测网页快照",
-          "source_date": "待核实（网页未注明逐模型运行/榜表更新日期）"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 4 Argon (High)",
-          "score": 77.5,
-          "metric": "AutomationBench-AA Score (%)",
-          "track": "AA官方现榜：657私有任务 / guardrail-gated objective credit",
-          "source_url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-          "accessed": "2026-11-07",
-          "benchmark_version": "AutomationBench 1.0.6 / AA private 657",
-          "source_type": "AA实施方独立评测网页快照",
-          "source_date": "待核实（网页未注明逐模型运行/榜表更新日期）"
-        },
-        {
-          "rank": 1,
-          "model": "Claude Opus 5 (max)",
-          "score": 50.3,
-          "metric": "strict task pass rate (%)",
-          "track": "Zapier官方README：600公开任务 / strict all-assertions pass",
-          "source_url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07",
-          "source_type": "母项目公开集README保存成绩；非657题AA榜/非Zapier私有主榜",
-          "n_tasks": 600,
-          "protocol": "六域各100任务；各模型最高可用reasoning effort；Fable5为2026-07更严格classifier后成绩"
-        },
-        {
-          "rank": 2,
-          "model": "Kimi K3 (max)",
-          "score": 46.67,
-          "metric": "strict task pass rate (%)",
-          "track": "Zapier官方README：600公开任务 / strict all-assertions pass",
-          "source_url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07",
-          "source_type": "母项目公开集README保存成绩；非657题AA榜/非Zapier私有主榜",
-          "n_tasks": 600,
-          "protocol": "六域各100任务；各模型最高可用reasoning effort；Fable5为2026-07更严格classifier后成绩"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Fable 5 (max)",
-          "score": 46.17,
-          "metric": "strict task pass rate (%)",
-          "track": "Zapier官方README：600公开任务 / strict all-assertions pass",
-          "source_url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07",
-          "source_type": "母项目公开集README保存成绩；非657题AA榜/非Zapier私有主榜",
-          "n_tasks": 600,
-          "protocol": "六域各100任务；各模型最高可用reasoning effort；Fable5为2026-07更严格classifier后成绩"
-        },
-        {
-          "rank": 4,
-          "model": "GPT-5.6 Sol (max)",
-          "score": 45.83,
-          "metric": "strict task pass rate (%)",
-          "track": "Zapier官方README：600公开任务 / strict all-assertions pass",
-          "source_url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07",
-          "source_type": "母项目公开集README保存成绩；非657题AA榜/非Zapier私有主榜",
-          "n_tasks": 600,
-          "protocol": "六域各100任务；各模型最高可用reasoning effort；Fable5为2026-07更严格classifier后成绩"
-        },
-        {
-          "rank": 5,
-          "model": "Gemini 3.6 Flash (high)",
-          "score": 45,
-          "metric": "strict task pass rate (%)",
-          "track": "Zapier官方README：600公开任务 / strict all-assertions pass",
-          "source_url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07",
-          "source_type": "母项目公开集README保存成绩；非657题AA榜/非Zapier私有主榜",
-          "n_tasks": 600,
-          "protocol": "六域各100任务；各模型最高可用reasoning effort；Fable5为2026-07更严格classifier后成绩"
-        }
-      ],
+      "value": "AA 评测页显示的 AutomationBench-AA score 前三名为：Gemini 4 Neon (Xhigh) 79.3%、Gemini 4 Neon (High) 79.2%、Gemini 4 Carbon (High) 77.8%，页面当前选择 318 个模型中的 31 个，未注明运行或更新日期。Zapier 基准页 1.5.3 版（100 题乘 5 次试验，held-out 私有评测集，指标 pass^5）前五配置为：Gemini 4 Neon XHigh 71%、Gemini 4 Neon High 55%、Gemini 4 Neon Medium 45%、GPT-6.3 Astra XHigh 45%、GPT-6.3 Astra Max 45%，同样未注明日期。两表任务集与指标不同，不是同一口径的测量。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
-          "accessed": "2026-11-07"
+          "url": "https://zapier.com/benchmarks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "待核实仅指未注明的实验/榜更新时间，不影响精确转录的分数和分轨设置。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "AA既是本实现维护方，也是相对Zapier母项目的独立评测方；同一AA URL不算两份独立证据。另列Zapier README公开600题严格通过率，不当作AA657题或Zapier更难私有集的成绩。AA网页前三Objectives Completed另为94/94/93，不得替换77.8/77.6/77.5 headline。",
@@ -664,26 +599,34 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "AA 评测页列出的社交账号属于 Artificial Analysis：X（https://x.com/ArtificialAnlys）、LinkedIn、YouTube、小红书和 Discord。页面上没有 AutomationBench 单独的社交账号。Zapier 基准页未列社交账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.18934",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://zapier.com/benchmarks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "AA 评测页链接到 Artificial Analysis 网站的隐私政策（https://artificialanalysis.ai/privacy-policy）。该政策的运营主体为 Artificial Analysis, Inc.，最后更新于 2026 年 10 月 28 日，隐私问题联系邮箱为 hello@artificialanalysis.ai。政策正文未专门提及评测页面，提到“基准数据”的只有 MCP 服务器部分。Zapier 基准页未列隐私政策链接。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2604.18934",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/privacy-policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://zapier.com/benchmarks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -726,14 +669,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方材料还有三类：Artificial Analysis 方法论页中的 AutomationBench-AA 一节，说明评分规则、guardrail 与运行轮数上限，为网页而非论文原文；Zapier 母项目 README，说明公开集的版本与题量；以及 arXiv 上的 HTML 全文。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.18934",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -758,6 +708,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

@@ -252,23 +252,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org/research/bixbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -407,23 +410,17 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "智能体在 Jupyter notebook 环境中编写并执行 Python、R 和 Bash 代码。论文称分析员可以使用 Python、R 或 bash 命令，notebook 单元格默认为 Python，R 与 bash 通过魔术命令启用。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "difficulty": {
       "value": "计算生物学开放分析任务；论文Table 1所列专家轨迹平均耗时4.2小时、平均106行代码，仅为样本描述，不是易中难标签或所有模型固定预算。",
@@ -521,23 +518,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2608.25286v1",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org/research/bixbench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -575,23 +572,17 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文未声明该基准是否已经饱和。论文称 BixBench 对现有前沿模型极具挑战性，并把低分视为当前大模型能力的根本不足。摘要页写前沿模型开放回答准确率约为17%，HTML 版本写为21%。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "contamination_and_issues": {
       "value": "三类差异均须保留：arXiv摘要仍称近300问/17%；v3正文称205问、61 capsules及开放答21%；README称60 notebooks。HF明确v1.5改写了不充分题干，历史分数不能跨版本无条件比较。",
@@ -615,23 +606,29 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文、GitHub README、HF 数据卡与 FutureHouse 研究页均未列出由本基准派生的版本或分支。arXiv 2608.25286 题为“BixBench3”，作者包括 Samuel G. Rodriques、Andrew D. White 和 Jon M. Laurent，但该页未提及 arXiv 2503.00096，也未说明两者的关系。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/BixBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org/research/bixbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -662,23 +659,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 llm-stats.com 有一个 BixBench 页面，最近更新为 2026-12-15，目前只列出 1 个模型：OpenAI 的 GPT-5.5，得分 0.805，标注为自报且未经验证。页面未说明该分数对应开放回答还是选择题，也未说明结果来源。CodeSOTA 的 BixBench 页面目前没有任何结果条目。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/bixbench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "url": "https://www.codesota.com/benchmark/bixbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -755,23 +746,29 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未列出该基准专属的社交账号。论文与 README 中没有社交账号，HF 页面上的 Discord、论坛、GitHub 和博客等链接是站点通用导航，不属于该数据集。FutureHouse 官网与 BixBench 研究页列出的机构账号为 X（https://x.com/futurehousesf）和 LinkedIn（https://www.linkedin.com/company/futurehouse/）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2503.00096",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://arxiv.org/html/2503.00096v3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/BixBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.futurehouse.org/research/bixbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -826,11 +823,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文 HTML 版附录 A 含若干附加图表，页面页脚标注的许可为 CC BY-SA 4.0。GitHub README 列出评测脚本 scripts/run_zeroshot.sh 与 scripts/run_agentic.sh，轨迹生成与后处理脚本 bixbench/generate_trajectories.py 与 bixbench/postprocessing.py，以及 YAML 运行配置，如 bixbench/run_configuration/v1.5_paper_results.yaml。HF 数据卡中每行题目的 data_folder 字段指向形如 CapsuleFolder-<uuid>.zip 的数据胶囊压缩包。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2503.00096v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/BixBench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -857,6 +862,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

@@ -193,18 +193,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gradient-dynamics.com",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "James Sadler、Rotimi Alabi、Kotub Uddin（共3位作者；通讯作者为 James Sadler）",
@@ -220,18 +224,17 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "数据集归 Gradient Dynamics 组织所有（Hugging Face 命名空间 GradientDynamics）。数据集卡在引用中将其列为作者，卡片未列出个人维护者。该组织页面列出的团队成员只有 James Sadler 一人。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/GradientDynamics",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "论文数据集说明写明由 Gradient Dynamics 创建并资助",
@@ -290,32 +293,26 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文未附作者简历。James Sadler 与 Rotimi Alabi 所在单位为伦敦的 Gradient Dynamics，Kotub Uddin 所在单位为伦敦的 AESC。论文第 3 节称，真值数据由 Gradient Dynamics 自有的设计与仿真软件生成。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "生成阶段设有门禁：题目须能由仅依赖题面的参考方法解出，须能挫败快捷捷径，并在结果与题族之间保持平衡，证据类题目在生成时即接受检查。仿真须收敛并通过质量、流量与能量平衡检查，不合格的运行被剔除而非修补。论文另用独立的 OpenFOAM 计算对 25 个工况做比对，误差均未超过各题容差，并以常数与随机基线做捷径审计。划分按几何进行，私有集用于检测污染。论文未提及领域专家逐题审核。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "仿真须收敛并通过质量、流量与能量平衡检查才成为答案。测试集设计在本发布前未公开。计分题清单及其 SHA-256 随发布提供。官方分数使用 1,000 次百分位自助法给出 95% 区间。",
@@ -398,18 +395,17 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文报告，十个前沿模型的宏观分数介于 0.36 至 0.71，其中 GPT-6 Astra 最高为 0.710，作者称没有模型接近上限。在 228 道计分题中，有 24 题十个模型均未答对，21 题十个模型均答对。包络类任务对每个模型都是最容易的一族。数据集卡称 v0.1 的难度字段未设置。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "测试集为官方基准划分并冻结；训练与验证用于微调，来自未进入评测划分的设计。计分使用测试集中固定的 228 题，全部 272 题的分数不是官方基准分。",
@@ -453,18 +449,17 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "系统提示以“你是一名经验丰富的热工工程师”开头（附录 B）。单轮题要求返回指定字段的 JSON 对象，评测程序解析回复中最后一个 JSON 对象；证据类题为多轮循环，每轮一次 JSON 工具调用，可用 get_run_result 揭示存档运行，最多三次，并以 submit 提交，至多八轮。API 模型每题作答一次，采用高推理强度，回复上限为 128,000 词元（DeepSeek V4.1 Flash 与 Muse Spark 1.3 为 131,072 词元）。Qwen3.5-9B 自部署并开启思考，温度 0.6，top-p 0.95，top-k 20，回复上限 65,536 词元，每题作答四次，超出上限被截断的回复计 0 分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
       "value": "https://huggingface.co/datasets/GradientDynamics/EJBench （发布含 eval/ 评测程序与 leaderboard/）",
@@ -480,31 +475,34 @@
       ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "每次运行都记录推理强度、是否开启思考以及题集哈希，因此不同题集的分数不会混用。榜单使用固定的 228 道计分题，对全部 272 题计分的结果不是官方基准分；提交须用发布的评测程序回答全部计分题，并报告所用设置。不同厂商的推理强度含义不同，置信区间只反映题目选择的不确定性，不反映重复运行的波动。训练与验证使用较易的格式，与测试集不可比；Qwen 的两行成绩为四次运行的平均。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gradient-dynamics.com",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -561,18 +559,17 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文称 v0.1 为该基准的第一套件。训练与验证划分可能随仿真完成而重建，数据集另提供合并文件 train_val.csv 供微调。作者用训练题对 Qwen3.5-9B 做 LoRA 与强化学习所得的模型属于模型，不是基准。另有一套以同样方式构建、未发布的私有留出集，新测试抽样将以新版本发布。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.21707",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -658,46 +655,57 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "数据集卡未链接 GitHub 仓库或议题跟踪器，评测程序随数据集仓库一同发布。讨论在 Hugging Face 数据集页的 Discussions 标签页进行，目前页面只有通用欢迎页，没有 EJBench 相关话题。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench/discussions",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/GradientDynamics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gradient-dynamics.com",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21707",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/GradientDynamics/EJBench",
-          "accessed": "2026-11-19"
+          "url": "https://huggingface.co/GradientDynamics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gradient-dynamics.com",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -786,6 +794,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

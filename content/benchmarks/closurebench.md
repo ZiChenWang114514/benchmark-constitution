@@ -48,9 +48,9 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (访问 2026-12-15)
 
 **论文题名**：ClosureBench: A Benchmark for Reasoning under Closure Assumptions
 
@@ -62,21 +62,21 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) (访问 2026-12-15)
 
 **作者**：Francesco Belardinelli、Flavio Corradini、Matteo Leonesi；通讯作者 Matteo Leonesi
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：论文没有维护方声明。GitHub 代码仓库属于账号 MatteoLeonesi，论文通讯作者为 Matteo Leonesi；Hugging Face 数据集属于账号 ML0037，数据集卡片未写明维护方。
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -128,9 +128,9 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文和 GitHub 仓库没有给出整体难度等级。论文称局部封闭世界假设（LCWA）是最难的设置，因为模型只需对声明为完备的谓词执行封闭。摘要指出，总体准确率可能掩盖封闭错误，且 LCWA 下会出现较大差异。在 ClosureShift 扩展中，较难的是约定收窄之后仍能保持正确判断。
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文指出，面向未来的模型选择或宜使用留出测试划分；当前报告的基础与Ask/Act结果覆盖全部960题
 
@@ -160,9 +160,9 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本；与已获取的GitHub仓库及Hugging Face数据集卡片一致
 
@@ -180,9 +180,9 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
 **结果快照**：论文报告（温度为0、三次运行）：Llama Maverick 总体准确率99.86%±0.06%、封闭切换99.59%±0.18%、核心切换99.31%±0.30%；Mistral Medium 总体95.59%±0.37%，但局部封闭世界闭合范围准确率仅56.95%±2.17%；DeepSeek Pro 总体93.61%±0.21%，核心切换77.43%±0.30%；Llama Scout 总体71.18%±0.53%，核心切换18.23%±1.04%。在Ask/Act中，Llama Maverick动作准确率为100.00%，Llama Scout过度询问为45.60%±2.01%。这些数字均为作者自测
 
@@ -216,13 +216,13 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@ ClosureBench 用960个英语实例考查模型能否在开放世界、封闭世�
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 10 个字段。

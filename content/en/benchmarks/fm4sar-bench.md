@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.27158v1 (2026-11-20)
+**Paper version**：arXiv:2611.27158v1（2026-11-20）
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
@@ -62,11 +62,11 @@ Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：The title page lists a single affiliation, the College of Electronic Science and Technology at National University of Defense Technology in Changsha, China. No other partner institutions are listed.
 
-Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27158v1) (accessed 2026-12-15)
 
-**Authors**：Mingyao Chen, Yongxiang Liu, Tianpeng Liu, Yuchen Yong, Jie Zhou, Zhenhao Yang, Pinyi Huang, Weijie Li, Jiehua Zhang, Bowen Peng, Zhimao Peng, Zhiyuan Zhang, Li Liu
+**Authors**：Mingyao Chen、Yongxiang Liu、Tianpeng Liu、Yuchen Yong、Jie Zhou、Zhenhao Yang、Pinyi Huang、Weijie Li、Jiehua Zhang、Bowen Peng、Zhimao Peng、Zhiyuan Zhang、Li Liu
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27158v1) (accessed 2026-12-15)
 
 **Latest data version**：FM4SAR-Bench 1.0, as described in paper v1
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：The arXiv abstract page lists two further files: a TeX source archive at https://arxiv.org/src/2611.27158 and an experimental HTML version at https://arxiv.org/html/2611.27158v3.
 
-Sources: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27158) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 2 fields from the official release pages.

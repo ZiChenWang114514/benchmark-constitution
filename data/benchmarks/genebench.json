@@ -462,11 +462,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-genebench-pro/",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/LICENSE",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -710,37 +718,47 @@
       "note": "仅收原论文公开的通讯作者邮箱，不推断其他私人联系方式。"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "数据集页面的 Community 标签下有 3 条讨论，这是目前唯一显示的反馈渠道。README 与 LICENSE 没有说明问题报告或技术支持的方式，也没有列出 GeneBench 专属的 GitHub 代码仓库或问题追踪页。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/LICENSE",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "发布页页脚列出的社交账号均为 OpenAI 官方账号：X（https://x.com/OpenAI）、YouTube（https://www.youtube.com/OpenAI）、LinkedIn（https://www.linkedin.com/company/openai）、GitHub（https://github.com/openai）、Instagram（https://www.instagram.com/openai/）、TikTok（https://www.tiktok.com/@openai）和 Discord（https://discord.gg/openai）。页面上未见 GeneBench 专属账号。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-genebench-pro/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "GeneBench 相关页面上没有专门的隐私政策。Pro 发布页页脚的“Privacy Policy”链接指向 OpenAI 全站政策，路径为 /policies/privacy-policy/，另有“Security & Privacy”（/security-and-privacy/）和“Other Policies”（/policies/）两个相关链接。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-genebench-pro/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -825,6 +843,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

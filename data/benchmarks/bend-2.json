@@ -389,22 +389,17 @@
       ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "论文未描述外部同行评审、独立验证或标注复核流程。作者声明已审阅 AI 辅助工作的内容，并对最终稿件负责。提交成绩的审核由维护者负责：接受提交之前，维护者会复核模型设置，并依据已保存的预测重新计算分数。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.03806",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2611.03806",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/machinelearninglifescience/BEND2",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yhsure/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "按基因、调控元件、位点或序列家族分组划分评测集；以重复测量构建实验参照；对生物学单元做块自助法估计置信区间",
@@ -634,19 +629,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.03806",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2611.03806",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/machinelearninglifescience/BEND2",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://huggingface.co/datasets/yhsure/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -772,22 +763,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.03806",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2611.03806",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/machinelearninglifescience/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/yhsure/BEND2",
-          "accessed": "2026-11-10"
+          "url": "https://machinelearninglifescience.github.io/BEND2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表1：剪接效应 Spearman，AlphaGenome 线性头0.650、SpliceAI 0.674、NTv3 650M 后训练0.564；组织识别准确率 AlphaGenome 原生输出68.6%，实验参照99.0%",
@@ -860,40 +851,44 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.03806",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2611.03806",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/machinelearninglifescience/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://machinelearninglifescience.github.io/BEND2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yhsure/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.03806",
-          "accessed": "2026-11-10"
+          "url": "https://github.com/machinelearninglifescience/BEND2",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/machinelearninglifescience/BEND2",
-          "accessed": "2026-11-10"
+          "url": "https://machinelearninglifescience.github.io/BEND2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/yhsure/BEND2",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -990,6 +985,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

@@ -105,15 +105,30 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
@@ -154,15 +169,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -188,15 +214,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -300,14 +337,17 @@
       ]
     },
     "languages": {
-      "value": "公开子集题目与回答/评分提示为英语；私有题库完整语种声明待核实。",
+      "value": "论文正文称，题目目前全部为英语，题源多来自美国、英国及其他英语国家。这一表述出自 v1 论文，v1.1 数据卡与 README 未单独声明语种。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "v1.1 删除饱和题；分数降低可以来自题库变化，不能直接断言模型退步。",
@@ -378,11 +418,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2511.13029",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -575,117 +631,27 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/aa-omniscience/review",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "原值与官方榜完全相同，已纠正；不把AA自评标成独立复评。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Gemini 4 Carbon (High)",
-          "score": 54,
-          "metric": "100×(correct−incorrect)/total",
-          "track": "v1.1 Net Score",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 48,
-          "metric": "100×(correct−incorrect)/total",
-          "track": "v1.1 Net Score",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 4 Carbon (Medium)",
-          "score": 47,
-          "metric": "100×(correct−incorrect)/total",
-          "track": "v1.1 Net Score",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 1,
-          "model": "Claude Fable 5.1 (Max, Default Fallback)",
-          "score": 68,
-          "metric": "正确率 (%)",
-          "track": "v1.1 Accuracy",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
-          "score": 67,
-          "metric": "正确率 (%)",
-          "track": "v1.1 Accuracy",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-          "score": 66,
-          "metric": "正确率 (%)",
-          "track": "v1.1 Accuracy",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 1,
-          "model": "Gemini 4 Carbon (Medium)",
-          "score": 4,
-          "metric": "官网幻觉率 (%)；越低越好",
-          "track": "v1.1 Hallucination Rate",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 1,
-          "model": "Gemini 4 Argon (High)",
-          "score": 4,
-          "metric": "官网幻觉率 (%)；越低越好",
-          "track": "v1.1 Hallucination Rate",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 4 Carbon (High)",
-          "score": 11,
-          "metric": "官网幻觉率 (%)；越低越好",
-          "track": "v1.1 Hallucination Rate",
-          "source_url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        }
-      ],
+      "value": "2026-12-15 打开官方页面时所见的快照，页面未给出更新日期。Net Score 前三为 Claude Fable 5.2 (Max, Default Fallback) 67、Claude Fable 5.2 (Xhigh, Default Fallback) 65、Claude Fable 5.2 (High, Default Fallback) 64。Accuracy 前三为同样三个配置，依次为 79%、78%、77%。幻觉率最低的三项为 Gemini 4 Carbon (Medium) 4%、Gemini 4 Argon (High) 4%、LFM3-1.7B 8%。三个指标分赛道排列，不能混排。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "保留原网页显示整数精度；整体更新时间及各模型运行时间待核实；三指标分轨不能混排。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "当前快照来源：https://artificialanalysis.ai/evaluations/omniscience。保留模型配置原名。整体更新时间与各模型实际运行日期待核实。",
@@ -722,15 +688,17 @@
       "note": "论文首页公开科研通讯地址。"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官方未公开代码仓库，因此没有 GitHub Issues 入口。数据卡指定的问题与讨论入口是 Hugging Face 数据集页面的 Community 标签，访问时显示 3 个讨论。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations/omniscience",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "official_social": {
       "value": [
@@ -793,11 +761,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "数据集页面另有 Data Studio 预览和 Files 文件页，并附三张图：Omniscience_Index_Question_Breakdown.png、Omniscience_v1_vs_v1_1.png、Omniscience_v1_1_Public_vs_Private.png。回答提示 OMNISCIENCE_ANSWER_PROMPT 与判分模板 OMNISCIENCE_GRADER_TEMPLATE 直接印在数据卡中。公开子集的数据文件为 AA-Omniscience_dataset_public.csv。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Omniscience-Public-v1.1/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -842,6 +814,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

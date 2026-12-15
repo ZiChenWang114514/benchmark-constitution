@@ -185,15 +185,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.01848",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.01848",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/paperbench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -376,11 +387,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2504.01848",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.01848",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/paperbench/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -472,15 +495,21 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 llm-stats.com 与 BenchLM 各有一页 PaperBench 排行榜：https://llm-stats.com/benchmarks/paperbench 列出 4 个模型，https://benchlm.ai/benchmarks/paperbench 列出 2 个模型。两站展示的都是厂商自报成绩，llm-stats 页面标注为未经核实，因此不是同口径复跑结果。BenchLM 页面称，Qwen3.8 Max 的 93.0% 由阿里巴巴自行运行，采用 BasicAgent 设置的 Code-Dev 模式，以 Claude Opus 4.6 为裁判，取三次各至多 12 小时运行的平均值，与官方完整 PaperBench 不可直接比较。",
       "sources": [
         {
-          "url": "https://openai.com/index/paperbench/",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/paperbench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchlm.ai/benchmarks/paperbench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -667,15 +696,21 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "PaperBench 本身没有独立的社交账号，论文与 GitHub README 均未列出社交账号。发布页页脚列出的是 OpenAI 公司层面的账号：X https://x.com/OpenAI，YouTube https://www.youtube.com/OpenAI，LinkedIn https://www.linkedin.com/company/openai，GitHub https://github.com/openai，Instagram https://www.instagram.com/openai/，TikTok https://www.tiktok.com/@openai，Discord https://discord.gg/openai。这些链接位于全站页脚，不是本文专属。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2504.01848",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/paperbench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2504.01848",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -727,14 +762,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方材料还有以下几处。arXiv HTML 方法页（https://arxiv.org/html/2504.01848）不是原始 PDF，附录 A 到 I 分别涵盖论文选择、rubric 与 addendum 制作、SimpleJudge 与 Monitor 实现、Agent 实现、JudgeEval 和完整结果，论文中描述的各篇 addendum 未包含在内。OpenAI 发布页为 https://openai.com/index/paperbench/。GitHub 项目 README（https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md）指向 data/papers 目录，其中每篇论文含 addendum.md、judge.addendum.md、rubric.json、blacklist.txt 和 config.yaml，并指向 JudgeEval 文档 paperbench/judge/judge_eval/README.md。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2504.01848",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/paperbench/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -759,6 +801,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

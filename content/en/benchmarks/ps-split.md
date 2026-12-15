@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
@@ -62,9 +62,9 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (accessed 2026-12-15)
 
 **Authors**：Christian Lange, Joakim Bruslund Haurum, Bingchen Zhao and Oisin Mac Aodha
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (accessed 2026-12-15)
 
 **Latest data version**：The version described on the Kaggle dataset pssplits/ps-splits and on the main branch of the GitHub repository
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: on PS-SPLIT-Small, methods reach a clustering accuracy of 0.78, against an oracle ceiling of about 0.93 to 0.94 that uses the true K*. Visual-only backbones cluster between about 0.65 and 0.77; under the Transformer K estimator, concatenating SINR and DINOv2 features is the strongest configuration, and SelEx plus SINR reaches clustering accuracy 0.78 and split-only accuracy 0.72. Tuning-based K estimation is weak on this benchmark and substantially overestimates total K. Results are author-reported
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/html/2611.24672) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [4](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/PS-SPLIT/PSSPLIT/issues
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://github.com/PS-SPLIT) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24672) [2](https://github.com/PS-SPLIT/PSSPLIT) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The repository also contains LICENSE (MIT for the code), THIRD_PARTY_NOTICES.md (licence notes for adapted third-party code), CITATION.cff (citation metadata) and croissant_rai.json (Croissant metadata with Responsible-AI fields). The dataset is downloaded from Kaggle.
 
-Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
+Sources: [1](https://github.com/PS-SPLIT/PSSPLIT) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff) [4](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/croissant_rai.json) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 6 fields from the official release pages.

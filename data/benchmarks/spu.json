@@ -923,27 +923,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-14",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.15049",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.15049.pdf",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://spu.unipat.ai/",
-          "accessed": "2026-11-14"
-        },
-        {
           "url": "https://github.com/UniPat-AI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/UnipatAI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.15049",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.15049",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1048,30 +1048,30 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.15049",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.15049.pdf",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://spu.unipat.ai/",
-          "accessed": "2026-11-14"
-        },
-        {
           "url": "https://github.com/UniPat-AI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/UnipatAI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UnipatAI/SPU/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.15049",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.15049",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1279,30 +1279,30 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.15049",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.15049.pdf",
-          "accessed": "2026-11-14"
-        },
-        {
-          "url": "https://spu.unipat.ai/",
-          "accessed": "2026-11-14"
-        },
-        {
           "url": "https://github.com/UniPat-AI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/SPU/blob/main/CONTRIBUTING.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/UnipatAI/SPU",
-          "accessed": "2026-11-14"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/SciencePredictionUniverse",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.15049",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1463,6 +1463,10 @@
       {
         "date": "2026-11-14",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

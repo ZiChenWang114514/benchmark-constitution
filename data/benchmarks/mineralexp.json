@@ -249,22 +249,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Bing Wang、Mingyang Wang、Yuanhang Mi、Yue Xu、Kaibo Su、Li'ang Xiao、Chunguo Wu、Changchun Li、Ximing Li、Kun-Feng Qiu、Bo Yang（共11位作者；Bing Wang 与 Mingyang Wang 为共同第一作者；通讯作者为 Changchun Li 与 Ximing Li）",
@@ -284,22 +284,13 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "仓库维护者为 GitHub 用户 wangbing1416。README 未给出联系邮箱等其他联系方式，只显示一个仓库报告链接。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "新一代人工智能国家科技重大专项 2026ZD0126104",
@@ -374,40 +365,34 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文称，案例由已发表的矿床文献构建，并由经济地质学与地球化学领域的专家审阅。论文未说明参与的专家或标注人员人数。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "大语言模型先起草结构化记录，再由人工核对，并经自动化模式校验检查完整性、标签一致性和来源可追溯性。领域专家独立审阅候选案例、重建输入并核对方案与任务的映射，维护者于 2026-10-27 确认数据集已经专家审阅。仓库未提供签署的审核报告，也未提供标注者一致性统计。仓库记录显示，G19-0161 的 O05 经专家反馈后由 S1 改为 M1；共排除 76 个案例（54 个输入不完整，22 个超出范围）；抽取的 1,928 条方案中 1,572 条保留为参考方案；完整的 353 篇文献存档仅保存在本地。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "url": "https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "参考标注经专家审核并需有源文献支持。项目页写明公开浏览器展示参考标注供检查，而评测请求只提供三个输入字段、共享分类体系和输出说明，不含出版元数据或参考答案。",
@@ -514,22 +499,17 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文称，当前智能体普遍“高召回、低精确率”，过度提出实验是主要失败模式。总体召回为 70.76% 至 91.56%，但最高总体 F1 仅为 63.84%；DeepSeek-V4.1-Flash 平均每个案例预测近 10 个实验，精确率约为 32%。保存过程（46 个案例）对过度提出实验的模型较难，宏平均 F1 始终低于微平均 F1。严格覆盖率为 22.65% 至 36.83%，部分覆盖率为 83.59% 至 93.51%。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "数据与代码在 GitHub 发布，项目页提供案例浏览器和 JSONL 下载入口。论文未另述隐藏测试划分。",
@@ -585,22 +565,17 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "智能体输入为假说、初始信息和可用条件，不含源文献元数据与标准标签。共享指令要求为 19 个类别各给出一条判断，选中的类别至少给出一个实验，每个实验包含 name、design、why_needed、expected_evidence、supports_hypothesis_if、weakens_hypothesis_if 和 limitations 七个字段，并避免默认选中全部类别。各框架保留其原生执行机制，并遵循统一的输出格式。Biomni 的采样温度为 0.7，补全预算为 8,192 至 32,768 个 token；ChemToolAgent 每个案例最多迭代 40 轮，格式校验失败时最多重试两次。论文未给出 OpenCode、OpenHands 及其他模型的温度与轮数。GPT 模型的推理设置为 reasoning_effort=medium，DeepSeek、Claude 与 Qwen3.8-27B 启用思考模式，其他模型的最大补全预算为 65,536 个 token。评判模型为 gpt-6-luna，reasoning_effort=medium，最大补全 12,000 个 token；覆盖评判不知道候选方案来自哪个模型，并按 1、0.5、0 三档评分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
       "value": "https://github.com/wangbing1416/MineralExp",
@@ -620,59 +595,61 @@
       ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "评判模型 gpt-6-luna 同时也是被评测的七个模型之一，尽管覆盖评判不知道候选方案来自哪个模型。各框架的温度、token 预算与迭代轮数并不一致；Table 4 只覆盖两个模型与四个框架，Figure 3 只覆盖四个模型且仅在 OpenCode 上运行。固定标签宏 F1 包含无正例的 S4，因此完美预测的总体得分为 18/19；官方另报告仅计入有正例标签的宏平均，二者不应混用。仓库中唯一保存的 gpt-6.1-sol 运行示例只有一个案例（G19-0002），不是全量分数，也不是排行榜成绩。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "url": "https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/wangbing1416/MineralExp",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "仓库 data/summary.json 记录的发布版本为 0.2.0，状态为“未上传的 GitHub 提交候选版”，可评测样本为 277 个（此前为 276 个），新增纳入的案例编号为 G19-0161。仓库目前只有一次提交（2026-11-02，提交信息为“Add files via upload”），未列出 Releases 或标签；论文在 arXiv 仅有 v1。",
       "sources": [
         {
+          "url": "https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/wangbing1416/MineralExp/commits/main",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": "arXiv 仅有 v1，首次提交日期为 2026-11-13。",
@@ -726,22 +703,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.17931",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -763,40 +740,40 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "均为论文作者自测，四个开源框架乘以七个模型。最高总体 F1 为 63.84%，由 GPT-6.1 Sol 搭配 OpenCode 取得；Claude Sonnet 5.5 在 OpenCode 上为 60.42%。这两类旗舰推理模型在全部四个框架上的 F1 都更高，例如在另一框架上分别为 60.73% 与 60.51%。总体召回范围为 70.76% 至 91.56%。",
@@ -869,40 +846,28 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
+          "url": "https://wangbing1416.github.io/projects/mineralexp",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.17931",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://github.com/wangbing1416/MineralExp",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://wangbing1416.github.io/projects/mineralexp",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1015,6 +980,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 13 个字段"
       }
     ],
     "sources": [

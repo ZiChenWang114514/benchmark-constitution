@@ -152,15 +152,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文v3未列出协作机构或合作方，正文也没有致谢段。早期版本v2的致谢段写明感谢OpenAI、Google Gemini、LLaVA、Qwen-VL、VILA、InternVL和MiniCPM在内的多家视觉语言模型开发团队提供早期测试与反馈，并感谢Google Gemini和Claude Anthropic提供API支持。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2409.02813v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.02813v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "authors": {
       "value": "Xiang Yue、Tianyu Zheng、Yuansheng Ni、Yubo Wang、Kai Zhang、Shengbang Tong、Yuxuan Sun、Botao Yu、Ge Zhang、Huan Sun、Yu Su、Wenhu Chen、Graham Neubig",
@@ -181,15 +183,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2409.02813",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.02813v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/MMMU-Benchmark/MMMU/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mmmu-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -392,14 +409,17 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://mmmu-benchmark.github.io/",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2409.02813v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.02813v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
+      ]
     },
     "latest_dataset_version": {
       "value": {
@@ -2385,15 +2405,29 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方主页只有一个Twitter链接，指向账号xiangyue96的一条推文，未列出MMMU团队自己的社交账号。GitHub组织页和Hugging Face组织页均未列社交账号，GitHub README与Hugging Face数据卡也没有社交链接。",
       "sources": [
         {
+          "url": "https://mmmu-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/MMMU-Benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/MMMU",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/MMMU-Benchmark/MMMU/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://huggingface.co/datasets/MMMU/MMMU_Pro",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "本档案只收录官方已公开项目渠道；原题版权遵循来源，团队承诺核实侵权反馈后移除样本。未把开源许可证解读为放弃原素材权利。",
@@ -2553,6 +2587,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

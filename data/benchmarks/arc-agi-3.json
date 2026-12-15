@@ -73,14 +73,25 @@
       ]
     },
     "license": {
-      "value": "ARC-AGI Toolkit软件MIT；不据此推断全部游戏内容或私有测试环境也为MIT，后者授权待核实。",
+      "value": "arcprize/arc-agi仓库中的工具包以MIT许可证发布。GitHub仓库README写明该项目采用MIT License，LICENSE文件为MIT License，版权年份为2026，版权人写作ARC Prize 2026 ARC Prize Foundation。官方测试政策页把ARC-AGI-1、ARC-AGI-2和ARC-AGI-3列为开源数据集，但未注明具体许可证。官方使用条款页没有为基准任务和数据集另行授予开源许可，其中授予的非独占、不可转让、可撤销许可仅用于访问网站并下载或打印内容，且限个人或内部非商业用途。",
       "sources": [
         {
+          "url": "https://github.com/arcprize/arc-agi",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/arcprize/arc-agi/blob/main/LICENSE",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/terms",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf",
@@ -139,15 +150,21 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方合作页在“Compute”类别下列出Lambda，并在“ARC-AGI Research Support”栏目中写明，与企业合作提供算力额度、模型访问、生产力工具和资助机会，但未点名具体公司。测试政策页称，测试方法与政策由一个独立学术小组审阅，成员为Todd Gureckis（纽约大学）、Melanie Mitchell（圣塔菲研究所）和Vishal Misra（哥伦比亚大学），该小组对基准方法起外部监督与验证作用，并对政策做高层审阅。论文v1在致谢部分感谢Surge AI早期支持初始环境构想的头脑风暴，第6.2节称杜克大学以受资助项目的形式参与，由一个小型研究团队牵头。",
       "sources": [
         {
-          "url": "https://arcprize.org/arc-agi/3",
-          "accessed": "2026-11-07"
+          "url": "https://arcprize.org/partners",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.24621v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": "ARC Prize Foundation；环境设计Hunter Henry，工程David Wexler/Derek Smith，基准设计François Chollet；完整开发名单见报告首页。",
@@ -172,15 +189,17 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "基金会自称是致力于通过长期AI基准推动开放科学进展的非营利组织，资金来自个人、基金会和AI实验室的捐助，并在捐助页公开所有捐助方。捐助页列出31项具名捐助，金额单位为美元（页面以$标注），页面未注明时间范围，依次为：Mike Knoop与François Chollet 1,100,000；Ndea 2,000,000；General Intuition 1,001,337；xAI 1,000,000；Y Combinator 500,000；Google 100,000；Tim Shi 100,000；Tyler Cowen 50,000；Dharmesh Shah 50,000；Schmidt Sciences 50,000；Kevin Novak 50,000；Andy Fang 50,000；Glaive AI 50,000；Cortical Ventures 25,000；Nous Research 25,000；Vercel 30,000；Amulya Vishwanath 30,000；Aaron Levie 25,000；Rob Frohwein 25,000；Christoph Janz 25,000；Zico Kolter 20,000；Bryan Helmig 15,000；Prime Intellect 10,000；Snorkel 10,000；Extropic 5,000；Logan Kilpatrick 5,000；Patrick McKenzie 5,000；Lenny Rachitsky 5,000；Shariq Hashme 5,000；Taras Bobrovytsky 3,000；Jeremy Jones 1,000。另有两笔匿名捐助，金额分别为50,000与2,500；a16z、Aston Motes和Laude Institute的金额未公开，页面称未公开的捐助均不超过50,000。测试政策页称，赞助方不获得私有或半私有评测数据的特殊访问权，现金或实物捐助不影响测试内容，赞助身份也不影响验证资格。",
       "sources": [
         {
-          "url": "https://arcprize.org/arc-agi/3",
-          "accessed": "2026-11-07"
+          "url": "https://arcprize.org/donate",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/policy",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "design_goals": {
@@ -368,11 +387,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arcprize.org/arc-agi/3",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/arcprize/arc-agi",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/arcprize/arc-agi/blob/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/terms",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -410,14 +441,17 @@
       ]
     },
     "paper_revision_history": {
-      "value": "官方PDF封面2026-04-22；不是arXiv论文，未见可核验的独立修订版本历史，待核实。",
+      "value": "与官方技术报告标题相同的arXiv论文（编号2603.24621）列有两个版本：v1于2026年3月24日21:58:16 UTC提交，v2于2026年4月17日09:35:41 UTC提交，页面列出的提交人为Francois Chollet。官方发布页只链接技术报告PDF，未给出版本号、修订日期或更新记录，因此官方材料没有说明哪一个arXiv版本与该PDF对应。",
       "sources": [
         {
-          "url": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2603.24621",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/arc-agi/3",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "saturation": {
       "value": "当前官方表：Standard最高62.7%，Provider Adapter最高99.9%；不同harness结论完全不同，不能单凭Adapter接近100%宣称一般智能已解决。",
@@ -479,15 +513,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜是Kaggle平台上的ARC Prize 2026 ARC-AGI-3竞赛排行榜，网址为https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard。官方发布页在“ARC-AGI-3 Competition”入口处链接到该排行榜，并显示横幅，写明ARC Prize 2026已经结束。该榜由Kaggle承载，不是arcprize.org上的官方Verified榜。",
       "sources": [
         {
           "url": "https://arcprize.org/arc-agi/3",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/leaderboard/community",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -584,15 +620,17 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官方条款页和测试政策页上公开列出的唯一邮箱是team@arcprize.org。条款页在协议、知识产权和联系我们三部分使用该地址，测试政策页将其列为反馈和验证咨询的联系方式。",
       "sources": [
         {
-          "url": "https://arcprize.org/arc-agi/3",
-          "accessed": "2026-11-07"
+          "url": "https://arcprize.org/terms",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arcprize.org/policy",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/arcprize/arc-agi/issues",
@@ -705,6 +743,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

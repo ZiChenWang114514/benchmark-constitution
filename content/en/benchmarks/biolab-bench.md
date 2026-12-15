@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2606.31763v2 (2026-07-02)
+**Paper version**：arXiv:2606.31763v2（2026-07-02）
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
@@ -32,19 +32,19 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**License**：Pending verification
+**License**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2606.31763v2) [2](https://arxiv.org/html/2606.31763) [3](https://www.genoria.ai/en) [4](https://github.com/genoria-ai-org) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2606.31763
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Code**：Not public
+**Code**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Dataset**：Not public
+**Dataset**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：The acknowledgments credit joint support from Shanghai Artificial Intelligence Laboratory and Genoria AI Technology Co., Ltd. The paper gives no grant numbers. The Simons Foundation, Simons Foundation International and Schmidt Sciences listed at the bottom of the arXiv page fund arXiv itself, not this work.
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2606.31763) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Decontamination**：Pending verification
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2606.31763) [2](https://arxiv.org/abs/2606.31763v2) (accessed 2026-12-15)
 
 ## Data format
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Official scripts**：Pending verification
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2606.31763v2) [2](https://arxiv.org/html/2606.31763) [3](https://github.com/genoria-ai-org) [4](https://www.genoria.ai/en) (accessed 2026-12-15)
 
 **Comparability note**：Figures come from the authors' paper and press release, not independent third-party reruns; the benchmark and system are released together.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2606.31763v2) [2](https://arxiv.org/html/2606.31763) [3](https://www.genoria.ai/en) [4](https://github.com/genoria-ai-org) (accessed 2026-12-15)
 
 **Latest data version**：Framework in arXiv:2606.31763v2; press release 2026-07-05.
 
@@ -176,9 +176,9 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Contamination and disputes**：Pending verification
+**Contamination and disputes**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2606.31763) [2](https://arxiv.org/abs/2606.31763v2) [3](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) (accessed 2026-12-15)
 
 **Related benchmarks**：Comparable benchmarks include AISLE, LAB-Bench, BioProBench, LabOPBench, and BenchBench-Protocol. Companion system is ProtoPilot.
 
@@ -190,11 +190,11 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Official board**：Not public
+**Official board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
@@ -208,19 +208,19 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 ## Contact
 
-**Public email**：jiangyankai@pjlab.org.cn; wangxiaosong@pjlab.org.cn; bailei@pjlab.org.cn; yangmeng@genoria.ai
+**Public email**：jiangyankai@pjlab.org.cn；wangxiaosong@pjlab.org.cn；bailei@pjlab.org.cn；yangmeng@genoria.ai
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Code discussion**：Not public
+**Code discussion**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
@@ -238,14 +238,14 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2606.31763; https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html
+**Other documents**：https://arxiv.org/abs/2606.31763；https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2609.30971v1 (2026-09-25)
+**Paper version**：arXiv:2609.30971v1（2026-09-25）
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Decontamination**：Pending verification
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://arxiv.org/html/2609.30971v1) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (accessed 2026-12-15)
 
 **Latest data version**：SciVLABench 300 certified tasks with arXiv:2609.30971v1.
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Paper revisions**：arXiv:2609.30971v1, 2026-09-25.
+**Paper revisions**：arXiv:2609.30971v1，2026-09-25。
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -176,9 +176,9 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Contamination and disputes**：Pending verification
+**Contamination and disputes**：Neither the paper nor the GitHub README discusses data contamination or decontamination. The paper reports 300 certified tasks, including 15 human-agent coordination tasks, while the GitHub README reports 305 certified tasks, including 49 human-agent coordination tasks, so the two counts do not match. In an audit of 100 task commands, 58% pass certification on the first attempt and 81% after automatic recovery; the paper says the remaining 19% fall outside the current automated recovery scope, and the README says each of the remaining tasks takes about 1 to 2 minutes of human correction. The README also states that the tasks implemented in the repository cover only a subset of the planned tasks, and that the task-by-task mapping between planning documents and code is still being curated.
 
-Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/html/2609.30971v1) [2](https://arxiv.org/html/2609.30971) [3](https://github.com/SciHorizon-elab/SciHorizon-elab) (accessed 2026-12-15)
 
 **Related benchmarks**：Comparable wet-lab or laboratory-agent benchmarks include AISLE, LabRobotBench, LAB-Bench, Gamow LabBench, and BioBasicsBench.
 
@@ -190,11 +190,11 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Official board**：Not public
+**Official board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -208,7 +208,7 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 ## Contact
 
-**Public email**：qinmaokai@buaa.edu.cn; chuanqin0426@gmail.com; zhangqi.fqz@gmail.com; liudianyu00@gmail.com; zhuhengshu@gmail.com
+**Public email**：qinmaokai@buaa.edu.cn；chuanqin0426@gmail.com；zhangqi.fqz@gmail.com；liudianyu00@gmail.com；zhuhengshu@gmail.com
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -216,11 +216,11 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -238,7 +238,7 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 3 fields from the official release pages.

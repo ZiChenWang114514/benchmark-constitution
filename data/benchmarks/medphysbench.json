@@ -505,15 +505,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.05340",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/onusrat/medphysbench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://app.primeintellect.ai/dashboard/environments/omar/medphysbench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -598,18 +602,22 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.05340",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/onusrat/medphysbench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://app.primeintellect.ai/dashboard/environments/omar/medphysbench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
       "value": "待核实",
@@ -680,32 +688,28 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.05340",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/onusrat/medphysbench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.05340",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://github.com/onusrat/medphysbench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -755,18 +759,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 页面另提供 TeX 源文件和附属文件 llms.txt。代码仓库中有 paper 目录，收录论文 v1 至 v9 各修订版及其更新日志；release 目录中的 commitments.json 记录测试题标识、参数哈希与软件包的 SHA-256 承诺，targeted_test 目录存放定向测试的提示、回答与评分；paper/generated_v2/outcomes_test.jsonl 为按哈希编号的测试逐题结果。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.05340",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/onusrat/medphysbench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -791,6 +794,10 @@
       {
         "date": "2026-11-11",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

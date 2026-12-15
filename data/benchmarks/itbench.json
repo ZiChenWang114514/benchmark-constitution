@@ -205,15 +205,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.05352",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2502.05352",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/itbench-hub/ITBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/itbench-aa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -359,15 +370,21 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "论文未说明场景与提示所用的自然语言，也未给出基准实现所用的编程语言。论文写明，智能体用自然语言调用工具与环境交互，并可依据自然语言规格生成 Kyverno 或 OPA Rego 策略即代码，自然语言也会被转换为可执行的 kubectl 命令。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.05352",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2502.05352",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/itbench-hub/ITBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "difficulty": {
       "value": "原始按故障传播链、操作步骤与技术多样性设Easy/Medium/Hard，不用通用代码题难度代替。",
@@ -489,15 +506,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.05352",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2502.05352",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itbench-hub/ITBench",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/itbench-aa",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -606,114 +631,21 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "GPT-5.6 Sol (Max)",
-          "score": "56.2",
-          "metric": "Average precision at full recall (%)",
-          "track": "AA独立59场景，静态根因分析",
-          "source_url": "https://artificialanalysis.ai/evaluations/itbench-aa",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "Step 5 Preview",
-          "score": "55.6",
-          "metric": "Average precision at full recall (%)",
-          "track": "AA独立59场景，静态根因分析",
-          "source_url": "https://artificialanalysis.ai/evaluations/itbench-aa",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 3.8 Flash (High)",
-          "score": "52.5",
-          "metric": "Average precision at full recall (%)",
-          "track": "AA独立59场景，静态根因分析",
-          "source_url": "https://artificialanalysis.ai/evaluations/itbench-aa",
-          "source_date": "待核实（页面快照）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "ITBench-SRE-Agent-GPT-4o",
-          "score": "25.00",
-          "metric": "% Resolved",
-          "track": "原始SRE Single Trial / 16 incidents",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_SRE.md",
-          "source_update_label": "02/05/2025 18:06:54（原文无明确时区及日月格式，保留原标签，不擅自转日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "ITBench-SRE-Agent-LLama-3-3-70B",
-          "score": "12.50",
-          "metric": "% Resolved",
-          "track": "原始SRE Single Trial / 16 incidents",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_SRE.md",
-          "source_update_label": "02/05/2025 18:06:54（原文无明确时区及日月格式，保留原标签，不擅自转日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "ITBench-SRE-Agent-Granite-3-2",
-          "score": "0.00",
-          "metric": "% Resolved",
-          "track": "原始SRE Single Trial / 16 incidents",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_SRE.md",
-          "source_update_label": "02/05/2025 18:06:54（原文无明确时区及日月格式，保留原标签，不擅自转日期）",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 1,
-          "model": "ITBench-SRE-Agent-GPT-4o",
-          "score": "24.79",
-          "metric": "% Resolved",
-          "track": "原始SRE Multiple Trials / 162 incidents",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_SRE.md",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": null,
-          "model": "ciso-agent-expert-rhel9-opa",
-          "score": "0.30",
-          "metric": "Average benchmark score (0–1)",
-          "track": "原始CISO / 各自场景类别",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_CISO.md",
-          "scenario_category": "Gen-CIS-b-RHEL9-Ansible-OPA",
-          "passed": 3,
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": null,
-          "model": "pre-release-agent-2025-0428",
-          "score": "0.20",
-          "metric": "Average benchmark score (0–1)",
-          "track": "原始CISO / 各自场景类别",
-          "source_url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_CISO.md",
-          "scenario_category": "Gen-CIS-b-K8s-Kyverno",
-          "passed": 2,
-          "snapshot_date": "2026-11-08"
-        }
-      ],
+      "value": "结果快照采集于2026-11-08，各轨口径不同，不混排。第三方榜为 Artificial Analysis 的 ITBench-AA（59 个任务，静态根因分析，指标为 Average precision at full recall 百分比；图表覆盖 46 个模型中的 27 个），前三名为 GPT-5.6 Sol (Max) 56.2、Step 5 Preview 55.6、Gemini 3.8 Flash (High) 52.5。官方 SRE 榜的单次轨（16 个事件，% Resolved）为 ITBench-SRE-Agent-GPT-4o 25.00、ITBench-SRE-Agent-LLama-3-3-70B 12.50、ITBench-SRE-Agent-Granite-3-2 0.00；多次轨（162 个事件，有限开放）为 ITBench-SRE-Agent-GPT-4o 24.79。官方 CISO 榜按场景类别给出平均基准分（0 到 1），ciso-agent-expert-rhel9-opa 为 0.30（通过 3 个场景），pre-release-agent-2025-0428 为 0.20（通过 2 个场景）；SRE 与 CISO 榜的更新标签为 02/05/2025 18:06:54，时区与日月格式均未标注，因此不能确定其为运行日期。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/itbench-aa",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_SRE.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/itbench-hub/ITBench/blob/main/LEADERBOARD_CISO.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "原项目SRE操作环境单次与多次轨、AA静态根因轨分开。README现已有SRE/CISO榜，修正此前只链接AA为官方榜的做法；原榜更新时间标签不明时区/日月格式，不把它当运行日。",
@@ -767,15 +699,26 @@
       "note": "官方README列明的社区讨论入口。"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2502.05352",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2502.05352",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/itbench-hub/ITBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/itbench-aa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -852,6 +795,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

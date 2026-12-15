@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30061v1 (2026-11-23)
+**Paper version**：arXiv:2611.30061v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Dataset**：The benchmark is built on the existing THINGS-EEG2 data; a separate release URL for this protocol is unverified
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Paper title**：EVD-Bench: A Comprehensive Benchmark for EEG-to-Image Decoding
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
+
+**Authors**：Kieren Yu、Qian Zhang、Ziyang Liu、Chang Huang、Jintai Chen、Kaishun Wu
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Authors**：Kieren Yu, Qian Zhang, Ziyang Liu, Chang Huang, Jintai Chen, Kaishun Wu
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
-
-**Maintainer**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Funders**：Unverified
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Comparability note**：The same accuracy in different papers may correspond to different participant-access regimes, trial averaging or visual targets. Unlabeled target calibration is reported separately from strict leave-one-subject-out. The present benchmark is offline retrieval on ten participants
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Latest data version**：The paper v1 protocol on THINGS-EEG2
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports a within-subject mean Top-1 of 58.65% ± 4.91 for Visual Blur, ahead of ATS at 34.92% and AlignVis at 34.73%. AlignVis reaches 45.17% under joint-subject training and ranks first among the 13 methods by mean joint Top-1. Strict leave-one-subject-out is much lower: Visual Blur 12.91%, ATS 10.49%, Brain-HIVE 10.21% and UBP 9.57%. These figures are the authors' reproductions or evaluations under the unified protocol
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/html/2611.30061) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv abstract page also lists an HTML full text (arxiv.org/html/2611.30061v1) and a TeX source file (arxiv.org/src/2611.30061).
 
-Sources: [1](https://arxiv.org/abs/2611.30061) [2](https://arxiv.org/pdf/2611.30061) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30061) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 13 fields from the official release pages.

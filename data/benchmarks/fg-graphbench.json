@@ -125,46 +125,62 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=FG-GraphBench&type=repositories",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=FiGRA&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=FG-GraphBench&type=repositories",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/papers/2611.25408",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs",
@@ -221,32 +237,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -465,18 +481,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/search?q=FG-GraphBench&type=repositories",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "场景图由自动流程扩充后再经抽样人工核验，质量指标针对新引入节点与边，并不等于全图无错误。移除不同比例的节点会降低问答准确率，例如论文称总体准确率可由59.59%降至53.09%",
@@ -494,15 +510,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=FG-GraphBench&type=repositories",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/search?q=FiGRA&type=repositories",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -587,32 +611,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告FiGRA在FG-QA上总体准确率为59.59%，并在全部四类问题上取得最高准确率；去掉部分场景图节点后，准确率可降至53.09%。作者还称FG-GraphBench在四个多模态大模型上均取得最高的实体准确率与CAPTURE分数。这些数字均为作者自测。完整分模型对照表的逐行数字以论文表格为准，未在此全部转写",
@@ -656,46 +680,50 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/search?q=FG-GraphBench&type=repositories",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/search?q=FiGRA&type=repositories",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -753,18 +781,18 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.25408",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.25408",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.25408v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -785,6 +813,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

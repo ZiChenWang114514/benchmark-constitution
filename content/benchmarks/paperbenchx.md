@@ -42,7 +42,7 @@
 
 **官方代码**：https://github.com/UniPat-AI/PaperBenchX
 
-来源: [1](https://arxiv.org/abs/2610.39744)；[2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
+来源: [1](https://arxiv.org/abs/2610.39744) [2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
 
 **数据地址**：https://github.com/UniPat-AI/PaperBenchX
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**协作机构**：待核实
+**协作机构**：论文署名单位为UniPat AI与北京大学。17位作者中，14位署UniPat AI，Baobao Chang、Lin Chang和Jianjun Wu三位顾问署北京大学。论文未列出其他协作机构。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 **作者**：Ruoyu Wu; Zengji Tu; Aolong Sun; Tianyi Ma; Junren Li; Xinbo Xu; Li Fu; Ziyan Zhang; Pinrui Huang; Xiaochen Wang; Chengda Wu; Yutao Zhou; Jianjun Wu; Lin Chang; Baobao Chang; Liang Chen; Kuan Li
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,13 +94,13 @@
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**出题人背景**：待核实
+**出题人背景**：每个任务由一名领域专家从论文中选定主张、确定范围并完成构建。论文称构建与校验共需超过1000小时的博士水平专家工作。论文未说明这些专家的学位、职称或其他资质。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：构建分两阶段：领域专家选定论文主张、确定范围、配置环境、编写公开任务说明并实现私有参考流程；随后编写评分量规，在干净容器中重跑参考流程，并用成功、部分成功和无效的流程做校准评分。两位独立领域专家审核科学范围、公平性、可复现性、证据要求和评分。范围、环境或参考流程不合格的任务回到第一阶段重建，评分或评测器问题退回量规构建，只有通过全部流程的任务才会冻结。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 **质量控制**：提交的流程会在干净环境中从头重放，只对重新生成的证据按专家标准计分。
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文和项目博客没有给出任务级难度等级。领域难度定义为100减去跨模型平均部分分，见论文图5。全部93个任务共3168条可评分条目，每题中位数为38条；智能体运行时限中位数为7小时。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文公开每个研究方向的一个代表性任务，共十二个；其中九个带可再分发环境，三个依赖商业许可软件，只公开任务说明和评分细节。
 
@@ -152,7 +152,7 @@
 
 **官方评测脚本**：https://github.com/UniPat-AI/PaperBenchX
 
-来源: [1](https://arxiv.org/abs/2610.39744)；[2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
+来源: [1](https://arxiv.org/abs/2610.39744) [2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
 
 **可比性说明**：摘要中的14%与正文中的13个任务都来自同一篇论文的自报实验。
 
@@ -160,29 +160,29 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-08
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 **最新数据版本**：论文所述的十二任务公开包，仓库为UniPat-AI/PaperBenchX。
 
-来源: [1](https://arxiv.org/abs/2610.39744)；[2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
+来源: [1](https://arxiv.org/abs/2610.39744) [2](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
 
 **论文修订**：本次只核到2026-10-29提交的版本。
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**饱和情况**：待核实
+**饱和情况**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**污染与争议**：待核实
+**污染与争议**：论文与README称，除12个公开代表任务外，其余81个任务作为受控访问的隐藏评测集保留，以降低测试集污染。私有参考流程、参考产物和评分容差不提供给智能体，回归检查中也包含提示注入用例。3个依赖商用软件的公开任务需自备许可证才能运行（README指明为HFSS）。README提醒，12个演示任务上的结果不能代表81个受限任务。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
 
-**官方榜**：待核实
+**官方榜**：官方榜单位于 https://unipat.ai/blog/PaperBenchX 页面的第05节“Leaderboard”，展示十个智能体配置在93个任务上的完全复现分与部分分，并附阶段与研究方向视图。该节没有独立页面，内容为动态加载。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://arxiv.org/html/2610.39744v1) [2](https://github.com/UniPat-AI/PaperBenchX) [3](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 **结果快照**：论文摘要称，最佳配置在90%阈值下只完全复现14%的任务，平均量规分介于27.53%与59.08%。
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：paperbenchx@unipat.ai，项目博客贡献者部分写明用于PaperBenchX后续合作；contact@unipat.ai，见站点页脚。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://unipat.ai/blog/PaperBenchX) [2](https://unipat.ai/) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/UniPat-AI/PaperBenchX
 
 来源: [1](https://github.com/UniPat-AI/PaperBenchX) (访问 2026-11-08)
 
-**官方社交账号**：待核实
+**官方社交账号**：X账号 @UniPat_AI，链接为 https://x.com/UniPat_AI。
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://unipat.ai/) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2610.39744) (访问 2026-11-08)
+来源: [1](https://unipat.ai/) [2](https://unipat.ai/blog/PaperBenchX) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-08：初次收录。
+2026-11-08：最近复核；2026-12-15：按官方发布页补全 15 个字段。

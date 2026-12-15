@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25582v1 (2026-11-19)
+**Paper version**：arXiv:2611.25582v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper, the GitHub README and the project homepage do not name a maintainer. The repository sits under the GitHub account ZhanGHanG9991, which the pages do not describe as a maintainer. The paper's author block lists email addresses, but no maintenance role is assigned.
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper and the data card give no difficulty ratings or calibration for the tasks. The related settings they do report are: HotpotQA uses hard-level questions, MuSiQue questions combine two to four connected single-hop questions, and CWQ questions need up to four hops.
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md) (accessed 2026-12-15)
 
 **Public and hidden split**：Agents may iterate on the training or development data supplied with each task, and final scores come from hidden test questions; the five held-out answering models are used only for final evaluation
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/html/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, consistent with the fetched GitHub repository
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper ranks systems by the nine-task average over five held-out answering models: GPT-6.1 Sol with Codex CLI scores 56.08 and is best on seven tasks; GPT-6 Sol with Codex CLI scores 54.10; the reference RAG system scores 46.42; composite Human-SOTA scores 44.43; naive BM25 scores 36.66 and closed-book 25.30. Starting from a human-designed system on seven tasks, GPT-6.1 Sol with Codex CLI improves the score by 16.6 points on average. These figures are the authors' own runs
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The paper page offers the PDF, the HTML full text, the TeX source and a BibTeX citation. The GitHub repository's docs folder holds the protocol, agent configurations and a data card; materials/README_fixed.md sets the task contract and budgets, baselines/README.md covers the baselines, and data manifests (data_manifest.json, split_manifest.json, hidden_manifest.json) and SHA256SUMS.txt list the files. The project homepage also links time-stamped run traces of GPT-6.1 Sol across the nine tasks.
 
-Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://arxiv.org/pdf/2611.25582) [3](https://github.com/ZhanGHanG9991/AutoRAGBench) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25582) [2](https://github.com/ZhanGHanG9991/AutoRAGBench) [3](https://github.com/ZhanGHanG9991/AutoRAGBench/blob/main/docs/data.md) [4](https://zhanghang9991.github.io/AutoRAGBench_Website) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 8 fields from the official release pages.

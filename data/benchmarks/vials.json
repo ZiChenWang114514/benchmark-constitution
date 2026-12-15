@@ -142,15 +142,25 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文与官网未列出其他合作机构。GitHub README 写明 Artificial Analysis 也托管 VIALS-AA 版本，任务与评分与本基准相同。六位作者单位均为 Handshake AI，专业贡献者来自 Handshake 人才网络。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2608.21357",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Handshake-AI-Research/VIALS",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Handshake-AI-Research/VIALS/raw/main/CHANGELOG.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -178,15 +188,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2608.21357",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Handshake-AI-Research/VIALS",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Handshake-AI-Research/VIALS",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -367,11 +388,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2608.21357",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Handshake-AI-Research/VIALS",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Handshake-AI-Research/VIALS/raw/main/CHANGELOG.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -488,230 +521,17 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "model": "GPT-6 Astra",
-          "score": 49.9,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 1
-        },
-        {
-          "model": "GPT-6.1 Sol",
-          "score": 49.1,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 2
-        },
-        {
-          "model": "Gemini 4 Argon",
-          "score": 47.2,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 3
-        },
-        {
-          "model": "Claude Sonnet 5.5",
-          "score": 41,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 4
-        },
-        {
-          "model": "Claude Opus 5.5",
-          "score": 40.2,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 5
-        },
-        {
-          "model": "Muse Wonder",
-          "score": 31.5,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 6
-        },
-        {
-          "model": "Gemini 3.8 Flash",
-          "score": 29.4,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 7
-        },
-        {
-          "model": "GPT-5.6 Sol",
-          "score": 26.5,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 8
-        },
-        {
-          "model": "Claude Opus 5",
-          "score": 24.4,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 9
-        },
-        {
-          "model": "Muse Spark 1.2",
-          "score": 22.6,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 10
-        },
-        {
-          "model": "Kimi K3",
-          "score": 20.9,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 11
-        },
-        {
-          "model": "Grok 4.7",
-          "score": 18.2,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 12
-        },
-        {
-          "model": "DeepSeek V4.1 Flash",
-          "score": 12.6,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 13
-        },
-        {
-          "model": "MiniMax-M3",
-          "score": 10.8,
-          "metric": "average accuracy (%)",
-          "track": "Handshake官网 / 直接视觉",
-          "source_url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "benchmark_version": "官网当前榜；README称最新版本榜，网页未逐行标revision",
-          "settings": "官方直接视觉评测；非AA pass^3",
-          "rank": 14
-        },
-        {
-          "model": "Gemini 4 Carbon (High)",
-          "score": 64,
-          "metric": "pass^3 (%)",
-          "track": "Artificial Analysis / 工具辅助",
-          "source_url": "https://artificialanalysis.ai/evaluations/vials-aa",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "settings": "Stirrup；Python+看图；无网络；3独立重复；GPT-6 Luna medium裁判",
-          "benchmark_version": "161 tasks；AA当前实现",
-          "source_date": "待核实（网页未标结果运行或全榜更新时间）",
-          "rank": 1
-        },
-        {
-          "model": "GPT-6 Astra (Max)",
-          "score": 63,
-          "metric": "pass^3 (%)",
-          "track": "Artificial Analysis / 工具辅助",
-          "source_url": "https://artificialanalysis.ai/evaluations/vials-aa",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "settings": "Stirrup；Python+看图；无网络；3独立重复；GPT-6 Luna medium裁判",
-          "benchmark_version": "161 tasks；AA当前实现",
-          "source_date": "待核实（网页未标结果运行或全榜更新时间）",
-          "rank": 2
-        },
-        {
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 61,
-          "metric": "pass^3 (%)",
-          "track": "Artificial Analysis / 工具辅助",
-          "source_url": "https://artificialanalysis.ai/evaluations/vials-aa",
-          "accessed": "2026-11-08",
-          "collected_at": "2026-11-08",
-          "settings": "Stirrup；Python+看图；无网络；3独立重复；GPT-6 Luna medium裁判",
-          "benchmark_version": "161 tasks；AA当前实现",
-          "source_date": "待核实（网页未标结果运行或全榜更新时间）",
-          "rank": 3
-        }
-      ],
+      "value": "Handshake 官网的 VIALS 排行榜（页面标注版本 2.0.0）显示 31 个模型中的 21 个，按准确率降序排列，指标为平均准确率（Accuracy）与 Pass@3；图中误差线为 95% 置信区间，拒答计为错误；页面未标注数据日期。每任务成本与耗时同样列在页面上，此处未收录。各模型按页面顺序列出准确率与 Pass@3：GPT-6.2 Astra（Max）62.5%、69.6%；GPT-6.3 Astra（Max）62.3%、66.5%；GPT-6.2 Sol（Xhigh）59.8%、65.8%；Claude Opus 5.5（High）47.2%、57.8%；Gemini 4 Carbon（High）44.1%、49.1%；Claude Fable 5.2（Max）43.3%、47.8%；Claude Sonnet 5.5（Max）38.3%、49.1%；Qwen4 Max（Max）32.3%、49.1%；Muse Wonder 1.0（Max）30.8%、41.0%；Gemini 3.8 Flash（High）30.4%、40.4%；Kimi K3.1 Pro（Max）30.4%、44.1%；Gemini 4 Neon（Xhigh）30.2%、34.8%；Muse Ember 1.1（Max）29.0%、44.7%；Muse Spark 1.3（Max）26.9%、37.3%；Inkling 2 Small（Max）25.9%、37.9%；Gemini 4 Hydrogen（Xhigh）25.3%、31.1%；Inkling 2 Mini（Max）23.2%、36.0%；Grok 4.7（Xhigh）17.2%、28.0%；GLM 5.4（Max）13.3%、26.1%；Mistral Medium 3.5（Max）10.4%、17.4%；MiniMax M3（Max）9.5%、21.7%。Artificial Analysis 的 VIALS-AA 页面以 pass^3 计分（三次重复全部答对的题目占比），页面共 23 个模型，文字可读的前三名为 Claude Fable 5.2（Max，Default Fallback）67%、GPT-6.2 Astra（Max）66%、Gemini 4 Carbon（High）64%，其余仅见于图表。AA 设置为 Stirrup 智能体框架，启用 Python 代码执行（无网络沙箱）与看图工具，每题独立重复 3 次，答案由 GPT-6 Luna（medium）判定；未提交答案或没有 ANSWER 行的重复（含拒答）计 0 分。",
       "sources": [
         {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/evaluations/vials-aa",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://huggingface.co/datasets/Handshake-AI-Research/VIALS/raw/main/CHANGELOG.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "官网14条直接视觉平均accuracy和AA明确列出的前三条pass^3分轨；官网未逐行提供数据revision，不能默认所有旧分数已完成v2重跑。论文v1.0.0、数据v2.0.0和AA独立工具实现分别标明。",
@@ -755,26 +575,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Handshake 官网页脚列出的社交账号为 X（x.com/joinHandshake）、LinkedIn（linkedin.com/company/team-handshake）、TikTok（@joinhandshake）与 Instagram（@joinhandshake）。",
       "sources": [
         {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Handshake 全站隐私政策页面为 https://joinhandshake.com/privacy-policy/ ，页面标注最后更新于 2026 年 7 月 3 日。该政策与服务条款、Handshake AI 承包商协议共同适用，并非 VIALS 专属。",
       "sources": [
         {
+          "url": "https://joinhandshake.com/privacy-policy/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://joinhandshake.com/research/benchmarks/vials/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -849,6 +669,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

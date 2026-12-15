@@ -44,9 +44,9 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
 
-**数据地址**：待核实
+**数据地址**：数据集托管在 Hugging Face，地址为 https://huggingface.co/datasets/OpenRaiser/StudioBench ，归 OpenRaiser 名下。数据卡显示其含一个 default 子集与一个 test 划分，共 160 行，许可证标为 cc-by-4.0。GitHub 自述文件给出 hf download 下载命令（--include tasks_sample160/*），并给出 load_dataset 加载方式，划分取 test。自述文件同时说明，仓库只包含生成器与 schema，不包含正式数据。
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://huggingface.co/datasets/OpenRaiser/StudioBench) (访问 2026-12-15)
 
 **官方主页**：https://openraiser.github.io/StudioBench/
 
@@ -70,13 +70,13 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [3](https://openraiser.github.io/StudioBench/) [4](https://arxiv.org/abs/2611.28902) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench) [3](https://openraiser.github.io/StudioBench/) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://huggingface.co/datasets/OpenRaiser/StudioBench) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -176,13 +176,13 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
 
-**污染与争议**：待核实
+**污染与争议**：在已读取的论文正文、GitHub 自述、贡献指南与项目页中，没有记录数据污染或公开争议。论文称任务改写自公开平台上的 AIGC 视频，且任务的来源视频在评测中被屏蔽于搜索之外。自述文件称这是早期公开版本，打包与文档仍在整理。项目页写明“匿名稿件审稿中，作者名单、单位与公开发布链接待定”，与 arXiv 页面已列出作者的情况不一致。
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench) [3](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [4](https://openraiser.github.io/StudioBench/) [5](https://arxiv.org/abs/2611.28902) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：截至读取时，GitHub 仓库的 forks 数为 0，README 中未列出衍生项目。项目页也未列出衍生基准。
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://openraiser.github.io/StudioBench/) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://openraiser.github.io/StudioBench/leaderboard/) [2](https://openraiser.github.io/StudioBench/) [3](https://arxiv.org/abs/2611.28902) (访问 2026-12-15)
 
 **结果快照**：论文报告：Claude Opus 5.5 得92.2，Gemini 4 Argon 得92.0，二者没有显著差别；随后为 GPT-6 Astra 88.8、DeepSeek V4.1 Flash 88.3、Doubao Seed 2.1 Pro 86.9、Qwen3.8 Max 83.9，以及因只交付75%任务而落后的 MiMo v2.6 Pro 63.4。平均成片满足98.1%的需求条目，81%的成片满足全部清单条目。最大模型差距出现在清晰与构图，其次是身体与物体结构、运动、背景音频、跨镜头一致性与对口型。
 
@@ -208,21 +208,21 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [3](https://openraiser.github.io/StudioBench/) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：README 与贡献指南要求，做大改动前先在 GitHub 仓库开 Issue。README 还要求提交拉取请求前运行 pytest 与 ./sb selftest --mock。
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://openraiser.github.io/StudioBench/) [2](https://arxiv.org/abs/2611.28902) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://github.com/openraiser/StudioBench) [2](https://openraiser.github.io/StudioBench/) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ StudioBench 用160项跨八个类型的生产性视听任务，考查多模态�
 
 来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，官方文件还包括 arXiv 提供的 HTML 版与 TeX 源文件（https://arxiv.org/src/2611.28902）。GitHub 仓库中另有 CONTRIBUTING.md，以及自述文件链接的 docs/protocol.md。贡献指南还提到 docs/tool-contract.md。
 
-来源: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28902) [2](https://github.com/openraiser/StudioBench) [3](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 11 个字段。

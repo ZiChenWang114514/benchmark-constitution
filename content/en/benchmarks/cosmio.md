@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Homepage**：Unverified
+**Homepage**：The official repository is https://github.com/fw-ic/COSMIO, and its project page is docs/index.html inside the repository. The repository About panel lists no separate website.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://github.com/fw-ic/COSMIO) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [3](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) (accessed 2026-12-15)
 
 **Paper title**：COSMIO: A Benchmark for Cross-Survey Modality Imputation
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The code repository belongs to the fw-ic organization, and the page lists no individual maintainers or contributors. The project page carries a 2026 copyright notice for Futurewei Technologies, Inc., and the paper's corresponding author is Heather Yu of that company.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://github.com/fw-ic/COSMIO) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [3](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04139v1) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [3](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：The benchmark was built by the paper's 11 authors. They are affiliated with the Stony Brook University Department of Computer Science and Department of Physics and Astronomy, Futurewei Technologies, the School of Computer Science at the University of Technology Sydney, and the Department of Computer Science at the New Jersey Institute of Technology. The paper gives no further personal background for the authors.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04139v1) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) (accessed 2026-12-15)
 
-**Quality control**：Unverified
+**Quality control**：The paper keeps only lens configurations that are sufficiently resolved and bright to serve as rare-event examples. It does not describe manual review or other quality-control steps.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04139v1) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：The benchmark is an astronomical image completion task and involves no natural-language text. Data manifests and metadata are provided as JSON files.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/data_schema.md) [2](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper and repository give no difficulty levels. Difficulty is expressed through the task settings: cross-survey modality imputation, generalization from regular galaxies to strong lenses, and downstream Roman lens classification.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [2](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
 **Public and hidden split**：Imputation is evaluated on a held-out downstream-training split (7,481 lenses and 8,000 common galaxies); classifiers trained on those imputations are tested on a disjoint downstream-test split (7,344 lenses and 8,000 common galaxies).
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/evaluation_protocol.md) [2](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The official repository provides the AsynDiff training and sampling code, data readers, metrics, and a Roman Vision Transformer classifier. Its evaluation scripts are evaluate_imputation_methods.py, which reports RMSE, PSNR and fair CRPS and can save prediction tensors, and evaluate_lensing_arc_metrics.py, which computes arc angular extent error and reports valid-pair coverage. Downstream classification uses vit_lens_build_real_roman_manifest, vit_lens_build_imputed_roman_manifest, vit_lens_train and vit_lens_evaluate. Code for the other imputation methods in the paper is not redistributed in the repository.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/evaluation_protocol.md) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The official documentation lists several comparability cautions: the CRPS pairwise spread term is now divided by M(M-1), so earlier scores computed with M squared must be recomputed before they are compared. The sampling random-number scheme has changed, so earlier and new results come from different sampling implementations and must not be presented as the same sampling. Corrections to resize and z-score normalization and to the PSNR peak definition can change results relative to earlier runs, and GPU kernels and library versions can cause floating-point differences. Arc extent error must be reported together with valid-pair coverage, and sample-data runs only check the pipeline and do not reproduce the paper protocol.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/evaluation_protocol.md) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [3](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://github.com/fw-ic/COSMIO) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [3](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) (accessed 2026-12-15)
 
 **Latest data version**：Unverified
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [3](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [3](https://neurips.cc/virtual/2026/poster/139351) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://neurips.cc/virtual/2026/poster/139351) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [3](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run. The authors' asynchronous diffusion baseline has the lowest average CRPS; asynchronous and conditional diffusion consistently outperform medical-imaging imputation baselines.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：The author block of the paper marks Heather Yu of Futurewei Technologies as the corresponding author, with the email address hyu@futurewei.com. The email addresses of the other authors could not be checked one by one, so they are not listed.
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.04139v1) (accessed 2026-12-15)
 
 **Code discussion**：Issues page of the official code repository: https://github.com/fw-ic/COSMIO/issues
 
 Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139351) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04139) [3](https://github.com/fw-ic/COSMIO) [4](https://www.kaggle.com/datasets/cosmidata/cosmio) (accessed 2026-11-16)
+Sources: [1](https://raw.githubusercontent.com/fw-ic/COSMIO/main/README.md) [2](https://raw.githubusercontent.com/fw-ic/COSMIO/main/docs/index.html) [3](https://neurips.cc/virtual/2026/poster/139351) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.04139) [2](https://arxiv.org/pdf/2611.04
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 18 fields from the official release pages.

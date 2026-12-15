@@ -32,15 +32,30 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-06-18（官方首发文章日期；v1.1具体上线日待核实）",
@@ -73,29 +88,47 @@
       ]
     },
     "license": {
-      "value": "公开Lite为Apache-2.0、Stirrup框架为MIT；正式私有四场景数据许可待核实。",
+      "value": "公开的 AA-Briefcase-Lite 数据集卡标注为 Apache License 2.0。开源代理框架 Stirrup 的 README 标注为 MIT 许可证。正式评测使用的四个私有场景数据，官方页面未写明许可条款。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/ArtificialAnalysis/Stirrup/blob/main/LICENSE",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已核实官方方法页与发布文章；未找到独立原始论文PDF，不能把示例交付物PDF当论文。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/ArtificialAnalysis/Stirrup",
@@ -126,15 +159,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "官方介绍页是方法/发布文章，独立论文标题尚待核实。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -148,15 +184,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Artificial Analysis 团队（方法页署名口径）",
@@ -177,15 +224,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -382,11 +440,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -471,60 +545,27 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/aa-briefcase",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "原值与官方榜完全相同，已纠正；不把AA自评标成独立复评。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-          "score": 1813,
-          "metric": "AA-Briefcase v1.1 Elo",
-          "track": "官方当前v1.1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07",
-          "confidence_interval_95": "-11 / +12"
-        },
-        {
-          "rank": 2,
-          "model": "Claude Opus 5.5 (Max, Default Fallback)",
-          "score": 1800,
-          "metric": "AA-Briefcase v1.1 Elo",
-          "track": "官方当前v1.1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07",
-          "confidence_interval_95": "-11 / +12"
-        },
-        {
-          "rank": 3,
-          "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-          "score": 1760,
-          "metric": "AA-Briefcase v1.1 Elo",
-          "track": "官方当前v1.1",
-          "source_url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07",
-          "confidence_interval_95": "-10 / +11"
-        }
-      ],
+      "value": "官方榜单页于2026年12月15日打开，共列出324个模型，按 Elo 排序前五名为：Claude Sonnet 5.5 (Max, Default Fallback) 1805，Claude Opus 5.5 (Max, Default Fallback) 1790，Claude Fable 5.2 (Max, Default Fallback) 1776，Claude Opus 5.5 (Xhigh, Default Fallback) 1753，GPT-6.3 Astra (Max) 1753。前五名的置信区间依次为 -9 / +10、-9 / +10、-10 / +12、-9 / +9、-11 / +13。页面不显示采集或更新日期，“Release Date”列只是模型的发行月份，不是评测时间。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "来源表Release Date为模型发行月，不是评测日期；整体更新时间待核实。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "AA为基准创建者；不存在把同机构数据称作另一独立复核。前三为11月7日采集页面，模型发行月不是评测运行时间；10月28日文章历史Elo单独保留。",
@@ -542,15 +583,13 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "官方网站联系页列出的邮箱为 media@artificialanalysis.ai，页面注明用于媒体咨询。该页是全站通用联系页，不是本基准专属邮箱；页面另有联系表单，未给出其他邮箱。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/contact",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/ArtificialAnalysis/Stirrup/issues",
@@ -585,22 +624,26 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/articles/aa-briefcase",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "检查官方评测页、首发文章和方法页及PDF检索，未定位原始论文PDF。网页方法材料不冒充原始PDF；drive_pdf维持缺失。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -676,6 +719,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 10 个字段"
       }
     ],
     "sources": [

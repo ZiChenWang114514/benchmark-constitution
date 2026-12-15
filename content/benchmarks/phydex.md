@@ -40,13 +40,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**官方代码**：待核实
+**官方代码**：官方代码仓库为 GitHub 上的 voanhhao3830/PhyDEX，项目页给出的代码链接指向该仓库。README 写明该版本提供仿真任务与自主数据生成，代码基于 Isaac Sim、Isaac Lab、RoboCasa、GraspGen-X、cuRobo 与 LeRobot 构建。
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://uark-aicv.github.io/PhyDEX/) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：数据集托管在 Hugging Face，地址为 https://huggingface.co/datasets/haov3830/PhyDEX，项目页与 GitHub README 均指向该地址。数据卡目前为空。页面显示约 35.4k 个回合，帧率 10 fps，3 路相机，视频为 352×256 的 AV1 编码。论文写明成功轨迹以 LeRobot 标准格式保存。
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://huggingface.co/datasets/haov3830/PhyDEX) [2](https://github.com/voanhhao3830/PhyDEX) [3](https://arxiv.org/html/2611.26565) (访问 2026-12-15)
 
 **官方主页**：论文给出项目页 https://uark-aicv.github.io/PhyDEX/
 
@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：页面未说明维护方。代码仓库属主为 GitHub 账号 voanhhao3830，数据集属主为 Hugging Face 个人账号 haov3830。
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://huggingface.co/datasets/haov3830/PhyDEX) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/html/2611.26565) [3](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -132,9 +132,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26565) [2](https://huggingface.co/datasets/haov3830/PhyDEX) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -150,9 +150,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://arxiv.org/html/2611.26565) (访问 2026-12-15)
 
 **可比性说明**：论文给出的项目页 https://uark-aicv.github.io/PhyDEX/ 在2026-11-22查阅时返回404，相关 GitHub 探测亦为404，官方代码与数据发布地址待核实；摘要写作成功率低于3%，引言另有低于10%的表述，主表总体平均为0.9%、0.2%与2.4%，引用时应标明来源表
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://uark-aicv.github.io/PhyDEX/) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.26565) [2](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) [3](https://huggingface.co/datasets/haov3830/PhyDEX) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26565) [2](https://uark-aicv.github.io/PhyDEX/) [3](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：代码仓库 https://github.com/voanhhao3830/PhyDEX 开放了 Issues 页面，目前没有开放中的问题单。README 未说明如何提交问题或发起讨论。
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://github.com/voanhhao3830/PhyDEX) [2](https://github.com/voanhhao3830/PhyDEX/issues) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://uark-aicv.github.io/PhyDEX/) [2](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，arXiv 另提供 TeX 源码包 https://arxiv.org/src/2611.26565 与 HTML 版 https://arxiv.org/html/2611.26565v1。项目页与 GitHub README 各给出一条 BibTeX 引用条目。
 
-来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/pdf/2611.26565) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.26565) [2](https://arxiv.org/html/2611.26565v1) [3](https://uark-aicv.github.io/PhyDEX/) [4](https://github.com/voanhhao3830/PhyDEX) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 13 个字段。

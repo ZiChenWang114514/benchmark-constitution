@@ -44,9 +44,9 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://github.com/buaa-linx/CoVL-Bench) [2](https://arxiv.org/abs/2612.14725) [3](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
 **官方主页**：https://github.com/buaa-linx/CoVL-Bench
 
@@ -70,13 +70,13 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：论文致谢中列出的资助方包括：国家自然科学基金（编号 U24B20127、52402394、52672525、T2588101、52302397）；教育部基础学科与交叉学科突破计划（编号 JYB2025XDXM123）；北京市自然科学基金（编号 L259015）。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -90,79 +90,79 @@
 
 ## 构建方式
 
-**题目来源**：待核实
+**题目来源**：问答基于 V2X-Seq 数据集构建。每个样本包含 1.5 秒时间窗内三张同步的车路图像，采样间隔为 0.5 秒。场景语义由 Gemini-3 依据双视角图像、相对位置线索、先验与约束生成，再由 GPT-5.5 把语义改写为开放式问答，并为每个答案附上理由。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：审核由五名专家标注员完成。每条实例由三名标注员独立审核，再以多数表决汇总结论。最终结果为 90.13% 接受、5.23% 修改、4.64% 拒绝。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
-**质量控制**：待核实
+**质量控制**：采用人机协同（human-in-the-loop）流程，覆盖异构视角的对齐、补充、标注与校验。具体复核规则与结果见审核流程一项。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
 ## 数据形式
 
-**题量**：待核实
+**题量**：CoVL-QA 包含超过 1 万条视角特定的场景描述和 16.4 万（164K）个问答对。划分以场景为单位，训练集 45 个场景，验证集 21 个场景。论文未给出测试划分，也未给出各划分的问答数量。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
-**题型**：待核实
+**题型**：问答为开放式、自由作答。问答覆盖六类语义类别，从感知到决策，例如目标感知、车道定位、宏观交通状况、可见性、风险预测和安全规划。96.28% 的样本至少覆盖四类；安全规划占全部标注的 21.1%；唯一问答对占 81.45%；需要基础设施端证据才能作答的数据占 21.60%。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
 **模态**：多视角视觉与轨迹
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：论文未说明公开与隐藏划分，只按场景级别给出训练集（45 个场景）和验证集（21 个场景）。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
 ## 评测方法
 
-**指标**：待核实
+**指标**：问答部分使用 BLEU、ROUGE-L、CIDEr 和 GPT Score。规划部分使用 L2 误差和碰撞率，分别在 UniAD 与 ST-P3 两种规划器下评测；UniAD 报告逐步结果，ST-P3 采用累计轨迹。表 3 给出 1 秒、2 秒、3 秒的 L2 误差及其平均值。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
-**评分方式**：待核实
+**评分方式**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**提示设置**：待核实
+**提示设置**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://github.com/buaa-linx/CoVL-Bench) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14725v1) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-12-11
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://github.com/buaa-linx/CoVL-Bench) [2](https://arxiv.org/abs/2612.14725) [3](https://arxiv.org/html/2612.14725v1) (访问 2026-12-15)
 
 **最新数据版本**：arXiv:2612.14725v1
 
@@ -172,17 +172,17 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**饱和情况**：待核实
+**饱和情况**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**污染与争议**：待核实
+**污染与争议**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/html/2612.14725v1) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
 **结果快照**：本次确认了任务定位，未抄录场景数量与模型分数
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://github.com/buaa-linx/CoVL-Bench) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://github.com/buaa-linx/CoVL-Bench) [2](https://arxiv.org/abs/2612.14725) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
 
-**其他文件**：待核实
+**其他文件**：arXiv 页面另提供论文的 HTML 版与 TeX 源码。README 未列出数据包、附件或其他文档。
 
-来源: [1](https://arxiv.org/abs/2612.14725) [2](https://arxiv.org/pdf/2612.14725) [3](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14725) [2](https://github.com/buaa-linx/CoVL-Bench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录；2026-12-15：按官方发布页补全 26 个字段。

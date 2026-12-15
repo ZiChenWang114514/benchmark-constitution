@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://github.com/itsakk/TurtLES) [2](https://turtlesprojectml-alt.github.io/) [3](https://huggingface.co/datasets/turtlesprojectml/turtles) [4](https://arxiv.org/html/2611.09567) (accessed 2026-12-15)
 
 **Funders**：The acknowledgements list French National Research Agency projects DEEPNUM (ANR-21-CE23-0017-02), PHLUSIM (ANR-23-CE23-0025-02), MELISSA (ANR-24-CE23-7140-01) and PEPR Sharp (ANR-23-PEIA0008, France 2030), among others
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://turtlesprojectml-alt.github.io/) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The paper does not describe a data review process. The data come from implicit large-eddy simulations, and apart from solver validation on four cases against DNS and experimental literature, no human review or annotation step is described.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) (accessed 2026-12-15)
 
-**Quality control**：Unverified
+**Quality control**：Quality control in the paper centres on solver validation: four cases, two circular cylinders, a square cylinder and an elongated rectangle, are compared with DNS and experimental literature, and a cylinder mesh convergence study is performed. The initial transient is removed with a convergence statistic from Boudet et al. (2015). The generation pipeline runs a stationarity check at wake probes, and the wake velocity spectra shipped with each case show the turbulent energy cascade.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://github.com/itsakk/TurtLES) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/turtlesprojectml/turtles) [2](https://github.com/itsakk/TurtLES) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://github.com/itsakk/TurtLES) (accessed 2026-12-15)
 
 **Public and hidden split**：Trajectories are split into fixed training, validation and test sets of 320/40/40, released with the dataset.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper does not address prompt settings, since the evaluated models are neural operator surrogates. Their input is one context flow frame and the Reynolds number, and rollouts use only the initial condition and Re.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://github.com/itsakk/TurtLES) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The official evaluation entry point is the command-line tool turtles-eval in the GitHub repository. It runs on a trained checkpoint (turtles-eval checkpoint=<run_name>) or on the persistence baseline (turtles-eval model=persistence). Each test trajectory is rolled out for 399 autoregressive steps, and the run writes metrics.json, summary.md, per-frame records and figures. The dataset card also lists three scripts: download_turtles.py, h5_to_vtu.py and compute_spectra.py.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://github.com/itsakk/TurtLES) [2](https://huggingface.co/datasets/turtlesprojectml/turtles) [3](https://arxiv.org/html/2611.09567) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The reported results are the authors' own. The four baselines are compared under a shared training budget, no baseline received extra hyperparameter tuning, and GINO had not converged within that budget. The paper also says the four baselines are not an exhaustive survey. The project page states that fixed, named subsets keep results comparable across labs.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://turtlesprojectml-alt.github.io/) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://github.com/itsakk/TurtLES) [2](https://turtlesprojectml-alt.github.io/) [3](https://huggingface.co/datasets/turtlesprojectml/turtles) [4](https://arxiv.org/html/2611.09567) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/turtlesprojectml/turtles) [2](https://github.com/itsakk/TurtLES) [3](https://arxiv.org/html/2611.09567) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-06 15:07:53 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,21 +190,21 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://turtlesprojectml-alt.github.io/) [2](https://github.com/itsakk/TurtLES) [3](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://github.com/itsakk/TurtLES) [3](https://turtlesprojectml-alt.github.io/) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run. Under the shared training budget, CALM-PDE has the best field-level accuracy of the four baselines, with relative L2 error 6.80e-2 and VRMSE 7.26e-2, and matches the reference spectrum most closely at low and intermediate wavenumbers.
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Coverage note**：Unverified
+**Coverage note**：No official leaderboard is set up, so there is no leaderboard coverage note. The paper's self-reported results cover four baselines (UPT, GINO, Transolver++, CALM-PDE) and report rollout accuracy, spectral fidelity and GPU time per trajectory.
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.09567) [2](https://github.com/itsakk/TurtLES) (accessed 2026-12-15)
 
 ## Contact
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://turtlesprojectml-alt.github.io/) [2](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09567) [3](https://github.com/itsakk/TurtLES) [4](https://huggingface.co/datasets/turtlesprojectml/turtles) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/turtlesprojectml/turtles) [2](https://turtlesprojectml-alt.github.io/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.09567) [2](https://arxiv.org/pdf/2611.09
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 17 fields from the official release pages.

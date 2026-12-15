@@ -154,18 +154,18 @@
       "status": "未公开"
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_title": {
       "value": "OmniTongue: A Comprehensive MLLM Benchmark for Automated Tongue Diagnosis in Traditional Chinese Medicine",
@@ -196,18 +196,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Liuyi Xu、Yun Guo、Shusheng Li、Xuewen Zhang、Yining Qian、An-Yang Lu（共6位作者；通讯作者为 Yining Qian）",
@@ -223,32 +223,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -294,32 +294,22 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "标注者为两位资深中医师，各有十年以上临床经验，另有一位资深专家负责裁定分歧。题目由模板生成后由大模型改写，论文未具名所用大模型。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "每张图像由两位资深中医师按 16 个维度各自独立标注，两人意见不一致时由第三位资深专家裁定，形成最终标签。标签确定后再由模板生成问题并经大模型改写。论文未说明改写后的问题是否经过人工复核。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "双人独立标注加第三人裁定。论文报告各维度平均 Cohen κ 为 0.709，合并后为 0.820，原始一致率为 88.4%。为减少用词捷径，生成的问题会由大模型改写成多样的自然语言，同时保持医学含义。",
@@ -389,32 +379,27 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文没有给出难度分级。引言称实验结果凸显了 OmniTongue 作为评测基准的难度与价值，并指出数据呈长尾分布，严重的类别失衡对现有多模态大模型是显著挑战。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "论文说明划分在图像级定义，且基准同时支持零样本评测与监督微调，但未给出各分区的具体题量。代码与数据尚未发布。",
@@ -458,18 +443,18 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_scripts": {
       "value": "未公开",
@@ -486,31 +471,26 @@
       "status": "未公开"
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "论文提醒，InternVL3 与 InternVL2、Qwen3-VL 与 Qwen2.5-VL 之间的差异，可能来自架构、训练数据或对齐方式，不只是参数规模。论文正文没有给出提示模板、解码参数与系统提示，因此这些分数的复现条件无法据此核对。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -568,18 +548,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -597,32 +577,32 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "均为论文作者自测，九个开源多模态模型，分组包括通用与规模化模型（Qwen2.5-VL-7B、LLaVA-NeXT-7B、Qwen3-VL-8B 及 InternVL 系列）、资源受限的 MiniCPM-V 系列，以及医学模型 HuatuoGPT-Vision。Qwen3-VL 在舌体特征表中的平均成绩为 Macro-F1 35.2 / 准确率 70.8，其中舌体大小 38.7/80.7、瘀点 29.0/90.3；在全局舌苔表中平均为 39.2/64.3，在区域舌苔表中平均为 38.1/63.4。HuatuoGPT-Vision 在某一颜色维度上 Macro-F1 仅 23.7%。论文未给出单一总分。",
@@ -666,46 +646,46 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -763,18 +743,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，arXiv 页面还提供 HTML 版本和 TeX 源文件，TeX 源文件地址为 https://arxiv.org/src/2611.22652。页面未列出数据集或代码文件。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.22652",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.22652",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.22652v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -795,6 +774,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 17 个字段"
       }
     ],
     "sources": [

@@ -300,22 +300,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30971v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/SciHorizon-elab/SciHorizon-elab",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -424,22 +424,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30971v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/SciHorizon-elab/SciHorizon-elab",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -635,19 +635,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30971v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/SciHorizon-elab/SciHorizon-elab",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -703,22 +703,21 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文和 GitHub README 均未讨论数据污染或去污染处理。论文报告 300 道认证任务（含 15 道人机协同任务），GitHub README 报告 305 道认证任务（含 49 道人机协同任务），两处数字不一致。在 100 条任务指令的审计中，58% 首轮通过认证，经自动修复后累计 81% 通过；论文称其余 19% 超出当前自动修复范围，README 称其余任务每个需约 1 到 2 分钟人工修正。README 还称，仓库中已实现的任务只覆盖规划的一部分，规划文档与代码之间的逐任务对应关系仍在整理。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2609.30971",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2609.30971v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.30971",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/SciHorizon-elab/SciHorizon-elab",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2609.30971",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "与 AISLE、LabRobotBench、LAB-Bench、Gamow LabBench、BioBasicsBench 等同属湿实验或实验室智能体评测可对照。",
@@ -1009,6 +1008,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

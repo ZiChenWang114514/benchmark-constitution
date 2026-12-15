@@ -22,15 +22,22 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v1；最近论文日期 2026-10-15",
@@ -174,15 +181,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.21074v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -361,24 +375,39 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -431,15 +460,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.21074v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -462,15 +498,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -841,26 +880,35 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官方未公布GitHub仓库，也没有独立的issue追踪页。代码相关讨论在Hugging Face数据集页面的Community讨论区进行，访问时共有1条讨论。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/discussions",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.21074",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.21074v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -911,11 +959,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文PDF外，官方还公开了三类材料：arXiv页面提供的TeX源码（https://arxiv.org/src/2610.21074）；Hugging Face数据集仓库中的运行器安装与运行说明omicsbench_runner/README.md；配套数据集OmicsBench-grader-databases，内含评分器使用的身份标识数据库，文件名为grader_databases.sqlite，总大小约23.6 GB。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2610.21074",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.21074v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench/raw/main/omicsbench_runner/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gideonshaked/OmicsBench-grader-databases",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -942,6 +1002,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

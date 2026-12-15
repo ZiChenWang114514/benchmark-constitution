@@ -22,15 +22,26 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Liu-Hy/GenoTEX/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX/tree/main",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v3；2025-04-09（论文修订号，不是数据版本）",
@@ -133,14 +144,22 @@
   },
   "organization": {
     "initiators": {
-      "value": "UIUC/Novartis署名作者团队；正式共同发起关系待核实。",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2406.15341v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Liu-Hy/GenoTEX/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://liu-hy.github.io/GenoTEX/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "partners": {
       "value": "论文署名单位为University of Illinois Urbana-Champaign与Novartis；仅记录作者单位，不推定正式合作合同或共同所有权。",
@@ -356,24 +375,43 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Liu-Hy/GenoTEX/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX/tree/main",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -426,15 +464,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2406.15341v3",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -457,15 +502,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://liu-hy.github.io/GenoTEX/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -612,26 +664,39 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://liu-hy.github.io/GenoTEX/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "论文附录A.3称作者核查了数据中不存在个人可识别信息，并确保符合所有相关标准。数据仓库、数据卡和项目主页都没有发布单独的隐私政策，数据卡页脚只链接 Hugging Face 平台通用的服务条款与隐私页面。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2406.15341",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2406.15341v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Liu-Hy/GenoTEX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://liu-hy.github.io/GenoTEX/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     }
   },
   "original_files": {
@@ -673,11 +738,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "数据仓库另含数据表 datasheet.md、许可证全文 LICENSE.md、评测脚本 eval.py、依赖列表 requirements.txt、脚本 recompress_files.py 和元数据文件 metadata.json。README 列出的文档标准为 Datasheets for Datasets 与 Croissant 元数据。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/Liu-Hy/GenoTEX/tree/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Liu-Hy/GenoTEX/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -704,6 +773,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22009) [2](https://api.github.com/repos/Fanncg1229/Diagtrace) [3](https://github.com/Fanncg1229/Diagtrace) [4](https://github.com/Fanncg1229/DiagTrace-code) (访问 2026-12-15)
 
 **论文题名**：DiagTrace: An Interactive Benchmark for Clinical Decision Making
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：论文未列出作者单位以外的合作机构。致谢只提到两位协助人工验证的人员，以及美国国立卫生研究院（NIH）的资助。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
 **作者**：Yufan Wang、Rui Yang、Yi Lin、Chunhua Weng、Yifan Peng（共5位作者）
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：数据仓库与代码仓库的拥有者都是 GitHub 账号 Fanncg1229。两个仓库的 README 与数据卡 DATA_CARD.md 均未列出维护人员或联系人。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace) [2](https://github.com/Fanncg1229/DiagTrace-code) [3](https://github.com/Fanncg1229/Diagtrace/blob/main/DATA_CARD.md) (访问 2026-12-15)
 
 **资助方**：美国国立卫生研究院（NIH）部分资助，致谢列出项目 R01LM014306、R01LM014573 与 UG3TR005954
 
@@ -94,13 +94,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文未描述出题与标注人员的专业背景。致谢提到 Ranxuan Li 与 Bicheng Chen 为威尔康奈尔医学院同事，协助对基准做人工验证。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：构建与审核包括大模型审核和人工核对两部分。大模型审核中，GPT-4.1 mini 参与构建与质量审核，Gemini 2.5 Flash 独立重复了对 100 个抽样病例的质量审核。GPT-4.1 mini 的发现召回、事件忠实度与推理支持分别为 0.982、0.999 与 0.988，Gemini 2.5 Flash 分别为 0.955、0.997 与 0.992。两次审核在 97.61%（1,143/1,171）的事件标签与 98.30%（520/529）的推理标签上一致。人工部分由两名独立标注者核对 52 个事件。论文被 EACL 2027 Findings 接收，致谢感谢匿名审稿人与领域主席的反馈。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
 **质量控制**：来源事件须有报告文本依据，并控制泄漏。两名标注者审核了 52 个互异抽取事件，论文报告 48 条标签一致（92.3%），Cohen κ 为 0.874，加权 κ 为 0.925；在与 GPT-4.1 mini 审核重叠的 20 个事件上，分别有 18/20 与 20/20 的判断一致。
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文未另设隐藏测试集叙述。公开数据与交互轨迹位于 GitHub 仓库，相机就绪发布目录为 camera_ready_release/。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：论文附录 A.6 给出实现细节：每个案例只运行一次，不采样多条轨迹，交互预算为最多 15 个临床代理轮次。Claude Haiku 4.5、Gemini 2.5 Flash 与 Kimi K2.5 的温度设为 0，最大输出 4,096 个词元，top-p、种子与推理强度保持提供方默认值。GPT-4.1 mini 通过 Azure OpenAI 以 JSON 模式调用，论文未说明其解码参数。所有 API 请求超时为 600 秒，瞬时连接与超时失败按相同提示词和配置重试。附录 A.8 给出构建、审核、临床代理、报告代理与 FVCU 评判的提示词。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
 **官方评测脚本**：https://github.com/Fanncg1229/DiagTrace-code
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：各模型完成的案例数不同：GPT-4.1 mini 502 例、Claude Haiku 4.5 498 例、Gemini 2.5 Flash 502 例、Kimi K2.5 225 例，因此主表只比较四个模型共同完成的 225 例子集。论文称全量案例上五项主指标的绝对变化至多为 0.037，但指出全量估计并非严格配对，稳定性也不能说明该子集具有代表性。GPT-4.1 mini 同时担任报告代理，论文未说明其他运行使用的报告代理。16 例清单基线的比较属于探索性分析。原始提交文件中的部分汇总与轨迹指标为修正前数值，应以相机就绪发布为准。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22009v1) [2](https://github.com/Fanncg1229/Diagtrace) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22009) [2](https://api.github.com/repos/Fanncg1229/Diagtrace) [3](https://github.com/Fanncg1229/Diagtrace) [4](https://github.com/Fanncg1229/DiagTrace-code) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：权威数据为 camera_ready_release/ 目录，它取代提交阶段的原始文件，原始文件仅作溯源保留。数据卡未说明版本号或发布历史。
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace) [2](https://github.com/Fanncg1229/Diagtrace/blob/main/DATA_CARD.md) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，首次提交日期为 2026-11-16。摘要页注明被 EACL 2027 Findings 接收。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace/blob/main/DATA_CARD.md) [2](https://github.com/Fanncg1229/Diagtrace) [3](https://arxiv.org/html/2611.22009v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace) [2](https://arxiv.org/abs/2611.22009) [3](https://github.com/Fanncg1229/DiagTrace-code) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22009v1) [2](https://github.com/Fanncg1229/Diagtrace) [3](https://github.com/Fanncg1229/DiagTrace-code) [4](https://github.com/Fanncg1229/Diagtrace/blob/main/DATA_CARD.md) (访问 2026-12-15)
 
 **代码讨论**：数据仓库 https://github.com/Fanncg1229/Diagtrace/issues ；代码仓库 https://github.com/Fanncg1229/DiagTrace-code/issues 。2026-11-19 记录的开放问题数均为 0。
 
 来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace) [2](https://github.com/Fanncg1229/DiagTrace-code) [3](https://arxiv.org/abs/2611.22009) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22009) [2](https://arxiv.org/pdf/2611.22009) [3](https://github.com/Fanncg1229/Diagtrace) (访问 2026-11-19)
+来源: [1](https://github.com/Fanncg1229/Diagtrace/blob/main/DATA_CARD.md) [2](https://github.com/Fanncg1229/Diagtrace) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 14 个字段。

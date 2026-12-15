@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 **Paper title**：Benchmarking Reasoning Reliability, Prior–Evidence Contrast, and Spectral Discrimination in Remote-Sensing Geological Image Interpretation
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 **Authors**：Jun Wang, Fengpeng Li, Wei Han, Yuxuan Li, Tianjin Huang, Jining Yan, Sheng Wang, Kan Sun and Lizhe Wang; Jun Wang, Fengpeng Li and Wei Han contributed equally; Lizhe Wang is the corresponding author
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,13 +128,13 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty grades or difficulty labels. The Reasoning Reliability category (Q1 to Q5) has five capability levels, running from visual observation to geological judgment. The paper says its design difficulty covers three aspects: fine-grained discrimination, spatial reasoning and evidence integration.
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 **Comparability note**：The paper does not provide a resolvable official code or data release URL; locally deployed models with fewer than 10 billion parameters run on NVIDIA A800 GPUs, while others are accessed through interfaces
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 **Results snapshot**：The paper reports an evaluation of 19 base models, three HyGeoAgent configurations, GeoMM-Agent and a text-only baseline. HyGeoAgent (Claude) scores 34.63, 31.76 and 71.66 on reasoning reliability, prior–evidence contrast and spectral discrimination, with consistent gains over the corresponding base models. In the imagery comparison used to choose the source, DZ01 attains a mean accuracy of 59.92% and a macro-F1 of 48.45%, above EMIT and EnMAP. Results are author-reported
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：In the pages opened, there are no official files other than the paper itself. The arXiv page also offers HTML and TeX source access for the same paper.
 
-Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/pdf/2611.24068) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24068) [2](https://arxiv.org/html/2611.24068v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 17 fields from the official release pages.

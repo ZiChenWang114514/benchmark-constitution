@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**协作机构**：待核实
+**协作机构**：论文署名单位为马里兰大学帕克分校（University of Maryland, College Park）与 Centific Global Solutions, Inc.。部分工作是作者在 Centific Artificial Intelligence Research 实习期间完成的。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://duplexworld.github.io/omni) (访问 2026-12-15)
 
-**作者**：待核实
+**作者**：论文共 7 位作者，依次为 Aryan Vijay Bhosale、Kaousheik Jayakumar、Harshit Rajgarhia、Akhil Pothanapalli、Ramani Duraiswami、Abhishek Mukherji 和 Dinesh Manocha。论文标有同等贡献（Equal contribution）和同等指导（Equal advising）的标记。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://duplexworld.github.io/omni) [3](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -90,25 +90,25 @@
 
 ## 构建方式
 
-**题目来源**：待核实
+**题目来源**：计算机使用世界的任务改编自 OSWorld。论文另说明，各世界都收集了日常任务清单，但除 OSWorld 外，没有写明这些清单的具体来源。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**出题人背景**：待核实
+**出题人背景**：论文没有描述出题作者的专业背景或资历。论文提到，题目编写过程中会用到 Claude Code 搭配 Claude Opus 5.5 等 AI 工具。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：论文最初起草 400 道任务，最终保留 360 道。每道任务依次经过任务审阅与试运行审阅两轮，每轮都由该任务作者之外的另外两位作者独立审阅。试运行使用 GPT Live 1 或 Gemini Live 3.8 进行。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**质量控制**：待核实
+**质量控制**：质量控制以上述两轮独立审阅为主。主实验结束后，抽取一小部分运行记录，用于验证用户模拟器。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,45 +124,45 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**语言**：待核实
+**语言**：Hugging Face 数据集页面标注的语言为英文（English）。论文正文没有单独写明语言。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni) [2](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：每道任务标注为 easy、medium、hard 三级之一，等级由任务预期的工具使用复杂度决定。审阅者对感知难度的评分用于校准等级。Hugging Face 数据集的 tasks 子集有 level 字段，取值为这三个等级。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：Hugging Face 数据集的 tasks 子集只有一个名为 test 的划分，共 360 行。论文和 README 没有描述公开集与隐藏集的划分。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://huggingface.co/datasets/CentificResearchLab/duplex-world-omni) [2](https://arxiv.org/html/2612.14354) [3](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
 ## 评测方法
 
-**指标**：待核实
+**指标**：主要指标是任务完成率。S≥k 表示完成至少 k 个阶段的运行所占比例，先在任务内平均，再在任务间平均。一次运行通过全部三个阶段即为成功，ptask 等于 S≥3。ptask@3 表示三次运行中至少成功一次的任务所占比例。README 中的 p_task@1 表示三个阶段全部通过的任务所占比例。线索按智能体是否对用户线索或正向线索做出要求的动作或回复来判定为处理正确，论文分别报告用户语音线索与正向视觉线索的处理比例。对话指标包括 TOR@2（2 秒内接管）、SBC（插话选择性）、中位延迟和 UTMOSv2 自然度，README 说明这些对话指标只读取通话记录。区间为基于任务、三次运行的 95% bootstrap 区间。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
-**评分方式**：待核实
+**评分方式**：阶段按三类策略判定，客观性由高到低依次为状态（State）、动作（Action）和语言（Language）。语言类检查先做字符串匹配，再由 GPT-6 Astra（medium 档）作为 LLM 裁判判断自然语言断言。阶段只有在世界自身的检查器确认完成时才算通过，不以智能体的口头陈述为准。通话因时间上限、挂断或停滞而未到达的阶段或线索计为失败。因基础设施问题中断的通话视为作废，不计入任何比率。任务分数为其各次试验的平均，系统分数为各任务分数的平均，并给出基于任务的 bootstrap 区间。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) [2](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**提示设置**：待核实
+**提示设置**：模拟用户在所有世界中的设置都固定：主页写明它由 GPT-6 Luna 驱动，README 写明语音为 ElevenLabs 的 eleven_v4_turbo，并固定轮流发言时序、插话与静默处理，通话上限为 600 秒。README 要求比较不同系统时保持模拟用户、其模型和语音不变。论文称智能体的系统提示位于附录 I。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://duplexworld.github.io/omni) [2](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) [3](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：官方仓库 duplexworld/duplexworld-benchmark 的 omni 目录提供计分、表格复现和离线检查脚本。计分命令为 python tools/evaluate/score_runs.py，表格复现命令为 python tools/results/reproduce_tables.py，离线检查命令为 bash scripts/run_offline_checks.sh。任务文件用 scripts/fetch_tasks.py 从 Hugging Face 下载，全部世界约 700 MB。代码以 MIT 许可发布。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：视觉输入按各系统的接口提供，因此各系统接收到的视觉流并不相同，Gemini Live 3.8 每秒接收一帧。多个全双工系统以 GPT-6 Astra 为后端（论文中以 † 标注），论文的语言裁判也使用 GPT-6 Astra。无音频的基线不衡量轮流发言和自然度。开源模型在 2 块 NVIDIA B200 GPU 上运行，闭源模型通过厂商 API 调用，API 版本可能随时间变化。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-12-11
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://duplexworld.github.io/omni) (访问 2026-12-15)
 
 **最新数据版本**：arXiv:2612.14354v1
 
@@ -172,17 +172,17 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**饱和情况**：待核实
+**饱和情况**：论文称，所有被评测的基线都仍有足够的提升空间。论文报告，表现最强的封闭级联基线在 31.7% 的任务中完成全部三个阶段。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://arxiv.org/html/2612.14354) [2](https://arxiv.org/abs/2612.14354) (访问 2026-12-15)
 
 **污染与争议**：待核实
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**衍生基准**：待核实
+**衍生基准**：同系列基准有 DuplexWorld（arXiv 2608.10716），评测全天日常通话中的全双工语音智能体。README 将 DuplexWorld-Enterprise 标注为“即将推出”。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) [2](https://duplexworld.github.io/omni) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://duplexworld.github.io/omni) [2](https://arxiv.org/html/2612.14354) (访问 2026-12-15)
 
 **结果快照**：本次确认了任务规模与环境划分，未抄录模型分数表
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://duplexworld.github.io/omni) [2](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://duplexworld.github.io/omni) [2](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
 
-**其他文件**：待核实
+**其他文件**：代码仓库的 omni 目录另有 SETUP.md（新机器上的逐步安装说明）、docs/BASELINES.md（各世界的基线运行说明）、docs/NO_VISION_BASELINE.md（仅音频基线的说明）和 THIRD_PARTY_NOTICES.md（捆绑第三方组件及其许可的清单）。
 
-来源: [1](https://arxiv.org/abs/2612.14354) [2](https://arxiv.org/pdf/2612.14354) [3](https://duplexworld.github.io/omni) (访问 2026-12-11)
+来源: [1](https://github.com/duplexworld/duplexworld-benchmark/tree/main/omni) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录；2026-12-15：按官方发布页补全 23 个字段。

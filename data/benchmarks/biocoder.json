@@ -22,15 +22,22 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v5：2024-05-21 02:19:13；另有Bioinformatics 40(Supplement_1):i266–i276，2024，doi:10.1093/bioinformatics/btae230。",
@@ -76,23 +83,25 @@
       ]
     },
     "license": {
-      "value": "官方README链接的HF数据卡标记CC-BY-4.0；网站源码说明CC-BY-SA-4.0。未在根目录LICENSE/LICENSE.md找到代码授权，不能把网站或HF数据许可自动扩大到整个代码仓库及所有第三方源代码。",
+      "value": "官网页脚写明网站采用知识共享署名相同方式共享 4.0 国际许可，即 CC BY-SA 4.0。Hugging Face 公开数据集的数据卡许可字段标为 cc-by-4.0。GitHub 仓库的侧栏和 README 都没有列出代码许可证。论文 arXiv 版标注为 CC BY 4.0。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/lilbillbiscuit/biocoder_public/raw/main/README.md",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://biocoder-benchmark.github.io/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/lilbillbiscuit/biocoder_public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/gersteinlab/BioCoder",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.16458",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "数据与网站许可已核实；代码总许可仍待核实。",
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2308.16458",
@@ -386,11 +395,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -450,15 +467,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lilbillbiscuit/biocoder_public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -481,15 +509,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -679,15 +714,25 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "期刊版论文的 PMC 页面署名通讯作者 Mark B Gerstein，邮箱为 mark@gersteinlab.org。官网、GitHub README 和 arXiv 网页版论文均未给出基准专用的邮箱。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211839/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.16458",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/gersteinlab/BioCoder/issues",
@@ -699,26 +744,36 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/gersteinlab/BioCoder",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.16458",
-          "accessed": "2026-11-07"
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -760,11 +815,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除 arXiv 论文 PDF 外，还有发表于 Bioinformatics 第 40 卷增刊 1 期的期刊版，2024 年 6 月 28 日发表，PMC 编号为 PMC11211839。GitHub 仓库的 datasets 目录提供公开数据文件，README 列出 python_hidden.json、java_hidden.json、rosalind.json 等，并要求将 datasets/Prompts.zip 解压到 data/ 目录。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11211839/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/gersteinlab/BioCoder/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/gersteinlab/BioCoder",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -795,6 +862,10 @@
       {
         "date": "2026-11-16",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://huggingface.co/datasets?search=HEmIF) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
 **论文题名**：HEmIF-Bench: Benchmarking H&E-to-mIF Models Beyond Virtual-Stain Fidelity
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
 **作者**：Fuxian Zhao、Hyokeun Park（共2位作者）
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
 **资助方**：香港研究资助局项目 16103224、16103625、16102322、16100926，以及 N_HKUST648/24（资助 Hyokeun Park）
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文作者为香港科技大学物理系的 Fuxian Zhao 与香港科技大学生命科学部的 Hyokeun Park（通讯作者）。论文未另外介绍作者的专业背景。
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
 **质量控制**：生成器内部特征从最深的解码前瓶颈层或最终骨干 token 提取，与生成输出分开评测。外部 CD3 恢复单独报告，以区分像素级相关与下游效用。作者声明无相关利益冲突。
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：论文未给出通用的去污染流程。唯一涉及重叠的处理针对 Immunocto：其训练、验证、测试切片数为 32、4、4 的划分把 MIPHEI-ViT 的全部训练切片排除在测试之外，但有两张测试切片与验证集重叠。
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
 **公开与隐藏划分**：评测建立在八个已有公开数据集之上；论文未另述本基准自有的隐藏划分，也未提供统一评测包地址。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：内部特征与生成输出分开评测，分割探测头按路线匹配。五个生成器各自输出 3 到 50 个标记，UNI2 只作为仅含编码器的冻结参考。CD3 恢复单独报告，表 2 注明 GigaTIME 训练所用的器官与亚型与 Cell-niches 相同，均为肺腺癌。
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19905) [2](https://arxiv.org/html/2611.19905v1) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://huggingface.co/datasets?search=HEmIF) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，首次提交日期为 2026-11-15。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) [3](https://github.com/search?q=HEmIF-Bench&type=repositories) [4](https://huggingface.co/datasets?search=HEmIF) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测。生成器中，基础模型路线的 MIPHEI-ViT 在内部特征上于单细胞分类（宏平均 AUROC 0.807）、致密核分割（宏平均 F1 0.527）、三级淋巴结构与生发中心分割（宏平均 F1 0.884）和患者生存（C 指数 0.655）领先，并在生成输出的外部 CD3 恢复上达到 Spearman ρ 0.265。生成输出在单细胞分类上平均落后内部特征 0.093 宏平均 AUROC（0.721 对 0.627），在致密核分割上落后 0.084 宏平均 F1（0.363 对 0.279）。没有任何生成器稳定超过冻结 UNI2。
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://github.com/search?q=HEmIF-Bench&type=repositories) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/pdf/2611.19905) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19905) [2](https://arxiv.org/html/2611.19905) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 20 个字段。

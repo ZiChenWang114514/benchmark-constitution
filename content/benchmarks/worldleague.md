@@ -62,21 +62,21 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 **作者**：Xinyang Zhou、Qi Li；通讯作者 Xinchao Wang
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：GitHub 仓库与 Hugging Face 数据集都挂在账号 xyangzhou 下。页面未另列维护机构或维护人员。通讯作者为 Xinchao Wang。
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://github.com/xyangzhou/WorldLeague) [2](https://huggingface.co/datasets/xyangzhou/WorldLeague) [3](https://xyangzhou.github.io/WorldLeague) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://github.com/xyangzhou/WorldLeague) [4](https://xyangzhou.github.io/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://github.com/xyangzhou/WorldLeague) [4](https://xyangzhou.github.io/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，与 Hugging Face 数据集 xyangzhou/WorldLeague 同期发布
 
@@ -176,13 +176,13 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**污染与争议**：待核实
+**污染与争议**：论文与项目主页未提及数据污染或去污染检查。GitHub 仓库 README 称，早期指令协议曾公开评分规则，当前协议 task_instructions_v3 向策略提供任务目标与终局问题。README 还注明，records/ 目录下的示例轨迹未经验证。GitHub Issues 中没有未关闭的 issue，Hugging Face 讨论区可见的一条为自动转换 Parquet 格式的机器人帖子，未见公开争议记录。
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://github.com/xyangzhou/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague/issues) [3](https://huggingface.co/datasets/xyangzhou/WorldLeague/discussions) [4](https://xyangzhou.github.io/WorldLeague) [5](https://arxiv.org/html/2611.30989) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：官方页面未列出基于 WorldLeague 改编的衍生基准。同一账号下的仓库 WorldHarness 与 WorldLeague 配套使用，其 README 将它描述为 WorldLeague 中 R1 机器人的视觉语言模型接口，并依赖 WorldLeague 提供的任务与评分。
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://xyangzhou.github.io/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague) [3](https://github.com/xyangzhou/WorldHarness) [4](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://xyangzhou.github.io/WorldLeague) [3](https://github.com/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 **结果快照**：论文报告：在13个代表性系统中，Claude Fable 5.2 平均交互分数为28.58，并达成13项（共60项）物理目标，在四个维度上领先；GPT-6.1-Sol 与 GPT-6-Astra 在规则遵循任务上并列第一。在全部系统共享的59项任务上，Fable 达成12项、Sol 八项、Astra 七项；13个系统合计达成16项目标。即使视觉语言模型正确回答全部终局问题，仍有71.8%的此类回合交互分数为零。
 
@@ -212,17 +212,17 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：README 的贡献说明请用户先开 issue 讨论想法，或提交附带简短运行示例的 pull request。Issues 页面地址为 https://github.com/xyangzhou/WorldLeague/issues，检查时没有未关闭的 issue。
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://github.com/xyangzhou/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague/issues) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://xyangzhou.github.io/WorldLeague) [2](https://arxiv.org/abs/2611.30989) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://xyangzhou.github.io/WorldLeague) [2](https://huggingface.co/datasets/xyangzhou/WorldLeague) [3](https://github.com/xyangzhou/WorldLeague) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ WorldLeague 在60项仿真机器人任务上比较不同类型系统的物理能
 
 来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：除 PDF 外，arXiv 摘要页还提供 HTML（实验版）与 TeX 源码。项目主页另有一项结果下载，标注为 JSON，检查时未能取得其链接地址。
 
-来源: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30989) [2](https://xyangzhou.github.io/WorldLeague) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 11 个字段。

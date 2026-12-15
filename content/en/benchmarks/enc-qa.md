@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.27858v1 (2026-11-20)
+**Paper version**：arXiv:2611.27858v1（2026-11-20）
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://huggingface.co/api/datasets?search=ENC-QA) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
 **Paper title**：ENC-QA: A Diagnostic Benchmark for Vision-Language Models on Electronic Navigational Charts
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：The paper gives no separate list of partner institutions. The authors are affiliated with the University of Minnesota Twin Cities and Oak Ridge National Laboratory, and computing resources came from the Neural Signals and Computations lab through access to its server.
+
+Sources: [1](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
+
+**Authors**：Jiyoon Pyo、Jacob Arndt、Yao-Yi Chiang、Dalton Lunga
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Authors**：Jiyoon Pyo, Jacob Arndt, Yao-Yi Chiang, Dalton Lunga
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
-
-**Maintainer**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
 **Funders**：The manuscript was authored by UT-Battelle, LLC under U.S. Department of Energy contract DE-AC05-00OR22725. The authors also thank a laboratory that provided access to a computational server funded in part by NSF CAREER Award 2340338 (PI Dr. Adam Charles) and NIH NIBIB award R01EB037653
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27858v1) [2](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (accessed 2026-12-15)
 
 **Comparability note**：No single model consistently leads every subtask. Category-level averages can hide near-zero fine-grained failures on symbol recognition. Even when both perceptual and spatial evidence are supplied, change-criticality accuracy reaches only 81.0%
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) [3](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper does not discuss contamination of model pretraining corpora. The LLM usage statement names GPT-6, while the judge model is named GPT-5.6 Sol, and the paper does not explain how the two relate.
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27858v1) [2](https://huggingface.co/api/datasets?search=ENC-QA) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports zero-shot results for ten open-weight models. Symbol-recognition accuracy is near zero, for example 0.2% isolated-symbol accuracy for Qwen3.8-27B. The highest change-criticality accuracy is 62.7% for Ovis2.6-30B-A3B, with most models near the 50% chance baseline. The highest application-category average is 65.6% for LLaVA-OneVision-7B, and the highest spatial-reasoning average is 59.4% for Qwen3.8-27B. On the progressive subset, supplying both perceptual and spatial evidence raises change-criticality accuracy by 23.5 percentage points to 81.0%, while irrelevant evidence lowers it by 7.8 points. These figures are the authors' own runs
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27858v1) [2](https://api.github.com/search/repositories?q=ENC-QA+navigational+charts) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Footnote 3 of Appendix B.1 mentions a supplementary render_validation folder that contains the original US4FL1WK ENC vector data and its rendering at the evaluated scale. The paper does not say whether this folder is publicly released and describes no other supplementary files.
 
-Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27858v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 14 fields from the official release pages.

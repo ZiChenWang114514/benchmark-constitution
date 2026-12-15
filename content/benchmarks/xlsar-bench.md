@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **数据地址**：https://huggingface.co/datasets/Jiaqikiki/XLSAR
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **论文题名**：XLSAR-Bench: Towards Extremely Large SAR Imagery Understanding of MLLMs
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **作者**：La Jiang、Lingfeng Chen、Jiaqi Zhu、Fengrong Guo、Jiehua Zhang、Panhe Hu、Li Liu、Zhen Liu（共8位作者；La Jiang 与 Lingfeng Chen 贡献相同；通讯作者为 Panhe Hu 与 Zhen Liu）
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **资助方**：教育部基础与交叉学科突破计划 JYB2025XDXM110，国家自然科学基金 62401585，湖南省科技创新计划 2024RC3120，以及国防科技大学研究生创新基金 XJJCB2026040
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：论文描述了两层核验。第一层是自动一致性检查，所有任务实例都要经过，检查内容包括标注几何、类别映射、答案正确性和目标引用。第二层是人工核验，进一步检查语义准确性和视觉证据：第二名审核人复核 700 个实例，一致率为 83.1%，未解决的情况由 3 名资深审核人裁决。含糊的指代表达经核验后剔除。
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **质量控制**：所有评测样本经人工核验，描述在半自动生成后由人工修订。表 I 将问答与定位标注记为人工核验。
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：论文称，为减少信息泄漏，同一源场景的图像和任务实例被分配到同一数据划分，适配与评测使用互不重叠的源场景划分。论文未讨论评测样本与被测模型训练数据之间的重叠。
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文指出，即使经过适配，大场景合成孔径雷达图像的理解仍然困难。论文提到，对整幅场景下采样可能使小目标变得模糊，从而限制细粒度的识别与定位。20 名专家分为两组作答，人类准确率在七个问答子任务上为 70% 到 100%，其中整体计数（OC）最低，为 70%。
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **公开与隐藏划分**：论文声明在 Hugging Face 开源。2026-11-19 访问 https://huggingface.co/datasets/Jiaqikiki/XLSAR 返回 401，公开划分文件未能下载核验。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：论文采用零样本设置，并使用英文和中文两组语义等价的提示。论文未给出提示的具体文字。每个模型都在同一批留出样本上评测，并使用其支持的图像接口。
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：各模型都在同一批留出样本上评测，输入方式为各自支持的图像接口，论文未给出各模型的输入分辨率。XLSAR-Baseline 采用整幅降采样视图，不做切块或裁剪。论文未说明结果是单次运行还是多次重复。
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **最新数据版本**：待核实
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，包含通用与领域模型及 XLSAR-Baseline。正文表格中，GPT-6.1-sol 在英文与中文设置下多项指标高于所列开源模型，例如一组英文指标为 48.19、45.85、47.70、80.82、38.26、63.26，对应中文为 47.79、42.27、48.07、82.70、39.83、64.10；定位与描述类指标明显更低。因表头与数字分栏，快照不擅自指定每一列的名称。
 
@@ -212,13 +212,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.19364) [2](https://arxiv.org/html/2611.19364v1) (访问 2026-12-15)
 
 **隐私政策**：待核实
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 15 个字段。

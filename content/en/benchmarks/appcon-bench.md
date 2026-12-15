@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.27453v1 (2026-11-20)
+**Paper version**：arXiv:2611.27453v1（2026-11-20）
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 **Paper title**：AppCon-Bench: Perception and Misperception of Material Appearance in Vision-Language Models
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
+
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
+
+**Authors**：Santiago Jimenez-Navarro、Ana Serrano、Belen Masia
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Authors**：Santiago Jimenez-Navarro, Ana Serrano, Belen Masia
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
-
-**Maintainer**：Unverified
-
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 **Funders**：European Union ERC grant 101220555 (PROXIE); a Gobierno de Aragón predoctoral grant EMC/590/2025 to Santiago Jimenez-Navarro; and grant PID2022-141539NB-I00 funded by MICIU/AEI/10.13039/501100011033 and by ERDF, EU
 
@@ -146,13 +146,13 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Section 3.3 states that each trial was evaluated seven times per model with different random seeds, to assess response variability. Model configurations and inference details are given in the supplementary material.
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 **Comparability note**：Humans significantly outperform models on the matching tasks; similar overall accuracy does not imply the same sensitivity to geometry and illumination changes; the later T5 questions have no objective ground truth
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper does not discuss whether the materials and illumination maps it uses could overlap with VLM training data. The Discussion lists these limitations: the benchmark relies on controlled renderings and does not capture the full diversity of real-world objects, and the synthetic geometries may partly explain the larger human and VLM differences under geometry changes. Section 3.1 also notes that controlled changes to material parameters do not necessarily produce perceptually linear changes in appearance.
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports human accuracy of 0.802, 0.773, 0.637 and 0.633 on T1–T3 and T5 question 1, with an F1 of 0.476 on T4. The best-performing vision-language model named by the authors, Qwen3.8-27B, scores 0.770, 0.745, 0.595 and 0.683 on those tasks, with an F1 of 0.443 on T4. Humans significantly outperform models on the T1–T4 matching tasks; on T5 question 1 some larger models match or exceed humans. These figures are the authors' own runs
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：The paper refers to supplementary material, which contains the model configurations and inference details. The paper gives neither a name nor a download address for it.
 
-Sources: [1](https://arxiv.org/abs/2611.27453) [2](https://arxiv.org/pdf/2611.27453) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.27453) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 15 fields from the official release pages.

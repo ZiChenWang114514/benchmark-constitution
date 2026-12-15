@@ -386,11 +386,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2603.08640",
-          "accessed": "2026-11-08"
+          "url": "https://posttrainbench.com/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://posttrainbench.com/blog/posttrainbench-1-2/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aisa-group/PostTrainBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/aisa-group",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aisa-group",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -876,15 +892,29 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "PostTrainBench 官方网站、官方博客和主仓库 README 均未列出社交媒体账号。研究组 Hugging Face 主页（aisa-group）的组织资料中有一个 X 链接，指向作者 Maksym Andriushchenko 名下的账号 https://twitter.com/maksym_andr。研究组 GitHub 主页（aisa-group）列有更新页 https://aisagroup.substack.com/，标注为“Updates”。以上均为研究组或作者层面的渠道，在已核对的官方页面中，没有 PostTrainBench 单独的社交媒体账号。",
       "sources": [
         {
           "url": "https://posttrainbench.com/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://posttrainbench.com/blog/posttrainbench-1-2/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aisa-group/PostTrainBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/aisa-group",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/aisa-group",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -937,15 +967,29 @@
       "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，arXiv 提供实验性的 HTML 全文（对应 v2 版）。正文依次为引言、任务设置、实验结果、消融实验、代理行为分析、相关工作和讨论七节，之后是影响声明、致谢和参考文献，附录分为 A 到 E，内容依次为模型链接、代理指令、少样本提示下的基础模型表现、执行轨迹中的观察和奖励作弊判别提示。论文页还提供 TeX 源码下载。官方博客共三篇说明文章：v1.2 变更说明（2026-09-30）、对 Epoch AI 审查的回应（2026-09-17）和 v1.1 说明（2026-07-28）。Hugging Face 上的轨迹数据集附有数据卡，许可为 Apache 2.0，规模类别为 n<1K。卡中说明每个运行的文件夹与文件结构，并列出七个基准，其中含 BFCL，而 BFCL 已在 v1.2 中移除。官网另有轨迹浏览页 https://posttrainbench.com/traces/，可按基准、基础模型、代理和版本筛选，页面不提供文件下载。",
       "sources": [
         {
-          "url": "https://posttrainbench.com/",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2603.08640v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2603.08640",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://posttrainbench.com/blog/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://posttrainbench.com/blog/posttrainbench-1-2/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://posttrainbench.com/blog/epoch-ai-review-response/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     }
   },
   "drive_pdf": {
@@ -970,6 +1014,10 @@
       {
         "date": "2026-12-11",
         "change": "记下 PreTrainBench 发布文把它列为灵感来源，而不是新版本"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

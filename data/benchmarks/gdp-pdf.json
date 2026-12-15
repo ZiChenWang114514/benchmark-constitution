@@ -138,15 +138,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/gdp-pdf",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://surgehq.ai/benchmarks/gdp-pdf",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": "Suhaas Garre、Emily Ritchie、Sushant Mehta、Edwin Chen",
@@ -167,15 +178,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/gdp-pdf",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://surgehq.ai/benchmarks/gdp-pdf",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -236,14 +258,30 @@
       ]
     },
     "decontamination": {
-      "value": "论文采用多模型失败筛选与必须依据原PDF的题目要求；这控制题目难度/依证性，不证明训练去污染。原PDF来自现实工作且题目已发布，预训练暴露状况待核实。",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2607.11192",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/gdp-pdf",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -285,15 +323,17 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "论文未说明题目与文档的语言，也未说明整体是否包含非英文条目。第3.6节表5的示例题及其周围正文为英文。AA 方法页称其源 PDF 预处理时启用英文 OCR。",
       "sources": [
         {
-          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "difficulty": {
       "value": "每个保留样本都使至少两个前沿多模态模型犯实质错误；按11种能力轴、三级能力体系标注，不提供统一easy/medium/hard数量。",
@@ -367,11 +407,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2607.11192",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/gdp-pdf",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://surgehq.ai/benchmarks/gdp-pdf",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -473,15 +525,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Artificial Analysis（AA）智能指数（Intelligence Index）为第三方榜。GDP.pdf 占总指数 5%，归在知识工作类（占总指数 25%）之下。AA 的实现与 Surge 官方榜不同：源 PDF 经 LiteParse 预处理并启用英文 OCR，模型同时接收提取文本与页面图像，裁判为 GPT-5.6 Luna（medium）。AA v5 文章称 Muse Wonder Full 在 GDP.pdf 上居首，为 33%（all-pass）。",
       "sources": [
         {
-          "url": "https://surgehq.ai/benchmarks/gdp-pdf",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -711,6 +765,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

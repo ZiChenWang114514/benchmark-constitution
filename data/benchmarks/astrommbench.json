@@ -78,27 +78,25 @@
       ]
     },
     "license": {
-      "value": {
-        "hf_card": "README标记apache-2.0",
-        "preprint_promise": "2025预印本Ethics Statement称计划CC-BY-4.0发布",
-        "journal_restriction": "2026正式论文明确原始图文再利用服从各arXiv提交的许可"
-      },
+      "value": "Hugging Face 数据卡、2025 年预印本与 2026 年正式论文的许可说法互不一致：数据卡的许可标签为 apache-2.0，且不附许可正文。2025 年 arXiv 预印本称 AstroMMBench 将以 CC BY 4.0 发布。2026 年 Universe 正式论文未给出基准本身的许可，只说原始材料的再利用服从原始投稿的许可。代码仓库页面没有 LICENSE 文件。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2510.00063v2",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mdpi-res.com/d_attachment/universe/universe-12-00296/article_deploy/universe-12-00296.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://www.mdpi.com/2218-1997/12/10/296",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "三个官方声明范围与时间不一致。不能用HF总标签抹掉原始图像权利；代码仓库没有找到README/LICENSE根文件，代码许可仍待核实。",
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://www.mdpi.com/2218-1997/12/10/296",
@@ -316,18 +314,21 @@
       ]
     },
     "public_hidden_split": {
-      "value": "HF卡明确最终592题；论文为所有模型固定同一592题。与早期arXiv621题版本不同；独立训练/验证/测试命名及答案隐藏策略仍待核实。",
+      "value": "Hugging Face 数据卡只有一个 default 配置和一个 train 划分，共 592 行，每行都带有取值为 A 至 D 的答案字段。2025 年 arXiv 预印本描述的是 621 题版本，未说明训练、验证或测试划分，也未提及隐藏测试集，全部题目都用于评测。2026 年 Universe 正式论文以 592 题计算总体准确率，正文中未见隐藏测试集或题目划分的说明。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://mdpi-res.com/d_attachment/universe/universe-12-00296/article_deploy/universe-12-00296.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.mdpi.com/2218-1997/12/10/296",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -379,11 +380,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.mdpi.com/2218-1997/12/10/296",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -435,15 +448,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.mdpi.com/2218-1997/12/10/296",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -466,15 +490,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.mdpi.com/2218-1997/12/10/296",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -619,26 +654,48 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.mdpi.com/2218-1997/12/10/296",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/sjh11/AstroMMBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.mdpi.com/2218-1997/12/10/296",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2510.00063v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -680,11 +737,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文补充材料 File S1 收录改写、出题、评测和裁判四类提示词、审核流程与专家组构成、答案格式模板及模型示例回答。补充表 S1 列出定性错误审计的案例编号与各模型错误数，补充表 S2 给出 25 个模型总体分数的 Wilson 95% 区间。代码仓库的文件列表可见 logs、src、api、.data 等文件夹和 requirements.txt，页面未展示其中的内容。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://www.mdpi.com/2218-1997/12/10/296",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Shijinghang/benchmark_pipeline",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -711,6 +772,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

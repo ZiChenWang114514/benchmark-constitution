@@ -40,17 +40,17 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://github.com/search?q=FiGRA&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://huggingface.co/papers/2611.25408) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
 **论文题名**：FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs
 
@@ -70,13 +70,13 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -150,9 +150,9 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25408v1) [2](https://github.com/search?q=FG-GraphBench&type=repositories) (访问 2026-12-15)
 
 **可比性说明**：场景图由自动流程扩充后再经抽样人工核验，质量指标针对新引入节点与边，并不等于全图无错误。移除不同比例的节点会降低问答准确率，例如论文称总体准确率可由59.59%降至53.09%
 
@@ -160,9 +160,9 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://github.com/search?q=FiGRA&type=repositories) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本
 
@@ -190,13 +190,13 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
 **结果快照**：论文报告FiGRA在FG-QA上总体准确率为59.59%，并在全部四类问题上取得最高准确率；去掉部分场景图节点后，准确率可降至53.09%。作者还称FG-GraphBench在四个多模态大模型上均取得最高的实体准确率与CAPTURE分数。这些数字均为作者自测。完整分模型对照表的逐行数字以论文表格为准，未在此全部转写
 
@@ -212,17 +212,17 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://github.com/search?q=FG-GraphBench&type=repositories) [2](https://github.com/search?q=FiGRA&type=repositories) [3](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ FG-GraphBench 用细粒度问答、字幕与描述三项任务考查多模态模
 
 来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 12 个字段。

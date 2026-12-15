@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25408v1 (2026-11-19)
+**Paper version**：arXiv:2611.25408v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://github.com/search?q=FiGRA&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://huggingface.co/papers/2611.25408) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
 **Paper title**：FG-GraphBench: Benchmarking and Enhancing Fine-Grained Visual Understanding with Multimodal Scene Graphs
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25408v1) [2](https://github.com/search?q=FG-GraphBench&type=repositories) (accessed 2026-12-15)
 
 **Comparability note**：Scene graphs are expanded by an automatic pipeline and then checked on a human sample; quality figures refer to newly added nodes and edges and do not imply that the full graphs are error-free. Removing different fractions of nodes lowers question-answering accuracy, for example from 59.59% to 53.09% in the paper
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) [3](https://github.com/search?q=FG-GraphBench&type=repositories) [4](https://github.com/search?q=FiGRA&type=repositories) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
 **Results snapshot**：The paper reports that FiGRA reaches 59.59% overall accuracy on FG-QA and the highest accuracy on all four question types; after some scene-graph nodes are removed, accuracy can fall to 53.09%. The authors also say FG-GraphBench attains the highest entity accuracy and CAPTURE scores across four multimodal large language models. These figures are the authors' own runs. Line-by-line numbers from the full model-comparison tables are left to the paper and are not fully transcribed here
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://github.com/search?q=FG-GraphBench&type=repositories) [2](https://github.com/search?q=FiGRA&type=repositories) [3](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/pdf/2611.25408) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25408) [2](https://arxiv.org/html/2611.25408v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 12 fields from the official release pages.

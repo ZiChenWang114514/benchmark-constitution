@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (accessed 2026-12-15)
 
 **Latest data version**：Zenodo software and data records v1.0.0 (2026-09-25): 10.5281/zenodo.22959834 and 10.5281/zenodo.22960135
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper says a variant of the basic agent with reference materials ships with the harness, and its evaluation is deferred to later work. Apart from that variant, the paper and the Zenodo records list no other derivative benchmarks built on this one.
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24321) [2](https://arxiv.org/abs/2611.24321) [3](https://zenodo.org/doi/10.5281/zenodo.22959834) [4](https://zenodo.org/records/22960135) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/doi/10.5281/zenodo.22959834) [3](https://benchlm.ai/benchmarks/stembench) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper for the basic agent as means over three retained high-effort runs, including zeros: DeepSeek V4 Pro has the highest high-energy-physics domain mean at 0.60; Gemini 3.1 Pro leads astrophysics at 0.84 and neuroscience at 0.32. Opus 5 and Gemini 3.1 Pro each lead five of the twelve tasks, but Opus 5 leads no domain mean (0.55 in high-energy physics). At task level, Gemini 3.1 Pro scores 0.78 on simulated Stokes inversion and 0.82 on real Stokes inversion, and Opus 5 scores 0.94 on top tagging. Results are author-reported
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/html/2611.24321) [3](https://zenodo.org/records/22960135) [4](https://zenodo.org/doi/10.5281/zenodo.22959834) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/doi/10.5281/zenodo.22959834) [3](https://github.com/aayushkrm/llm-stembench) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://zenodo.org/records/22960135) [3](https://zenodo.org/doi/10.5281/zenodo.22959834) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24321) [2](https://zenodo.org/records/22960135) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The dataset record also includes a task description archive, stembench-task-descriptions-v1.zip, at 157.6 kB, listed alongside 11 task data archives. The paper is also available on arXiv as an HTML version and a TeX source.
 
-Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
+Sources: [1](https://zenodo.org/records/22960135) [2](https://arxiv.org/abs/2611.24321) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

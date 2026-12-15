@@ -22,15 +22,17 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "已打开的 arXiv 论文页面与 Hugging Face 数据卡均未给出数据集版本号。论文的 v1（2025-09-10）与 v2（2026-03-10）是 arXiv 论文修订版本，不等于数据集版本。",
       "sources": [
         {
-          "url": "https://epoch.ai/data/eci-documentation/data",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2509.07968",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "paper_version": {
       "value": "v2（论文版本；不等于数据集版本）",
@@ -176,15 +178,13 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "论文没有资助声明，也没有点名任何资助机构或经费来源。致谢部分把六位人员称为“sponsors”，说他们提供了技术指导与支持，分别是 Anca Dragan、Avinatan Hassidim、Fernando Pereira、Koray Kavukcuoglu、Slav Petrov 与 Tulsee Doshi。",
       "sources": [
         {
-          "url": "https://epoch.ai/data/eci-documentation/data",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2509.07968v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "design_goals": {
@@ -365,11 +365,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2509.07968",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -2291,26 +2295,30 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "已打开的论文 HTML 全文与 Hugging Face 数据卡都没有列出作者或维护者的邮箱地址。官方反馈渠道是 Kaggle 讨论区与 Hugging Face 的讨论区。",
       "sources": [
         {
-          "url": "https://epoch.ai/data/eci-documentation/data",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2509.07968v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官方没有为本基准设立 GitHub Issues 仓库，论文与数据卡也没有指向本基准专属代码仓库的链接。问题与讨论集中在两处：Kaggle 基准页的讨论区，以及 Hugging Face 数据集的讨论区。",
       "sources": [
         {
-          "url": "https://epoch.ai/data/eci-documentation/data",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2509.07968v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "official_social": {
       "value": "https://huggingface.co/datasets/google/simpleqa-verified/discussions",
@@ -2322,15 +2330,17 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "已打开的论文与 Hugging Face 数据卡中都没有针对本数据集的隐私政策。数据卡页脚只有 Hugging Face 站点通用的 Privacy 链接。",
       "sources": [
         {
-          "url": "https://epoch.ai/data/eci-documentation/data",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2509.07968v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -2425,6 +2435,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

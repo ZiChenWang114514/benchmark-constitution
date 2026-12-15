@@ -48,9 +48,9 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 **论文题名**：DVBench: End-to-End Benchmark for Real-World UVM Design Verification Agents
 
@@ -70,13 +70,13 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：GitHub 仓库挂在账号 JiaruQian 下，Hugging Face 数据集挂在账号 qianjiaru 下。GitHub 与 Hugging Face 两处页面，以及仓库内的 maintainer/README.md，都没有列出维护者名单或所属机构，仓库的贡献者栏也为空。
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) [3](https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述的95任务版本
 
@@ -180,9 +180,9 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) [3](https://arxiv.org/abs/2611.25066) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25066) [2](https://github.com/JiaruQian/DVBench) [3](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.25066) [2](https://github.com/JiaruQian/DVBench) [3](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 **结果快照**：论文表1在95个任务上报告：Codex加GPT-6 Astra 总体成功率21.05%，为最高，杀死全部10个突变体的比例为55.79%；Codex加GPT-6.1 Sol 为20.00%；Claude Code加GPT-6 Astra 为18.95%；Claude Code加Claude Opus 5.5 为16.84%。这些数字均为作者自测
 
@@ -216,13 +216,13 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ DVBench 含95个跨9个功能域、5个难度等级的任务，要求智能体�
 
 来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，仓库 docs 目录下有 BENCHMARK.md、BUILTIN_BACKEND.md、DATA_ISOLATION.md、EVALUATION_RETEST.md、GITHUB.md、RELEASE_V1.md、RUNTIME.md 与 level-review.json，仓库还有评测服务实现与维护指南 maintainer/README.md。README 的延伸阅读另列有 docs/TASK_REVISIONS.md。仓库另有数据与配置文件 catalog.json、task-id-map.json 与 examples/ssh.json，以及 questions 目录下的题目。
 
-来源: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-11-22)
+来源: [1](https://github.com/JiaruQian/DVBench) [2](https://github.com/JiaruQian/DVBench/tree/main/docs) [3](https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 9 个字段。

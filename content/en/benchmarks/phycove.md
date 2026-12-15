@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.29184v1 (2026-11-22)
+**Paper version**：arXiv:2611.29184v1（2026-11-22）
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：The paper, the official homepage and the code repository list only one affiliation, the Institute of Trustworthy Embodied AI at Fudan University. The homepage displays the Fudan University emblem and the institute logo, and no other partner institution is listed.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE) (accessed 2026-12-15)
 
 **Authors**：Conghan Yue and Yuanjie Chen (equal contribution), Yunyan Xiao, Zeyu Peng, Xingsong Ye, Ya Gao, Yanglin Huang, WeiYao Zhang, Yue Han; corresponding authors Zhineng Chen and Yu-Gang Jiang
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The Hugging Face dataset page shows the owning account as ccmoony. The official README and homepage do not list maintainers by name, and the homepage says only that community leaderboard submissions go live after maintainer approval. The corresponding authors of the paper are Zhineng Chen and Yu-Gang Jiang.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://huggingface.co/datasets/ccmoony/PhyCoVE) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://phycove.github.io/) [4](https://arxiv.org/html/2611.29184) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://phycove.github.io/) [4](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Difficulty**：Unverified
+**Difficulty**：The official sources give no difficulty level or label. The paper says the task remains far from solved, and the best model reproduces only about one seventh of the physical change. Insertion edits are harder than removal edits, changes to a physical quantity are the edits models follow least, and models also struggle to apply an edit at a given execution frame. The homepage reports a top counterfactual fidelity of 0.019 for parameter edits.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) (accessed 2026-12-15)
 
 **Public and hidden split**：The appendix says the benchmark will be released in this format, with all 110 source videos, 533 target videos and the evaluation code; the GitHub repository and Hugging Face dataset were publicly reachable on 2026-11-25
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE) (accessed 2026-12-15)
 
 **Latest data version**：The PhyCoVE dataset on Hugging Face, matching the 533 cases in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper, the official README and the Hugging Face dataset card do not separately discuss contamination or disputes. The paper's conclusion notes that explicit simulation covers only specific materials and motions. The repository's GitHub Issues page currently shows 0 open issues.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://github.com/Hammour-steak/PhyCoVE/issues) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.29184) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://arxiv.org/html/2611.29184) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper reports results for seven models: Seedance 2.5 has the highest human preference win rate at 59.4%, and MiniMax H3 has the highest counterfactual fidelity at 0.134; Seedance 2.5 scores 0.126 and Wan 3.0 scores 0.113, Kling 4.0 0.107. The authors write that even the best model reproduces only about one seventh of the physical change. These figures are the authors' own runs
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The official README does not describe rules for code discussion or issue reporting. The official homepage states that leaderboard submissions can be made through a pre-filled GitHub Issue or a JSON pull request, and go live after maintainer approval. The repository's GitHub Issues page currently shows 0 open issues.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://github.com/Hammour-steak/PhyCoVE) [2](https://phycove.github.io/) [3](https://github.com/Hammour-steak/PhyCoVE/issues) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://arxiv.org/html/2611.29184) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://phycove.github.io/) [2](https://github.com/Hammour-steak/PhyCoVE) [3](https://huggingface.co/datasets/ccmoony/PhyCoVE) [4](https://arxiv.org/html/2611.29184) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：The code repository's top level contains the docs/, eval/ and scripts/ folders, together with assets.json, requirements.txt, LICENSE and README.md. The dataset contains benchmark_manifest.json and metadata.jsonl, together with the scenes/, splits/ and real/ folders.
 
-Sources: [1](https://arxiv.org/abs/2611.29184) [2](https://arxiv.org/pdf/2611.29184) [3](https://phycove.github.io/) [4](https://github.com/Hammour-steak/PhyCoVE) [5](https://huggingface.co/datasets/ccmoony/PhyCoVE) (accessed 2026-11-25)
+Sources: [1](https://github.com/Hammour-steak/PhyCoVE) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

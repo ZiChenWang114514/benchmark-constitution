@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://huggingface.co/datasets?search=NEBench) [3](https://huggingface.co/datasets/Jaames12/NeBench) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) (accessed 2026-12-15)
 
 **Paper title**：NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (accessed 2026-12-15)
 
 **Latest data version**：Unverified
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -212,9 +212,9 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (accessed 2026-12-15)
 
 **Official social accounts**：Unverified
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 6 fields from the official release pages.

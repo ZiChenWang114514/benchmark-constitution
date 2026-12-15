@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.24184v1 (2026-11-18)
+**Paper version**：arXiv:2611.24184v1（2026-11-18）
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://huggingface.co/datasets?search=VideoACE) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
 **Paper title**：VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
 **Authors**：Luoyuan Zhang, Xuanyu Zheng, Yancheng Long, Haoyang Xu, Bin Wen and Tingting Gao; four authors are marked as equal contributors, the corresponding authors are Xuanyu Zheng and Bin Wen, and the project lead is Xuanyu Zheng. Zhang's work was conducted during an internship at KlingAI
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (accessed 2026-12-15)
 
 **Comparability note**：The shared tool interface is the same, but models differ in how much they gain from interaction. Temporal references in the original stems are kept in the single-pass and autonomous tool-use settings and rewritten in the simulator artifact. The paper also builds a vanilla contrast set of 1,000 questions on the same 100 source videos, covering broader questions, to show how item design changes the evidence required; it is not the main leaderboard
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1; the manuscript date is 18 November 2026
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper reports five models on all 1,000 questions: Gemini 4 Argon scores 80.8% single-pass and 88.1% with tool use, a gain of 7.3 points; Gemini 3.8 Flash scores 75.4% and 86.4%, a gain of 11.0; Gemini 3.6 Flash scores 65.6% and 79.8%, a gain of 14.2, the largest; Qwen3.8-Flash scores 63.5% and 76.2%, a gain of 12.7; Qwen3.7-Flash scores 56.3% and 59.3%, a gain of 3.0. In the tool-plus-feedback setting, Gemini 4 Argon rises from 84.8% to 87.1% by the final turn. These figures are the authors' own runs
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) [3](https://github.com/search?q=VideoACE&type=repositories) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/html/2611.24184v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the arXiv page also offers a TeX source archive at https://arxiv.org/src/2611.24184. No other original files were found.
 
-Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24184) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 14 fields from the official release pages.

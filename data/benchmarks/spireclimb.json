@@ -31,15 +31,18 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-10-14 （官方首发分析页date元数据：2026-10-14；不是评测运行日）",
@@ -82,37 +85,44 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "官方报告页网址为 https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel，页面类型标为 Report。页面未给出 arXiv 编号、DOI 或 PDF 链接。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "SpireClimb 的题目种子、任务数据与运行轨迹未见公开下载。Epoch 的通用数据页提供 CSV 压缩包 https://epoch.ai/data/benchmark_data.zip，许可为 CC BY 4.0，页面未提及 SpireClimb、种子、轨迹或运行日志。",
       "sources": [
         {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "official_homepage": {
       "value": "https://epoch.ai/benchmarks/spireclimb",
@@ -124,15 +134,13 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "报告题名为“AI systems are improving rapidly at Slay the Spire and its sequel”，由 Epoch AI 在其 publications 栏目发布，页面注明日期为 2026 年 10 月 14 日。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     }
   },
   "organization": {
@@ -177,15 +185,21 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "SpireClimb 页面未列出该基准专门的资助方。Epoch AI 称其基准工作主要由支持其余工作的慈善资助和捐赠支持，透明页只列出 70,000 美元及以上的捐赠。其中组织捐赠方包括 Coefficient Giving、Survival & Flourishing Fund、Schmidt Sciences 和 Sentinel Bio，另有若干个人捐赠者，名单见透明页。另列有委托与合作机构，包括 Bridgewater Associates AIA Labs、EU AI Office、Google DeepMind、OpenAI、Advanced Research + Invention Agency、AI Index、Blitzy Inc.、EPRI、METR、Sequoia Capital Global Equities、UK Department for Science, Innovation and Technology、xAI 和 Anthropic，页面未说明其中哪些机构出资。",
       "sources": [
         {
+          "url": "https://epoch.ai/benchmarks/about",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/about/transparency",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     }
   },
   "design_goals": {
@@ -228,15 +242,17 @@
       ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "基准页记录，Generality Labs 的外部审计意见被采纳并做了修改，其中包括为模型提供与其所玩游戏版本冻结一致的离线 wiki。该 wiki 由 LLM 代理抓取 2026 年 12 月 9 日的在线 wiki 生成，再对照游戏源代码多轮审核，直到剩余错误可以忽略。报告页未提及同行评审。",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "quality_control": {
       "value": "固定StS2游戏版本；发现save scumming样本排除后重跑。",
@@ -291,15 +307,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "StS1 Ascension 20 Heart Kill；StS2 Ascension 10。",
@@ -349,15 +368,18 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "2026-11-05修复StS1开局Neow奖励缺失后重新评分；旧版不可直接作为同协议当前榜；不与后续StS2公众更新版本混比。",
@@ -371,11 +393,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -453,15 +479,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜为 BenchLM 的 SpireClimb 页面，网址为 https://benchlm.ai/benchmarks/spireclimb，页面标注最后更新时间为 2026 年 12 月 15 日。页面把指标定义为两款游戏胜率的等权平均，列出 17 个模型的分数，但未说明这些分数的获取方式。页面 FAQ 称 GPT-6 Astra 以 34.0% 领先，而表格首位是 Gemini 4 Neon 的 51.2%；FAQ 中 Claude Fable 5.2 为 19.6%，表格中为 15.3%。",
       "sources": [
         {
-          "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "url": "https://benchlm.ai/benchmarks/spireclimb",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "results": {
       "value": [
@@ -828,26 +852,31 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Epoch AI 的官方社交账号为站点通用账号，并非本基准专属：X 为 https://x.com/EpochAIResearch，Substack 为 https://substack.com/@epochai，Bluesky 为 https://bsky.app/profile/epochai.bsky.social，LinkedIn 为 https://www.linkedin.com/company/epochai，GitHub 组织为 https://github.com/epoch-research。",
       "sources": [
         {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "仅记录Epoch公开的benchmark工作联系渠道，不收集游戏玩家或第三方个人信息。",
@@ -861,15 +890,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://epoch.ai/benchmarks/spireclimb",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已打开所列材料，但该字段尚未精确核实；不表示官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -948,6 +980,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 13 个字段"
       }
     ],
     "sources": [

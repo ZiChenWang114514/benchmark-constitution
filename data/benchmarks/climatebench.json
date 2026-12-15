@@ -574,15 +574,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://doi.org/10.1029/2021MS002954",
-          "accessed": "2026-11-07"
+          "url": "https://ora.ox.ac.uk/objects/uuid:ddee9e44-80d5-439d-83f8-69839dedcc8c/files/r1r66j184z",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://ueaeprints.uea.ac.uk/id/eprint/87693/1/WatsonParris_etal_2022_ClimateBench_AAM.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/duncanwp/ClimateBench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -613,19 +613,18 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://doi.org/10.1029/2021MS002954",
-          "accessed": "2026-11-07"
+          "url": "https://ora.ox.ac.uk/objects/uuid:ddee9e44-80d5-439d-83f8-69839dedcc8c/files/r1r66j184z",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://ueaeprints.uea.ac.uk/id/eprint/87693/1/WatsonParris_etal_2022_ClimateBench_AAM.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/duncanwp/ClimateBench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "官方曾修正CO2累积计算、历史气溶胶输入对齐及日较差缺失值；测试场现公开且只针对NorESM2响应，不证明对现实气候或其他ESM通用准确。",
@@ -678,19 +677,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://doi.org/10.1029/2021MS002954",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/duncanwp/ClimateBench/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://ueaeprints.uea.ac.uk/id/eprint/87693/1/WatsonParris_etal_2022_ClimateBench_AAM.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/duncanwp/ClimateBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ora.ox.ac.uk/objects/uuid:ddee9e44-80d5-439d-83f8-69839dedcc8c/files/r1r66j184z",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -867,19 +869,26 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://doi.org/10.1029/2021MS002954",
-          "accessed": "2026-11-07"
+          "url": "https://zenodo.org/record/7064308",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://ueaeprints.uea.ac.uk/id/eprint/87693/1/WatsonParris_etal_2022_ClimateBench_AAM.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/duncanwp/ClimateBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/duncanwp/ClimateBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ora.ox.ac.uk/objects/uuid:ddee9e44-80d5-439d-83f8-69839dedcc8c/files/r1r66j184z",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -934,11 +943,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文PDF外，Zenodo 7064308记录提供CMIP6.zip（1.5 GB）、train_val.tar.gz（839.1 MB）和test.tar.gz（74.4 MB），共2.4 GB。论文数据可用性声明另列Zenodo 7064302为基线模型、评测指标和绘图代码，并指向Zenodo 5196512为基准数据。GitHub仓库首页列出的根目录文件有README.md、LICENSE、inputs_NorESM2_ERF.csv、prep_input_data.ipynb和prepare_data.py，另有analysis_notebooks与baseline_models两个文件夹。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://zenodo.org/record/7064308",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ora.ox.ac.uk/objects/uuid:ddee9e44-80d5-439d-83f8-69839dedcc8c/files/r1r66j184z",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/duncanwp/ClimateBench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -965,6 +982,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

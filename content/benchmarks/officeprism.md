@@ -48,9 +48,9 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
 **论文题名**：OfficePrism: Benchmarking Agents on Single-Domain Operations Across Enterprise Business Functions
 
@@ -62,9 +62,9 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：论文没有单独列出协作机构。作者单位为阿里巴巴集团（杭州）、香港科技大学（广州）、阿里巴巴国际数字商业集团（北京）和广州大学网络空间先进技术研究院。致谢部分另外感谢阿里巴巴的三位技术专家，但没有说明他们的角色。
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) (访问 2026-12-15)
 
 **作者**：Hanfeng Liu、Zhenyu Luo、Dongchao Zhang、Zexi Liu、Zulong Chen、Jinxin Hu、Jia Xu、Zeyi Wen（共8位作者）。Hanfeng Liu 与 Zhenyu Luo 为共同第一作者；通讯作者为 Zulong Chen 与 Zeyi Wen。论文注明 Hanfeng Liu 的工作完成于其在阿里巴巴集团任职期间。
 
@@ -94,21 +94,21 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：审核分两步。第一步是自动检查：回放参考见证，剔除空链、未知工具、非法参数和运行异常的案例；再由模型对逻辑连贯且无答案捷径、职场表述自然且无实现泄露、符合对应层级评分标准三项打分，每项须达到五分制的四分。第二步是人工筛选：审核人员接受案例、在证据支持时修正预期回复，或删除无法复现回复的案例，候选 852 项经此缩减为 574 项。论文称新增案例按试点表现选取，同分时偏向对搜索接口友好的案例。
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) (访问 2026-12-15)
 
 **质量控制**：构造流程从同一份接地数据包联合生成中文工单、隐藏的可执行参考见证和期望回复；回放见证以检查其函数与参数能否在任务环境中执行。随后进行自动质量过滤、冗余控制（含字符三元组余弦相似度阈值 0.85 的去重）和人工筛选，再纳入基准集。
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -146,9 +146,9 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：论文没有公开智能体的系统提示和提示模板，只说明构造阶段的生成指令按层级区分，并可选一个层级匹配的示例。判分器须对每个期望结果返回一条 JSON 判定，数据库文本判分器采用 qwen3-max、温度为零的判定。运行持续到 harness 终止或达到步数或错误上限，文中未给出具体数值。仓库 README 的手动单智能体运行示例使用 --max-steps 50。
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
 **官方评测脚本**：论文写明代码与数据位于 https://github.com/Leozyu/OfficePrism 。
 
@@ -160,13 +160,13 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：仓库中的评测集文件为 data/tasks_eval/task_v1.json，含 420 项任务。仓库没有 Release 或版本号。论文称 420 项中保留了较早收集的全部 300 项并新增 120 项，但没有说明较早收集的来源。
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://github.com/Leozyu/OfficePrism) [2](https://arxiv.org/html/2611.22262) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-17 06:10:32 UTC。预印本标注将投稿 The 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining（KDD ’27，2027 年 8 月 1–5 日，圣何塞）。
 
@@ -180,9 +180,9 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,9 +190,9 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -216,13 +216,13 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) [2](https://github.com/Leozyu/OfficePrism) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ OfficePrism 在七个企业业务职能上评测单域操作，基准集 OfficeP
 
 来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：论文附录分为 A.1 至 A.10 与 B.1 至 B.4 两部分。附录 A 包括总榜前 30 名、分职能表现、词元与性能权衡、完整与搜索接口的配对比较、工具池规模的影响、失败根因分析、典型失败案例、基础集对比、判分器验证和稳定性分析；附录 B 包括构造配置、筛选与环境统计、运行器结果字段和结果账本。论文另提到一份随附审计，记录输入哈希及生成表格和图的每项变换。
 
-来源: [1](https://arxiv.org/abs/2611.22262) [2](https://arxiv.org/pdf/2611.22262) [3](https://github.com/Leozyu/OfficePrism) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22262) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 12 个字段。

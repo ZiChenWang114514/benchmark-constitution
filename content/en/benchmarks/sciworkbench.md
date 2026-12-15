@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Paper title**：SciWorkBench: A Benchmark for Real Scientific Workflows
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Authors**：Yuchen Zhang, Taolin Han, Jinghang Wang, Jinxin Wang, Yun Wu, Wai Yuet Chiu, Xiaogang Li, Yuting Fu, Kewei Sun, Jiaxin Li, Qile Jin, Jiajia Li, Ruodan Chen, Qingteng Chen, Jialu Nie, Junchao Li, Yifei Zhang, Chen Zhao, Hu Wei, Lin Qu, Yanni Yin, Bing Zhao (22 authors; Yuchen Zhang, Taolin Han and Jinghang Wang are co-first authors; Yanni Yin and Bing Zhao are corresponding authors)
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The process has three steps. Automated checks come first and cover information completeness, consistency between the prompt and the rubric, and semantic or logical errors. Independent experts then cross-review each task for scientific validity, realism, specification completeness, and robustness against shortcut solutions. Finally, pilot agent runs confirm that each task can be completed and graded.
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Quality control**：The unified scientific analysis framework was validated by domain experts. Tasks are implemented in dockerized environments, graded with human-written rubrics and double-checked. Only 15.1% of 647 candidates entered the final benchmark.
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper describes no decontamination procedure and reports no quantitative check for training-data contamination. Agents run in a containerized environment, are not allowed to access the Internet, and have no access to reference solutions.
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Public and hidden split**：No public full data split is released. The paper documents an example task in the appendix and states that the example is not a standalone executable benchmark release.
 
@@ -146,9 +146,9 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The prompt gives the scientific context and leaves the analysis route open, so no fixed path is prescribed, and the paper does not give the prompt verbatim. Agents receive the instruction file and the data directory, run in a container with the required libraries preinstalled, and store outputs in the output/ directory. Thinking depth per model is listed in Table A.1: Opus 4.8 and Opus 5 at high, GPT-5.5 at medium, GPT-5.6 Sol at max, Qwen3.8-Max at xhigh, GLM-5.3-Flash and Kimi K3 at max, Seed2.1 Pro at high, and Gemini 3.5 Flash at medium.
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Official scripts**：Not disclosed
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Latest data version**：Not disclosed
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run, 13 model–harness agents under Claude Code and Codex. The highest mean score is 57.38 for Codex with GPT-5.6 Sol, followed by 57.31 for Claude Code with Opus 5 and 49.43 for Claude Code with Qwen3.8-Max; all agents range from 22.12 to 57.38. Codex with GPT-5.6 Sol scores 54.46 in biology. The paper also reports that Claude Code with Qwen3.8-Max leads in physics, and that a reported chemistry and materials science score reaches 67.59.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 16 fields from the official release pages.

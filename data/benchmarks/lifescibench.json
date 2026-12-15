@@ -120,15 +120,18 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "paper_url": {
       "value": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1",
@@ -148,26 +151,32 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "official_homepage": {
       "value": "https://openai.com/index/introducing-life-sci-bench/",
@@ -275,15 +284,14 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -384,15 +392,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -456,15 +467,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "79%任务需多步推理或决策，平均四步；53%需至少一份附件。论文报告171题在所测模型中无通过样本、261题最佳模型通过率低于20%。",
@@ -562,15 +576,14 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "将750任务方法论文的归一化得分/通过率与Astra Gold v1厂商表分赛道；Gold v1题集映射未核实，不跨来源统一排名。LifeSciBench不是MedChemBench、GeneBench或LabWorkBench。",
@@ -600,11 +613,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/introducing-life-sci-bench/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -744,15 +761,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -877,37 +901,40 @@
       "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.08.13.744657v1.full",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "发布页未列出本基准专属社交账号。GPT-Rosalind 页面页脚列出的是 OpenAI 的总账号，包括 X、YouTube、LinkedIn、GitHub、Instagram、TikTok 和 Discord。",
       "sources": [
         {
           "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-life-sci-bench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未见本基准专属隐私政策。GPT-Rosalind 页面页脚链接的是 OpenAI 通用隐私政策，地址为 https://openai.com/policies/privacy-policy/。",
       "sources": [
         {
           "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -1015,6 +1042,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

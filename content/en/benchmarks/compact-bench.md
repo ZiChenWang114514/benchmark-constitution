@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25673v1 (2026-11-19)
+**Paper version**：arXiv:2611.25673v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
@@ -44,9 +44,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (accessed 2026-12-15)
 
 **Homepage**：https://compaction-eval.github.io/CompAct-Bench/
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The GitHub repository belongs to the organization account compaction-eval, and the page names no individual maintainers or contributors. The paper marks two corresponding authors with †, but does not state that they maintain the benchmark.
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://github.com/compaction-eval/CompAct-Bench) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://arxiv.org/html/2611.25673) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25673) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25673) [2](https://arxiv.org/abs/2611.25673) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper reports the following difficulty signals. All 200 retained instances were solved in all three independent screening runs before compaction. At the default 10% retention setting, overall post-compaction accuracy across the twelve compactors ranges from 46.0% to 68.5% with an unweighted mean of 56.7%; each of the four strongest compactors loses 31.5% to 40.5% of tasks, and those four jointly fail on 15.2% of Search, 7.3% of Coding and 32.0% of Workspace tasks. At the late boundary, 72% of Coding tasks are solved by every compactor, and no late-boundary task is solved by all twelve compactors. Boundary-state inventories average 27.9 units (range 17 to 44), and average compaction input grows from 8.2K to 29.3K tokens for Search, from 2.3K to 5.5K for Coding, and from 41.2K to 90.0K for Workspace.
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25673) [2](https://arxiv.org/abs/2611.25673) (accessed 2026-12-15)
 
 **Public and hidden split**：The evaluation set is the 200 screened instances; CompanyBench is an internal suite
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, matching the project website
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25673) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (accessed 2026-12-15)
 
 **Results snapshot**：Table 2 in the paper, under the default 10% retention setting, reports Claude Opus 5 (Max) at 68.5% overall (62.0% Search, 81.2% Coding, 40.0% Workspace), the highest score; Gemini 3.8 Flash (High) at 65.5%; Kimi K3 (Max) at 62.0%; and Doubao Seed 2.1 Pro (High) lowest at 46.0%. The twelve compactors average 56.7% overall. These figures are the authors' own runs, and the project website quotes the same average and best accuracies
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the project homepage provides a BibTeX citation block. The GitHub repository contains README.md and the static site files index.html, script.js and styles.css, with no data files or supplementary materials.
 
-Sources: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-11-22)
+Sources: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

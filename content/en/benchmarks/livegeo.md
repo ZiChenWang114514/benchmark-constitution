@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Paper version**：arXiv:2611.17267v1 (2026-11-12)
+**Paper version**：arXiv:2611.17267v1（2026-11-12）
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Maintainer**：Unverified
+**Maintainer**：The official code repository GeoWorld and the dataset repository LiveGeo-benchmark both belong to the GitHub organization LiveGeoWorld. Neither repository page names individual maintainers, and the people named in the README are the paper authors.
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://github.com/LiveGeoWorld/GeoWorld) [2](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/html/2611.17267) [3](https://livegeoworld.github.io/) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 ## Current status
 
-**Checked on**：2026-11-14
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://github.com/LiveGeoWorld/GeoWorld) [2](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
 **Latest data version**：The paper and the GeoWorld documentation point the task data to LiveGeo-benchmark; that repository’s default branch currently has only a placeholder README. The GeoWorld project file records version 0.1.0. The version of the complete benchmark data is unverified.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 3 reports success rates (percent, mean ± standard error) for nine models on seven static task categories and on 149 matched dynamic tasks; all figures are author-reported. Static categories, in the order Grounding, Discovery, Mobility Planning, Multi-Entity, Long-Horizon, Safety-Aware, Region-Aware, followed by the matched static baseline, Shared Dynamics, and Task-Only Dynamics: GPT-5.6 Sol 31.1±4.0, 26.9±3.4, 31.4±3.5, 35.2±3.6, 2.0±1.1, 7.4±2.4, 12.3±2.6, static 18.1±3.2, shared 1.3±0.9, task-only 2.7±1.3; Claude Opus 5 26.5±3.8, 26.3±3.4, 26.3±3.3, 36.9±3.6, 1.3±0.9, 17.4±3.4, 24.5±3.4, static 21.5±3.4, shared 1.3±0.9, task-only 4.7±1.7; Claude Sonnet 5 26.5±3.8, 25.7±3.3, 25.1±3.3, 36.4±3.6, 0.0±0.0, 19.8±3.6, 23.9±3.3, static 22.8±3.4, shared 2.0±1.2, task-only 2.7±1.3; Gemini 3.1 Pro Preview 22.0±3.6, 30.4±3.5, 21.1±3.1, 33.5±3.6, 8.7±2.3, 15.7±3.3, 27.0±3.5, static 21.5±3.4, shared 3.4±1.5, task-only 6.0±2.0; Gemini 3.7 Flash 37.1±4.2, 38.0±3.7, 19.4±3.0, 42.6±3.7, 8.7±2.3, 17.4±3.4, 27.6±3.5, static 26.2±3.6, shared 13.4±2.8, task-only 14.1±2.9; Grok 4.5 6.1±2.1, 17.5±2.9, 17.1±2.8, 17.6±2.9, 6.0±1.9, 11.6±2.9, 20.2±3.1, static 14.8±2.9, shared 6.7±2.0, task-only 10.1±2.5; Qwen3.8-Max 28.0±3.9, 32.7±3.6, 30.3±3.5, 43.8±3.7, 1.3±0.9, 10.7±2.8, 28.2±3.5, static 22.8±3.4, shared 4.0±1.6, task-only 4.7±1.7; Kimi K3 13.6±3.0, 6.4±1.9, 6.3±1.8, 11.4±2.4, 0.7±0.7, 2.5±1.4, 7.4±2.0, static 6.0±2.0, shared 2.0±1.2, task-only 2.7±1.3; DeepSeek-V4-Flash-Vision-Exp 20.5±3.5, 12.9±2.6, 21.1±3.1, 19.9±3.0, 2.0±1.1, 13.2±3.1, 22.1±3.2, static 18.1±3.2, shared 1.3±0.9, task-only 3.4±1.5. The paper states that the best-performing model, Gemini 3.7 Flash, achieves an overall success rate of only 27.8%, and that on the 149 matched tasks mean success drops from 19.1% under Static to 5.7% under Task-Only Dynamics and 4.0% under Shared Dynamics, relative declines of 70.3% and 79.3%.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/html/2611.17267) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-12-15)
 
 **Code discussion**：Issue tracker of the official code repository: https://github.com/LiveGeoWorld/GeoWorld/issues; issue tracker of the task-data repository: https://github.com/LiveGeoWorld/LiveGeo-benchmark/issues
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/html/2611.17267) [2](https://livegeoworld.github.io/) [3](https://github.com/LiveGeoWorld/GeoWorld) [4](https://github.com/LiveGeoWorld/LiveGeo-benchmark) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 ## Changelog
 
-2026-11-14: Initial filing.
+2026-11-14: Latest review; 2026-12-15: Filled 7 fields from the official release pages.

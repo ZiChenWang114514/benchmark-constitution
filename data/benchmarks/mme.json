@@ -71,14 +71,25 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "官方论文、GitHub 仓库与项目页面均未声明基准数据或代码的许可证。论文页面的许可入口指向 arXiv 非独占分发许可 v1.0。项目页面称网站本身采用 CC BY-SA 4.0，并未说明基准数据或代码的许可。Hugging Face 镜像数据卡标注为 apache-2.0，上传者为用户 darkyarding。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2306.13394",
           "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2306.13394",
@@ -99,24 +110,38 @@
       ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "GitHub 仓库 Evaluation 分支的 README 把数据下载链接指向 Hugging Face 上 darkyarding/MME 数据集中的 MME_Benchmark_release_version.zip。该数据集由用户 darkyarding 上传，数据卡显示 default 子集下有一个 test 划分，共 2374 行。项目页面的 Dataset 入口指向同一 GitHub 仓库的数据部分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "官方项目页面为 https://mme-benchmark.github.io/home_page.html。页面标题为 MME，署名 MME Team，设有排行榜，并链接到 GitHub 代码仓库与数据部分。页面中的论文链接指向 arXiv:2306.13549，该编号对应的是 A Survey on Multimodal Large Language Models，与本基准论文 arXiv:2306.13394 不是同一篇。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2306.13549",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_title": {
       "value": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
@@ -130,24 +155,27 @@
   },
   "organization": {
     "initiators": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文署名的作者单位包括南京大学（软件新技术国家重点实验室、智能科学与技术学院）、腾讯优图实验室（Tencent Youtu Lab）、厦门大学，以及 CASIA（仅标注在 Ran He 名下）。页面未单独说明各机构之间的协作关系。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "Chaoyou Fu、Peixian Chen、Yunhang Shen、Yulei Qin、Mengdan Zhang、Xu Lin、Jinrui Yang、Xiawu Zheng、Ke Li、Xing Sun、Yunsheng Wu、Rongrong Ji、Caifeng Shan、Ran He",
@@ -159,24 +187,30 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "项目页面署名 MME Team 并链接到 GitHub 仓库，该仓库的拥有者账号为 BradyFU。论文将 Chaoyou Fu 标注为 Project Leader。页面未写明维护方的机构或身份。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "论文资助声明列出：国家自然科学基金（项目编号 62506158 与 62441234）、中央高校基本科研业务费专项资金、南京大学 AI 与 AI for Science 项目（编号 2024300529），以及 CCF-Tencent Rhino-Bird Open Research Fund。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "design_goals": {
@@ -190,56 +224,61 @@
       ]
     },
     "gap_in_prior_benchmarks": {
-      "value": "待核实",
+      "value": "论文指出，传统多模态数据集未必能反映多模态大模型的涌现能力，且训练集已不再统一，难以确认模型是否训练过测试数据。开放式评测要么不公开，要么规模很小，文中举例的数据仅 50 张图。只针对单一方面的基准（如物体幻觉）无法做全面评测。用 GPT 或人工给开放式回答打分则有不准确和主观的问题。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "所有指令与答案对均为人工设计，公开数据集只取图像，不沿用其原始标注。粗粒度的存在性、计数、位置和颜色四个子任务的图像来自 COCO。细粒度子任务的图像取自 MovieNet、DeepArt、Mao 等人的视觉艺术检索工作、Places 与 Google Landmarks v2 等公开数据集，论文未逐一对应到各子任务，名人子任务的数据集也未写明。OCR 的 20 张图取自 Liu 等人（2019）关于弯曲场景文字检测的论文；常识推理的图像为人工拍摄或扩散模型生成，数值计算、文本翻译和代码推理的图像为人工拍摄。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "review_process": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "论文没有描述审核或校验流程。文中提到的控制措施包括：指令与答案手工设计、公开数据集只取图像；OCR 子任务只选相对简单的样本；名人题在面部清晰可见的人物上画红框。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
       "value": "论文称指令与答案均为人工设计，以避免直接使用公开数据集造成泄漏。",
@@ -262,106 +301,140 @@
       ]
     },
     "question_types": {
-      "value": "待核实",
+      "value": "每张图配两道是非题，标准答案分别为 yes 与 no，指令为一句简短问题加“Please answer yes or no.”。粗粒度的存在性、计数、位置、颜色四个子任务各 30 张图、60 个指令答案对；OCR 20 张图、40 个指令答案对；常识推理 70 张图、140 个指令答案对；数值计算、文本翻译、代码推理各 20 张图、40 个指令答案对。海报 147 张图、名人 170 张图、场景 200 张图、地标 200 张图、艺术品 200 张图，正文只给出图片数，未给出这五个子任务的指令答案对数。14 个子任务中，感知 10 个，认知 4 个。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "modalities": {
-      "value": "待核实",
+      "value": "输入为图像与文字指令，回答为文字。Hugging Face 镜像数据卡同样标注模态为图像与文本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "指令与示例均为英文，指令后缀统一为“Please answer yes or no.”。论文正文未明确声明指令语言。文本翻译子任务要求把图中的中文文字译为英文。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文称刻意选用简单样本：OCR 只选相对简单的样本，数值计算（如加法和乘法）被描述为相对简单，文本翻译与代码推理被描述为基础题。论文预期常识推理题可在零样本设置下完成，并未定义正式的难度等级。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "论文称数据发布于其项目页面，该页面链接到 GitHub 仓库；论文中未提及隐藏测试集或公开与隐藏划分。由用户 darkyarding 上传的 Hugging Face 镜像数据卡只显示 default 子集的 test 划分，共 2374 行。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
     "metrics": {
-      "value": "待核实",
+      "value": "使用 Accuracy 与 Accuracy+ 两个指标。Accuracy 按单个问题统计，Accuracy+ 只在同一张图的两道题都答对时才计入。每个子任务分数为两者之和，满分 200；感知 10 个子任务合计满分 2000，认知 4 个子任务合计满分 800。随机猜测的基线分别为 50% 与 25%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "scoring": {
-      "value": "待核实",
+      "value": "每个问题按 yes 或 no 判定对错。官方评测脚本取生成回答开头的答案参与判断，而不是整段回答。README 的更新记录显示，2023 年 6 月答案抽取方式有过改动。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "每个问题由一句简短问题加“Please answer yes or no.”组成。论文称统一的简短指令旨在不依赖提示工程的前提下公平比较各模型。模型以零样本方式测试。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库 Evaluation 分支的 tools 目录提供评测工具压缩包 tools/eval_tool.zip。README 的更新记录显示，2023 年 6 月发布了自动评测脚本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "论文与项目页面未给出单独的可比性说明，只强调统一的简短指令有助于公平比较。两处对模型数量的表述不同：论文正文称评测了 30 个模型，项目页面称 50 多个。README 记录 2023 年 6 月改动过答案抽取方式，并记录 GPT-4V 因拒答名人题在名人子任务中记为零分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
@@ -371,80 +444,123 @@
         {
           "url": "https://arxiv.org/abs/2306.13394",
           "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "arXiv 版本记录共五个版本：v1 于 2023 年 6 月 23 日提交，v2 于 2023 年 7 月 2 日，v3 于 2023 年 12 月 6 日，v4 于 2024 年 3 月 17 日，v5 于 2025 年 10 月 24 日。页面未说明各版本的改动内容。备注字段写有“NeurIPS DB 2025 Spotlight”。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文摘要称，被评测的模型表现显示仍有较大提升空间。页面未给出关于基准饱和的判断。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2306.13394",
           "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "污染方面，论文称指令与答案均为人工编写，公开数据集只取图像。论文还称，即使模型见过 COCO 图像，人工编写的指令答案对也不在其训练集中。问题记录方面，README 记录 GPT-4V 因拒答涉及个人的问题，在名人子任务中记为零分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "项目页面的相关项目栏列出 Video-MME（链接为 https://github.com/BradyFU/Video-MME）与 Awesome-MLLM 仓库。页面未说明这些项目是 MME 的衍生版本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
     "snapshot_date": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_url": {
-      "value": "待核实",
+      "value": "官方榜单位于项目页面 https://mme-benchmark.github.io/home_page.html 的排行榜部分，列出总分、感知、认知及各子任务分数。GitHub 仓库 Evaluation 分支的 README 也有按子任务划分的榜单表格：https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "third_party_url": {
       "value": "待核实",
@@ -466,56 +582,86 @@
       ]
     },
     "coverage_note": {
-      "value": "待核实",
+      "value": "项目页面榜单中可见的条目包括 Qwen-VL-Max、TeleMM、MiniCPM-V 2.6 等，页面未写明条目总数和榜单日期。README 将可用模型的结果与 Unavailable Version 分开，后者指向 Evaluation-PrivateModel 分支，涉及私有模型。论文正文称评测了 30 个模型，项目页面则称 50 多个。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2306.13394",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://arxiv.org/html/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "GitHub 仓库页面设有 Issues 标签，抓取时计数为 48。README 与项目页面均未说明 MME 相关问题应在该处提交。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
           "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -559,14 +705,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "评测工具压缩包 tools/eval_tool.zip，BibTeX 引用文件 images/bib_mme.txt，另有 images 目录下的数据集示意图、榜单示意图与结果图。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2306.13394",
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BradyFU/Awesome-Multimodal-Large-Language-Models/Evaluation/README.md",
           "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -583,6 +732,10 @@
       {
         "date": "2026-12-15",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 35 个字段"
       }
     ],
     "sources": [

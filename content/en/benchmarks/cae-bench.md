@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：The official homepage is https://cae-bench.github.io/, which the code repository README lists as its homepage. The page shows only the tagline 'Reusable solvers. Changing inputs.' and nothing else.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 **Paper title**：CAE-Bench: Benchmarking AI Agents for Reusable CAE Solver Development
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：The paper lists no partner institutions. Its acknowledgments thank the High Performance Computing Platform of Eastern Institute of Technology, Ningbo for computing resources, and Wei Zhang of Southern University of Science and Technology for access to a Titan workstation.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) (accessed 2026-12-15)
 
 **Authors**：Zhiyu Zhou, Tianyou Liu, Xinping Yang, Yiyao Liu, Jiayi Dong, Yihan Lin, Haokai Ye, Yifan Lu, Zeyu Dong, Yansong Li, Shengqi Zhang (11 authors; Zhiyu Zhou and Tianyou Liu contributed equally; corresponding author Yansong Li)
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Neither the paper nor the homepage gives a maintainer organization or name. The code repository owner is the GitHub account AXeonV, the RC7 release page shows the GitHub account JimZhouZZY as the releaser, and the Hugging Face dataset owner is the account jimzhouzzy2006.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://github.com/AXeonV/CAE-Bench) [2](https://github.com/AXeonV/CAE-Bench/releases/tag/caeoj-qbank-20261029-rc7) [3](https://huggingface.co/datasets/jimzhouzzy2006/CAE-Bench) (accessed 2026-12-15)
 
-**Funders**：Unverified. The acknowledgements thank the EIT High Performance Computing Platform for compute and Wei Zhang of Southern University of Science and Technology for access to a Titan workstation.
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The paper does not describe a task review process. Section 5 notes that some reference results have no independent check of their numerical accuracy. Appendix B.3 says the authors do not promise that all reference data are credible enough. Appendix A.2 says the validator neither verifies nor corrects physical results.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) (accessed 2026-12-15)
 
 **Quality control**：Each case has inputs and a scoring reference. Public cases provide inputs and format-correct template outputs with random values during development; held-out cases are used only for evaluation. Evaluation calls the solver entry point solve.py. Infrastructure tests are excluded from the final report.
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) [3](https://huggingface.co/datasets/jimzhouzzy2006/CAE-Bench) (accessed 2026-12-15)
 
 **Public and hidden split**：Public cases are used in development and evaluation; held-out cases are used only for evaluation. The 24 fixed-problem tasks have no held-out cases. A data format and SDK support task registration and evaluation on a researcher’s own infrastructure.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The agent framework is mini-swe-agent 2.4.6, and its initial prompt consists of the task instructions, DATA.md and the shared CONTRACT.md. Reasoning effort varies by model: OpenAI Luna models were tested at none, low, medium, high, xhigh and max, and other models at one or more of low, medium, high or thinking. Agents use a shell to read and write files and run programs, with network access only during development and a 30 to 120 minute development limit, on 8 vCPUs and 24 GiB of memory per agent, and evaluation runs without network access; the paper does not state an iteration limit.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) (accessed 2026-12-15)
 
 **Official scripts**：https://github.com/AXeonV/CAE-Bench
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper says scores reflect only the selected cases. Held-out source data may have appeared in training data, and public and held-out cases differ in inputs, so score gaps cannot be attributed solely to withholding. Gemini models ran locally with Harbor while other models ran on Hugging Face Jobs, and Qwen3.8-Flash at medium effort has 79 of 80 reports. The authors state that they cannot access Claude-series models in China, so these were not evaluated.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 **Latest data version**：RC7
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The official sources disclose no benchmark derived from CAE-Bench, and the README mentions no derivative benchmarks or forks, with the repository showing 0 forks. The upstream sources the paper uses include 24 fixed problems adapted from CFDCodeBench and 11 tasks adapted from PDEBench, comprising 210 cases.
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) [3](https://cae-bench.github.io/) [4](https://github.com/AXeonV/CAE-Bench/releases/tag/caeoj-qbank-20261029-rc7) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21273v1) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run on 12 models across reasoning settings. In Table 4, at medium or high effort, the highest overall score is 65.24 for GPT-6.1 Sol medium, then 64.85 for GPT-6 Astra medium and 62.49 for Gemini 4 Argon medium. GPT-5.6 Sol leads prescribed-PDE tasks at 87.27, and GPT-6.1 Sol leads fluid-mechanics tasks at 40.25. The lowest overall score is 27.10 for GLM-5.3-Flash high.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-11-19)
+Sources: [1](https://cae-bench.github.io/) [2](https://github.com/AXeonV/CAE-Bench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.21273) [2](https://github.com/AXeonV/CAE
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 14 fields from the official release pages.

@@ -44,9 +44,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (访问 2026-12-15)
 
 **官方主页**：https://inclusionmed.ai/
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：编号第 1 号单位为 InclusionMed，项目团队 9 人均属该单位。合作者 61 人分属编号第 2 到第 29 号的单位，包括斯坦福大学、哈佛大学、蚂蚁集团与上海人工智能实验室等。顾问委员会 4 人，为 Benyou Wang、Yu Qiao、Zhongyu Wei 与 Zuyi Zhu。机构可提出合作，合作在范围、职责、时间与署名确定后成立。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
 **作者**：The InclusionMed Collaboration（通讯作者 Junjun He、Yuanfeng Ji；附录按项目组、合作者与顾问委员会列出姓名，各组内按名的字母序排列。项目组包括 Guangkun Nie、Huanze Tang、Juncheng Yang、Sihan Wang、Tianbin Li、Xinyan Deng、Xinyuan Zhu、Yifan Zhou、Yuhao Shen）
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：论文与 GitHub 仓库未指名维护者，仓库的贡献者栏为空。贡献指南只笼统提到“团队”和审核人。联系邮箱为 info@inclusionmed.ai。论文通讯作者为 Junjun He 与 Yuanfeng Ji。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://github.com/panuvi/inclusionmed) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) [3](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文未说明各基准题目的具体编写人员。附录 D 仅列出参与人员的姓名与单位，未给出简历或资历。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：候选基准先经结构化审核，按医疗相关性、可信度、可用性与许可、互补覆盖、时效与数据独立性、区分度六项标准筛选，人工审核先于独立复现。388 个候选中只有 104 个提供了足以直接复现的材料；审核全程有人工复核，并抽查了审核智能体的排除决定，与原始材料对照。DxFiles 的病例信息在准备过程中与原始报告核对。社区贡献经表单或邮件提交，团队跟进确认范围，收录的基准会公开范围、局限与贡献者署名。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
 **质量控制**：候选经结构化审核，并对纳入的公开基准做独立复现。饱和或区分度不足的基准被排除：若至少三个模型得分不低于 85，或样本标准差不大于 4。公开基准的评分逻辑取自原评测脚本或说明。
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：审核时检查基准已记录的污染与泄露防护措施，以及测试材料暴露的证据。六项基准标准中包含时效性与数据独立性。DxFiles 的已发表最终诊断、病理结果与专家讨论不进入模型输入。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：论文报告，在 388 个候选基准中，英文占 87.89%。在论文所称当前组合的 1034 个任务中，英文占 93.23%，其余任务涉及另外八种语言，最常见的是葡萄牙语、爱沙尼亚语和西班牙语。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未给出正式的难度分级。DxFiles 的病例覆盖多个专科，是复杂的诊断问题。在 HealthBench Professional 中，系统性与多系统任务的中位分最低，为 42.2。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
 **公开与隐藏划分**：四个公开基准沿用原基准的数据与划分；InclusionMed-DxFiles 为私有基准，不公开题目。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：论文未报告系统提示词与采样温度，评测配置也未对其他生成参数做显式改动。重试上限为：HealthBench Professional 最多 10 次，ALE-CLI 最多 3 次；PhysicianBench 与 CHI-Bench 重试到每个样本都有有效运行为止。ALE-CLI 的时限通常为 7200 秒。接入方式上，HealthBench Professional 与 DxFiles 直接调用 API，PhysicianBench 在 FHIR 环境中运行 EHR 智能体，CHI-Bench 与 ALE-CLI 使用 Codex、Gemini CLI 或 Claude Code，版本见论文表 S2。评判模型上，HealthBench Professional 使用 GPT-5.4，推理强度为 low；DxFiles 由 GPT-6.1 Sol 评分。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
 **官方评测脚本**：https://github.com/panuvi/inclusionmed
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：总分只概括本组合内的表现，各类别之间因基准内容与评分方式不同，直接比较受限。成本估计不代表总部署支出，因为未计入评判、工具与平台费用。特定临床部署的适用性仍需在目标场景中验证。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21218) [2](https://arxiv.org/html/2611.21218) [3](https://github.com/panuvi/inclusionmed) (访问 2026-12-15)
 
 **最新数据版本**：技术报告版本 0.5；首发五个基准的指数
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：论文保留的是四个公开基准或其子集。ALE-CLI 部分为 v1.0 中的 Health and Medicine 子集。私有基准 DxFiles 由 Case Records of the Massachusetts General Hospital 改编而来。
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.21218) [2](https://github.com/panuvi/inclusionmed) (访问 2026-12-15)
 
 **结果快照**：均为论文作者复现或自测，22 个模型。总分最高为 Gemini 4 Argon 的 49.1，随后是 Claude Opus 5.5 与 Fable 5.1（均为 48.9），GPT-6 Astra 为 45.1，GPT-6.1 Sol 为 44.5，最低为 17.5。角色分项上，Claude Opus 5.5 在医疗专业人员上为 55.6；论文还报告 GPT-6 Luna 在推理上排第 8、在医疗卫生行政专业人员上排第 4。全部前十模型在患者沟通上的得分高于临床决策。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://github.com/panuvi/inclusionmed) [2](https://arxiv.org/html/2611.21218) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21218) [2](https://inclusionmed.ai/) [3](https://github.com/panuvi/inclusionmed) (访问 2026-11-19)
+来源: [1](https://github.com/panuvi/inclusionmed) [2](https://github.com/panuvi/inclusionmed/blob/main/CONTRIBUTING.md) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 15 个字段。

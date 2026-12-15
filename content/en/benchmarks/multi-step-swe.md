@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Paper version**：arXiv:2611.07166v1 (2026-11-04)
+**Paper version**：arXiv:2611.07166v1（2026-11-04）
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Section**：Code
+**Section**：代码
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
@@ -62,9 +62,9 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (accessed 2026-12-15)
 
 **Authors**：Xiangkai Zeng, Zheng Liu and Zihao Lin (equal contribution)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 ## Current status
 
-**Checked on**：2026-11-12
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/) (accessed 2026-12-15)
 
 **Latest data version**：The 69-task version described in paper v1 and the repository
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 5 (solve rate, %): Claude Opus 5.5 18.5 (Pass@4 31.9, steps passed 56.8); Claude Fable 5.1 17.8; Gemini 4 Argon 10.1; GPT-6.1 Sol 10.1; GPT-6 Astra 6.9; DeepSeek V4.1 Flash 6.5; Qwen 3.8 Max 4.0; MiMo 2.6 Pro 2.9; Grok 4.7 1.4
 
@@ -218,11 +218,11 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 **Official social accounts**：Accounts listed on the maintainer Klavis AI website: X account @Klavis_AI (https://x.com/Klavis_AI); LinkedIn company page https://www.linkedin.com/company/klavis-ai/
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://www.klavis.ai/) (accessed 2026-11-14)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://arxiv.org/html/2611.07166) [3](https://multistepswe.com/) [4](https://github.com/Klavis-AI/Multi-step-SWE) [5](https://www.klavis.ai/privacy-policy) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,6 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 ## Changelog
 
-2026-11-12: Initial filing.
-
-2026-11-14: Added the maintainer’s public social accounts.
+2026-11-12: Latest review; 2026-11-14: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

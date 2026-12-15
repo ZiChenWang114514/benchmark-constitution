@@ -30,15 +30,26 @@
       ]
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mlcommons-science.github.io/benchmark/md/benchmarks/baisbench_biological_ai_scientist_benchmark_-_question_answering",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "v2；最近论文日期 2026-01-18",
@@ -195,15 +206,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08341",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -420,24 +438,43 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mlcommons-science.github.io/benchmark/md/benchmarks/baisbench_biological_ai_scientist_benchmark_-_question_answering",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": {
@@ -499,15 +536,25 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "官方论文、仓库和数据卡均未列出衍生基准。第三方论文 arXiv 2610.04915 从 BAIS-SD 中选出 18 道题，为每道题构造若干数据修改版本（打乱、撤回证据或使另一选项成立），用来检验作答是否依据数据。该论文没有称其为基准，所读正文也未说明这些修改版本是否公开。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2505.08341",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.04915",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -542,15 +589,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "url": "https://mlcommons-science.github.io/benchmark/md/benchmarks/baisbench_biological_ai_scientist_benchmark_-_question_answering",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08341",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -684,26 +738,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/EperLuo/BAISBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08341",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2505.08341",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -745,11 +813,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库根目录包含 README.md、MIT 许可的 LICENSE 文件、主图 BAISBench.png、两个官方笔记本 Task1.ipynb 与 Task2.ipynb（Task1.ipynb 负责下载数据并运行任务一评测，Task2.ipynb 提供任务二的背景、选择题和答案对照）、文件夹 Task2_data 与 model_zoo，以及 .gitignore。论文在 arXiv 另有 v2 的 HTML 版本和 TeX 源码。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/EperLuo/BAISBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2505.08341",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -776,6 +852,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

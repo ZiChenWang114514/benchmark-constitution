@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Code**：Unverified
+**Code**：The paper says the code and data are released anonymously at https://anonymous.4open.science/r/orbit-BC6B.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：The paper says the data is released as questions, reference answers, reasoning traces and source references, at the same anonymous address https://anonymous.4open.science/r/orbit-BC6B. Internal documents are cited only by path and pinned commit and are not redistributed, and public pages are linked rather than copied.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 **Paper title**：Orbit: An Evidence-Grounded Benchmark for Evaluating LLMs on IT Operations Reasoning
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 **Funders**：Unverified
 
@@ -102,13 +102,13 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Quality control**：Unverified
+**Quality control**：Cleaning removed 172 exact duplicate rows covering 135 identifiers. After validation, Llama 3.3 70B rewrote 470 open-ended answers and 113 sets of distractors, and these rewrites were not re-reviewed. Of 438 sampled troubleshooting threads, 208 items passed a cross-vendor audit by GPT-5.5 against their threads, experts have not yet reviewed the kept items, and a 30-item expert review is pending. In a grader study on 100 responses, human consensus and a three-LLM ensemble reached κ = 0.80.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper does not measure how much rewriting and duplicate removal reduce verbatim overlap. Troubleshooting threads were posted between 2009 and 2022, before the evaluated models were trained, so models may recall accepted answers, and reasoning-heavy items may be memorized for the same reason. The planned provenance split and temporal holdout in Appendix P have not been run.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,13 +128,13 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Difficulty**：Unverified
+**Difficulty**：Items are labeled hard or standard. The corpus has 740 hard items (23.3%) and 2,438 standard items (76.7%). In the evaluation set, 2,384 multiple-choice items are standard and 129 are hard, and 285 of the 298 open-ended items are hard.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -146,43 +146,43 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The evaluation is closed-book: models see the question, and for multiple-choice items the options, but no evidence. Answers use greedy decoding through the watsonx.ai chat interface, the judge runs at temperature 0, and full prompts are in Appendix H. Granite 4.0 H Small's multiple-choice answers came from an earlier text-interface run, and on 216 shared items each run got 186 right. The few-shot results come from a self-judged pass that the released harness cannot reproduce, and they appear only in Appendix L.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The paper names no separate official evaluation script. It refers to a released harness, and the code is anonymously linked at https://anonymous.4open.science/r/orbit-BC6B.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper does not compare ORBIT scores directly with scores from other benchmarks, because they are not on a common scale, and running the same models on ORBIT, OpsEval and OpenRCA is left to future work. Temperature 0 does not guarantee identical outputs across provider versions, and the few-shot results cannot be reproduced with the released harness. The smallest detectable differences are about 3.0 points overall, 11.4 points on open-ended items and 10.4 points on troubleshooting items.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-11 16:57:27 UTC.
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Saturation**：Unverified
+**Saturation**：The paper does not use the term saturation. The authors state that no frontier or reasoning model is included, so the accuracy ceiling on ORBIT is unknown.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 **Contamination and disputes**：The paper reports that an options-only run without the question scores 30.9% with Llama 3.3 70B and 32.7% with Mistral Medium (chance 25%); self-judging moved Llama 3.3 70B from second to last on open-ended items and accepted up to 75% of answers to defective items; some kept items have not yet been re-reviewed by experts; internal documentation contains infrastructure identifiers and personal data and is cited by path and pinned commit, not released.
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,21 +190,21 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run on five models, closed-book. Under the independent judge, all five answer most multiple-choice items correctly, between a third and just over half of open-ended items, and a minority of troubleshooting items; rankings change with the item format.
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Coverage note**：Unverified
+**Coverage note**：The paper has no official leaderboard. Its results cover only five models the authors ran themselves, namely Llama 3.3 70B, Mistral Small 3.1 (24B), Llama 4 Maverick (17B-128E), Granite 4.0 H Small and Mistral Medium (2505), all closed-book. The tables give accuracy overall and for each question type, split multiple-choice items into standard and hard and into diagnostic and other, and split open-ended items into multi-hop items.
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Contact
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15718) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/html/2611.15718) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.15718) [2](https://arxiv.org/pdf/2611.15
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 20 fields from the official release pages.

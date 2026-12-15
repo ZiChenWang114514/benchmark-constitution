@@ -153,15 +153,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "MultiPL-E 是 BigCode 代码生成语言模型评测套件（BigCode Code Generation LM Harness）的组成部分，README 称通过该套件使用它最简便。BigCode 的多语言代码模型评测（Multilingual Code Models Evaluation）用包括 MultiPL-E 在内的多个基准评估代码大模型。翻译后的题目数据集托管在 Hugging Face Hub。作者 Arjun Guha 的单位写为 Northeastern University 与 Roblox Research；致谢部分感谢 Northeastern University 研究计算中心支持 Discovery 集群。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2208.08227",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nuprl/MultiPL-E",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -608,14 +610,17 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://nuprl.github.io/MultiPL-E/",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nuprl/MultiPL-E",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
+      ]
     },
     "latest_dataset_version": {
       "value": {
@@ -877,15 +882,21 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "Hugging Face 数据卡的 Point of Contact（联系人）栏列出三个邮箱：carolyn.anderson@wellesley.edu，mfeldman@oberlin.edu，a.guha@northeastern.edu。GitHub 仓库 README 与项目主页均未列出邮箱地址。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2208.08227",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/nuprl/MultiPL-E/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://nuprl.github.io/MultiPL-E/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/nuprl/MultiPL-E/issues",
@@ -898,15 +909,26 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2208.08227",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://nuprl.github.io/MultiPL-E/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nuprl/MultiPL-E/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2208.08227",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录官方公开项目反馈渠道；执行生成代码时遵循仓库建议使用容器隔离，不将运行示例当作可直接执行的本地指令。",
@@ -1073,6 +1095,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

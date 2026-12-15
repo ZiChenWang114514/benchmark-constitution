@@ -125,32 +125,40 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_homepage": {
       "value": "https://alibibenchprojectpage.vercel.app/",
@@ -225,32 +233,31 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "论文致谢写明部分资助来自 JSPS KAKENHI（编号 25K03177）、JST PRESTO（编号 JPMJPR22P8）、JST Moonshot 与 JST BOOST（编号 JPMJBS2409）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "design_goals": {
@@ -283,104 +290,98 @@
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "视频为 nuPlan 数据集的前置摄像头录像，配有高精地图与物体标注。视频取自拉斯维加斯、波士顿、匹兹堡和新加坡四座城市，分属两个大洲。查询由 FiRM 自动生成，生成器可见视频、地图以及由标注构建的 4D 场景图，被评测的模型不提供场景图。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文只给出作者所属机构，即庆应义塾大学与东京大学，没有描述作者或标注人员的其他背景。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "构建分为两个阶段。第一阶段依据验证器的判定和求解器的失败情况改进生成框架（meta-harness）；第二阶段在框架冻结后生成最终查询。求解器的结果从不用于接受或拒绝单条查询。生成器、验证器和求解器均由 GPT-6.1 Sol 担任，分别在相互独立的上下文中调用。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "人工检查覆盖定位是否正确、查询是否唯一、问题能否回答以及真值是否正确。两名标注人员核验了 200 条查询，并分别作为 200 条查询子集的人类参照。真值与人工标注在 tIoU 0.5 和 0.75 下分别在 96.5% 和 93.3% 的查询上一致，以 mIoU 计的一致率为 93.0%。两名标注人员之间的一致率在 tIoU 0.5 和 0.75 下分别为 93.0% 和 88.0%，以 mIoU 计为 92.2%；验证结果的 Gwet’s AC1 为 0.925 和 0.880。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
     "size": {
-      "value": "待核实",
+      "value": "共 3,509 条查询，分布在 457 段城市尺度视频中，视频总时长 69.0 小时。多数视频对应 5 到 9 条查询，最长一段为 49.7 分钟，超过 12 分钟的视频有 92 段。论文未给出活动区间总数。文中提到的 100、200、300 条查询规模指的是实验子集，不是正式划分。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "question_types": {
-      "value": "待核实",
+      "value": "共十种查询操作，分为四类：窗口选择类包括完整包含 626 条、重叠检索 518 条、起点选择 420 条、边界跨越 318 条和窗口覆盖 311 条，合计占 62.5%；序数选择类 333 条，占 9.5%；状态组合类包括交集 429 条、并集 53 条和差集 112 条，合计占 16.9%；指代事件类 389 条，占 11.1%。按地理范围划分，本地查询 714 条，路网布局查询 1,629 条，跨地点查询 1,166 条。空答案查询占 2.4%。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "modalities": {
       "value": "城市尺度视频与地理证据",
@@ -396,131 +397,133 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "查询为英文。查询平均 66.3 个词，中位数为 65 个词，范围为 23 到 141 个词，全部查询的词表共含 4,260 个不同的词。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "查询的推理步数为 3 到 25 步，中位数为 10 步。79.7% 的查询需要道路网络推理或跨地点推理。空答案查询占 2.4%，非空答案中 20.8% 包含两个或更多区间，最多 8 个。项目页显示，Claude Fable 5.2 在推理步数不超过 9 步的查询上准确率为 61.5%，在 14 步及以上的查询上为 34.2%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "evaluation": {
     "metrics": {
-      "value": "待核实",
+      "value": "评测报告 GAcc@θ、F1@θ、mIoU 和 Viol. 四项指标，其中主指标为 GAcc@0.5。tIoU 按整数秒的集合计算，预测区间与真值区间通过最大二分图匹配在阈值 θ 下一一配对。F1@θ 等于 2TP 除以（真值区间数加预测区间数），mIoU 对每个真值区间取与其最匹配预测区间的 tIoU 后求平均。Viol. 为完整包含类查询中落在事件窗口之外的预测区间所占比例，F1 与 mIoU 对正例查询做宏平均。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "scoring": {
-      "value": "待核实",
+      "value": "GAcc@θ 逐条计分。正例查询只有在每个真值区间都被匹配，且预测区间数等于真值区间数时才算正确；负例查询只有模型明确返回空集时才算正确。弃权的得分为零，无效输出按错误计。模型输出先解析为整数秒区间，再进行计分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "默认输入包括英文查询、统一的回答规则、以图片形式给出的地图，以及以 1 FPS 采样的完整视频。上下文无法容纳全部帧的模型改用 64 帧或 512 帧的均匀采样。输入中不提供场景图、真值、构建记录和工具。论文未给出完整提示词原文。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "与可比性相关的说明包括：各模型采用的帧数设置不同（1 FPS、64 帧或 512 帧）；64 帧时 59.2% 的答案区间时长不超过 5 秒，短片段可能落在采样帧之间。构建时使用的 GPT-6.1 Sol 同时担任生成器、验证器和求解器，论文称难度并不专属于它，依据是未参与构建的 Claude Opus 5.5 得分更低。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-12-11",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -551,46 +554,44 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "论文指出，没有任何被评测模型能可靠地找回完整答案集。目前最高的 GAcc@0.5 为 Claude Fable 5.2 的 48.19%，人类在 200 条查询子集上为 89.00%。始终返回空集的平凡基线得分为 2.39%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文未讨论数据污染。争议方面，论文称分歧不一定说明真值有误，真值与人工标注在 tIoU 0.5 下的一致率为 96.5%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -608,32 +609,36 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.13455v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文在讨论查询生成时提到 Claude Fable 5.2 与 GPT-6 Astra。本次未抄录各模型的时间交并比或完整找回率",
@@ -677,46 +682,38 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -774,18 +771,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 页面提供论文 PDF、HTML（实验性）和 TeX 源码三种格式。项目页提供 BibTeX 引用条目，键名为 katsumata2026alibibench，并标注论文状态为审稿中（Under review）。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -810,6 +806,10 @@
       {
         "date": "2026-12-11",
         "change": "补上论文中换行断开的项目页地址"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 28 个字段"
       }
     ],
     "sources": [

@@ -535,11 +535,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://matbench-discovery.materialsproject.org/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://matbench-discovery.materialsproject.org/models",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/janosh/matbench-discovery",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.14920",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -850,19 +862,26 @@
       "note": "官方README建议支持问题使用 https://github.com/janosh/matbench-discovery/discussions。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.14920",
-          "accessed": "2026-11-07"
+          "url": "https://matbench-discovery.materialsproject.org/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2308.14920",
-          "accessed": "2026-11-07"
+          "url": "https://matbench-discovery.materialsproject.org/models",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/janosh/matbench-discovery",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2308.14920",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -917,11 +936,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方公开的数据和软件包还有：WBM 测试集的 Figshare 数据集编号为 22715158，官方发现页另链接 Figshare 文件 48169597（标注“Initial structures”）和 48169600（标注“DFT-relaxed structures”），二者均标注为 WBM 测试集。Materials Project 离子步快照（逐步记录能量、力、应力和磁矩）的 Figshare 数据集编号为 23713842。Python 包 matbench-discovery 发布于 PyPI，版本 1.4.0，采用 MIT 许可，要求 Python 3.14 及以上。已发表的 Nature Machine Intelligence 版本 DOI 为 https://doi.org/10.1038/s42256-025-01055-1。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2308.14920",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://matbench-discovery.materialsproject.org/benchmarks/discovery",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/janosh/matbench-discovery",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://pypi.org/project/matbench-discovery/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -948,6 +979,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

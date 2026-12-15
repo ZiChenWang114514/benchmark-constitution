@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Paper version**：arXiv:2611.17152v1 (2026-11-12)
+**Paper version**：arXiv:2611.17152v1（2026-11-12）
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
@@ -62,9 +62,9 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (accessed 2026-12-15)
 
 **Authors**：Lead authors Peter Sharpe and Carmelo Gonzales; additional authors Corey Adams, Mehdi Ataei, and Sanjay Choudhry; corresponding author Peter Sharpe
 
@@ -132,7 +132,7 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Public and hidden split**：The paper freezes 22 geometry-disjoint splits. The random split full is about 70/10/20% train/validation/test. The canonical benchmark trains, validates, and tests only on mean_stable samples. No separate hidden test set is described. The data themselves are not yet public on the stated hosting page.
+**Public and hidden split**：The paper gives 22 frozen, geometry-disjoint splits, with the random split full at about 70% train, 10% validation and 20% test. The canonical benchmark trains, validates and tests only on mean-stable samples. The paper does not describe a separate hidden test set. The data itself are not yet public at the stated hosting page.
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 ## Current status
 
-**Checked on**：2026-11-14
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (accessed 2026-12-15)
 
 **Latest data version**：Release v1.2 as described in the paper (catalog hash prefix c8e9508e8a9d8291), with 3,815 released samples. The Hugging Face hosting page is not yet public, so it could not be confirmed that this version has actually been uploaded.
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Contamination and disputes**：Of 4,360 planned cases, 208 failed and 337 timed out (230 of them in the top Reynolds decade), for an 87.5% completion rate. The mean_stable share depends strongly on the enclosure: 88 to 94% in five configurations, 30% in crossflow boxes, 34% in symmetry hemispheres, and 67% in ducts. The paper notes that box meshes refine a wedge from the body to the outlet, so the density of query points can reveal the flow direction. The data and scoring code have not yet been released at the addresses stated in the paper.
+**Contamination and disputes**：Of 4,360 planned cases, 208 failed and 337 timed out (230 of the timeouts in the highest Reynolds-number decade), for an 87.5% completion rate. The mean-stable share varies sharply by enclosure: 88% to 94% for five configurations, 30% for the crossflow box, 34% for the symmetric hemisphere, and 67% for the pipe. The paper notes that box-class meshes refine from the body to the outlet, so query-point density may leak the flow direction. The data and scoring code are not yet public at the addresses given in the paper.
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Official board**：The paper’s planned data URL is https://huggingface.co/datasets/nvidia/AeroZoo, and scoring code is planned to be added to https://github.com/NVIDIA/physicsnemo; the former is not yet public, and the latter did not yet contain AeroZoo scoring code.
+**Official board**：The paper’s planned data URL is https://huggingface.co/datasets/nvidia/AeroZoo, and scoring code is planned to be added to https://github.com/NVIDIA/physicsnemo; the former is not yet public, and the latter does not yet include the AeroZoo scoring code.
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (accessed 2026-12-15)
 
 **Results snapshot**：All figures are paper-reported. On the random split full in per-case scales, the free-stream reference has a median velocity error of 11.0% of the inlet speed. In single-seed runs, GeoTransolver without boundary tokens has a median velocity error of 76.9%, which falls to 8.4% with boundary-condition tokens, beating the reference on 82% of test samples. ISLA, over four seeds, reaches a median velocity error of 5.3%, a near-field velocity error of 9.1%, and a pressure error of 2.3%, beating the reference on 98% of samples at a median ratio of 0.50; trained also on boundary targets, its median velocity error is 5.2%. The paper further reports that, on shared test samples, a held-out geometry family barely changes ISLA’s error relative to uniform flow, while a held-out non-box enclosure, crossflow layout, or dual-inlet layout raises the ratio by 2.4, 5.5, and 9.2 times respectively.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
 
-**Code discussion**：Unverified
+**Code discussion**：The AeroZoo scoring code is not yet in the PhysicsNeMo repository, and the repository homepage does not mention AeroZoo. The PhysicsNeMo issue tracker is at https://github.com/NVIDIA/physicsnemo/issues and its discussions board is at https://github.com/NVIDIA/physicsnemo/discussions, where the page shows 45 open issues. The contributing guide asks contributors to coordinate work in an issue or discussion first, and says every pull request should correspond to an open issue.
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://github.com/NVIDIA/physicsnemo) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-11-14)
+Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17
 
 ## Changelog
 
-2026-11-14: Initial filing.
+2026-11-14: Latest review; 2026-12-15: Filled 6 fields from the official release pages.

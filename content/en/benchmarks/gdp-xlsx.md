@@ -58,13 +58,13 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 ## Origin and maintenance
 
-**Initiators**：Surge AI (Suhaas Garre, Sushant Mehta, Edwin Chen)
+**Initiators**：Surge AI（Suhaas Garre、Sushant Mehta、Edwin Chen）
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://surgehq.ai/benchmarks/gdp-xlsx) (accessed 2026-12-15)
 
 **Authors**：Suhaas Garre, Sushant Mehta, Edwin Chen (3 authors)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：The dataset card's language tag is English. The paper does not explicitly state the natural language of the tasks, but its example requests are in English (Figure 1). The evaluation harness repository requires Python 3.12 or later.
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/surgeai/GDP.xlsx) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper sets no difficulty levels or strata. Difficulty is described through task demands: the paper groups the demands a task places on the reader into eight kinds, and most tasks combine several of them, about three on average. Each task has 3 to 30 criteria, about 11 on average. The top configuration reaches a strict pass@1 of 38.3% and the median is 19.3%, which the paper says leaves wide headroom.
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17766) [2](https://arxiv.org/abs/2611.17766) (accessed 2026-12-15)
 
 **Public and hidden split**：Three tasks are public and 67 are held out. Statistics and scores in the paper cover all 70 tasks; public tasks share the held-out tasks' format and judge instructions.
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://surgehq.ai/benchmarks/gdp-xlsx) (accessed 2026-12-15)
 
 **Latest data version**：Public tasks are on Hugging Face as surgeai/GDP.xlsx in Harbor format; the dataset card listed license apache-2.0 on 2026-11-19.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper, the dataset card and the official page list no benchmark derived from GDP.xlsx, and the dataset card's related datasets section is empty. Section 2 of the paper names GDP.pdf, Chartography, HANDBOOK.md and DAYJOB as members of the same family from the same group, not as derivatives of this benchmark. The dataset card asks that its tasks, files, rubrics and derivatives not be used for training, fine-tuning or checkpoint selection.
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.17766) [2](https://huggingface.co/datasets/surgeai/GDP.xlsx) [3](https://surgehq.ai/benchmarks/gdp-xlsx) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://surgehq.ai/benchmarks/gdp-xlsx) [2](https://arxiv.org/html/2611.17766) [3](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run. Twenty model configurations from 12 developers, as of September 2026, with five attempts per task. Gemini 4 Argon is highest at 38.3% strict pass@1 (task-sampling standard error at most 5.8 points), followed by Claude Opus 5.5 (30.3%) and Claude Sonnet 5.5 (29.1%); no other configuration exceeds 25%, and the median is 19.3%. Gemini 4 Argon scores 28 points above Gemini 3.1 Pro. The full leaderboard is at https://surgehq.ai/benchmarks/gdp-xlsx ; the launch leaderboard date is 30 September 2026.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The footer of the official page links to the Surge AI company X account (https://x.com/HelloSurgeAI) and LinkedIn company page (https://www.linkedin.com/company/surge-ai/). The page lists no separate social account for this benchmark and no other accounts such as YouTube.
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://surgehq.ai/benchmarks/gdp-xlsx) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：The “Privacy Policy” link in the official page footer points to https://app.surgehq.ai/surge-privacy-policy. This is the company-level Surge AI privacy policy, and the page lists no policy specific to this benchmark.
 
-Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (accessed 2026-11-19)
+Sources: [1](https://surgehq.ai/benchmarks/gdp-xlsx) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 8 fields from the official release pages.

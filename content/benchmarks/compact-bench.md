@@ -44,9 +44,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (访问 2026-12-15)
 
 **官方主页**：https://compaction-eval.github.io/CompAct-Bench/
 
@@ -70,13 +70,13 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：GitHub 仓库归属于组织账号 compaction-eval，页面未列出具体维护人员或贡献者名单。论文只以 † 标注了两位通讯作者，未说明他们负责维护该基准。
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/compaction-eval/CompAct-Bench) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://arxiv.org/html/2611.25673) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25673) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25673) [2](https://arxiv.org/abs/2611.25673) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,9 +128,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**难度**：待核实
+**难度**：论文报告的难度信息如下。保留的 200 个实例在压缩前的三次独立筛选运行中全部成功。在 10% 保留率设置下，十二个压缩器的总体压缩后准确率为 46.0% 到 68.5%，算术平均为 56.7%；最强的四个压缩器各自有 31.5% 到 40.5% 的任务失败，这四个压缩器联合失败的比例在检索、编码、工作区分别为 15.2%、7.3% 和 32.0%。在后期边界，72% 的编码任务被所有压缩器解决，且没有任何后期边界任务被全部十二个压缩器解决。边界状态清单平均含 27.9 个单元（范围 17 到 44），压缩输入平均从检索的 8.2K 增至 29.3K 词元，从编码的 2.3K 增至 5.5K，从工作区的 41.2K 增至 90.0K。
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25673) [2](https://arxiv.org/abs/2611.25673) (访问 2026-12-15)
 
 **公开与隐藏划分**：评测集为通过筛选的200个实例；CompanyBench为内部套件
 
@@ -160,9 +160,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本；项目网站与之对应
 
@@ -180,9 +180,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.25673) [2](https://compaction-eval.github.io/CompAct-Bench/) [3](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) [3](https://arxiv.org/html/2611.25673) (访问 2026-12-15)
 
 **结果快照**：论文表2在默认10%保留设置下报告：Claude Opus 5（Max）总体68.5%（检索62.0%、编码81.2%、工作区40.0%），为最高；Gemini 3.8 Flash（High）65.5%；Kimi K3（Max）62.0%；最低为Doubao Seed 2.1 Pro（High）的46.0%。十二个压缩器总体平均为56.7%。这些数字均为作者自测，项目网站给出相同的平均与最佳准确率
 
@@ -216,13 +216,13 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ CompAct-Bench 用200个来自检索、软件工程与工作区自动化的长程
 
 来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，项目主页还提供一段 BibTeX 引用块。GitHub 仓库包含 README.md，以及构成主页的 index.html、script.js、styles.css 等静态站点文件，未见数据文件或补充材料。
 
-来源: [1](https://arxiv.org/abs/2611.25673) [2](https://arxiv.org/pdf/2611.25673) [3](https://compaction-eval.github.io/CompAct-Bench/) [4](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-11-22)
+来源: [1](https://compaction-eval.github.io/CompAct-Bench/) [2](https://github.com/compaction-eval/CompAct-Bench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 10 个字段。

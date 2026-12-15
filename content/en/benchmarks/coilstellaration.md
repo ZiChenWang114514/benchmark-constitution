@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Homepage**：Unverified
+**Homepage**：The paper, the README and the dataset card give no separate project homepage. The developer, Proxima Fusion, runs a company website at https://www.proximafusion.com, whose homepage links to no project page for this benchmark.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://github.com/proximafusion/coilstellaration) [3](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [4](https://www.proximafusion.com) (accessed 2026-12-15)
 
 **Paper title**：CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Partners**：Unverified
+**Partners**：The paper and the dataset card name only Proxima Fusion as developer and curator, with no other partner institutions listed.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (accessed 2026-12-15)
 
 **Authors**：Jan-Hendrik Ewers, Santiago A. Cadena, Nicolò Foppiani, Andrea Merlo (4 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The dataset card says Proxima Fusion curates the dataset, and the code repository belongs to its GitHub organization proximafusion. The README names no individual maintainer.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 **Funders**：Independently funded by Proxima Fusion and supported by the German Federal Ministry of Research, Technology and Space (BMFTR) under grant 13F1012A (joint project FUSKI)
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 **Quality control**：Coilsets whose optimization missed the requirements or whose metric computation failed are filtered out, removing 21.8% of DESC coilsets (7.6% from failed metric computation); because REGCOIL coilsets almost never reach the gold-standard error, analysis uses DESC coilsets only.
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Decontamination**：Unverified
+**Decontamination**：The paper and the dataset card describe no decontamination procedure. The training and evaluation splits are disjoint by plasma boundary, so they share no boundary.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：The Hugging Face dataset card lists English (en) as the language, with tabular and text as the modality tags.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no difficulty rating. It says every baseline is well short of saturation, that every architecture has 0% strict feasibility on the tight tier, and that field error is the dominant failure mode. The three tiers, tight, medium and loose, are tertiles of the reference coilset's mean field error.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 **Public and hidden split**：Training and evaluation splits are disjoint by plasma boundary: each boundary has a unique hash ID, split 95%/5%.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The model input is a vector built from the plasma boundary and the engineering requirements (d̃CC, d̃CP, κ̃max, ϵmax). The paper describes no text prompt. The model must output the coilset in one inference step, with no iterative optimization at inference time. The variable-shape track appends one-hot codes for NFP and NC to the input, and the models output coil coefficients and currents.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The examples folder of the repository provides run_regcoil.py, run_desc.py, run_model_training.py, run_model_prediction.py and run_benchmark_scoring.py. run_benchmark_scoring.py is only a local quick check on a small subset of the evaluation split. Official evaluations run in the Hugging Face evaluator Space, proxima-fusion/coilstellaration-bench-evaluator, and official scores are published on the leaderboard Space.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://github.com/proximafusion/coilstellaration) [2](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The fixed_shape and variable_shape tracks are scored separately. The README says a model trained for one track is unlikely to transfer to the other. The local scoring script is only a quick check on a small subset of the evaluation split, and official results come from the Hugging Face Space. The README also warns that a plasma equilibrium reconstructed from the boundary alone may differ from the original in minor radius and axis position.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://github.com/proximafusion/coilstellaration) [3](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [4](https://www.proximafusion.com) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-09 16:50:14 UTC.
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper, the dataset card and the README record no contamination or dispute. The paper lists these limits: only filamentary coils, a limited set of engineering constraints, and evaluation on target boundaries rather than on the free-boundary equilibria that the coils produce.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：The official leaderboard is a Hugging Face Space at https://huggingface.co/spaces/proxima-fusion/coilstellaration-bench, and the two tracks are ranked separately. It ranks entries first by strict feasibility, the share of instances that meet every target, and then by mean score. A submission is a public Hugging Face model repository containing a model.onnx file of at most 50 MiB.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://huggingface.co/spaces/proxima-fusion/coilstellaration-bench) [3](https://github.com/proximafusion/coilstellaration) [4](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/Oursdesvosges/coilstellaration-phys-resnet-loopfree-universal) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run baselines: best mean soft-feasibility score 0.13 and best strict-feasibility rate 4.4%.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The benchmark has no social account of its own. The developer, Proxima Fusion, lists company accounts on its website for LinkedIn (https://www.linkedin.com/company/proximafusion), YouTube (https://www.youtube.com/@proximafusion) and Instagram (https://www.instagram.com/proximafusion), none marked for this benchmark.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://www.proximafusion.com) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：The dataset card says the dataset holds no personally identifiable information. The developer, Proxima Fusion GmbH, publishes a privacy policy at https://www.proximafusion.com/legal/privacy-policy. It covers website visitors and business contacts such as customers, suppliers and job applicants, and does not mention this dataset.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://www.proximafusion.com/legal/privacy-policy) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
 
-**Other documents**：Unverified
+**Other documents**：The repository also contains a LICENSE file (MIT), a leaderboard hosting note at leaderboard/HOSTING.md, a CITATION.cff citation file that the README mentions, and a bundled checkpoint, mlp_DHmCARHZ4ay9rsMDPdjVCu3.json, which covers the fixed_shape track.
 
-Sources: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (accessed 2026-11-16)
+Sources: [1](https://github.com/proximafusion/coilstellaration) [2](https://github.com/proximafusion/coilstellaration/tree/main/leaderboard) [3](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 19 fields from the official release pages.

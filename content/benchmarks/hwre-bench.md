@@ -44,13 +44,13 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) [3](https://huggingface.co/datasets?search=HWRE-Bench) [4](https://github.com/search?q=HWRE-Bench&type=repositories) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 **论文题名**：HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?
 
@@ -70,13 +70,13 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) [3](https://huggingface.co/datasets?search=HWRE-Bench) [4](https://github.com/search?q=HWRE-Bench&type=repositories) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述试点版本；完整发布情况待核实
 
@@ -180,9 +180,9 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 **结果快照**：论文报告试点：智能体可自行构建版图抽取器，并在经过清洗的版图上达到与网表相当的审计可靠性，轮次约多27%。无密钥且保持等价的混淆既未改变通过率，也未改变缺陷修复分数。提供方安全过滤器中止了其中一个智能体在审计任务上16%的运行。案例中，Claude Opus 5.5 仅根据 GDSII 在十分钟内为经过清洗的7纳米 softmax 加速器写出在超过25万仿真周期上周期精确匹配的寄存器传输级模型，但按本基准规则该任务会因转录网表也能通过等价检查而被拒绝。表2中各条件的有效运行通过率从0.00到0.80。
 
@@ -212,17 +212,17 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30422v1) [2](https://github.com/search?q=HWRE-Bench&type=repositories) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ HWRE-Bench 面向智能体硬件逆向工程，要求从版图、网表或受保
 
 来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：论文之外，未见本基准自身的其他公开文件。论文称阶段标注规则与抽取脚本已放出供审核，但未给出获取地址。附录 A 为阶段标注规则，附录 B 为种子任务细节，均收在论文内。arXiv 页面另列出论文的 TeX 源码与音频摘要，属于论文的附带内容。
 
-来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/pdf/2611.30422) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30422) [2](https://arxiv.org/html/2611.30422v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 12 个字段。

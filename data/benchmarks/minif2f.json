@@ -154,15 +154,18 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2109.00110",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2109.00110v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "仅确认论文署名机构，不将所有署名单位自动认定为正式合作方"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -187,15 +190,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2109.00110v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2109.00110",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未逐项核实论文致谢及当前运营资助；机构归属不等于资金来源"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -382,11 +392,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/openai/miniF2F/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2109.00110v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -495,15 +509,17 @@
       "note": "原论文明确没有正式提交成绩流程；此链接是项目入口，不是假定存在官方实时排行榜。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "SOTA2 Research 的 miniF2F 数据集页，网址为 https://sota2.com/research/dataset/minif2f。这是第三方汇总站，原 Wizwand 地址会跳转到此页。页面列出 miniF2F (test)、MiniF2F Lean4 (test) 等任务的最高分与指标，但没有写明方法或模型名称，也未显示最后更新日期。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2109.00110",
-          "accessed": "2026-11-08"
+          "url": "https://sota2.com/research/dataset/minif2f",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.wizwand.com/dataset/minif2f",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认AA/Epoch/LMArena有单独追踪该精确版本的可读榜；下列研究/厂商表仅补充，不冒充二级榜"
+      ]
     },
     "results": {
       "value": [
@@ -652,26 +668,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2109.00110",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2109.00110",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -723,14 +745,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方仓库的 README.md 是主要说明文档，记录版本、许可证、引用格式与结果报告要求；题目文件分别位于 lean、metamath、isabelle、hollight 四个目录。论文和仓库中没有另外公开的补充文档。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/openai/miniF2F/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/openai/miniF2F",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2109.00110v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -746,6 +775,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

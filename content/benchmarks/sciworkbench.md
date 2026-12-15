@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **论文题名**：SciWorkBench: A Benchmark for Real Scientific Workflows
 
@@ -62,21 +62,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **作者**：Yuchen Zhang、Taolin Han、Jinghang Wang、Jinxin Wang、Yun Wu、Wai Yuet Chiu、Xiaogang Li、Yuting Fu、Kewei Sun、Jiaxin Li、Qile Jin、Jiajia Li、Ruodan Chen、Qingteng Chen、Jialu Nie、Junchao Li、Yifei Zhang、Chen Zhao、Hu Wei、Lin Qu、Yanni Yin、Bing Zhao（共22位作者；Yuchen Zhang、Taolin Han 与 Jinghang Wang 为共同第一作者；Yanni Yin 与 Bing Zhao 为通讯作者）
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：流程分三步。先由自动检查核对信息完整性、提示与评分细则的一致性，以及语义或逻辑错误。再由独立专家对每项任务交叉审查，检查科学有效性、真实性、规格完整性，以及对捷径解的抵抗力。最后用试跑智能体确认每项任务可以完成且可以评分。
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **质量控制**：统一科学分析框架经领域专家验证；任务在容器化环境中实现，使用人工提供的评分细则，并经双重检查。647 项候选中仅 15.1% 进入最终基准。
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：论文未描述去污染流程，也未报告训练数据污染的量化检测。受测智能体在容器化环境中运行，不允许访问互联网，也无法获得参考解。
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **公开与隐藏划分**：未公开完整数据划分。论文仅在附录中给出示例任务格式，并写明示例不是可独立运行的完整基准发布。
 
@@ -146,9 +146,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：任务提示描述科学背景，但不规定固定的分析路径；论文未给出提示原文。智能体接收说明文件与数据目录，在预装所需库的容器化环境中运行，输出保存在 output/ 目录。各模型的思考深度见附表 A.1：Opus 4.8 与 Opus 5 为 high，GPT-5.5 为 medium，GPT-5.6 Sol 为 max，Qwen3.8-Max 为 xhigh，GLM-5.3-Flash 与 Kimi K3 为 max，Seed2.1 Pro 为 high，Gemini 3.5 Flash 为 medium。
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **官方评测脚本**：未公开
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **最新数据版本**：未公开
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，13 个模型–框架组合，在 Claude Code 与 Codex 下运行。最高均分为 Codex 搭配 GPT-5.6 Sol 的 57.38，Claude Code 搭配 Opus 5 为 57.31，Claude Code 搭配 Qwen3.8-Max 为 49.43，全部组合介于 22.12 至 57.38。Codex 搭配 GPT-5.6 Sol 在生物学上均分为 54.46；论文还报告 Claude Code 搭配 Qwen3.8-Max 在物理学上领先，化学与材料科学上有组合达到 67.59。
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/pdf/2611.22490) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22490) [2](https://arxiv.org/html/2611.22490v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 16 个字段。

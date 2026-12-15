@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2607.23045v1 (2026-07-25)
+**Paper version**：arXiv:2607.23045v1（2026-07-25）
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -32,19 +32,19 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**License**：Pending verification
+**License**：The arXiv abstract page lists the paper's license as Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (CC BY-NC-ND 4.0). The page links no code or dataset for this benchmark and gives no separate license for data or code.
 
-Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/abs/2607.23045v1) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2607.23045
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Code**：Not public
+**Code**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Dataset**：Not public
+**Dataset**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -74,7 +74,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -106,7 +106,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Decontamination**：Pending verification
+**Decontamination**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -150,7 +150,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Official scripts**：Pending verification
+**Official scripts**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/abs/2607.23045v1) (accessed 2026-12-15)
 
 **Latest data version**：Results as reported in arXiv:2607.23045v1.
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Paper revisions**：arXiv:2607.23045v1, 2026-07-25.
+**Paper revisions**：arXiv:2607.23045v1，2026-07-25。
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -176,7 +176,7 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Contamination and disputes**：Pending verification
+**Contamination and disputes**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -190,11 +190,11 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Official board**：Not public
+**Official board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -208,19 +208,19 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 ## Contact
 
-**Public email**：xiaoboli@ustc.edu.cn; linjiangchen@ustc.edu.cn; yiluo@ustc.edu.cn; jiangj1@ustc.edu.cn
+**Public email**：xiaoboli@ustc.edu.cn；linjiangchen@ustc.edu.cn；yiluo@ustc.edu.cn；jiangj1@ustc.edu.cn
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Code discussion**：Not public
+**Code discussion**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
@@ -238,14 +238,14 @@ Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2607.23045; https://arxiv.org/pdf/2607.23045
+**Other documents**：https://arxiv.org/abs/2607.23045；https://arxiv.org/pdf/2607.23045
 
 Sources: [1](https://arxiv.org/abs/2607.23045) [2](https://arxiv.org/pdf/2607.23045) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 1 fields from the official release pages.

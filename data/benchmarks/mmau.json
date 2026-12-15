@@ -215,19 +215,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2410.19168",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2410.19168",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sakshi113/MMAU/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://sakshi113.github.io/mmau_homepage/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -358,18 +365,21 @@
       ]
     },
     "languages": {
-      "value": {
-        "question_language": "English（原论文Appendix C.3要求所有问题使用英语）",
-        "audio_language_distribution": "待核实"
-      },
+      "value": "问题为英语，依据论文附录C.3第4条，该条要求所有问题使用英语。论文、README与主页均未说明音频中口语内容的语种。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2410.19168",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2410.19168",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Sakshi113/MMAU/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sakshi113.github.io/mmau_homepage/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "严格区分问句语言和源音频语言，不用英语问题推断所有音频为英语。",
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "原论文Easy:Medium:Hard = 22%:56%:22%；不能默认代表v05.15.25修订后的精确分布。",
@@ -463,11 +473,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2410.19168",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2410.19168",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://raw.githubusercontent.com/Sakshi113/MMAU/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sakshi113.github.io/mmau_homepage/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -571,15 +593,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 BenchmarkList 有 MMAU 页面，地址为 https://benchmarklist.com/benchmarks/mmau/。该页同时列出 Test 与 Test-mini 两个划分，共 31 个模型，页面显示结果更新于 2026-07-30，分数来源标注为“Imported”“Model card”或“Launch post”，页面未说明分数是官方还是自报。另一个聚合站 llm-stats.com 的 MMAU 页面地址为 https://llm-stats.com/benchmarks/mmau，列出 5 个模型，标注为自报且未验证。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://benchmarklist.com/benchmarks/mmau/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/mmau",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -1585,19 +1609,18 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2410.19168",
-          "accessed": "2026-11-08"
+          "url": "https://sakshi113.github.io/mmau_homepage/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://sakshi113.github.io/mmau_homepage/",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/Sakshi113/MMAU/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "仅记录官方公开项目反馈渠道，不收集或推测私人联系方式。",
@@ -1653,11 +1676,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方主页未提供数据表、补充材料、幻灯片或海报等独立文件，论文附录则包含在 arXiv 论文内。主页目录下另有官方榜单数据文件 leaderboard_data_v15_parsed.json，含 Test-mini 与 Test 两套分数，没有日期或版本字段。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://sakshi113.github.io/mmau_homepage/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sakshi113.github.io/mmau_homepage/leaderboard_data_v15_parsed.json",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1684,6 +1711,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

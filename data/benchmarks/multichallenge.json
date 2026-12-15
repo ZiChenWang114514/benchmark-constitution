@@ -77,18 +77,29 @@
       ]
     },
     "license": {
-      "value": "HF官方数据卡为CC-BY-4.0；原GitHub仓库根目录未列LICENSE文件，不能据此把所有评测代码也宣称为CC-BY-4.0。代码许可待核实。",
+      "value": "Hugging Face 数据卡将数据集许可证标注为 CC-BY-4.0。GitHub 代码仓库根目录没有 LICENSE 文件，README 与侧边栏也未写明许可证，因此代码仓库未声明许可证。论文页面的许可证链接指向 arXiv 非独占分发许可证。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2501.17399",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2501.17399",
@@ -151,15 +162,29 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文署名作者的单位均为 Scale AI，论文中未列出其他合作机构。官方榜页面、Hugging Face 数据卡和 GitHub 仓库也未提及其他合作方。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2501.17399v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.17399v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "authors": {
       "value": "Ved Sirdeshmukh、Kaustubh Deshpande、Johannes Mols、Lifeng Jin、Ed-Yeremai Cardona、Dean Lee、Jeremy Kritz、Willow Primack、Summer Yue、Chen Xing",
@@ -180,15 +205,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2501.17399",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.17399v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.17399v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -249,15 +281,30 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2501.17399v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2501.17399v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -428,14 +475,29 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2501.17399",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
+      ]
     },
     "latest_dataset_version": {
       "value": {
@@ -560,15 +622,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "llm-stats.com 的 MultiChallenge 页面由自称“AI Benchmarking Hub”的聚合站提供，是第三方榜。该页列出 33 个模型，分数按 0 到 1 计，页面标注最后更新为 2026 年 12 月 15 日。页面常见问答称 33 条成绩均为自报、0 条经过验证，因此不能与 Scale 官方榜的百分制分数直接比较。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/multichallenge",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1244,15 +1304,30 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2501.17399v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2501.17399",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/multichallenge",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/ekwinox117/multi-challenge/issues",
@@ -1264,15 +1339,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/multichallenge",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/multichallenge?tab=large",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "所列已打开材料未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "本档案只记录官方公开的项目反馈入口；不把合成对话中的角色、邮件或日程示例当真实个人联系信息。",
@@ -1416,6 +1502,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

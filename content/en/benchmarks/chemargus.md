@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Paper version**：arXiv:2610.20012v1 (2026-10-14)
+**Paper version**：arXiv:2610.20012v1（2026-10-14）
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
@@ -62,9 +62,9 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (accessed 2026-12-15)
 
 **Authors**：Equal-contribution authors Hanyao Guo, Mo Cui, Zihan Tan and Leixin Sun; project leads Mo Cui, Yichun Wang, Yinan Shen and Guojun Zhu; corresponding authors Mang Ye and Guancheng Wan; other authors include Jia Jiang, Erhao Chen, Zui Chen, Wenzhe Gao, Zhihao Yu, Qijun Wang, Yetian Zhu, Jiande Chen, Chuhang Pei, Yao Jiang, Yichen Fan, Pinhan Wang, Xiaorui Pan, Qianyi Zhu and Yang Liu
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 ## Current status
 
-**Checked on**：2026-11-11
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://arxiv.org/html/2610.20012) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://huggingface.co/datasets/CosmosMind/ChemArgus) [5](https://www.cosmosmind.ai/leaderboard/chemargus) (accessed 2026-12-15)
 
 **Latest data version**：The public data correspond to arXiv:2610.20012v1 and the Hugging Face repository; the official leaderboard snapshot is labeled September 2026
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Paper revisions**：v1 (2026-10-14)
+**Paper revisions**：v1（2026-10-14）
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://arxiv.org/html/2610.20012) [2](https://github.com/CosmosMind-ai/ChemArgus) [3](https://huggingface.co/datasets/CosmosMind/ChemArgus) [4](https://www.cosmosmind.ai/leaderboard/chemargus) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://www.cosmosmind.ai/leaderboard/chemargus) [2](https://huggingface.co/datasets/CosmosMind/ChemArgus) [3](https://github.com/CosmosMind-ai/ChemArgus) [4](https://arxiv.org/abs/2610.20012) (accessed 2026-12-15)
 
 **Results snapshot**：Official board and paper Table 2 snapshot (normalized rubric score in percent, labeled September 2026). Multimodal: Claude Opus 5 scores 53.8 / 59.4 / 64.9 on full problem, sequential carry and oracle scaffolded; Gemini 3.8 Flash 48.5 / 58.5 / 60.3; Grok 4.6 33.8 / 41.8 / 45.5; GPT-5.6-Sol 23.2 / 28.8 / 30.4. Text only: Claude Opus 5 leads at 61.5 / 61.7 / 61.7. Text plus reader: GLM-5.2 leads full problem at 52.0. The official board labels the Claude scores as a provisional prefix and the Gemini and Grok scores as subset results
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official homepage footer lists two accounts: the GitHub organization page https://github.com/CosmosMind-ai and the Xiaohongshu profile https://www.xiaohongshu.com/user/profile/6a9a59890000000013023404. The homepage navigation and footer contain no links to X, LinkedIn, YouTube, WeChat, Weibo or Discord accounts.
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://www.cosmosmind.ai/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
+Sources: [1](https://www.cosmosmind.ai/) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://huggingface.co/datasets/CosmosMind/ChemArgus) [4](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 ## Changelog
 
-2026-11-11: Initial filing
+2026-11-11: Latest review; 2026-12-15: Filled 6 fields from the official release pages.

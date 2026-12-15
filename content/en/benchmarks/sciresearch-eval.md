@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.21541v1 (2026-11-16)
+**Paper version**：arXiv:2611.21541v1（2026-11-16）
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：The paper's acknowledgements thank the LivIT team, in particular John Lee and Justin Weeks, for Amazon Bedrock model support. The homepage credits the Eight Arcminutes team with reporting and fixing issue 1. Apart from these, the pages name no other collaborating organization.
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.21541v1) [2](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-12-15)
 
 **Authors**：Brian T. Weston (corresponding author), Alondra Torres Contreras, Aldair E. Gongora
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The official pages do not name a current maintainer. The code repository sits under the GitHub account Btwestyo, and the corresponding author of the paper is Brian T. Weston.
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://arxiv.org/html/2611.21541v1) (accessed 2026-12-15)
 
 **Funders**：U.S. Department of Energy contract DE-AC52-07NA27344 at Lawrence Livermore National Laboratory, and LLNL Laboratory Directed Research and Development project 27-SI-001
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.21541v1) [2](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-12-15)
 
 **Latest data version**：The frozen held-out split described in paper v1, with published checksums
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.21541v1) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://btwestyo.github.io/sciresearch-eval/) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://arxiv.org/html/2611.21541v1) (accessed 2026-12-15)
 
 **Results snapshot**：Table 3 of the paper, on the 38 physics-wrong tasks at default settings, reports an interval score of 0.020 and 99% coverage for Claude Fable 5.2, 0.037 and 94% for GPT-6 Astra, 0.75 and 56% for Claude Sonnet 5.5, and 0.77 and 62% for Claude Opus 5.5. Astra reaches 0.018 at maximum effort and Opus 0.028 at xhigh. When the simulator is missing physics, coverage at default settings is 20% to 62% for most models, against 94% for Astra and 99% for Fable 5.2. These figures are the authors' own runs; the official homepage also lists a leaderboard by setting
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Code discussion takes place in the Issues tab of the GitHub repository. The README says that to have a model evaluated on the held-out split, one should open an issue or contact the authors. The homepage links issue 1, which concerns a side channel in the compute budget and was reported and fixed by the Eight Arcminutes team.
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://btwestyo.github.io/sciresearch-eval/) [3](https://arxiv.org/html/2611.21541v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://github.com/Btwestyo/sciresearch-eval) [3](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
+Sources: [1](https://github.com/Btwestyo/sciresearch-eval) [2](https://btwestyo.github.io/sciresearch-eval/) [3](https://arxiv.org/html/2611.21541v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 7 fields from the official release pages.

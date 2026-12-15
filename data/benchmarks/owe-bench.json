@@ -361,30 +361,30 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30017",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Jacob Cole、Martin Dimakis、Victor Barres、Bertie Vidgen、Edward Hu、Jason Wei",
@@ -412,56 +412,47 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "代码仓库与数据集分别由 Mercor 的 GitHub 组织 Mercor-Intelligence 与 Hugging Face 组织 mercor 持有，页面未列出具体维护人员。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30017",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -924,27 +915,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.30017",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1049,30 +1040,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1230,82 +1217,53 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码讨论通过 GitHub 仓库 Mercor-Intelligence/OpenWorldEngineer 的 Issues 与 Pull requests 标签页进行，页面显示这两个标签页存在，但未显示数量。数据集页面另有 Hugging Face 社区讨论区，显示有 2 条讨论。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1411,30 +1369,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，代码仓库根目录含 README.md、LICENSE、NOTICE、THIRD_PARTY_NOTICES.md、DATA_PROVENANCE.md 与 LICENSES 文件夹，数据集仓库根目录同样列有 LICENSE、THIRD_PARTY_NOTICES.md、DATA_PROVENANCE.md 与 LICENSES 文件夹。官方还提供方法说明页 how-it-works，以及 OpenWorld-harness 仓库中的复现指南 docs/reproducing-openworldengineer.md。主页未列出 PDF、数据表或幻灯片。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30017",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Mercor-Intelligence/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/mercor/OpenWorldEngineer",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openworldengineer.mercor.com",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1467,6 +1416,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

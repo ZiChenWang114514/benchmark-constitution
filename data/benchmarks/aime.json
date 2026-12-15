@@ -369,11 +369,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://maa.org/student-programs/amc/maa-american-mathematics-competitions-policies/",
-          "accessed": "2026-11-07"
+          "url": "https://artificialanalysis.ai/evaluations/aime-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -462,50 +466,17 @@
       ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "GPT-5.2 (Xhigh)",
-          "score": 99,
-          "metric": "AIME2025 pass@1 (%)，30题×10重复",
-          "track": "AA已退役Legacy评测",
-          "source_url": "https://artificialanalysis.ai/evaluations/aime-2025",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 2,
-          "model": "GPT-5 Codex (High)",
-          "score": 98.7,
-          "metric": "AIME2025 pass@1 (%)，30题×10重复",
-          "track": "AA已退役Legacy评测",
-          "source_url": "https://artificialanalysis.ai/evaluations/aime-2025",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": 3,
-          "model": "Gemini 3 Flash Preview (Reasoning)",
-          "score": 97,
-          "metric": "AIME2025 pass@1 (%)，30题×10重复",
-          "track": "AA已退役Legacy评测",
-          "source_url": "https://artificialanalysis.ai/evaluations/aime-2025",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        }
-      ],
+      "value": "Artificial Analysis 的 AIME 2025 Legacy 评测页列出三个模型成绩：GPT-5.2 (Xhigh) 为 99.0%，GPT-5 Codex (High) 为 98.7%，Gemini 3 Flash Preview (Reasoning) 为 97.0%。成绩为 pass@1 百分比，题目 30 道，每题重复 10 次。方法页注明该评测已退出活跃报告，不再计入 Intelligence Index v5.0.2。评测页未标注快照日期。这是第三方榜单，不是 MAA 官方结果。",
       "sources": [
         {
           "url": "https://artificialanalysis.ai/evaluations/aime-2025",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "整体榜单更新日及各模型实际测量日待核实；不是MAA官方AI榜。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "重开AA Legacy页核对99.0/98.7/97.0；方法页补齐每题10次重复。MAA未在此官方赛事页提供AI模型榜，第三方榜不能当MAA官方认证。",
@@ -645,6 +616,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

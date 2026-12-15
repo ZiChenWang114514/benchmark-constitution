@@ -372,15 +372,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.13854",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/web-arena-x/webarena/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://leaderboard.steel.dev/leaderboards/webarena",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -492,15 +488,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜是 Steel.dev 运营的 WebArena 榜单页，网址为 https://leaderboard.steel.dev/leaderboards/webarena，共列出 52 个系统的成绩。页面说明，许多行数据来自公开的社区追踪表，另有一些行为独立复测，一些行为团队自报。更正通过公开 GitHub 仓库提交，页面未说明由谁核实结果。",
       "sources": [
         {
-          "url": "https://webarena.dev/og/",
-          "accessed": "2026-11-08"
+          "url": "https://leaderboard.steel.dev/leaderboards/webarena",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -1638,26 +1632,48 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://webarena.dev/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://webarena.dev/og/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/web-arena-x/webarena/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2307.13854",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://webarena.dev/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://webarena.dev/og/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/web-arena-x/webarena/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2307.13854",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1700,14 +1716,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "论文除 PDF 外，在 arXiv 上还有 HTML v4 版本，这是网页版而非原始 PDF。GitHub 仓库的 v0.2.0 发布说明列出了主页链接修复、评估标注改进、测试数据中 locators 与 required_contents 的修正、HuggingFace 模型支持和边界框修复。官方主页还列出了 Docker 环境目录 environment_docker。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2307.13854",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/web-arena-x/webarena/releases/tag/v0.2.0",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://webarena.dev/og/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -1732,6 +1755,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

@@ -31,29 +31,43 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
-        }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
-    },
-    "release_date": {
-      "value": "公开HF仓库创建2025-04-12 08:55:25；数据卡写4/12/2025 initial publication。公开初版与厂商MRCR v2首发不是同一事实，v2首发日期待核实。",
-      "sources": [
-        {
-          "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12640",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
+    },
+    "release_date": {
+      "value": "数据卡记录的首次公开日期为“4/12/2025”，原文为“Initial dataset published”。卡上另一条带日期的记录是“12/5/2025”的Bugfix修订。GPT-6 Astra发布文没有给出MRCR v2的发布日期。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
+        }
+      ]
     },
     "section": {
       "value": "语言",
@@ -87,26 +101,40 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12640",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/openai/mrcr",
@@ -127,15 +155,22 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12640",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -149,26 +184,36 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "maintainer": {
       "value": "OpenAI",
@@ -180,15 +225,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -365,45 +413,42 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
-        }
-      ],
-      "note": "本次源站访问日期；时区；不等于榜单运行日期。"
-    },
-    "latest_dataset_version": {
-      "value": {
-        "version": "v2发布文标签，公开数据精确revision待核实",
-        "heat_confidence": "B",
-        "evidence_2026_h2": [
-          {
-            "url": "https://openai.com/index/gpt-6-astra/",
-            "date": "2026-11-07",
-            "date_type": "observed_on",
-            "note": "OpenAI当前发布表使用MRCR v2；热度主要来自单一机构OpenAI，不能称行业广泛采用。"
-          }
-        ],
-        "public_hf_revision": "f4c69fae7cf81f7ca26b9fee34b392a50f6b8a1d",
-        "revision_mapping": "厂商v2与此公开commit的对应关系待核实"
-      },
-      "sources": [
-        {
-          "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://openai.com/index/gpt-6-astra/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12640",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "数据卡最近一次记录的修订是“12/5/2025: Bugfix”。该修订修正了约10%样本中目标needle过多的问题，以及约5%样本的ground truth错误。修正后的行重新上传，并加入date_added字段标记改动。数据卡没有给出版本号，GPT-6 Astra发布文也没有说明它使用的是哪一版公开数据。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
+        }
+      ]
     },
     "paper_revision_history": {
       "value": {
@@ -442,15 +487,18 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "公开版历史约10%样本needle过多、约5%ground truth错误，官方称已替换并添加date_added；比例指过去bug而非当前残留错误率。v2发布文未明确映射公开HF commit；重复相似请求导致的顺序辨识和最长token筛选均影响比较。",
@@ -499,15 +547,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "https://crfm.stanford.edu/helm/long-context/latest/。这是斯坦福CRFM的HELM长上下文榜，其配套文章把OpenAI-MRCR列为五个任务之一。输入限制在128K token以内，超过该长度的MRCR样本被过滤，每个任务抽样100条。",
       "sources": [
         {
-          "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "url": "https://crfm.stanford.edu/2025/09/29/helm-long-context.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      ]
     },
     "results": {
       "value": [
@@ -587,15 +633,18 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://huggingface.co/datasets/openai/mrcr/discussions（官方HF社区反馈入口，不是已核验的独立GitHub仓库）",
@@ -607,15 +656,18 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/gpt-6-astra/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "仅记录公开官方研究入口；不收集示例中占位符的姓名、地址、邮箱或其他私人联系信息。",
@@ -629,15 +681,22 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/openai/mrcr",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/mrcr/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12640",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "打开所列材料后仍未精确核实；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -745,6 +804,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 14 个字段"
       }
     ],
     "sources": [

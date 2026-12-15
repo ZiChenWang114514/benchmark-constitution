@@ -390,11 +390,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://math-qa.github.io/math-QA/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/math-qa/math-QA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/1905.13319",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.arxiv.org/html/1905.13319",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.11978v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -440,19 +456,29 @@
       "note": "保留此前H2使用证据；只将本次打开arXiv的精确修订时间更新为。"
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方主页和GitHub仓库未给出饱和判断。论文摘要与引言称模型结果仍明显低于人类水平，但摘要与引言中未给出人类成绩的具体数字。2026年Jev研究的表2列出的模型在MathQA上得分为75.0到94.4，该研究未称MathQA已饱和或被解决。",
       "sources": [
         {
+          "url": "https://math-qa.github.io/math-QA/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/math-qa/math-QA",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1905.13319",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.arxiv.org/html/1905.13319",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2610.11978v1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "是否饱和依赖具体split、工具和协议；下方分数仅为限定来源快照，不作整体饱和或SOTA判断"
+      ]
     },
     "contamination_and_issues": {
       "value": "作者官网明确承认原rationale可能嘈杂/不完整/错误；官网与arXiv元数据作者名Peter Lin、PDF Shanchuan Lin有差异，保持来源原样。",
@@ -670,26 +696,44 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://math-qa.github.io/math-QA/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/math-qa/math-QA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/math_qa",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/1905.13319",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1905.13319",
-          "accessed": "2026-11-07"
+          "url": "https://math-qa.github.io/math-QA/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/math-qa/math-QA",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/allenai/math_qa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -740,14 +784,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除arXiv预印本外，官网列出五张截图，分别为标注界面、验证界面和一个数值正确但逻辑有误的示例。已发表的NAACL 2019长论文版本DOI为10.18653/v1/N19-1245，ACL Anthology提供PDF。官网和GitHub仓库未列出数据表、幻灯片或海报。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://math-qa.github.io/math-QA/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/N19-1245/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/math-qa/math-QA",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -763,6 +814,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

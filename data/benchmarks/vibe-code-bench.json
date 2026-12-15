@@ -70,18 +70,25 @@
       ]
     },
     "license": {
-      "value": "公开OpenHands scaffold除enterprise/目录外为MIT，enterprise/按其独立许可；官网将benchmark标为Proprietary，测试集许可待核实，不把scaffold MIT外推至题库。",
+      "value": "论文页面标注 CC BY 4.0，该许可针对论文文本。评测脚手架仓库的 LICENSE 文件写明，enterprise/ 目录以外的内容适用 MIT 许可，enterprise/ 目录下的内容按 enterprise/LICENSE 另行许可。官网页脚只有 Vals AI 的版权声明，没有针对题库的许可条款；论文附录的轨迹与生成应用仓库也没有许可声明。",
       "sources": [
         {
-          "url": "https://github.com/vals-ai/VibeCodeBench-Openhands-Scaffold/blob/main/LICENSE",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vals-ai/VibeCodeBench-Openhands-Scaffold/main/LICENSE",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/vibe-code-bench-paper-artifacts",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2603.04601",
@@ -102,15 +109,29 @@
       ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "官网没有题库的下载地址。本次打开的页面版本写明将在未来数周推出访问方案，并附有一份申请表单。官网另有两个分别标为“full specification”和“evaluation rubric”的 GitHub Gist，内容是单个应用 Zeeter 的规格文本和界面测试 YAML 文件，并非全部题目。论文附录列出的可复现材料仓库 vals-ai/vibe-code-bench-paper-artifacts 顶层只有 generated-apps 和 trajectories 两个文件夹，名称表明其内容为生成应用与模型轨迹。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/lgnashold/e9bba36be5e468d8f8a2f330ae8d6aea",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/lgnashold/cccd841aea07974e94f87a5ff83996ea",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/vibe-code-bench-paper-artifacts",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "official_homepage": {
       "value": "https://www.vals.ai/benchmarks/vibe-code",
@@ -173,15 +194,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/VibeCodeBench-Openhands-Scaffold",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -250,14 +278,22 @@
       ]
     },
     "decontamination": {
-      "value": "验证/测试应用任务互不重叠，运行隔离新浏览器会话并使用唯一账户/数据防工作流状态泄漏；这是评测状态隔离，预训练数据污染审计仍待核实。",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2603.04601",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/vibe-code",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/VibeCodeBench-Openhands-Scaffold",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -378,11 +414,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vals-ai/VibeCodeBench-Openhands-Scaffold/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/vibe-code-bench-paper-artifacts",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -2658,26 +2706,31 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "该基准页的页脚链接到 Vals AI 公司的两个社交账号：X 账号 https://x.com/ValsAI，以及 LinkedIn 公司主页 https://www.linkedin.com/company/vals-ai/posts/?feedView=all。两者都是 Vals AI 公司层面的账号。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/vibe-code",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/policy",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -2753,6 +2806,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

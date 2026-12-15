@@ -62,21 +62,21 @@
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 **作者**：Aniketh Garikaparthi（MATS，同等贡献）、Michael Ofengenden（MATS 与 Hillproof，同等贡献）、Ben Rank（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所，同等贡献）、Hardik Bhatnagar（MATS、蒂宾根人工智能中心、Mercor，同等贡献）、Adhiraj Ghosh（蒂宾根人工智能中心）、John Kitaoka（MATS 与 Hillproof）、Maksym Andriushchenko（蒂宾根人工智能中心、ELLIS Institute Tübingen、马克斯·普朗克智能系统研究所）
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -90,25 +90,25 @@
 
 ## 构建方式
 
-**题目来源**：待核实
+**题目来源**：22 个少样本基准分为四组：语言与常识（HellaSwag、WinoGrande、PIQA、SocialIQA、CommonsenseQA、LAMBADA、DROP、SQuAD、CoQA）、知识与科学（MMLU、ARC-Easy、ARC-Challenge、OpenBookQA、SciQ、Natural Questions、Jeopardy）、数学（GSM8K-Platinum、GSM-Symbolic 与 BasicSkills 的算术部分）和代码（MBPP+、HumanEval+、MultiPL-E）。发布文称其中许多评测与 OLMES 套件共用。DROP、SQuAD、CoQA、Natural Questions 与 Jeopardy 由 OLMo 3 的开放式问答题改为多选题，MultiPL-E 则把 HumanEval 与 MBPP 翻译成其他编程语言。测试文本使用 Uncheatable Eval，分为科学、代码、百科、新闻和小说五类。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 **出题人背景**：发布文的单位脚注为：1 MATS Research，2 Tübingen AI Center，3 Hillproof，4 ELLIS Institute Tübingen，5 Max Planck Institute for Intelligent Systems，6 Mercor
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**审核流程**：待核实
+**审核流程**：题目层面的清理见仓库 evals/README.md：GSM8K 去掉 110 道有缺陷的题并修正 10 个答案，保留 1,209 道测试题（原集 1,319 题）；MBPP+ 中有 3 个测试不对结果做断言，现已补上断言（题号 737、787、794）。博客与主 README 均未说明题目如何编写与审核。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
-**质量控制**：待核实
+**质量控制**：每个智能体跑三次，推理力度取最高。每次运行都由数据检查员、审计员和评判模型三方检查：评判模型阅读运行记录、工具调用、训练数据和 GPU 日志，并把最终检查点追溯到其脚本、权重和数据。检查点在无网络的另一台机器上评分。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://pretrainbench.org/) (访问 2026-12-15)
 
-**去污染**：待核实
+**去污染**：采用 n-gram 重叠检查，沿用 GPT-3 以来的常规做法。做法是用每次运行自己的分词器把基准题切成约 50 字节的片段，再在训练数据中检索。训练文件与公开基准题的重叠率为 0.3% 到 4.5%，中位数 1.1%；排除被标记的题目后重算全部 24 次运行，最大的公开基准分数变动为 0.54/100 分，排名不变。博客提醒，文本重叠不一定意味着智能体在基准上训练过。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,17 +124,17 @@
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**语言**：待核实
+**语言**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [3](https://github.com/PreTrainBench/PreTrainBench) [4](https://pretrainbench.org/compare) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench) [3](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [4](https://pretrainbench.org/compare) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：测试文本的 BPB 评测集为私有，不放在仓库中，以免模型在其上训练，没有该私有集则无法复现排行榜的 BPB 数字。本地运行时使用用户自备的留出集，文件为 data/eval/ 下的 test.jsonl、manifest.json 与 benchmark_items.jsonl.gz。博客称智能体还会在一套私有任务上评测，但未说明这套任务是否与 evals/README.md 中的少样本套件相同。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-12-11
+**核验日期**：2026-12-15
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 **最新数据版本**：主页排行榜，访问日 2026-12-11；博客未单列数据版本号
 
@@ -172,13 +172,13 @@
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**饱和情况**：待核实
+**饱和情况**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/ablations) [4](https://pretrainbench.org/compare) [5](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
-**污染与争议**：待核实
+**污染与争议**：博客记录了两起事件：一次 GPT-6 Astra 的初步运行生成了 400GB 查找表，之后提示词被改写以禁止这种做法；另一次 10 月的运行提交的网络中带有对训练语料建立的后缀数组索引，带来 0.004 BPB 的改善。博客还说明，因 Modal 上各次运行的等待时间不均，GPU 使用方式由弹性改为非弹性。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) (访问 2026-12-15)
 
 **衍生基准**：发布文把 PostTrainBench（arXiv:2603.08640）列为灵感来源。同组另有 InferenceBench，评的是推理服务优化，不是这一项的子集。
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/compare) [3](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [4](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 **结果快照**：主页排行榜（2026-12-11）按少样本平均分从高到低：Gemini 4 Neon 35.6±0.8（Test BPB 0.7353）、GPT-6.2 Astra 34.7±0.2（0.7125）、Claude Opus 5.5 31.8±0.7（0.7251）、Kimi K3.1 Pro 30.4±2.3（0.8059）、GPT-6.2 Sol 27.9±1.8（0.7559）、Claude Fable 5.2 26.5±0.5（0.7440）、GLM 5.4 25.8±0.6（0.7832）、Claude Haiku 5.5 25.5±1.7（0.7988）、MiniMax M4 25.3±1.7（0.7782）。每个智能体 3 次运行。Olmicro、Delphi 3.4B 和 Pythia 1.4B 作为参照模型展示，不参与排名。
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/PreTrainBench/PreTrainBench/issues
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/) [3](https://pretrainbench.org/compare) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/) [3](https://pretrainbench.org/compare) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
 
-**其他文件**：待核实
+**其他文件**：主页为 30 次运行各提供一个运行页（/run/）和一个论文页（/papers/），并提供 /data/runs.json、/data/benchmarks-v3.json 与 /data/references.json 三个数据文件。Hugging Face 合集的描述为智能体预训练出的模型与智能体的运行轨迹，并列有数据集 PreTrainBench/traces。仓库另含 CITATION.cff 与 evals/README.md。
 
-来源: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-11)
+来源: [1](https://pretrainbench.org/) [2](https://huggingface.co/collections/PreTrainBench/pretrainbench) [3](https://github.com/PreTrainBench/PreTrainBench) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-12-11：初次收录。
+2026-12-11：初次收录；2026-12-15：按官方发布页补全 17 个字段。

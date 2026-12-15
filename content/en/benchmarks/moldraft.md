@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The repository belongs to the GitHub organization the-matter-lab. The README names no maintainer or contact person; it lists the seven paper authors only as citation authors, with no maintenance role. The arXiv page lists Hanyong Xu as the submitter. The official homepage shows two authors' email addresses under the question “Questions about running the benchmark?”.
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://github.com/the-matter-lab/MolDraft) [2](https://github.com/the-matter-lab/MolDraft-data) [3](https://the-matter-lab.github.io/MolDraft/) [4](https://arxiv.org/abs/2611.25041) (accessed 2026-12-15)
 
 **Funders**：Olalla Nieto Faza acknowledges a Salvador de Madariaga research mobility fellowship from the Spanish Ministry of Science, Innovation and Universities (grant PRX24/00448); Alán Aspuru-Guzik thanks Anders G. Frøseth, Natural Resources Canada and the Canada 150 Research Chairs program; the research is part of the University of Toronto’s Acceleration Consortium, funded by the Canada First Research Excellence Fund CFREF-2022-00042; the work was also supported by DARPA under Agreement No. HR0011262E022 and by the AI2050 program of Schmidt Sciences; computing was enabled in part by SciNet, Calcul Québec and the Digital Research Alliance of Canada
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://github.com/the-matter-lab/MolDraft) [2](https://github.com/the-matter-lab/MolDraft-data) [3](https://the-matter-lab.github.io/MolDraft/) [4](https://arxiv.org/abs/2611.25041) (accessed 2026-12-15)
 
 **Latest data version**：The latest GitHub Releases snapshot of the official repository; the paper describes the nine-model manuscript evaluation
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.25041) [2](https://github.com/the-matter-lab/MolDraft) [3](https://the-matter-lab.github.io/MolDraft/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/html/2611.25041) [3](https://github.com/the-matter-lab/MolDraft) [4](https://the-matter-lab.github.io/MolDraft/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://github.com/the-matter-lab/MolDraft) [3](https://the-matter-lab.github.io/MolDraft/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The repository root also contains LICENSE, CITATION.cff, SOURCE_NOTICES.md, VALIDATION.md, checksums.sha256, environment.yml, release.json and requirements-verifier.txt. The Zenodo archive (DOI 10.5281/zenodo.24511623) contains 300 drawing–structure pairs, evaluation records for nine models, a paired tool ablation and the verifier package MolDraft-data-verifier.zip, licensed as “Other (Not Open)”. The HTML full text of the paper has Appendices A to E, covering benchmark details, evaluation setup, the system prompt and full results.
 
-Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
+Sources: [1](https://github.com/the-matter-lab/MolDraft) [2](https://zenodo.org/doi/10.5281/zenodo.24511623) [3](https://arxiv.org/html/2611.25041) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 5 fields from the official release pages.

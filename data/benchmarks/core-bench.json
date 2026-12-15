@@ -145,15 +145,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方论文致谢只列出两项计算支持，分别来自普林斯顿大学统计与机器学习中心和 OpenAI 的研究者接入计划，并感谢 Veniamin Veselovsky 的讨论与意见。评测 harness 在 Azure 虚拟机上运行全部智能体，题目整理自 CodeOcean.com 仓库的代码 capsule。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.11363",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.11363v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -377,11 +375,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://github.com/siegelz/core-bench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2409.11363v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -417,15 +415,21 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "官方 HAL 页面已宣布 CORE-Bench 为“已解决”（solved）。其 Hard 榜中 Claude Code 搭配 Claude Opus 4.5 的成绩为 77.78%，经人工校正评分错误后为 95.5%。HAL 同时表示已暂停用新模型更新榜单，转而聚焦智能体可靠性评测。2026 年 6 月提交的论文《Life After Benchmark Saturation》认为该基准的准确率已经饱和，并推出 CORE-Bench v1.1 与 CORE-Bench OOD，称 v1.1 在准确率饱和后仍可用于衡量效率与可靠性。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2409.11363",
-          "accessed": "2026-11-07"
+          "url": "https://hal.cs.princeton.edu/corebench_hard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hal.cs.princeton.edu/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.26158",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "contamination_and_issues": {
       "value": "非确定性实验、依赖安装和数据下载会影响复现；论文Easy结果存在60.00/60.60文本冲突，保留而不擅自修正。",
@@ -670,26 +674,48 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/siegelz/core-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/siegelz/core-bench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/siegelz/core-bench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2409.11363",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/siegelz/core-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/siegelz/core-bench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/siegelz/core-bench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2409.11363",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -733,14 +759,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库根目录含 LICENSE（MIT）、README.md、azure_faq.md、main.py、reproduce_results.sh、requirements.txt 和 config.py.template 等文件。README 另指向论文图表笔记本 benchmark/paper_figures.ipynb，以及 harness 的输出目录 benchmark/results 与 benchmark_utils/hal_json。Hugging Face 数据卡另列出 core_train.json 与加密的 core_test.json.gpg。",
       "sources": [
         {
           "url": "https://github.com/siegelz/core-bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/siegelz/core-bench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/siegelz/core-bench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -765,6 +798,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

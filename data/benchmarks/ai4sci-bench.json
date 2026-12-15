@@ -217,18 +217,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "任务由超过10所大学、研究所与国家实验室的科学家和课题负责人构建。项目页面展示了哈佛大学、麻省总医院、橡树岭国家实验室、杜克大学、佐治亚理工学院、多伦多大学、波士顿大学、乔治敦大学、石溪大学与罗格斯大学的标识，并将哈佛公共卫生学院与哈佛工程与应用科学学院列为任务来源。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "论文首页列出大规模合作者名单。同等贡献标注包括 Guangze Luo 与 Weijun Luo；通讯标注还包括 Mohamed Elfeki。完整名单以 PDF 首页为准",
@@ -244,18 +243,21 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "维护方为 Scale Labs 与 Scale AI。项目页面标注的维护方为 Scale Inc.，版权归其所有。Hugging Face 数据卡写明数据集由 Scale AI 维护。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "待核实",
@@ -328,46 +330,47 @@
       ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "投稿者提交一份简短提案，内容包括任务（问题及其起始数据或模拟器）、常用开源工具，以及区分正确与错误答案的核对方式。项目页称两周内答复，入选的提案与投稿者共同建成完整题目。题目平均经过7.1轮迭代，其中3.4轮为重大或小幅修订。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/contribute",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "参考解需通过真实验证器运行，并与 tasks/manifest.json 中的 oracle_reward 对照。部分题目的参考解得分低于1.0，清单中的 oracle_note 说明了原因。验证器评分前先核对哈希清单。项目页称，每个智能体结果都与贡献专家认可的答案核对，该答案保密，仅用于评分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/contribute",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "任务说明、task.toml、多数文档与多数代码中嵌有金丝雀字符串“SCIAGENT-BENCHMARK-DO-NOT-TRAIN GUID d8ec8e24-034f-4b1a-9c5f-55d52f1e7047”，数据文件（CSV、JSON、二进制）中没有，因此过滤时还需按仓库与数据集路径排除。封闭文件（参考答案、留出数据、答案键）不放在 GitHub 上，使浏览网页的智能体无法找到答案。Hugging Face 封闭数据集需用机构邮箱申请，使用者须承诺不用于训练、不再分发封闭文件，也不放在被评测智能体可访问的位置。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -411,131 +414,148 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "题目分三档：T1 答案已知，要求恢复隐藏参数或预测留存的测量值；T2 为真实数据上的专家工作流，要求在不给方法的情况下从原始文件复现专家结果；T3 为开放问题，要求找出未发表的结果，以封闭参考或冻结基线评判，通过率为零也属有效。GitHub 公开的33项中 T1、T2、T3 分别为7、13、13项；项目页100项的任务列表逐条统计为 T1 20 项、T2 41 项、T3 39 项。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "GitHub 公开仓库包含33项题目，内容有任务说明、Harbor 配置、运行环境、验证器入口，以及不泄露答案的评分代码。Hugging Face 门控数据集保存封闭部分，包括封闭参考、留出数据、答案键、solution 目录和多数哈希清单；其中21项题目的评分代码会泄露答案，也放在封闭部分。数据卡未列出划分并称将很快发布更多题目，项目页称部分题目使用留出或未见过的回放数据。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
     "metrics": {
-      "value": "待核实",
+      "value": "报告指标为 pass@1、pass@3 与 pass^3。pass@1 是单次尝试的平均通过率，可分总体与各档统计；pass@3 是至少一次通过的题目占比；pass^3 是三次尝试全部通过的题目占比。GitHub 说明还记录每次尝试的成本、输出 token 数与智能体用时。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "scoring": {
-      "value": "待核实",
+      "value": "一次尝试通过的条件是验证器给出的奖励为1.0。验证器把智能体提交的文件与封闭参考对照，多数验证器先核对哈希清单。公开的33项中有一道多阶段题目，按阶段评分，阶段之间把材料返还给智能体。T3 题目的阶段节点通过重新运行智能体代码进行核查。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "智能体获得课题组提供的原始输入、领域软件与时限，自行选择方法。项目页称每次尝试时长为1.5到8小时，但其任务列表中有3项题目时限为1小时，不在该范围内。评测通过 Harbor 框架运行，智能体可为 claude-code 或 codex 等，推理强度通过参数设置，每个模型与每档强度各运行三次。每题在 task.toml 中设置资源、超时与网络策略，多数为4核与不超过16 GB 内存，个别题目需16核与最多56 GB 内存；智能体只能访问白名单中的主机。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/tasks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方评测基于 Harbor 框架。GitHub 仓库提供 tools/fetch_inputs.py 用于获取第三方输入，tools/prepare-gated 用于重建封闭文件，tools/harbor_patches 为多阶段题目所需的 Harbor 补丁。每题附带验证器入口，参考解可用 Harbor 的 oracle 模式运行以作检查。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "数据卡称有7项题目依赖未托管的第三方输入，需用脚本获取或重建。题目 ukb-aou-sdoh-harmonization 需用户从自己的源页面副本构建页面文本索引，prs-disclosure-overlap 的两个留出上下文于2026-12-05由公开来源重建。数据卡于2026-12-14新增 GPT-6.3 Astra 的结果，而项目页结果表打开时的首行仍为 GPT-6.2 Astra (Max)，pass@1 为24.3%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-12-11",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -579,32 +599,34 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "数据卡记录了2026-12-08的更新，补充金丝雀行、更新哈希清单并修正准备步骤，此前恢复封闭文件的用户应重新运行下载命令。论文记述，团队在复现一个智能体给出的较低能量结果后，替换了铀氮化物的参考磁基态。已打开的页面未报告数据污染事件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/abs/2612.13502",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/ai4sci",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "Hugging Face 数据卡写明，除 GitHub 仓库与 Hugging Face Space 外没有列出衍生数据集。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/spaces/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -622,32 +644,43 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "项目主页的 Results 部分有官方结果表，网址为 https://labs.scale.com/ai4science#results，页面没有单独的榜单链接。数据卡称榜单与任务列表位于 Hugging Face Space https://huggingface.co/spaces/ScaleAI/AI4SCI-bench ，但打开该 Space 时未见榜单内容。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "七个前沿模型中，最好者单次尝试通过率为24.3%；31项任务没有任何模型通过。论文还记述两例智能体给出贡献专家原先没有的结果，其中一例在复核后替换了参考答案",
@@ -678,18 +711,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/ai4science/contribute",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/scaleapi/ai4sci-benchmark-public/issues",
@@ -713,32 +754,35 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/contribute",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "项目页脚部链接的是 Scale 公司的隐私政策页面，网址为 https://scale.com/legal/privacy ，已打开的页面未另给基准专属的隐私政策。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://labs.scale.com/ai4science/contribute",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -796,18 +840,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub 仓库包含 tasks/manifest.json，记录各题的 oracle_reward 与 oracle_note；tools 目录下有输入获取、封闭文件重建与 Harbor 补丁等脚本。项目页链接了论文 PDF，该文件托管在 static.remotasks.com。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/ai4sci",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -832,6 +879,10 @@
       {
         "date": "2026-12-11",
         "change": "补上论文 Data Availability 中的 GitHub 与 Hugging Face 地址"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 21 个字段"
       }
     ],
     "sources": [

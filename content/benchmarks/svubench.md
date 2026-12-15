@@ -70,13 +70,13 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：论文和数据卡都没有指定维护方。数据集托管在 Hugging Face 账号 yuxuanliang 名下，页面只显示该账号名，没有写明个人或机构身份。
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -150,9 +150,9 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main) (访问 2026-12-15)
 
 **可比性说明**：统一协议可能与部分反应式模型的训练分布不匹配，导致有效回复很少。结果依赖每秒2帧与每秒一次作答的设定，以及各模型的默认推理配置。上游视频许可限制再分发，使用者须从原提供者获取底层视频。
 
@@ -160,9 +160,9 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本；Hugging Face 仓库 yuxuanliang/SVUBench 在2026年11月25日可访问
 
@@ -180,9 +180,9 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-12-15)
 
 **结果快照**：论文表2报告（Basic 与 Trajectory 平均分）：主动式模型中 MOSS-VL-Realtime-11B 为14.55与9.21，OneStreamer-4B 为13.28与3.53，JoyAI-VL-Interaction 为12.66与9.05，VideoChat3 为11.17与5.50。接口基线 DeepSeek-v4.1-Flash 为8.07与6.85。离线模型中最高为 Qwen3.5-35B-A3B 的8.39与5.11。反应式流模型平均分均低于4。
 
@@ -208,21 +208,21 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/discussions) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30541) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ SVUBench 用2,775个视频上的12,131道问题与62,881个答题点，评测主
 
 来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/yuxuanliang/SVUBench) [2](https://huggingface.co/datasets/yuxuanliang/SVUBench/tree/main) [3](https://arxiv.org/html/2611.30541) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 11 个字段。

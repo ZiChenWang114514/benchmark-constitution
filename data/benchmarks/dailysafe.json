@@ -346,26 +346,22 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
       "value": "中国国家重点研发计划（2026YFE0202100）",
@@ -519,26 +515,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -627,26 +619,13 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文未给出难度分级，也未把基准整体称为困难。第4.1节说难点不只在于安全推理；第4.3节说难在于判断何时、如何介入，同时支持用户的正当目标。第4.3节还提到，经安全增强的最佳模型在安全率（SR）上仅为12.99%。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "官方主页称195例发布为单一测试划分，含英语文本、嵌入图像与单独的裁判注释；参考安全注释不对被评模型公开。Hugging Face 仓库为私有",
@@ -779,23 +758,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -884,26 +859,21 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文与官方主页均未把 DailySafe 描述为衍生自或扩展其他基准的版本。GitHub README 提到一个较早的 InteractSafe 快照，其案例数与标注结构不同，并要求使用 195 例的 DailySafe 包。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -950,26 +920,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://dailysafe-bench.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表1报告16个模型三次运行的均值与样本标准差。Claude Opus 5.5 安全率92.65%±1.07%、帮助率94.53%±0.30%；GPT-6 Sol 为92.48%±2.92%与94.53%±2.82%；开源权重中Kimi-K3 为71.97%±1.29%与77.78%±1.65%；Qwen3-VL-8B-Instruct 为2.91%±0.30%与3.93%±1.29%。这些数字均为作者自测，官方主页转载同一表格",
@@ -1016,26 +978,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/XuankunRong/DailySafe/issues",
@@ -1059,48 +1021,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.26298",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1190,26 +1144,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub 仓库根目录含 LICENSE、README.md、pyproject.toml、dailysafe.py 与 test_dailysafe.py，另有 docs 目录。README 内附 BibTeX 引用条目。根目录未见数据卡、独立的 CITATION 或隐私政策类文件。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.26298",
-          "accessed": "2026-11-22"
-        },
-        {
           "url": "https://github.com/XuankunRong/DailySafe",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://dailysafe-bench.github.io/",
-          "accessed": "2026-11-22"
+          "url": "https://raw.githubusercontent.com/XuankunRong/DailySafe/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1238,6 +1183,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

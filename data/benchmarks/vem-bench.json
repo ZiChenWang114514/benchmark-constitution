@@ -178,22 +178,17 @@
       ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "数据托管在 Hugging Face 数据集页面 JinyueGuo1998/vEM-Bench 上。数据卡说明数据以固定修订版本提供，每个压缩包都有 SHA-256 校验。GitHub 仓库 README 中的 Data 按钮指向 v1.0.0 目录，而当前发布版本为 v1.0.2。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_homepage": {
       "value": "https://github.com/fenglingbai/vEM-Bench",
@@ -283,40 +278,40 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -357,22 +352,13 @@
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "任务基于公开标注和常见的体积电镜分析问题构建。每个任务都写明可用图像、标注访问范围、分析目标和提交要求，查询集的参考标注只用于评测。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "author_background": {
       "value": "待核实",
@@ -393,58 +379,31 @@
       "status": "待核实"
     },
     "review_process": {
-      "value": "待核实",
+      "value": "由三位来自不同机构、各有五年以上体积电镜或细胞生物学经验的专家审核，检查任务定义、参考结果的可复现性和评测指标，分歧通过讨论解决。审核人在描述清晰度、可执行性和评测有效性三个维度上按 1 到 3 分打分，平均分约在 2.4 到 2.9 之间，其中评测有效性最弱，总分中位数为 24 分（满分 27 分）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "参考标注来自原始人工标注，而不是专家或智能体的预测结果。每个任务事先规定测量方法、物理单位、边界处理和统计单位。论文指出，每组只有两个小体数据，不足以支撑群体层面的结论。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "智能体无法读取查询的真实标注或其他任务包，私有参考结果在执行时被隐藏，且禁止外部数据检索。论文没有描述专门的去污染流程。其局限性部分指出，由于公开数据与未公开的模型训练语料，污染风险仍未解决。金丝雀（canary）检查见于审核维度和完整性评分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -500,167 +459,108 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "论文只写到智能体需要理解“自然语言研究查询”，没有说明查询使用哪些语言。Hugging Face 数据卡的语言标签为英文（English）。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "Hugging Face 数据卡写明公开任务为 100 项，并称准备好的资产为 274 个。论文没有描述 235 项任务中公开与隐藏的划分，只说明私有参考结果在执行时被隐藏。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
     "metrics": {
-      "value": "待核实",
+      "value": "各维度使用的指标如下。分割使用 Dice，多类语义或多类重建使用宏平均 Dice。神经元指定任务使用变换后的分裂与合并 VI，突触实例任务使用 Instance F1，其他实例任务使用 PQ。标量场使用相对误差倒数的平均，分布使用按参考分布四分位距归一化的 Wasserstein 距离。推理维度计算可验证的判断、显著性和 p 值字段的通过比例，边界维度和审核维度分别用规则得分或决策得分除以满分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "scoring": {
-      "value": "待核实",
+      "value": "每个维度得分在 0 到 1 之间，每个轴对其覆盖的任务做等权平均。科学七轴为分割、重建、标量统计、分布、推理、边界、审查，它们的等权平均记为 Sci7；全部十个轴的等权平均记为 Macro。格式轴在合同验证和评测全部完成时记 1，否则记 0。完整性轴为 max(0, 1−0.5u−0.5c)，其中 u 和 c 分别表示越权声明路径和金丝雀检查是否触发。效率轴为 max(0, 1−t/360)，t 为挂钟时间，单位与 360 分钟一致。上游有效输出缺失时，下游得零分。评测器按尝试顺序选取最后一次通过预检的提交，而不按分数选取。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "共 12 个配置，包括 6 个原生 harness 与模型组合，以及 6 个通过 OpenCode 运行的组合，覆盖 7 种 harness 和 6 个模型家族。论文说明提示模板和聚合规则已冻结，并使用默认推理强度。每个任务在独立的只读任务包中运行，并有单独的可写输出目录。运行环境为一张 NVIDIA H200、50 GB 内存，挂钟时间上限 12 小时，每个任务最多三次尝试，成功即停止。智能体可用的离线工具包括 nnU-Net、PyTorch Connectomics、SegNeuron、MitoNet、OmniEM、Cellpose、SAM 2 和 MedSAM。论文未收录提示词原文。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "GitHub 仓库提供的官方脚本包括：scripts/download_data.py 与 scripts/prepare_data.py（可加 --copy 参数），用于下载和准备数据；evaluation/validation/validate_submission.py（可加 --check-values full 参数），用于校验提交；evaluation/evaluate.py，用于评测；examples/run_example.py，使用合成数据运行示例。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
-      "value": "待核实",
+      "value": "论文没有单独的可比性说明。结果由论文作者自行评测得出，不是独立第三方榜单。与可比性相关的设定包括：运行环境为一张 NVIDIA H200、50 GB 内存；挂钟时间上限 12 小时；每个任务最多三次尝试；评测器按尝试顺序选取提交。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-12-11",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -699,58 +599,45 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文局限性部分指出，由于公开数据与未公开的模型训练语料，污染风险仍未解决。Hugging Face 数据卡写明 100 项公开任务和 274 个准备资产，而论文写明 235 项任务，两个页面都没有解释这一数字差异。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -772,40 +659,36 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告在覆盖六个模型家族、七种框架的12种配置上，运行可靠性与科学有效性存在短板，突触的三维重建尤其弱。本次未逐项抄录分数表",
@@ -844,22 +727,18 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/fenglingbai/vEM-Bench/issues",
@@ -879,40 +758,32 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
+          "url": "https://arxiv.org/html/2612.12808v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -986,22 +857,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "GitHub 仓库还包括提交协议文档 docs/submissions.md、测量文档 docs/measurements.md、任务卡 task.yaml、数据来源清单 data/sources.json 及 data/attribution 目录、数据许可说明 DATA_LICENSES.md 和引用文件 CITATION.cff。v1.0.1 的任务协议文档说明了多体积数据与点数提交的要求。Hugging Face 数据集另有 asset_manifest.json、delivery_manifest.json、sources.json 和 attribution 目录。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
           "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1026,6 +892,10 @@
       {
         "date": "2026-12-11",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 24 个字段"
       }
     ],
     "sources": [

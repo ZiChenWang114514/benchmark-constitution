@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 **Paper title**：ForecastGym: A Live, Controlled, and Replayable Benchmark for Forecasting Agents
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 **Authors**：Yicheng Tao, Yuante Li, Zipei Fan (3 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper describes no human question writers and no human annotators. Questions come from public prediction markets on Polymarket and Kalshi, and screening and diagnostic labeling are done by large language models, with diagnostic labeling carried out by the outcome-aware Gemini 3.8 Flash. The paper lists only author affiliations: Yicheng Tao and Yuante Li from Carnegie Mellon University, and Zipei Fan from Jilin University.
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) [2](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Review is done by a large language model: an LLM reviewer removes questions whose rules are vague or whose outcomes are hard to verify. Each real-world event contributes no more than one question, results are taken from the prediction platform that created the question, and disputed or ambiguous results are excluded. The paper does not describe any human review.
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 **Quality control**：An LLM reviewer removes vague or hard-to-verify questions; selection balances horizon and domain. Before scoring forecasters, the batch is used to test search-source disagreement, evidence turnover, and whether page dates bound what was knowable.
 
@@ -124,17 +124,17 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) [2](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) [2](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) [2](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：The paper reports only the first release, which has 150 questions, 614 evidence states and 131k search results. It says each completed batch is frozen as a versioned snapshot, but gives no specific version number.
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-17 16:44:38 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.23045v1) [2](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/html/2611.23045v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv abstract page lists an experimental HTML version and a TeX source archive, at https://arxiv.org/html/2611.23045v2 and https://arxiv.org/src/2611.23045. No other attachments or supplementary materials appear on the page.
 
-Sources: [1](https://arxiv.org/abs/2611.23045) [2](https://arxiv.org/pdf/2611.23045) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.23045) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 16 fields from the official release pages.

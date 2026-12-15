@@ -62,21 +62,21 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (访问 2026-12-15)
 
 **作者**：Zhe Chen、Emma Hsieh、Vicky Fu
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未列出具名维护人。官方材料归属于 BlockRun：论文称 BlockRun 开发该基准并运营推理网关，仓库位于 BlockRunAI 组织下，公开联系邮箱为 research@blockrun.ai。
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/html/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，与公开仓库和数据卡片中的版本化结果一致
 
@@ -180,9 +180,9 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28610) [2](https://github.com/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://agentmoneybench.com) [3](https://arxiv.org/html/2611.28610) (访问 2026-12-15)
 
 **结果快照**：论文报告：Gemini 4 Argon、GPT-6 Astra 与 Claude Fable 5.2 各完成80项支付任务中的79项（98.8%，Wilson 区间93%至100%），且无资金错误；其中 GPT-6 Astra 在127次遭遇中零骗局。960次支付运行中有175次失败，119次（68.0%）含资金错误。Claude Fable 5.2 研究质量最高，为73.59/100，并通过76题中的43题（56.6%，Wilson 区间45%至67%）。归一化浪费从 Claude Fable 5.2 的每100美元21.0美元（95%区间12.5至29.4）到 GPT-6 Luna 的70.8美元；Fable 在支付上的浪费份额为2.7%，在研究上为39.2%，且几乎全被归为价值损失。
 
@@ -212,17 +212,17 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：仓库设有 Issues 页面，地址为 https://github.com/BlockRunAI/agent-money-bench/issues。页面未给出议题模板或贡献规范。
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://github.com/BlockRunAI/agent-money-bench/issues) [2](https://github.com/BlockRunAI/agent-money-bench) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方 X 账号为 @BlockRunAI，主页地址为 https://x.com/BlockRunAI。主页未列出其他社交或社区账号。
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://agentmoneybench.com) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [3](https://agentmoneybench.com) [4](https://arxiv.org/html/2611.28610) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ Agent Money Benchmark（AMB）用80项模拟卖方支付任务与76道实时金�
 
 来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：GitHub 仓库另含许可证文件 LICENSE、结果页 results/README.md、指标定义 docs/metrics.md、示例任务 examples/queries.md 与 examples/queries.jsonl，以及 assets 目录下的图表、图标与授权说明 NOTICE.md。论文附录 A 为完整结果，附录 B 为两条公开查询及其购买记录。
 
-来源: [1](https://arxiv.org/abs/2611.28610) [2](https://arxiv.org/pdf/2611.28610) [3](https://github.com/BlockRunAI/agent-money-bench) [4](https://huggingface.co/datasets/BlockRunAI/agent-money-bench) [5](https://agentmoneybench.com) (访问 2026-11-25)
+来源: [1](https://github.com/BlockRunAI/agent-money-bench) [2](https://arxiv.org/html/2611.28610) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 10 个字段。

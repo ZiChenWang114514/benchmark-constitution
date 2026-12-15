@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-12-15)
 
 **作者**：核心贡献者 Tianyi Ma、Jing Gu（同等贡献），项目负责人 Haozhe Zhao、Liang Chen，通讯作者 Andrew Dai、Kuan Li；其余作者包括 Yunfan Zhang、Haijun Su、Jialong Wu、Le Xue、Arnav Das、Dustin Tran、Yinfei Yang，以及 Liangkun He、Zihao Guo 等贡献者
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) [4](https://huggingface.co/datasets/UnipatAI/ScienceVision) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-11
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://arxiv.org/html/2611.04087v1) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-12-15)
 
 **最新数据版本**：与 arXiv:2611.04087v1 对应；代码仓库要求按其中锁定修订的数据集清单下载，而不是按分支下载
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
 
-**衍生基准**：待核实
+**衍生基准**：官方页面未列出基于 ScienceVision 的衍生基准或后续版本。博客展望称将扩大覆盖的学科范围，并探索把评测延伸到真实生产环境，但未命名具体的后续基准。代码仓库中的评测框架是 UniPat-AI/BabyVision-v2 仓库 eval-baseline 分支的一份副本。
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://www.unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) [3](https://arxiv.org/html/2611.04087v1) [4](https://huggingface.co/datasets/UnipatAI/ScienceVision) (访问 2026-12-15)
 
 **结果快照**：论文表4（同一250题、12个模型、三种证据获取设定）：三维设定下 GPT-6 Astra 0.5291、GPT-6.1 Sol 0.4893、Claude Fable 5.1 0.4619、Claude Opus 5.5 0.4539、Gemini 4 Argon 0.4256；三维加检视工具设定下相应为0.5282、0.5110、0.4631、0.4343、0.4283；二维设定下 Claude Fable 5.1 最高，为0.2965，Astra 为0.2498。所有12个模型的三维分均高于二维分，差距为7.73至28.49个百分点。领域上看，Astra 在建筑、化学与机械CAD最高，Claude Fable 5.1 在生物学为0.6500，Claude Opus 5.5 在医学影像为0.3994
 
@@ -220,9 +220,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (访问 2026-11-11)
+来源: [1](https://www.unipat.ai/blog/ScienceVision) [2](https://github.com/UniPat-AI/ScienceVision) [3](https://huggingface.co/datasets/UnipatAI/ScienceVision) [4](https://arxiv.org/html/2611.04087v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-11：初次收录
+2026-11-11：最近复核；2026-12-15：按官方发布页补全 5 个字段。

@@ -128,22 +128,29 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "论文 arXiv 页面的权利标注为“Rights to this article”，链接指向 arXiv 非独占分发许可 1.0，该许可只适用于论文本身。官方 GitHub 仓库的文件列表中没有 LICENSE 文件，README 也未提及许可，Hugging Face 数据卡同样没有许可字段。题目数据与代码的许可未公开。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/johnnylee00/LabOPBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.19780",
@@ -437,22 +444,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "url": "https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -656,19 +663,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/johnnylee00/LabOPBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -724,22 +739,22 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "url": "https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "derivatives": {
       "value": "同属湿实验决策评测，可对照本库 AISLE、LabRobotBench、BioBasicsBench 与 LAB-Bench：LabOPBench 侧重证据到决策的开放式判断，而非机器人执行闭环。",
@@ -795,22 +810,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://raw.githubusercontent.com/johnnylee00/LabOPBench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "总体归一化分：Claude Opus 4.7 45.8%，GPT-5.5 43.6%，Gemini 3.1 Pro 41.9%，Qwen3.6-Plus 41.2%，MiniMax-M3 39.6%，Grok 4.3 37.5%，Gemini 3.1 Flash-Lite 36.8%，Intern-S1-Pro 28.8%。100题子集上本科生均值31.0%，博士均值45.9%。",
@@ -883,40 +902,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.19780",
-          "accessed": "2026-11-10"
-        },
-        {
           "url": "https://github.com/johnnylee00/LabOPBench",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.19780",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/JOHNNYlee1/LabOPBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1017,6 +1036,10 @@
       {
         "date": "2026-11-11",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

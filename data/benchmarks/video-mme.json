@@ -475,15 +475,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2405.21075",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/MME-Benchmarks/Video-MME/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://benchmarklist.com/benchmarks/video_mme/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -596,15 +592,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 BenchmarkList 有一份 Video-MME 榜单，页面列出 52 个模型的整体成绩，分带字幕和不带字幕两列，每行附来源。多数行标为“Imported”并链接到原提供方的页面、仓库或论文，一行标为“Launch post”，采样日期为 2026 年 6 月 1 日。页面称结果更新于 2026 年 7 月 10 日，并提示混合了多个结果快照，比较各行前应核对来源和日期。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://benchmarklist.com/benchmarks/video_mme/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -7197,19 +7191,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2405.21075",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/MME-Benchmarks/Video-MME",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://video-mme.github.io/home_page.html",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lmms-lab/Video-MME",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "仅记录官方公开项目反馈渠道，不收集或推测私人联系方式。",
@@ -7264,11 +7265,23 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方 GitHub 仓库 evaluation 目录下有响应模板 output_test_template.json，README 要求榜单提交的模型响应遵循该格式。模板为按视频组织的数组，每个视频含 video_id、duration、domain、sub_category 和 questions，每道题含 question_id、task_type、question、options、answer 与 response。Hugging Face 数据集 lmms-lab/Video-MME 的 test 划分以 parquet 格式存放在 videomme 子目录，共 2,700 行，数据卡元数据中没有许可字段。README 给出四条 BibTeX 引用条目，并链接两个评测辅助脚本，其 GitHub 账号分别为 thanku-all 与 look4u-ok，不在官方组织 MME-Benchmarks 之下。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/MME-Benchmarks/Video-MME",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/MME-Benchmarks/Video-MME/blob/main/evaluation/output_test_template.json",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lmms-lab/Video-MME",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lmms-lab/Video-MME/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -7295,6 +7308,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

@@ -62,21 +62,21 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 **Authors**：Aniketh Garikaparthi (MATS, equal contribution), Michael Ofengenden (MATS and Hillproof, equal contribution), Ben Rank (Tübingen AI Center, ELLIS Institute Tübingen, and Max Planck Institute for Intelligent Systems, equal contribution), Hardik Bhatnagar (MATS, Tübingen AI Center, and Mercor, equal contribution), Adhiraj Ghosh (Tübingen AI Center), John Kitaoka (MATS and Hillproof), Maksym Andriushchenko (Tübingen AI Center, ELLIS Institute Tübingen, and Max Planck Institute for Intelligent Systems)
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -90,25 +90,25 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 ## Construction
 
-**Question sources**：Unverified
+**Question sources**：The 22 few-shot benchmarks fall into four groups: language and commonsense (HellaSwag, WinoGrande, PIQA, SocialIQA, CommonsenseQA, LAMBADA, DROP, SQuAD, CoQA), knowledge and science (MMLU, ARC-Easy, ARC-Challenge, OpenBookQA, SciQ, Natural Questions, Jeopardy), math (GSM8K-Platinum, GSM-Symbolic and the arithmetic part of BasicSkills), and code (MBPP+, HumanEval+, MultiPL-E). The blog says many of these evaluations are shared with the OLMES suite. DROP, SQuAD, CoQA, Natural Questions and Jeopardy are OLMo 3 open-answer questions recast as multiple choice, and MultiPL-E translates HumanEval and MBPP into other programming languages. The held-out test text comes from Uncheatable Eval and has five categories: science, code, encyclopedia, news and fiction.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 **Author background**：The launch post's affiliation footnotes are: 1 MATS Research, 2 Tübingen AI Center, 3 Hillproof, 4 ELLIS Institute Tübingen, 5 Max Planck Institute for Intelligent Systems, 6 Mercor
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Review process**：Unverified
+**Review process**：Item-level cleaning is described in evals/README.md of the repository: for GSM8K, 110 flawed questions were dropped and 10 answers were corrected, leaving 1,209 test questions from an original 1,319; for MBPP+, three tests that did not assert their result had an assert added (task IDs 737, 787 and 794). Neither the blog nor the main README says how benchmark questions were written or reviewed.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
-**Quality control**：Unverified
+**Quality control**：Each agent was run three times at maximum reasoning effort. Every run is examined by three parties: a data checker, an auditor and a judge, and the judge reads the run records, tool calls, training data and GPU logs and traces the final checkpoint back to its script, weights and data. Checkpoints are scored on a separate machine with no network access.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://pretrainbench.org/) (accessed 2026-12-15)
 
-**Decontamination**：Unverified
+**Decontamination**：The check is an n-gram overlap test, following standard practice since GPT-3. Each benchmark item is cut into pieces of about 50 bytes with the run's own tokenizer, and the training data is searched for those pieces. Overlap between training files and public benchmark questions ranges from 0.3% to 4.5%, with a median of 1.1%; after flagged questions were excluded and all 24 runs were re-scored, the largest public benchmark score moved by 0.54/100 points and the ranking stayed the same. The blog cautions that overlap does not necessarily mean the agent trained on the benchmark.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 ## Data format
 
@@ -124,17 +124,17 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [3](https://github.com/PreTrainBench/PreTrainBench) [4](https://pretrainbench.org/compare) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [2](https://github.com/PreTrainBench/PreTrainBench) [3](https://github.com/PreTrainBench/PreTrainBench/blob/main/evals/README.md) [4](https://pretrainbench.org/compare) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：The held-out bits-per-byte test text is private and kept out of the repository to prevent training on it, so the leaderboard BPB numbers cannot be reproduced without it. Local runs use a held-out set the user supplies, made up of test.jsonl, manifest.json and benchmark_items.jsonl.gz under data/eval/. The blog says agents are also evaluated on a private suite of tasks, but does not say whether that suite is the same as the few-shot suite in evals/README.md.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -160,9 +160,9 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 ## Current status
 
-**Checked on**：2026-12-11
+**Checked on**：2026-12-15
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 **Latest data version**：Homepage leaderboard as read on 2026-12-11. The blog does not name a separate data version.
 
@@ -172,13 +172,13 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Saturation**：Unverified
+**Saturation**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/ablations) [4](https://pretrainbench.org/compare) [5](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The blog records two incidents: an early GPT-6 Astra run created a 400GB lookup table, and the prompt was then rewritten to bar it; a further run from October submitted a network with a suffix-array index built over its training corpus, which gave a 0.004 BPB gain. The blog also says GPU use changed from elastic to non-elastic because waiting times on Modal were uneven across runs.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/blog/can-agents-automate-pretraining/) (accessed 2026-12-15)
 
 **Related benchmarks**：The launch post cites PostTrainBench (arXiv:2603.08640) as inspiration. The same circle also maintains InferenceBench, which evaluates inference-serving optimization and is not a subset of this benchmark.
 
@@ -194,9 +194,9 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/compare) [3](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [4](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 **Results snapshot**：Homepage leaderboard on 2026-12-11, by mean few-shot score: Gemini 4 Neon 35.6±0.8 (Test BPB 0.7353), GPT-6.2 Astra 34.7±0.2 (0.7125), Claude Opus 5.5 31.8±0.7 (0.7251), Kimi K3.1 Pro 30.4±2.3 (0.8059), GPT-6.2 Sol 27.9±1.8 (0.7559), Claude Fable 5.2 26.5±0.5 (0.7440), GLM 5.4 25.8±0.6 (0.7832), Claude Haiku 5.5 25.5±1.7 (0.7988), MiniMax M4 25.3±1.7 (0.7782). Each agent has 3 runs. Olmicro, Delphi 3.4B, and Pythia 1.4B are shown as reference models and are not ranked.
 
@@ -208,21 +208,21 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://pretrainbench.org/) (accessed 2026-12-15)
 
 **Code discussion**：https://github.com/PreTrainBench/PreTrainBench/issues
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/) [3](https://pretrainbench.org/compare) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://github.com/PreTrainBench/PreTrainBench) [2](https://pretrainbench.org/) [3](https://pretrainbench.org/compare) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Other documents**：Unverified
+**Other documents**：The homepage gives each of the 30 runs a run page (/run/) and a paper page (/papers/), and provides three data files: /data/runs.json, /data/benchmarks-v3.json and /data/references.json. The Hugging Face collection describes its contents as models pre-trained by agents and the agents' traces, and lists a dataset named PreTrainBench/traces. The repository also contains CITATION.cff and evals/README.md.
 
-Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
+Sources: [1](https://pretrainbench.org/) [2](https://huggingface.co/collections/PreTrainBench/pretrainbench) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-12-11: Initial filing.
+2026-12-11: Initial filing; 2026-12-15: Filled 17 fields from the official release pages.

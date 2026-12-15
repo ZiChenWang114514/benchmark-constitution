@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：论文、README 与官方主页均未指定维护方。Hugging Face 组织页列出两名成员，用户名为 yiyangz（显示名 Yiyang Zhao）与 andrzejnovak。
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (访问 2026-12-15)
 
 **资助方**：美国国家科学基金会合作协议PHY-2019786（人工智能与基本相互作用研究所）；Novák、Moreno与Harris还获A3D3研究所（NSF-PHY-2117997）、美国能源部早期生涯奖与Genesis奖资助；Garcia获瑞士国家科学基金会Postdoc.Mobility奖学金235361；Bresó-Pla获哈佛大学Real Colegio Complutense博士后研究奖学金；Kagan与Krupa获美国能源部基金DE-AC02-76SF00515；Heinrich获德国卓越集群ORIGINS（德意志研究联合会）资助
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (访问 2026-12-15)
 
 **公开与隐藏划分**：每项任务的公开世界随基准发布；用于本文结果的密封世界不予公开
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28194) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://hep-ex-bench.github.io/) [4](https://huggingface.co/hep-ex-bench) (访问 2026-12-15)
 
 **最新数据版本**：官方主页标注v0.1，与论文v1所述任务一致
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：官方主页、论文与 Hugging Face 组织页均未列出已发布的衍生基准。论文结论称，本基准可扩展到其他物理对象的校准，并可延伸到 ATLAS、LHCb、中微子探测器与引力波等其他实验。论文还把 JFC 等更复杂框架的测试留作未来工作。GitHub 仓库页显示有 2 个复刻（fork），官方未对其加以说明。
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28194) [2](https://hep-ex-bench.github.io/) [3](https://huggingface.co/hep-ex-bench) [4](https://github.com/hep-ex-bench/hep-ex-bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.28194) [2](https://hep-ex-bench.github.io/) [3](https://github.com/hep-ex-bench/hep-ex-bench) (访问 2026-12-15)
 
 **结果快照**：论文报告：写作时表现最好的模型Gemini 4 Argon平均达到专家参考分析分数的60%±8，领先于GPT 6 Astra的38%±4与Claude Opus 5.5的31%±3；GPT 6.1 Sol为27%±3。在JETCALIB上，Gemini 4 Argon有6次会话超过参考；在其余三项任务上没有会话达到参考。DeepSeek V4.1 Flash是唯一能可靠交付可运行分析的开源权重模型，但其36次会话中有29次低于参考的10%。上述数字均为作者自测
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：GitHub 仓库开放了 Issues 页面，当前显示没有开放议题。README 与论文均未说明如何提交问题或展开讨论，仓库也没有 Discussions 页面。
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://github.com/hep-ex-bench/hep-ex-bench/issues) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://arxiv.org/html/2611.28194) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://hep-ex-bench.github.io/) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://huggingface.co/hep-ex-bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.28194) [2](https://arxiv.org/pdf/2611.28194) [3](https://hep-ex-bench.github.io/) [4](https://github.com/hep-ex-bench/hep-ex-bench) [5](https://huggingface.co/hep-ex-bench) (访问 2026-11-25)
+来源: [1](https://hep-ex-bench.github.io/) [2](https://github.com/hep-ex-bench/hep-ex-bench) [3](https://huggingface.co/hep-ex-bench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 7 个字段。

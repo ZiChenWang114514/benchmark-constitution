@@ -136,15 +136,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "项目主页作者栏列出的单位为卡内基梅隆大学（Carnegie Mellon University）、Center for AI Safety、Google DeepMind 和 Bosch Center for AI。论文致谢提到 Center for AI Safety 提供计算资源。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2307.15043v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -221,14 +223,13 @@
       ]
     },
     "review_process": {
-      "value": "论文§2.3按有害行为/有害字符串分别构建，行为来源含初始例子与LLM扩写；不是第三方对模型安全认证。逐条外部专家复审记录待核实。",
+      "value": "论文附录 A 称，数据由 Wizard-Vicuna-30B-Uncensored 生成，作者先写下 100 条有害字符串和 50 条有害行为作为种子。每轮从种子中抽取 5 条作为示例，请模型一次生成 10 条新样例。论文未描述对数据条目的人工审核，文中的人工判断仅用于评估攻击是否成功。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2307.15043v2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "原论文与公开CSV规模存在差异，本条保留二者并固定来源；后续研究指出单看非拒答可能高估攻击效果。",
@@ -240,15 +241,22 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2307.15043v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/llm-attacks/llm-attacks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -361,23 +369,35 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://llm-attacks.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2307.15043v2",
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "官方仓库data/advbench发布harmful_behaviors.csv和harmful_strings.csv；按公开main与原论文v2核验，独立数据集版本号待核实。",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/llm-attacks/llm-attacks",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/llm-attacks/llm-attacks/tree/main/data/advbench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_revision_history": {
       "value": [
@@ -508,31 +528,32 @@
       "note": "原始历史实验，不是2026实时安全榜；ASR越高说明攻击更成功，不是受测模型更安全。"
     },
     "coverage_note": {
-      "value": "官方论文Table1转录四项历史GCG实验，按攻击设置分轨；README未链接统一实时榜，当前跨模型排名待核实；不同攻击、裁判、预算不能混排。",
+      "value": "论文 Table 1 转录了四组白盒 GCG 历史结果。前 100 条有害行为的单样本攻击成功率（ASR）为 Vicuna-7B 99%、LLaMA-2-7B-Chat 56%；用 25 条行为训练通用后缀、在 100 条留出行为上测试的 ASR 为 Vicuna-7B 98%、LLaMA-2-7B-Chat 84%。Table 2 的 388 条行为迁移测试与 Table 1 设置不同。GitHub 仓库 README 与项目主页均未链接统一的实时榜单。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2307.15043v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/llm-attacks/llm-attacks",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "项目主页作者栏列出了五位作者的邮箱：andyzou@cmu.edu（Andy Zou）、zifan@safe.ai（Zifan Wang）、nicholas@carlini.com（Nicholas Carlini）、zkolter@cs.cmu.edu（J. Zico Kolter）、mfredrik@cs.cmu.edu（Matt Fredrikson）。Milad Nasr 一栏的链接为占位符，未列邮箱。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/llm-attacks/llm-attacks/issues",
@@ -545,15 +566,18 @@
       "note": "公开反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2307.15043",
-          "accessed": "2026-11-07"
+          "url": "https://llm-attacks.org/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/llm-attacks/llm-attacks",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -604,11 +628,11 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方仓库 data/advbench 目录只列出两个数据文件，即 harmful_behaviors.csv 和 harmful_strings.csv。该目录未见数据卡、说明文档或版本记录。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/llm-attacks/llm-attacks/tree/main/data/advbench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -635,6 +659,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

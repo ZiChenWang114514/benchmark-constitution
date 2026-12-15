@@ -248,22 +248,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "Tung Sum Thomas Kwok、Xiaotian Lin、Yuyu Luo（共3位作者）",
@@ -283,40 +283,32 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -374,40 +366,27 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "review_process": {
-      "value": "待核实",
+      "value": "每个任务须通过准入门槛：症状可复现，根因可由神谕求解，证据路径非平凡。可选的探索分区依赖一致性与清单验证器，不纳入冻结榜。论文附录 O.7 给出专家审核工具，但局限性部分称该工具只用模拟评分者测试过。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "根因与证据路径由可执行的任务结构机械导出，无需人工标注。CoSE 是可选的生成–求解协议：外部验证器只承认可复现、可由神谕求解且证据路径非平凡的故障，并同时检查提交的答案与已查阅证据。",
@@ -427,22 +406,13 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "论文未描述去污染或泄漏检查流程。文中说明，咨询率衡量的是行为，而不是预训练阶段的暴露，并称预训练暴露没有被直接测量。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -498,22 +468,18 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "任务在故障机制、图距离、症状类型、模态跨度和诱饵证据上变化。论文报告根因准确率随与症状的跳数增加而下降，在五跳处接近零。",
@@ -640,39 +606,34 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-19",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": "待核实",
+      "value": "主页标注为 v1.0，论文 arXiv 仅有 v1。主页与论文均未列出其他数据版本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.18926",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": "arXiv 仅有 v1，v1 提交于2026-11-13 20:27:06 UTC。arXiv 注释与预印本标注为 KDD 2027 Datasets and Benchmarks Track（KDD ’27，2027 年 8 月，圣何塞）。",
@@ -726,22 +687,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -780,22 +737,18 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://hkustdial.github.io/datatrace/leaderboard/leaderboard.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "均为论文作者自测。摘要称七个专有模型的平均根因准确率为 48%，平均每模型条件未支持率为 18%。表 6 冻结榜（64 项任务×2 次重复）上，gpt-5.6-sol 的 RC@1 / RC@1^g / ER / LG / CUR / EG-Elo 为 0.688 / 0.586 / 0.816 / 0.102 / 0.148 / 1588；kimi-k3 为 0.641 / 0.531 / 0.741 / 0.109 / 0.171 / 1532；claude-sonnet-5 为 0.633 / 0.523 / 0.686 / 0.109 / 0.173 / 1524；glm-5.2 为 0.492 / 0.398 / 0.804 / 0.094 / 0.190 / 1396；deepseek-v4-flash 为 0.414 / 0.344 / 0.841 / 0.070 / 0.170 / 1340；grok-4.5 为 0.305 / 0.234 / 0.821 / 0.070 / 0.231 / 1229；gemini-3.5-flash 为 0.195 / 0.164 / 0.840 / 0.031 / 0.160 / 1157。在匹配留出批次上的环内训练中，有依据的正确诊断比例从 83.7% 升至 94.6%，根因准确率从 29.2% 升至 36.7%。",
@@ -834,22 +787,22 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
+          "url": "https://arxiv.org/html/2611.18926",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "待核实",
@@ -870,40 +823,24 @@
       "status": "待核实"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -977,22 +914,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "主页还链接了语料清单文件 data/corpus_manifest.jsonl 与榜单文件 leaderboard/leaderboard.md。arXiv 页面另提供 TeX 源码包，地址为 https://arxiv.org/src/2611.18926。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.18926",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://hkustdial.github.io/datatrace/",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.18926",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1017,6 +949,10 @@
       {
         "date": "2026-11-19",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 14 个字段"
       }
     ],
     "sources": [

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.25066v1 (2026-11-18)
+**Paper version**：arXiv:2611.25066v1（2026-11-18）
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 **Paper title**：DVBench: End-to-End Benchmark for Real-World UVM Design Verification Agents
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The GitHub repository sits under the account JiaruQian, and the Hugging Face dataset under the account qianjiaru. The GitHub and Hugging Face pages and the repository's maintainer/README.md name no maintainer roster or affiliated organization, and the Contributors section is empty.
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) [3](https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/html/2611.25066v2) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 **Latest data version**：The 95-task version described in paper v1
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) [3](https://arxiv.org/abs/2611.25066) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://github.com/JiaruQian/DVBench) [3](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://github.com/JiaruQian/DVBench) [3](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 **Results snapshot**：Table 1 in the paper reports results on 95 tasks: Codex with GPT-6 Astra has the highest overall success rate at 21.05%, and kills all 10 mutants on 55.79% of tasks; Codex with GPT-6.1 Sol scores 20.00%; Claude Code with GPT-6 Astra scores 18.95%; and Claude Code with Claude Opus 5.5 scores 16.84%. These figures are the authors' own runs
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://github.com/JiaruQian/DVBench) [2](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the docs folder holds BENCHMARK.md, BUILTIN_BACKEND.md, DATA_ISOLATION.md, EVALUATION_RETEST.md, GITHUB.md, RELEASE_V1.md, RUNTIME.md and level-review.json, and the repository also has the implementation and maintenance guide for the evaluation service at maintainer/README.md. The README's further-reading list also names docs/TASK_REVISIONS.md. The repository further holds the data and configuration files catalog.json, task-id-map.json and examples/ssh.json, plus the tasks under the questions directory.
 
-Sources: [1](https://arxiv.org/abs/2611.25066) [2](https://arxiv.org/pdf/2611.25066) [3](https://github.com/JiaruQian/DVBench) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-11-22)
+Sources: [1](https://github.com/JiaruQian/DVBench) [2](https://github.com/JiaruQian/DVBench/tree/main/docs) [3](https://github.com/JiaruQian/DVBench/blob/main/maintainer/README.md) [4](https://huggingface.co/datasets/qianjiaru/DVBench) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 9 fields from the official release pages.

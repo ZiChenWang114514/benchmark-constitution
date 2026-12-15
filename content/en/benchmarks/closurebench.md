@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Paper version**：arXiv:2611.26335v1 (2026-11-19)
+**Paper version**：arXiv:2611.26335v1（2026-11-19）
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (accessed 2026-12-15)
 
 **Paper title**：ClosureBench: A Benchmark for Reasoning under Closure Assumptions
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) (accessed 2026-12-15)
 
 **Authors**：Francesco Belardinelli, Flavio Corradini and Matteo Leonesi; corresponding author Matteo Leonesi
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper has no maintenance statement. The GitHub repository belongs to the account MatteoLeonesi, and the corresponding author of the paper is Matteo Leonesi. The Hugging Face dataset belongs to the account ML0037, and its card does not name a maintainer.
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper and the GitHub repository give no overall difficulty rating. The paper calls the local closed world assumption (LCWA) the hardest setting, because the model has to apply closure only to predicates declared complete. The abstract notes that overall accuracy can hide closure errors and that large discrepancies appear under LCWA. In the ClosureShift extension, the harder case is keeping correct judgments after the closure contract is narrowed.
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (accessed 2026-12-15)
 
 **Public and hidden split**：The paper notes that future model selection may be better served by a held-out test split; the reported base and Ask/Act results cover all 960 instances
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/html/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, consistent with the fetched GitHub repository and Hugging Face dataset card
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper (temperature 0, three runs): Llama Maverick reaches 99.86%±0.06% overall accuracy, 99.59%±0.18% closure switch and 99.31%±0.30% core switch; Mistral Medium reaches 95.59%±0.37% overall but only 56.95%±2.17% LCWA closed-scope accuracy; DeepSeek Pro reaches 93.61%±0.21% overall and 77.43%±0.30% core switch; Llama Scout reaches 71.18%±0.53% overall and 18.23%±1.04% core switch. In Ask/Act, Llama Maverick has 100.00% action accuracy and Llama Scout has 45.60%±2.01% excessive ask. These figures are the authors' own runs
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26335) [3](https://github.com/MatteoLeonesi/ClosureBench) [4](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.26335) [2](https://github.com/MatteoLeonesi/ClosureBench) [3](https://huggingface.co/datasets/ML0037/ClosureBench) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.26335) [2](https://arxiv.org/pdf/2611.26
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

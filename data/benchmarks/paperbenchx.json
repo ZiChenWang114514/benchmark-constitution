@@ -139,14 +139,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文署名单位为UniPat AI与北京大学。17位作者中，14位署UniPat AI，Baobao Chang、Lin Chang和Jianjun Wu三位顾问署北京大学。论文未列出其他协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "Ruoyu Wu; Zengji Tu; Aolong Sun; Tianyi Ma; Junren Li; Xinbo Xu; Li Fu; Ziyan Zhang; Pinrui Huang; Xiaochen Wang; Chengda Wu; Yutao Zhou; Jianjun Wu; Lin Chang; Baobao Chang; Liang Chen; Kuan Li",
@@ -158,24 +161,40 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -209,24 +228,30 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "每个任务由一名领域专家从论文中选定主张、确定范围并完成构建。论文称构建与校验共需超过1000小时的博士水平专家工作。论文未说明这些专家的学位、职称或其他资质。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
-      "value": "待核实",
+      "value": "构建分两阶段：领域专家选定论文主张、确定范围、配置环境、编写公开任务说明并实现私有参考流程；随后编写评分量规，在干净容器中重跑参考流程，并用成功、部分成功和无效的流程做校准评分。两位独立领域专家审核科学范围、公平性、可复现性、证据要求和评分。范围、环境或参考流程不合格的任务回到第一阶段重建，评分或评测器问题退回量规构建，只有通过全部流程的任务才会冻结。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "quality_control": {
       "value": "提交的流程会在干净环境中从头重放，只对重新生成的证据按专家标准计分。",
@@ -276,24 +301,35 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文和项目博客没有给出任务级难度等级。领域难度定义为100减去跨模型平均部分分，见论文图5。全部93个任务共3168条可评分条目，每题中位数为38条；智能体运行时限中位数为7小时。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "论文公开每个研究方向的一个代表性任务，共十二个；其中九个带可再分发环境，三个依赖商业许可软件，只公开任务说明和评分细节。",
@@ -358,11 +394,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -389,34 +429,53 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "论文与README称，除12个公开代表任务外，其余81个任务作为受控访问的隐藏评测集保留，以降低测试集污染。私有参考流程、参考产物和评分容差不提供给智能体，回归检查中也包含提示注入用例。3个依赖商用软件的公开任务需自备许可证才能运行（README指明为HFSS）。README提醒，12个演示任务上的结果不能代表81个受限任务。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -430,24 +489,31 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "官方榜单位于 https://unipat.ai/blog/PaperBenchX 页面的第05节“Leaderboard”，展示十个智能体配置在93个任务上的完全复现分与部分分，并附阶段与研究方向视图。该节没有独立页面，内容为动态加载。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.39744v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文摘要称，最佳配置在90%阈值下只完全复现14%的任务，平均量规分介于27.53%与59.08%。",
@@ -470,14 +536,17 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "paperbenchx@unipat.ai，项目博客贡献者部分写明用于PaperBenchX后续合作；contact@unipat.ai，见站点页脚。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/UniPat-AI/PaperBenchX",
@@ -489,24 +558,31 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "X账号 @UniPat_AI，链接为 https://x.com/UniPat_AI。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://unipat.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.39744",
-          "accessed": "2026-11-08"
+          "url": "https://unipat.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://unipat.ai/blog/PaperBenchX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -571,6 +647,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 15 个字段"
       }
     ],
     "sources": [

@@ -327,27 +327,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2407.13168",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2407.13168",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2407.13168",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://scicode-bench.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/evaluations/scicode",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/scicode-bench/SciCode",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -658,11 +657,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2407.13168",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2407.13168",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scicode-bench.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scicode-bench/SciCode",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1093,27 +1104,30 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2407.13168",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2407.13168",
-          "accessed": "2026-11-08"
-        },
-        {
           "url": "https://scicode-bench.github.io/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://artificialanalysis.ai/evaluations/scicode",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/scicode-bench/SciCode",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scicode-bench.github.io/faq/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scicode-bench.github.io/leaderboard/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SciCode1/SciCode/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -1199,6 +1213,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

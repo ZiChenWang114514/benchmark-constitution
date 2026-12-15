@@ -453,11 +453,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2210.07182",
-          "accessed": "2026-11-08"
+          "url": "https://sota2.com/research/dataset/pdebench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -543,19 +543,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "SOTA2 研究区（原名 WizWand）的 PDEBench 数据集页，地址 https://sota2.com/research/dataset/pdebench。这是第三方聚合站，不是官方榜单。页面在“Benchmarks”标题下列出任务、数据集、最优结果、趋势和结果数，共 4 页，抓取时为第 1 页。页面不显示模型名，也未说明数值来源；数值未与论文表格逐条对照，只作第三方参考。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2210.07182",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2210.07182",
-          "accessed": "2026-11-08"
+          "url": "https://sota2.com/research/dataset/pdebench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -934,19 +928,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2210.07182",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/pdebench/PDEBench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2210.07182",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2210.07182",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2986",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/pdebench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -1001,11 +1002,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "PDEBench 预训练模型的独立 DaRUS 记录（doi:10.18419/darus-2987），与主数据集记录 doi:10.18419/darus-2986 分开。版本 2.0，发布于 2022-06-21，存入日期为 2022-06-09，许可为 CC BY 4.0。内容为基于 PDEBench 数据训练的预训练权重，主要为 PyTorch 的 .pt 文件，并含部分 .tar 压缩包；页面描述涉及 FNO、U-Net 与 PINN，版本说明称权重使用最新的 Advection 与 Burgers 方程数据训练，并含 FNO 与 U-Net 的逆问题模型。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://darus.uni-stuttgart.de/dataset.xhtml?persistentId=doi:10.18419/darus-2987",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/pdebench/PDEBench",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -1032,6 +1037,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

@@ -78,15 +78,25 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "论文以 CC BY 4.0 发布，arXiv 摘要页与 HTML 全文页均标注此许可。GitHub 仓库页的侧栏与可见文件列表中未显示许可证，官方也未声明题目数据的许可证。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/proof_bench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/proof-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2603.26996",
@@ -191,15 +201,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vals-ai/proof-bench/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/proof_bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -389,11 +414,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/proof_bench",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/proof-bench",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1432,15 +1469,21 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "Vals AI 官网关于页公开的联系邮箱为 contact@vals.ai。论文与仓库页面未给出作者或通讯作者的邮箱。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/proof_bench",
-          "accessed": "2026-11-07"
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vals-ai/proof-bench/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/vals-ai/proof-bench/issues",
@@ -1452,15 +1495,25 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Vals AI 官方社交账号为 X（https://x.com/ValsAI）与 LinkedIn 公司页（https://www.linkedin.com/company/vals-ai/posts/?feedView=all）。论文与 GitHub 仓库页未列出社交账号。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/proof_bench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/about",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2603.26996",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/proof-bench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "只列官方项目反馈渠道；不推断作者私人邮箱。",
@@ -1545,6 +1598,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

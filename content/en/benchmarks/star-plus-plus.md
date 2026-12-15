@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) [4](https://huggingface.co/datasets/KUOCHENG/STAR) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 **Paper title**：STAR++: A Physical-Aware Benchmark and Framework for Astronomical Super-Resolution across Multiple Filters
 
@@ -70,9 +70,9 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 **Funders**：The JC STEM Lab of AI for Science and Engineering, funded by The Hong Kong Jockey Club Charities Trust, and the Research Grants Council of Hong Kong (project CUHK14213224); part of the first author’s work was done during an internship at Shanghai Artificial Intelligence Laboratory
 
@@ -128,13 +128,13 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Difficulty**：Unverified
+**Difficulty**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：The paper defines four splits: training with 29 filters, 1,008 images and 922,586 pairs; validation with 29 filters, 237 images and 162,593 pairs; an unseen-interpolation test set with four filters (F435W, F555W, F606W, F625W), 606 images and 523,137 pairs; and an unseen-extrapolation test set with three filters (F218W, F225W, F850LP), 168 images and 89,500 pairs. Splits are made by sky region. The paper does not say whether the test labels are public or hidden.
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (accessed 2026-12-15)
 
 **Comparability note**：The paper does not provide a resolvable official code or data release URL; the abstract says approximately 1.7 million pairs, while the statistics table gives an exact total of 1,697,816
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 ## Current status
 
-**Checked on**：2026-11-22
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper does not discuss contamination with pretraining corpora or other public benchmarks. The authors say the splits are made by sky region and that they verified there is no overlapping sky coverage or shared raw exposures across splits. No disputes or corrections are recorded in v1 of the paper.
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: the authors’ FISR++ model attains a PSNR of 35.42 and a Flux Error of 0.4341 on STAR++, a 1.1 dB PSNR improvement over the conference-version FISR, with smaller stellar centroid offsets on unseen interpolation and extrapolation filters. Results are author-reported
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) [3](https://github.com/GuoCheng12/STAR) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/html/2611.24023v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
 
-**Other documents**：Unverified
+**Other documents**：The arXiv page offers the paper as a PDF, an experimental HTML version and TeX source files.
 
-Sources: [1](https://arxiv.org/abs/2611.24023) [2](https://arxiv.org/pdf/2611.24023) (accessed 2026-11-22)
+Sources: [1](https://arxiv.org/abs/2611.24023) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-22: Initial filing.
+2026-11-22: Initial filing; 2026-12-15: Filled 15 fields from the official release pages.

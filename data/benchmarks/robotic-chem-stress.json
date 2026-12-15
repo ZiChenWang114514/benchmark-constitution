@@ -100,18 +100,17 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "arXiv 摘要页把论文的许可证标注为知识共享署名-非商业性使用-禁止演绎 4.0 国际（CC BY-NC-ND 4.0）。摘要页未给出该基准的代码或数据链接，也未给出数据或代码的单独许可证。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2607.23045",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2607.23045",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/abs/2607.23045v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2607.23045",
@@ -495,15 +494,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2607.23045",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2607.23045",
-          "accessed": "2026-11-10"
+          "url": "https://arxiv.org/abs/2607.23045v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -786,6 +785,10 @@
       {
         "date": "2026-11-10",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 1 个字段"
       }
     ],
     "sources": [

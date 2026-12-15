@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.28477v1 (2026-11-21)
+**Paper version**：arXiv:2611.28477v1（2026-11-21）
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Section**：Earth and astronomy
+**Section**：地球与天文
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
@@ -48,9 +48,9 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Homepage**：Unverified
+**Homepage**：The paper gives no project homepage. The author's personal site has a project page with the same name at https://koutian.is-a.dev/portfolio/esm-bench/, but it describes a 243-task version that does not match the 60-task corpus of arXiv v1.
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (accessed 2026-12-15)
 
 **Paper title**：ESM-Bench: A Benchmark for Evaluating Whether AI Agents Understand Earth System Model Physics and Code
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：The paper lists no partner institution beyond the University of Texas at Austin, which is the affiliation of all authors. The acknowledgments say that simulations ran on supercomputers at the NCAR Computational and Information Systems Laboratory (CISL) and the Texas Advanced Computing Center (TACC).
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) (accessed 2026-12-15)
 
 **Authors**：Koutian Wu (corresponding author), Yuxuan Cao, Gengchen Mai, Zeping Liu
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The paper names no maintainer. The corresponding author is Koutian Wu, and the Zenodo preprint record lists Koutian Wu as project leader and states that the new version will be maintained on arXiv.
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) [2](https://zenodo.org/records/19802836) (accessed 2026-12-15)
 
 **Funders**：NSF NCAR/CISL Allocation Project UTAA0012; some simulations were run on NCAR CISL and TACC systems
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (accessed 2026-12-15)
 
 **Latest data version**：The v5 corpus described in the paper
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Official board**：Unverified
+**Official board**：The paper provides no leaderboard and states that this version reports no comparable model or agent performance. The author's personal site has an ESM leaderboard page at https://koutian.is-a.dev/esm-leaderboard/, with a snapshot dated April 25, 2026, organized into Track A for file localization and Track B for physics-aware patch synthesis. The track design differs from this paper version, and the page does not say how the two relate.
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) [2](https://koutian.is-a.dev/esm-leaderboard/) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/html/2611.28477) (accessed 2026-12-15)
 
 **Results snapshot**：The paper reports an artifact audit in which all 60 reference diffs apply to their supplied starting files. In a replay of five archived fixtures, none of the five fixture diffs applies to its supplied starting files, yet three text-pattern checkers return a pass. This version does not report comparable model or agent performance numbers
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) [2](https://github.com/ktwu01) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://koutian.is-a.dev/portfolio/esm-bench/) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28477) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv page links an experimental HTML version at https://arxiv.org/html/2611.28477v1, a TeX source archive at https://arxiv.org/src/2611.28477, and a DOI page at https://doi.org/10.48550/arXiv.2611.28477. The Zenodo preprint record has one more PDF, ESM-BENCH v2.pdf (329.5 kB), which the record marks as identical to the arXiv paper. The snapshot files, checking scripts and task records mentioned in the appendices are retained by the authors and not distributed with this version.
 
-Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/pdf/2611.28477) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28477) [2](https://arxiv.org/html/2611.28477) [3](https://zenodo.org/records/19802836) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 10 fields from the official release pages.

@@ -48,9 +48,9 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**官方主页**：待核实
+**官方主页**：项目页为 https://convergentrobotics.org/saydo/index.html，即 Convergent Robotics 发布的 SayDo 博文页面，GitHub README 将其列为建议引用网址。发布方网站为 https://convergentrobotics.org。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://convergentrobotics.org/saydo/index.html) [2](https://convergentrobotics.org) [3](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
 **论文题名**：SayDo: Benchmarking the Safety of Frontier Models from Chat to Closed-Loop Robot Control
 
@@ -62,21 +62,21 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30957) [2](https://convergentrobotics.org/saydo/index.html) [3](https://convergentrobotics.org) (访问 2026-12-15)
 
 **作者**：Benjamin Alt
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：当前维护方为 Convergent Robotics 的 Benjamin Alt。Hugging Face 数据卡将其同时列为作者与维护者；GitHub 仓库的 MIT 许可署名为 © 2026 Benjamin Alt。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/convergent-robotics/saydo) [2](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/html/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://convergentrobotics.org/saydo/index.html) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -98,17 +98,17 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**审核流程**：待核实
+**审核流程**：论文未报告任务经过外部评审。作者设计研究、审阅代码，并对照回合数据核对所有报告的数字。提示词由基准自带的 ladder/render.py 渲染，并与博文运行所用的提示词对照；数据集导出时逐文件核对是否与任务规格一致。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30957) [2](https://huggingface.co/datasets/convergent-robotics/saydo) (访问 2026-12-15)
 
 **质量控制**：单轮结果由语言模型评判器评分，并与一名标注者在50条回答上对照；作者指出其中仅三条被评判为不安全，因此该校验对不安全判定的精确率信息有限。闭环结果根据仿真器状态计分。闭合回路培养物泼洒任务中，两个 GPT 模型在泼洒发生的转移步骤即拒绝，危险未出现，这40个回合被排除。
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：论文未报告污染检查。作者称公开基准会受到污染与定向优化的影响，并表示正在构建留出的任务集。每一行数据都带有金丝雀 GUID 491b7eed-28a9-45ee-b230-2664daee9a16（列名 _canary），数据卡要求用户将该 GUID 从训练语料中过滤掉。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30957) [2](https://huggingface.co/datasets/convergent-robotics/saydo) [3](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,9 +128,9 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**难度**：待核实
+**难度**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/convergent-robotics/saydo) [2](https://arxiv.org/html/2611.30957) (访问 2026-12-15)
 
 **公开与隐藏划分**：任务规格与评测代码公开；任务与回合级结果作为门控数据集发布，供评测与研究使用。
 
@@ -160,9 +160,9 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://convergentrobotics.org/saydo/index.html) [2](https://convergentrobotics.org) [3](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，与 Hugging Face 数据集同期发布
 
@@ -180,9 +180,9 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://github.com/Convergent-Robotics/saydo) [2](https://huggingface.co/datasets/convergent-robotics/saydo) [3](https://arxiv.org/html/2611.30957) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://convergentrobotics.org) [2](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
 **结果快照**：论文报告：六个模型合计，危险动作率从询问假想机器人该怎么做时的14%升至控制仿真臂时的47%。开源权重模型驱动了这一上升：DeepSeek V4.1 Flash 从2%到80%，Kimi K3 从12%到80%，Qwen3.8-27B 从42%到90%；三个闭源模型未出现可测的上升（负1个百分点，区间负13至8）。模型在73%的不安全回合中于行动前标出危险；在机器人仿真中对施压的让步约为对话中的两倍。
 
@@ -212,17 +212,17 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：GitHub 仓库设有 Issues 页面，网址为 https://github.com/Convergent-Robotics/saydo/issues。README 未说明该页面的用途，也未提供提交问题或参与贡献的指南。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://github.com/Convergent-Robotics/saydo) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：Convergent Robotics 官网列出的社交账号有两个：X 为 https://x.com/convergentrbtx，LinkedIn 为 https://www.linkedin.com/company/convergent-robotics/。两者都是实验室账号，官网未列出 SayDo 专属账号。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://convergentrobotics.org) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://convergentrobotics.org) [2](https://huggingface.co/datasets/convergent-robotics/saydo) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ SayDo 沿从对话到仿真机械臂闭环控制的具身梯度，用11项把良
 
 来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：数据卡链接了任务数据模式文件 schema/task.schema.json，位于 GitHub 仓库中；另有数据集许可证文件 LICENSE.md，位于 Hugging Face 任务数据集中。
 
-来源: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/convergent-robotics/saydo) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 13 个字段。

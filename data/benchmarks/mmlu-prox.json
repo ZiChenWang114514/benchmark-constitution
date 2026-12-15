@@ -135,15 +135,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢部分感谢九州大学信息基盘研究开发中心，通过 HPCI 系统研究项目（项目编号 hp250092）提供超级计算机，并提到 NVIDIA Academic Grant Program 与 Google Cloud 的 Gemma 3 Academic Program。致谢部分没有列出其他机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.10497",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2503.10497",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mmluprox.github.io/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -390,11 +392,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/weihao1115/MMLU-ProX/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2503.10497",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mmluprox.github.io/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -487,15 +493,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.10497",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2503.10497",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mmluprox.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/weihao1115/MMLU-ProX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/li-lab/MMLU-ProX",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -906,15 +923,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2503.10497",
-          "accessed": "2026-11-08"
+          "url": "https://mmluprox.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/weihao1115/MMLU-ProX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/li-lab/MMLU-ProX",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2503.10497",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，但本批尚未完成该字段的精确核验；不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只收录论文、官网、官方仓库公开的研究联系渠道，不收集私人联系方式。",
@@ -966,11 +994,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官网可下载资源列出 GitHub 仓库、Full 与 Lite 两个 Hugging Face 数据集，未列出幻灯片、海报或独立附录。论文附录 A 至 G 涵盖语言分类、翻译流程分析、专家验证指南、翻译提示词和详细评测结果，这些附录包含在论文之内，官网没有把它们列为单独文件。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://mmluprox.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2503.10497",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -997,6 +1029,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

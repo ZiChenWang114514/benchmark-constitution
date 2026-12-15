@@ -193,15 +193,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2210.09261v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未逐项核实论文致谢及当前运营资助；机构归属不等于资金来源"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -380,11 +383,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2210.09261v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -467,26 +474,31 @@
       ]
     },
     "official_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未确认独立持续更新的官方榜；论文实验不冒充官方实时榜"
+      "status": "未公开"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "https://llm-stats.com/benchmarks/bbh。这是 llm-stats 聚合的 BBH 页面，列出 13 个模型。全部 13 条结果均为厂商自报，没有经过核验。排名首位是 Qwen3 235B A22B，得分 0.889。页面标注最近更新于 2026 年 12 月 15 日。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/bbh",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认AA/Epoch/LMArena有单独追踪该精确版本的可读榜；下列研究/厂商表仅补充，不冒充二级榜"
+      ]
     },
     "results": {
       "value": [
@@ -726,26 +738,36 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实专门官方社交账号，不收录同名个人账户"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2210.09261",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实benchmark专门隐私条款；许可证不能代替隐私政策"
+      "status": "未公开"
     }
   },
   "drive_pdf": {
@@ -796,14 +818,17 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方仓库还包含 cot-prompts/（思维链提示文件）、code-davinci-002-outputs/（Codex 输出）、figures/ 目录，以及 LICENSE 和 .gitignore。仓库未列出数据卡或数据说明书。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -819,6 +844,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

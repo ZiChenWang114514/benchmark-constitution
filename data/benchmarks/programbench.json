@@ -165,15 +165,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/programbench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2605.03546",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/facebookresearch/ProgramBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://programbench.com",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -215,15 +226,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/programbench",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2605.03546",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.03546",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/facebookresearch/ProgramBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://programbench.com",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -415,11 +441,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2605.03546",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/facebookresearch/ProgramBench",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://programbench.com",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1884,15 +1922,13 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "programbench.com 列出的社交账号只有两位作者的 X 账号：John Yang（https://x.com/jyangballin）与 Kilian Lieret（https://x.com/KLieret），未见项目自有账号。官网建议关注作者账号获取更新。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/programbench",
-          "accessed": "2026-11-07"
+          "url": "https://programbench.com",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "仅记录HF卡和论文公开的项目邮箱及Issues，不推测私人联系方式。",
@@ -1977,6 +2013,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

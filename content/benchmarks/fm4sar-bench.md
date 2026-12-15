@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (访问 2026-11-25)
 
-**协作机构**：待核实
+**协作机构**：论文标题页只列出一个单位，即中国长沙国防科技大学电子科学学院，未列其他协作机构。
 
-来源: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27158v1) (访问 2026-12-15)
 
 **作者**：Mingyao Chen、Yongxiang Liu、Tianpeng Liu、Yuchen Yong、Jie Zhou、Zhenhao Yang、Pinyi Huang、Weijie Li、Jiehua Zhang、Bowen Peng、Zhimao Peng、Zhiyuan Zhang、Li Liu
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.27158v1) (访问 2026-12-15)
 
 **最新数据版本**：FM4SAR-Bench 1.0，见论文v1
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：arXiv 摘要页列出的其他文件有 TeX 源码包（https://arxiv.org/src/2611.27158）和实验性 HTML 版本（https://arxiv.org/html/2611.27158v3）。
 
-来源: [1](https://arxiv.org/abs/2611.27158) [2](https://arxiv.org/pdf/2611.27158) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.27158) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 2 个字段。

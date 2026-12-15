@@ -23,14 +23,25 @@
       "note": "保留官方名称，不把论文标题自动扩写为全称。"
     },
     "version": {
-      "value": "公开 3,374 题快照；数据版本号待核实",
+      "value": "官方未给出数据版本号。GitHub 仓库没有 tag 或 release，Hugging Face 提交记录也没有版本标识。数据卡显示 en、zh 两个配置各 1,687 行，合计 3,374 行，这是两个语言配置的行数相加。README 称约 3K 测试样本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/bytedance/FullStackBench/tags",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/commits/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_version": {
       "value": "arXiv v6",
@@ -74,22 +85,25 @@
       ]
     },
     "license": {
-      "value": "代码根LICENSE与README：Apache-2.0；数据授权存在官方冲突：HF YAML为Apache-2.0，但同卡正文与仓库README徽章均写CC-BY-SA-4.0。数据许可证待核实，重用前应请维护者澄清，不能直接按Apache处理。",
+      "value": "代码许可证为 Apache-2.0，依据是仓库 LICENSE 文件（标题为 Apache License）以及 README 中的 Apache 2.0 徽章。数据许可证在官方材料中并不一致：Hugging Face 数据卡的 YAML 字段写 apache-2.0，数据卡正文和 README 的徽章则写 CC-BY-SA-4.0。数据卡没有给出许可证全文，也没有说明这一冲突。",
       "sources": [
         {
-          "url": "https://github.com/bytedance/FullStackBench/blob/HEAD/LICENSE",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/bytedance/FullStackBench/blob/main/LICENSE",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/bytedance/FullStackBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/blob/main/README.md",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2412.00535",
@@ -148,15 +162,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文首页署名单位为 Bytedance Seed Foundation Code Team。贡献名单写明 He Zhu、Jiaheng Liu、Jack Yang、Jinxiang Xia、Shukai Liu、Z.Y. Peng 隶属 M-A-P。致谢部分提到 Seed 团队、工程团队和 Seed-Foundation 团队，正文未点名其他外部合作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -180,15 +192,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -253,15 +272,18 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "data_format": {
@@ -392,37 +414,38 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://github.com/bytedance/FullStackBench/tags",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/commits/main",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/bytedance/FullStackBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
     "latest_dataset_version": {
-      "value": {
-        "version": "公开 3,374 题快照；数据版本号待核实",
-        "evidence_2026_h2": [
-          {
-            "url": "https://arxiv.org/html/2609.27284v1",
-            "date": "2026-09-23",
-            "note": "Hunyuan-A13B §4.1/§4.2及表2–4实际报告 FullStackBench；CRUX-I/O作为同一个CRUXEval条目，不拆分计数。"
-          }
-        ]
-      },
+      "value": "官方未给出数据版本号。提交记录的最新一条为 2024 年 12 月 4 日的 README 更新，页面上没有版本号或 tag。GitHub 仓库也没有 tag 或 release。",
       "sources": [
         {
-          "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/commits/main",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/bytedance/FullStackBench/tags",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "H2 活跃证据区分实际评测、第三方追踪和仅学术引用；不据引用推断实跑。",
-      "status": "待核实"
+      ]
     },
     "paper_revision_history": {
       "value": "Submission history From: Siyao Liu [ view email ] [v1] 2024-12-01 01:58:42 (10,754 KB) [v2] 2024-12-04 01:55:24 (11,370 KB) [v3] 2024-12-10 02:31:54 (7,770 KB) [v4] 2024-12-13 01:59:55 (7,769 KB) [v5] 2024-12-20 23:58:59 (7,770 KB) [v6] 2025-05-12 19:24:14 (7,770 KB)",
@@ -456,15 +479,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -487,15 +517,21 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜主要是 llm-stats.com 的 FullStackBench en 与 FullStackBench zh 两个页面。两页各列 3 个 Qwen3.5 模型，结果均标为自报，已验证数为 0，页面更新日期写为 2026 年 12 月 15 日，且不链接官方来源。benchmarklist.com 的 FullStackBench en 页面列出 31 个模型，快照日期写为 2026 年 8 月 27 日，大部分行采样于 2026 年 5 月 28 日；该页另有一行写着“无可用结果”，与其表格冲突。",
       "sources": [
         {
-          "url": "https://github.com/bytedance/FullStackBench",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/fullstackbench-en",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/fullstackbench-zh",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchmarklist.com/benchmarks/fullstackbench_en/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -596,15 +632,26 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/bytedance/FullStackBench/issues",
@@ -617,26 +664,36 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2412.00535",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -680,14 +737,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方材料还包括 arXiv 的 v6 HTML 网页版全文，它是论文的网页渲染，不是原始 PDF。GitHub README 含任务示例、以图片展示的结果和 SandboxFusion 使用说明。Hugging Face 数据卡含数据集说明、en 与 zh 两个语言配置以及 BibTeX 引用。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2412.00535v6",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://github.com/bytedance/FullStackBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -712,6 +776,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

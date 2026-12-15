@@ -459,11 +459,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2609.19134",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2609.19134v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.19134v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -573,15 +581,21 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文正文未列出以 ScienceIDE-Hard 命名的衍生基准。ScienceIDE-Hard 本身是从 ScienceIDE 环境集（64 个环境、2,812 个任务）中选出的 85 项已验证子集。基于已验证交互轨迹训练的 PhAI-IDE-72B、9B、4B 是训练得到的模型，不是基准。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2609.19134",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2609.19134v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.19134v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -604,15 +618,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2609.19134",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aitonomy.org/projects/scienceide",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -856,26 +877,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://aitonomy.org/projects/scienceide",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2609.19134",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2609.19134",
-          "accessed": "2026-11-08"
+          "url": "https://aitonomy.org/projects/scienceide",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.19134v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已核查原始论文/官方入口，但此字段未得到充分证据；不代表确定未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -917,11 +952,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方还有以下材料。GitHub 仓库中的 RL/README.md 载有已发布的结果、任务分类和完整训练流程。README 还指向完整环境仓库 ScienceIDE_Env，并写明基础设施位于 Gen-Verse/ScienceInfra 仓库。项目页的可下载资源只有 Hugging Face 数据集 AItonomy/ScienceIDE，未列出 PDF、幻灯片或报告。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aitonomy.org/projects/scienceide",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -948,6 +987,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

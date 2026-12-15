@@ -40,17 +40,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) [2](https://huggingface.co/datasets?search=NEBench) [3](https://huggingface.co/datasets/Jaames12/NeBench) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) (访问 2026-12-15)
 
 **论文题名**：NEBench R1: a Reasoning Benchmark for Evaluating Nuclear Domain Competence in Large Language Models
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (访问 2026-12-15)
 
 **最新数据版本**：待核实
 
@@ -190,9 +190,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) (访问 2026-12-15)
 
 **第三方榜**：待核实
 
@@ -212,9 +212,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.21682) [2](https://arxiv.org/pdf/2611.21682) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.21682) [2](https://github.com/search?q=NEBench+R1&type=repositories) (访问 2026-12-15)
 
 **官方社交账号**：待核实
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 6 个字段。

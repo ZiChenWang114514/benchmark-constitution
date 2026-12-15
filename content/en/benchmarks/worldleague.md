@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.30989v1 (2026-11-23)
+**Paper version**：arXiv:2611.30989v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Section**：Robotics and embodied AI
+**Section**：机器人与具身
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 **Authors**：Xinyang Zhou and Qi Li; corresponding author Xinchao Wang
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：The GitHub repository and the Hugging Face dataset are both held under the account xyangzhou. The pages name no separate maintaining organization or maintainer. The corresponding author is Xinchao Wang.
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://github.com/xyangzhou/WorldLeague) [2](https://huggingface.co/datasets/xyangzhou/WorldLeague) [3](https://xyangzhou.github.io/WorldLeague) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://github.com/xyangzhou/WorldLeague) [4](https://xyangzhou.github.io/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://github.com/xyangzhou/WorldLeague) [4](https://xyangzhou.github.io/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 ## Data format
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/html/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1, released together with the Hugging Face dataset xyangzhou/WorldLeague
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper and the project homepage do not mention data contamination or decontamination checks. The GitHub README states that earlier instruction protocols disclosed the grading rules, and that the current protocol, task_instructions_v3, gives policies the task goals and terminal questions. The README also notes that the example trajectories in the records/ directory are unverified. The GitHub Issues page shows no open issues, and the one visible Hugging Face discussion is an automated post about converting the dataset to Parquet, so no public dispute record was found.
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://github.com/xyangzhou/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague/issues) [3](https://huggingface.co/datasets/xyangzhou/WorldLeague/discussions) [4](https://xyangzhou.github.io/WorldLeague) [5](https://arxiv.org/html/2611.30989) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The official pages list no benchmark derived from WorldLeague. The repository WorldHarness under the same account works alongside WorldLeague, and its README describes it as a vision-language model interface for the R1 robot in WorldLeague, relying on the tasks and scoring that WorldLeague provides.
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://xyangzhou.github.io/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague) [3](https://github.com/xyangzhou/WorldHarness) [4](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://xyangzhou.github.io/WorldLeague) [3](https://github.com/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: among 13 representative AI systems, Claude Fable 5.2 has a mean Interactive Score of 28.58 and achieves 13 of the 60 physical goals, leading in four dimensions; GPT-6.1-Sol and GPT-6-Astra tie for first on rule-following tasks. On the 59 tasks shared by all systems, Fable achieves 12 goals, Sol eight and Astra seven; together the 13 systems achieve 16 goals. Even when vision-language models answer every final question correctly, they receive an Interactive Score of zero in 71.8% of those episodes.
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The README's contribution guidance asks users to open an issue to discuss an idea, or to send a pull request with a short example showing how to run the contribution. The issues page is at https://github.com/xyangzhou/WorldLeague/issues, and it showed no open issues when checked.
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://github.com/xyangzhou/WorldLeague) [2](https://github.com/xyangzhou/WorldLeague/issues) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://xyangzhou.github.io/WorldLeague) [2](https://arxiv.org/abs/2611.30989) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://xyangzhou.github.io/WorldLeague) [2](https://huggingface.co/datasets/xyangzhou/WorldLeague) [3](https://github.com/xyangzhou/WorldLeague) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv abstract page offers an HTML (experimental) version and the TeX source. The project homepage also has a results download labeled JSON, but its link address could not be retrieved when checked.
 
-Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://arxiv.org/pdf/2611.30989) [3](https://xyangzhou.github.io/WorldLeague) [4](https://github.com/xyangzhou/WorldLeague) [5](https://huggingface.co/datasets/xyangzhou/WorldLeague) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.30989) [2](https://xyangzhou.github.io/WorldLeague) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

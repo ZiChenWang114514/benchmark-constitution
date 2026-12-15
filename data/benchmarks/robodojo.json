@@ -625,19 +625,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2607.04434",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://robodojo-benchmark.com/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://robodojo-benchmark.com/leaderboard",
-          "accessed": "2026-11-10"
+          "url": "https://robodojo-benchmark.com/doc/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -710,22 +702,13 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "官方文档站的“Future Extensions”一节列出四条计划中的扩展基准线，与 RoboDojo 共用同一套统一评测流程，分别为移动操作、灵巧操作、触觉操作和人形机器人。文档站未列出已发布的衍生基准。XPolicyLab 是配套基础设施项目，不属于衍生基准。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2607.04434",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://robodojo-benchmark.com/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://robodojo-benchmark.com/leaderboard",
-          "accessed": "2026-11-10"
+          "url": "https://robodojo-benchmark.com/doc/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -843,22 +826,17 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方文档站的社区一节列出四个交流渠道：微信、Discord、飞书和 QQ，分别链接到社区页的对应锚点。文档站与 GitHub 仓库均未列出 X 等社交媒体账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2607.04434",
-          "accessed": "2026-11-10"
+          "url": "https://robodojo-benchmark.com/doc/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://robodojo-benchmark.com/",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://robodojo-benchmark.com/leaderboard",
-          "accessed": "2026-11-10"
+          "url": "https://github.com/RoboDojo-Benchmark/RoboDojo",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
       "value": "待核实",
@@ -981,6 +959,10 @@
       {
         "date": "2026-11-16",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

@@ -87,18 +87,21 @@
       ]
     },
     "license": {
-      "value": "HyperFrames渲染框架Apache-2.0；168条基准素材、参考视频及judge API的独立授权待核实。",
+      "value": "HyperFrames 渲染框架的 GitHub README 标明许可证为 Apache 2.0。Artificial Analysis 页面称其公开切分的 briefs 采用 CC BY 4.0 授权，并附有知识共享官方条款的链接。HeyGen 官方研究页未说明 168 条基准素材、参考视频与 judge API 的授权条件。",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/LICENSE",
-          "accessed": "2026-11-07"
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://www.heygen.com/research/introducing-code2video-benchmark",
@@ -205,15 +208,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -488,11 +498,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -557,15 +575,22 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "Elo随对手池及裁判改变；HeyGen自训裁判与AA Gemini 4 Argon不是同一个评分器。报告top4置信区间重叠，不能只按点估计认定显著胜出。",
@@ -1158,28 +1183,33 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "HeyGen 隐私政策由 HeyGen Technology Inc. 制定，说明其如何收集、使用和披露个人信息。页面标注生效日期为 2024 年 10 月 22 日，最后更新日期为 2026 年 10 月 15 日。页内给出行使个人权利的联系邮箱，但抓取文本中邮箱地址被混淆，本次未能读出。",
       "sources": [
         {
+          "url": "https://www.heygen.com/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -1265,6 +1295,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

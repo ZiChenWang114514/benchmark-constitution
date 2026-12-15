@@ -145,15 +145,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位标注为 Google Research。作者 Maxwell Nye 另注 MIT，并说明其参与本工作时是 Google Research 的实习生。致谢部分只点名 Daniel De Freitas Adiwardana，感谢其在 MBPP 数据集上的支持与建议，未列出其他机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2108.07732",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2108.07732",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": [
@@ -186,15 +188,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2108.07732",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -388,11 +401,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2108.07732",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -480,121 +497,82 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 llm-stats.com 设有 MBPP 页面，网址为 https://llm-stats.com/benchmarks/mbpp 。页面将其描述为 974 题的众包 Python 编程题集，未注明划分版本；列出 33 个模型，分数均为自报且未经核验，页面未注明指标。",
       "sources": [
         {
-          "url": "https://github.com/google-research/google-research/tree/master/mbpp",
-          "accessed": "2026-11-07"
+          "url": "https://llm-stats.com/benchmarks/mbpp",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": null,
-          "model": "137B decoder-only Transformer（原论文最大模型）",
-          "score": 59.6,
-          "unit": "%",
-          "metric": "任一80样本通过全部测试的任务比例",
-          "track": "原论文 / full test500 / 3-shot / 80 samples",
-          "source_url": "https://arxiv.org/pdf/2108.07732",
-          "accessed": "2026-11-08",
-          "settings": "temperature 0.5；非pass@1",
-          "result_type": "历史原论文结果"
-        },
-        {
-          "rank": null,
-          "model": "Hunyuan-Large-1116",
-          "score": 72.6,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Hunyuan-A13B技术报告表2 / MBPP / base模型3-shot",
-          "source_url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08",
-          "benchmark_version": "具体full/sanitized划分待核实",
-          "result_type": "报告作者自报/比较值，非MBPP官方实时榜"
-        },
-        {
-          "rank": null,
-          "model": "Qwen2.5-72B",
-          "score": 76,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Hunyuan-A13B技术报告表2 / MBPP / base模型3-shot",
-          "source_url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08",
-          "benchmark_version": "具体full/sanitized划分待核实",
-          "result_type": "报告作者自报/比较值，非MBPP官方实时榜"
-        },
-        {
-          "rank": null,
-          "model": "Qwen3-A22B",
-          "score": 81.4,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Hunyuan-A13B技术报告表2 / MBPP / base模型3-shot",
-          "source_url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08",
-          "benchmark_version": "具体full/sanitized划分待核实",
-          "result_type": "报告作者自报/比较值，非MBPP官方实时榜"
-        },
-        {
-          "rank": null,
-          "model": "Hunyuan-A13B",
-          "score": 83.86,
-          "unit": "%",
-          "metric": "Accuracy",
-          "track": "Hunyuan-A13B技术报告表2 / MBPP / base模型3-shot",
-          "source_url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08",
-          "benchmark_version": "具体full/sanitized划分待核实",
-          "result_type": "报告作者自报/比较值，非MBPP官方实时榜"
-        }
-      ],
+      "value": "原论文摘要称，最大模型借助少样本学习可解出 MBPP 中 59.6% 的题目；论文设定为每题采样 80 段程序，温度为 0.5，只要任一段通过即计为解出。Hunyuan-A13B 技术报告表 2 的 MBPP 一行在 3-shot 设定下给出 Hunyuan-Large-1116 为 72.60、Qwen2.5-72B 为 76.00、Qwen3-A22B 为 81.40、Hunyuan-A13B 为 83.86，报告未注明指标与 full 或 sanitized 划分。第三方聚合站 llm-stats 的 MBPP 页面列出 33 个自报模型，最高三项为 Sarvam-30B 的 0.927、Llama-3.3 Nemotron Super 49B v1 的 0.913 和 Qwen2.5-Coder 32B Instruct 的 0.902。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2108.07732",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2108.07732",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/mbpp",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
-      "value": "原始仓库提供数据与论文，不冒充持续维护的官方分数总榜。新增原论文80采样结果与2026报告整行MBPP比较，按来源和采样协议分轨；所有Hunyuan报告值的精确测试划分仍待核实。",
+      "value": "官方仓库只提供数据文件与说明文件，论文另见 arXiv；README 中没有分数表或榜单，因此官方页面没有分数总榜。上述结果分别来自原论文、Hunyuan-A13B 技术报告与 llm-stats 页面，采样设定、指标与划分各不相同，不宜直接排名。llm-stats 页面未注明指标，Hunyuan-A13B 技术报告也未注明指标与划分。",
       "sources": [
         {
           "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2108.07732",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/mbpp",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "论文中列出两位作者的联系邮箱：jaaustin@google.com（Jacob Austin）与 augustusodena@google.com（Augustus Odena）。README、Hugging Face 数据卡和官方仓库页面均未列出数据集专用邮箱。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2108.07732",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2108.07732",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      ]
     },
     "github_issues": {
       "value": "https://github.com/google-research/google-research/issues",
@@ -607,26 +585,48 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2108.07732",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2108.07732",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/google-research/google-research/tree/master/mbpp",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google-research-datasets/mbpp/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -672,14 +672,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "官方仓库 mbpp 目录除 README.md 外，还有 mbpp.jsonl（完整数据集）和 sanitized-mbpp.json（经人工核验的子集）。论文的 arXiv HTML 版是网页渲染稿，不是原始 PDF。",
       "sources": [
         {
           "url": "https://github.com/google-research/google-research/tree/master/mbpp",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/mbpp/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2108.07732v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -704,6 +711,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

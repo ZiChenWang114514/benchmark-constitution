@@ -304,26 +304,17 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文致谢中提到 LivIT 团队的 John Lee 与 Justin Weeks，感谢其提供 Amazon Bedrock 模型支持。主页致谢 Eight Arcminutes 团队报告并修复了第 1 号 issue。除此之外，页面未列出其他协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "Brian T. Weston（通讯作者）、Alondra Torres Contreras、Aldair E. Gongora",
@@ -347,26 +338,17 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "官方页面未写明当前维护方。代码仓库挂在 GitHub 账号 Btwestyo 名下，论文的通讯作者为 Brian T. Weston。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "美国能源部劳伦斯利弗莫尔国家实验室合同DE-AC52-07NA27344；该实验室指导研究与发展计划项目27-SI-001",
@@ -778,23 +760,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -883,26 +857,22 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -949,26 +919,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
+          "url": "https://btwestyo.github.io/sciresearch-eval/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表3在38项物理错误任务、默认设置下报告：Claude Fable 5.2区间分数0.020、覆盖率99%；GPT-6 Astra为0.037与94%；Claude Sonnet 5.5为0.75与56%；Claude Opus 5.5为0.77与62%。Astra在最大努力下可至0.018，Opus在xhigh下可至0.028。在模拟器缺失物理时，默认设置下多数模型覆盖率为20%至62%，Astra为94%，Fable 5.2为99%。上述数字均为作者自测；官方主页另有按设置列出的榜单",
@@ -1036,70 +1002,57 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码讨论通过 GitHub 仓库的 Issues 页签进行。README 写明，若要在留出划分上评测模型，可以开 issue 或联系作者。主页列出的第 1 号 issue 涉及计算预算的侧信道，由 Eight Arcminutes 团队报告并修复。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.21541",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Btwestyo/sciresearch-eval",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://btwestyo.github.io/sciresearch-eval/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.21541v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1236,6 +1189,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

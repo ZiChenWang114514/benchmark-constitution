@@ -32,26 +32,36 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "页面2026-10-30是本榜更新日；不足以核实v1.1首次发布日。"
+      "status": "未公开"
     },
     "section": {
       "value": "代码",
@@ -75,48 +85,69 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "官方未给出许可证名称。榜页将本基准标注为“Proprietary”（专有），数据卡和代码仓库落地页也没有写明许可证。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/code-migration-public/contents",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "code_url": {
-      "value": "待核实",
+      "value": "官方公开仓库为 https://github.com/vals-ai/code-migration-public，仓库简介写为“Public tasks for Vals AI’s Code Migration Benchmark v1”，即公开的任务材料，简介中的版本号写的是 v1，与榜单上的 v1.1 不同。仓库顶层是六个源仓库子目录，顶层目录列表中没有 README 或许可证文件。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/code-migration-public/contents",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "dataset_url": {
-      "value": "待核实",
+      "value": "Hugging Face 数据集为 https://huggingface.co/datasets/vals-ai/code_migration。数据卡列出 questions.csv（公开样例题）和 tasks.csv（评分题），模态为文本，文件总大小为 22.2 kB，并链接到官网的结果与方法页。",
       "sources": [
         {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "official_homepage": {
       "value": "https://www.vals.ai/benchmarks/code-migration-v1-1",
@@ -128,15 +159,22 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -150,26 +188,27 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
-      "value": "待核实",
+      "value": "官方页面和数据卡只署名机构 Vals AI，未列出个人作者，因此没有作者名单，也没有前若干位作者。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "maintainer": {
       "value": "Vals AI",
@@ -181,15 +220,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -348,15 +390,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/code-migration-public/contents",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "v1.1从mini-SWE-agent换Pi并修订隐藏测试；任务不变但与v1分数不可直接比较。",
@@ -370,11 +419,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/code_migration",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -409,15 +466,14 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "测试通过只表示被测行为；可读性、文档、文件结构和语言习惯是独立review维度，不能将隐藏测试分当代码质量。",
@@ -458,15 +514,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 BenchLM 的 Code Migration v1.1 榜单页为 https://benchlm.ai/benchmarks/code-migration-v1-1。页面自述只展示已发布的榜单汇总与评测设置，数据来源标为 Vals AI，最近更新标为 2026 年 12 月 9 日。",
       "sources": [
         {
+          "url": "https://benchlm.ai/benchmarks/code-migration-v1-1",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "results": {
       "value": [
@@ -780,37 +838,32 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "公开仓库 vals-ai/code-migration-public 设有 Issues 页面，地址为 https://github.com/vals-ai/code-migration-public/issues。仓库落地页显示当前有 1 个开放中的拉取请求。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Vals AI 官方 X 账号为 https://x.com/ValsAI，官方 LinkedIn 公司页为 https://www.linkedin.com/company/vals-ai/posts/?feedView=all。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
       "value": "待核实",
@@ -826,15 +879,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/code-migration-public",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -904,6 +960,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 17 个字段"
       }
     ],
     "sources": [

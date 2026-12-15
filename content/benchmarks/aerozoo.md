@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (访问 2026-12-15)
 
 **作者**：论文以星号标注的主要作者 Peter Sharpe、Carmelo Gonzales；其余作者 Corey Adams、Mehdi Ataei、Sanjay Choudhry；通讯作者 Peter Sharpe
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-14
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (访问 2026-12-15)
 
 **最新数据版本**：论文所述 Release v1.2（目录哈希前缀 c8e9508e8a9d8291），含 3,815 个已发布样本。Hugging Face 托管页目前尚未公开，故还不能核对该版本是否已实际上传。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) (访问 2026-12-15)
 
 **结果快照**：均为论文报告。在随机划分 full 的按案例尺度下，均匀来流参考的中位速度误差为来流速度的 11.0%。单种子运行中，无边界标记的 GeoTransolver 将该误差从参考的 11.0% 变为 76.9%，加上边界条件标记后降至 8.4%，并在 82% 的测试样本上优于参考。ISLA 四个种子的中位速度误差为 5.3%，近场速度误差 9.1%，压力误差 2.3%，在 98% 的样本上优于参考，中位误差比为 0.50；若训练时加入边界目标，中位速度误差为 5.2%。论文还报告，在共享测试样本上，留出形体族几乎不改变 ISLA 相对于均匀来流的误差，留出非盒子包围盒、横向出流或双入口布局则使其误差比分别升高 2.4 倍、5.5 倍与 9.2 倍。
 
@@ -212,17 +212,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
 
-**代码讨论**：待核实
+**代码讨论**：AeroZoo 评分代码尚未收录于 PhysicsNeMo 仓库，仓库主页未见 AeroZoo。PhysicsNeMo 的问题区为 https://github.com/NVIDIA/physicsnemo/issues，讨论区为 https://github.com/NVIDIA/physicsnemo/discussions，页面显示有 45 个未关闭问题。仓库的贡献指南要求贡献者先在问题或讨论中沟通，且每个拉取请求都应对应一个未关闭的问题。
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://github.com/NVIDIA/physicsnemo) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/pdf/2611.17152.pdf) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-11-14)
+来源: [1](https://arxiv.org/abs/2611.17152) [2](https://arxiv.org/html/2611.17152v1) [3](https://huggingface.co/datasets/nvidia/AeroZoo) [4](https://github.com/NVIDIA/physicsnemo) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-14：初次收录。
+2026-11-14：最近复核；2026-12-15：按官方发布页补全 6 个字段。

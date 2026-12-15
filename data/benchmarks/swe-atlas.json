@@ -191,15 +191,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2605.08366",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.08366v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-Atlas",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/sweatlas",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -393,11 +408,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2605.08366",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2605.08366v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-Atlas",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/sweatlas",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -498,15 +529,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "llm-stats（自称“The AI Benchmarking Hub”）的 SWE-Atlas 页面（https://llm-stats.com/benchmarks/swe-atlas）列出5个模型：Mercury 3 为0.511，MAI Code 2 Flash 为0.448，MAI Code 2 为0.431，Seed 2.1 Pro 为0.352，Seed 2.1 Turbo 为0.306。页面将分数标为厂商自报且未经验证（已验证0条，自报5条）。该页把基准描述为调试类、纯文本、0到1量纲，与官方页面写明的代码库理解、测试编写与重构方向不同。",
       "sources": [
         {
+          "url": "https://llm-stats.com/benchmarks/swe-atlas",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1318,26 +1351,42 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方材料中未找到SWE Atlas专属社交账号，论文页、GitHub README、榜单页和Hugging Face数据卡均未列出。Scale官方博客SWE Atlas文章页（https://scale.com/blog/swe-atlas-complete）列出的是公司账号：X（https://x.com/scale_ai）与LinkedIn（https://www.linkedin.com/company/scaleai）。",
       "sources": [
         {
+          "url": "https://scale.com/blog/swe-atlas-complete",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/sweatlas",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.08366",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-Atlas",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "论文页（https://labs.scale.com/papers/sweatlas）链接到Scale AI的通用隐私政策（https://scale.com/legal/privacy）。该政策覆盖用户在Scale网站、产品与应用、活动及其他互动中收集的个人信息，不覆盖Scale作为客户数据处理方所处理的数据。政策正文未点名Scale Labs榜单或论文页，最后更新日期为2024年7月1日。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
-          "accessed": "2026-11-07"
+          "url": "https://labs.scale.com/papers/sweatlas",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scale.com/legal/privacy",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列官方材料，但本字段尚未完成精确核验；不表示官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -1432,6 +1481,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

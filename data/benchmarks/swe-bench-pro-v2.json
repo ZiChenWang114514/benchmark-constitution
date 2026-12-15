@@ -167,15 +167,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2509.16941v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.16941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/swe-bench-pro-v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -373,11 +388,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2509.16941v2",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2509.16941",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/swe-bench-pro-v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1068,26 +1099,54 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "基准没有专属社交账号，发布页、论文、README、博文和数据卡中均未见。维护方 Scale AI 的公司账号为 X（https://x.com/scale_ai）与 LinkedIn（https://www.linkedin.com/company/scaleai），见其官网页脚。",
       "sources": [
         {
           "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.16941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/swe-bench-pro-v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "基准没有专属隐私政策，数据卡与 V2 README 中均未见。维护方 Scale AI 的公司隐私政策见 https://scale.com/legal/privacy，页面标注最后更新为 2024 年 7 月 1 日，适用于其网站访客与服务，正文未明确涵盖 labs.scale.com 子站点。隐私联系邮箱为 privacy@scale.com。",
       "sources": [
         {
+          "url": "https://scale.com/legal/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/swe-bench-pro-v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os/blob/main/v2/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
@@ -1191,6 +1250,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

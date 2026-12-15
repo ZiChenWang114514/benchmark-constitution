@@ -410,30 +410,21 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "官方页面未单独列出维护方。仓库位于 schwallergroup 账号下，仓库与主页仅署名论文作者 Ryo Kuroki、Amin Mansouri 与 Philippe Schwaller。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
       "value": "瑞士国家科学基金会起始资助226509（Philippe Schwaller与Amin Mansouri）",
@@ -742,30 +733,17 @@
       ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "论文与官方主页均未给出难度等级或难度评分。论文称，各候选机理共享粗略的动力学行为，只在具体基元步骤上有所不同，因此仅凭有限的时间序列观测区分它们并非易事。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29467",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
       "value": "200个合成样本已在Hugging Face发布；论文未另设隐藏测试划分",
@@ -922,27 +900,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1047,30 +1017,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.29467",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://schwallergroup.github.io/beyond-accuracy/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1125,30 +1091,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "官方结果表（与论文图3一致）报告第5次迭代机理识别正确率：Gemini 3.1 Pro为61.0%（54.0%–68.0%），Gemini 2.5 Pro为57.5%（50.5%–64.5%），Claude Opus 4.7为52.0%（45.0%–59.0%），均高于Maximin拉丁超立方基线46.5%与贝叶斯优化基线42.5%。Qwen3-32B为39.5%。有工具的期望信息增益参考在所评方法中正确率最高，被作者称为乐观的工具辅助参考而非形式上界。上述数字为作者自测",
@@ -1203,108 +1161,75 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码仓库设有 Issues 标签页，可用于提交代码问题。README 未给出提交问题的说明，也未提及仓库 Discussions。数据集页面另设 Community 讨论区。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://schwallergroup.github.io/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.29467",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://schwallergroup.github.io/beyond-accuracy/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench/blob/main/docs/provenance.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1465,6 +1390,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

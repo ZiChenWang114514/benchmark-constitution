@@ -76,14 +76,25 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "arXiv 页面标注的许可证为 CC BY 4.0，该许可只适用于论文本身。论文、Vals AI 基准页面、DAPLab 页面和官方网站均未说明基准代码、二进制或任务数据的许可证。Vals AI 页脚的版权声明写明为 2026 年，保留所有权利。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.11469",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/srebench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.11469",
@@ -95,15 +106,30 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/srebench-org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.11469",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "未公开",
@@ -146,15 +172,29 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官网称 SRE-Bench 由 Columbia、UC Berkeley、Tufts、UCLA、Vals AI、OpenAI、Vector 35 和 crackmes.one 共同构建，未说明各方分工。DAPLab 页面称 SRE-Bench 与 Vals AI、UC Berkeley 合作开发，官网页脚写明由 Columbia 大学托管，Vals AI 页面称其与网络安全领域的学者和专家共同开发并托管。官网称 OpenAI 参与 GPT-6 Astra 的评测，并与基准方共同开发试点评测，另在 Elsewhere 栏列出 Pasta Lab，未说明其角色。论文作者单位另含 Google DeepMind 与 Anthropic。",
       "sources": [
         {
+          "url": "https://sre-bench.lol/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/contributors",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.11469",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "authors": {
       "value": "Jeremy Spence、Nicholas Assaderaghi、Feng Xiao、Jinhao Zhu、Nikil Ravi、Xiangyu Qi、Matthew Jagielski、Raluca Ada Popa、Eric Wallace、Guannan Wei、Yangruibo Ding、Zhuo Zhang",
@@ -361,15 +401,26 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.11469",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "论文gradable-run条件成绩与Vals全262实例成绩分母明确不同；内部关闭安全护栏、无预算上限、多尝试Codex/Claude Code又是独立协议，不能混排。",
@@ -387,11 +438,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.11469",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/srebench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1164,37 +1227,69 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/srebench-org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.11469",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方网站和 DAPLab 页面未列出 SRE-Bench 独立的社交账号。托管方 Vals AI 在其基准页面列出的公司账号为 X（https://x.com/ValsAI）和 LinkedIn（https://www.linkedin.com/company/vals-ai/posts/?feedView=all）。",
       "sources": [
         {
           "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/srebench",
-          "accessed": "2026-11-07"
+          "url": "https://www.vals.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1280,6 +1375,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

@@ -95,14 +95,21 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "论文和官网均未列出 FrontierPhysics 专用代码仓库。论文引用了 BenchFlow CLI，其 GitHub 仓库为 https://github.com/benchflow-ai/benchflow。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/benchflow",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "dataset_url": {
       "value": "https://huggingface.co/collections/benchflow/frontierphysics-task-datasets",
@@ -114,14 +121,17 @@
       ]
     },
     "official_homepage": {
-      "value": "待核实",
+      "value": "官方项目页为 https://benchflow.ai/frontierphysics，由 BenchFlow 团队搭建。页面包含排行榜、示例任务、评测方法、常见问题和作者署名等内容。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "paper_title": {
       "value": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research",
@@ -244,14 +254,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -312,14 +326,17 @@
       ]
     },
     "decontamination": {
-      "value": "任务不向智能体提供原论文；是否设置文献截止时间及其他去污染措施待核实。",
+      "value": "运行时源论文默认被屏蔽，只有任务明确列为许可阅读的材料才可读取。官网称，每个通过的结果都会与来源论文核对，若智能体从论文中抄取答案而不是由任务输入算出，该次运行记为失败，排行榜上的通过结果均未如此。论文提到一次试验曾尝试访问截止日期之后的文献，说明设有文献截止时间，但未公开具体日期。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -371,18 +388,21 @@
       ]
     },
     "public_hidden_split": {
-      "value": "部分任务输入数据在 Hugging Face 公开；参考答案、隐藏测试与评分细则是否公开待核实。",
+      "value": "论文和官网均未给出公开题与隐藏题的划分规则或题数。论文提到存在隐藏测试，参考值也未公开。官网将示例任务的验证器文件（如 reward.py、rubric.json、test_outputs.py）标为仅供评分者使用的隐藏材料。Hugging Face 合集列出 5 个数据集，内容为任务的科学输入数据。",
       "sources": [
         {
-          "url": "https://huggingface.co/collections/benchflow/frontierphysics-task-datasets",
-          "accessed": "2026-11-09"
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/collections/benchflow/frontierphysics-task-datasets",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -438,11 +458,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-09",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/benchflow",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -483,14 +511,18 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -513,14 +545,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方网站 Artificial Analysis 在 https://artificialanalysis.ai/evaluations/frontierphysics 收录了该基准的实现。页面称其运行 56 个任务中的 54 个（排除两个依赖 GPU 的任务），所有模型统一使用其 Stirrup 框架并设 750 轮上限，并提醒这些设置与 BenchFlow 官方榜单不同，不宜直接比较。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://artificialanalysis.ai/evaluations/frontierphysics",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -634,44 +665,61 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "FrontierPhysics 项目页的“Work with us”链接指向 bingran@benchflow.ai 与 xiangyi@benchflow.ai，用于基准合作咨询。BenchFlow 联系页另列出 xiangyi@benchflow.ai，标注为联合创始人 Xiangyi Li。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/contact",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "官网未列出 FrontierPhysics 专属的 Issue 页面。项目页的 GitHub 链接指向 BenchFlow 主仓库，其 Issues 页面为 https://github.com/benchflow-ai/benchflow/issues。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/benchflow",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官网未列出 FrontierPhysics 专属的社交账号。BenchFlow 官网列出的社交入口只有 Discord 社区，未见 X 等账号。首页与联系页的邀请链接为 https://discord.gg/mZ9Rc8q8W3，项目页的邀请链接为 https://discord.gg/G9dg3EfSva。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/contact",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.06910",
-          "accessed": "2026-11-09"
+          "url": "https://benchflow.ai/contact",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/privacy",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -741,6 +789,10 @@
       {
         "date": "2026-11-09",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

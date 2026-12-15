@@ -40,14 +40,21 @@
       ]
     },
     "release_date": {
-      "value": "论文首稿2026-06-04 04:20:46；当前数据v1.1具体首发日待核实。",
+      "value": "论文 v1 于 2026 年 6 月 3 日 20:20:46（UTC）提交至 arXiv，即北京时间 2026 年 6 月 4 日 04:20:46。官方博客“Agents’ Last Exam”的公告标注日期为 2026 年 6 月 14 日，正文未写基准的正式发布日。v1.1 的单独发布日期在发布说明、README 和官方主页上均未给出。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://agents-last-exam.org/blogs/job-ready-agents",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/main/docs/releases/v1.1.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "section": {
       "value": "Agent",
@@ -146,15 +153,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "官方主页“Contributors & Partners from”栏目下，“Academic Institutions”列出 44 所机构，“Industries”列出 16 家行业伙伴。学术机构为 MIT、Harvard、Stanford、UC Berkeley、Oxford、CMU、Caltech、ETH Zurich、Yale、Columbia、UPenn、Cornell、Brown、Johns Hopkins、NIH、UCLA、UCSF、NYU、U Michigan、U Washington、Georgia Tech、USC、UIUC、WashU、U Melbourne、UC San Diego、UC Santa Barbara、UC Irvine、UW-Madison、Emory、UNC、McGill、U Waterloo、Boston University、U Helsinki、Monash、U Colorado、UC Santa Cruz、UC Riverside、Northeastern、Syracuse、Lehigh、UT Southwestern、Texas A&M。行业伙伴为 Goldman Sachs、JPMorgan、Morgan Stanley、PIMCO、Adobe、Oracle、Hippocratic AI、HubSpot、Brix、Photon Fund、Snorkel AI、UniPat AI、Legal Tech Frontier、TCCI、Decode Origin、PhAI Labs。",
       "sources": [
         {
           "url": "https://agents-last-exam.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "authors": {
       "value": "Yiyou Sun、Xinyang Han、Weichen Zhang、Yuanbo Pang、Tianyu Wang等；完整作者表见论文",
@@ -397,11 +402,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://agents-last-exam.org/",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2606.05405",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://agents-last-exam.org/blogs/job-ready-agents",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/main/docs/releases/v1.1.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -524,93 +537,55 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "Hugging Face 数据集页面（https://huggingface.co/datasets/agents-last-exam/agents-last-exam）中的 Leaderboard 部分，标签为“Official Benchmark”，由 Hugging Face 托管，不是官方榜单站点。表头为“#”“MODEL”“SCORE”，页面写有“Show all 11 models”，表中显示 10 行；部分行带有指向 agents-last-exam.org/leaderboard 的来源链接，多数分数后带星号，页面未说明星号含义。",
       "sources": [
         {
-          "url": "https://agents-last-exam.org/",
-          "accessed": "2026-11-07"
+          "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://agents-last-exam.org/leaderboard",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Codex + GPT-5.5",
-          "score": 24,
-          "metric": "Overall full-pass rate (%)",
-          "track": "论文Table1/历史152实例",
-          "source_url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "ALE-Claw + GPT-5.5",
-          "score": 23,
-          "metric": "Overall full-pass rate (%)",
-          "track": "论文Table1/历史152实例",
-          "source_url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "Claude Code + Fable 5",
-          "score": 22,
-          "metric": "Overall full-pass rate (%)",
-          "track": "论文Table1/历史152实例",
-          "source_url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        },
-        {
-          "rank": "不适用（来源内选列，非全局排名）",
-          "model": "moonshotai/Kimi-K3.1-Pro",
-          "score": 43.2,
-          "metric": "HF卡声明v1.1 ALL，metric未命名（界面映射pass rate，待核实）",
-          "track": "HF模型提交/不是HF验证",
-          "source_url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
-          "accessed": "2026-11-07",
-          "collected_at": "2026-11-07"
-        }
-      ],
+      "value": "论文表 1“Main results on ALE”的 Overall Pass Rate 列（指满分任务占比，单位为 %，对应论文正文的 152 个公开评测实例）中，主流 agent 框架组前三为 Codex（GPT-5.5）24.0、ALE-Claw（GPT-5.5）23.0 和 Claude Code（Fable 5）22.0，最低为 Grok CLI（Grok 4.3）6.6。同表中固定 OpenClaw 与 GUI-as-Tool 的模型对比里 GPT-5.5 为 21.1、Grok 4.3 为 4.3，ALE-CLI（Linux 子集）面板里 Codex（GPT-5.5）为 23.3。Hugging Face 数据集页面的榜单（表头为“Task: Overall Pass Rate”）前三为 moonshotai/Kimi-K3.1-Pro 43.2、XiaomiMiMo/MiMo-V2.6-Pro-RL 31.6 和 inclusionAI/Ling-3.2-flash 30.6，所显示 10 行中最低为 20.39，并列两行分别是 zai-org/GLM-5.2 与 Qwen/Qwen3.8-27B。论文的 152 个实例与 v1.1 当前的 122 个活动任务实例数不同，HF 表也未说明每行的划分与提交方式。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2606.05405",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://agents-last-exam.org/leaderboard",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "当前官方v1.1榜页面只返回标题，未取得可核验全排名。选列历史原论文与HF提交，严格分轨；43.2不是完整官方排名结论。",
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
-      "value": "官方当前v1.1完整榜名次/更新日待核实；HF混有原始152题导出与122题当前卡，不能按HF页面总排序拼成v1.1榜。历史论文三行明确标152实例。",
+      "value": "官方榜单页 agents-last-exam.org/leaderboard 在本次核对中只显示页面标题、标题栏“ALE v1.1”、导航和指向 v1.0（legacy）历史页的链接，没有分数表、名次或更新日期，因此官方 v1.1 完整名次尚未核实。README 中的 agenthle.org/leaderboard 链接会跳转到该官方榜单页。HF 数据集查看器只有 v1_1 一个划分，共 122 行，但其榜单表未说明每行的划分与提交方式；论文正文使用的是 152 个公开评测实例，三者实例口径不同，不能合并为一张 v1.1 榜单。",
       "sources": [
         {
           "url": "https://agents-last-exam.org/leaderboard",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://agenthle.org/leaderboard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/rdi-berkeley/agents-last-exam",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/abs/2606.05405",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2606.05405",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -730,6 +705,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

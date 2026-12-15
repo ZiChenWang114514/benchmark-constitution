@@ -227,15 +227,13 @@
   },
   "construction": {
     "question_sources": {
-      "value": "待核实",
+      "value": "题目取自已发表的研究，共99题，来源为117篇论文和专利。基准共包含761个不同的分子结构。多数题目给出研究项目中某一选定阶段的已知信息，模型据此作答。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "author_background": {
       "value": "待核实",
@@ -271,15 +269,13 @@
       "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "发布页未描述去污染步骤。页面称，模型可能已接触过所用的已发表来源，无法排除先前接触。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     }
   },
   "data_format": {
@@ -329,15 +325,13 @@
       "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "发布页未给出基准的整体难度等级。页面称，模型在选择化合物和预测其数值性质上更难。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "public_hidden_split": {
       "value": "Astra官方表明确称MedChemBench (Internal)；题量、公开划分与发布许可待核实，不能据Internal直接认定所有资料未公开。",
@@ -360,24 +354,30 @@
       ]
     },
     "scoring": {
-      "value": "v7每个推理预算下每题最多9个评分回答，先求题内平均再等权平均各题；系统卡报告最高已测试推理预算下的mean rubric scores。完整rubric与评分器实现仍待核实。",
+      "value": "2026年11月20日发布页称，得分以占全部可得分数的百分比报告，对99题取平均，并标出95%不确定区间。结构题按原子连接和指定立体化学是否正确给分；解释须以所给证据为依据；排序须满足题目规定的要求；数值预测按与实测值的接近程度给部分分。题干中给出的测量值须被正确复现。系统卡第3.1节（2026年10月30日）另述，每题每个推理预算最多9个评分回答，先在题内求平均，再对各题等权平均，报告最高已测推理预算下的mean rubric score；该页未给出完整rubric和评分器。",
       "sources": [
         {
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "prompt_settings": {
-      "value": "v7两模型用相同99题、相同基准版本与题集比较，最高已测试reasoning budget；每题最多9回答。精确提示与token预算待核实。",
+      "value": "2026年11月20日发布页称，多数题目给模型的是研究项目中某一选定阶段可用的信息；每次作答为单次尝试，不用工具、不给反馈，也不做新实验。该页正文称测试了11个GPT模型，在多个推理强度设置下作答，包括xhigh和max；图注则写为9个模型、51种组合，两处数字不一致。系统卡第3.1节称，两个模型在相同的99题上比较，结果为最高已测推理预算下的得分。两页均未给出提示词原文。",
       "sources": [
         {
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
       "value": "待核实",
@@ -410,11 +410,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -460,22 +460,17 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "Astra发布表明确标Internal。v7系统卡公开了版本、题量与聚合方式，但未给逐题材料、完整rubric和复现代码；公开数据集及独立论文地址仍待核实。不能把LabWorkBench的proprietary/uncontaminated声明移植为MedChemBench的污染证明。",
+      "value": "发布页称，模型可能已接触过所用的已发表来源，无法排除先前接触。GPT-6 Astra发布表将该基准标为“MedChemBench (Internal)”，其脚注12称，Claude Fable 5和Claude Fable 5.1因拒绝回答多数题目，未被纳入MedChemBench。",
       "sources": [
         {
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://openai.com/index/gpt-6-astra/",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "与现有100条slug核对未发现同名旧版；不将评测实现或分项重复计为新benchmark。",
@@ -508,15 +503,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "https://llm-stats.com/benchmarks/medchembench 为第三方榜单页，标题为“MedChemBench (Internal)”，结果均为厂商自报，页面标注为“Unverified”（未验证）。页面分数按0到1.0计，依次为GPT-5.6 Sol 0.483、GPT-5.6 Terra 0.350、GPT-5.6 Luna 0.304、GPT-Rosalind 0.275，未注明各分数的采集日期。数据集和代码标为“Soon”，页面更新日期为2026年12月15日。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/medchembench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -650,26 +643,22 @@
       "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "发布页页脚列出OpenAI的通用社交账号，包括X、YouTube、LinkedIn、Instagram和TikTok。页面上未见MedChemBench专属账号。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "发布页页脚链接到OpenAI通用隐私政策。页面上未见MedChemBench专属隐私政策。",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -761,6 +750,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

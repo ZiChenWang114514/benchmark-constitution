@@ -94,15 +94,21 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "论文页面标注为 CC BY 4.0。Epoch 数据使用页称其数据可免费使用、分发和复制，但须注明来源与作者，并链接到 CC BY 4.0 条款；同页声明基准题目与答案归其原作者所有，并称外部来源的数据保留其原有许可。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2411.04872",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2411.04872",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "数据、代码、论文和原题权利分开；尚未核实对应发布文件许可证"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2411.04872",
@@ -114,15 +120,21 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "Epoch 官网评测页提供了评测实现代码的链接，指向 GitHub Gist，标题为“Epoch AI implementation of FrontierMath”，由用户 tadamcz 发布，创建于 2025 年 3 月 5 日。Epoch 的 GitHub 组织页所示公开仓库中没有名为或描述为 FrontierMath 的仓库，且该页并未列出全部仓库。该 Gist 未标注许可证。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2411.04872",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/frontiermath",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/7b3a45d0d5d35f758bb6deb8000731bb",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未确认当前官方独立代码仓库"
+      ]
     },
     "dataset_url": {
       "value": "https://epoch.ai/frontiermath",
@@ -171,15 +183,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文称与来自十多个国家大学的 60 余位数学家合作。署名单位共 20 个，依次为：Epoch AI、King's College London、MIT、University of Siegen、ICMC, USP、UC Berkeley、Cornell University、Harvard University、University of Leicester、University of Bristol、University of North Carolina、Knox College at Charlotte、Masaryk University、独立作者、Rutgers University、ETH Zurich（SwissMAP 支持）、RWTH Aachen University、Iowa State University、CNRS - Université Paris-Saclay、James Madison University。论文另致谢 OpenAI 对基准创建的支持。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2411.04872",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2411.04872",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "仅确认论文署名机构，不将所有署名单位自动认定为正式合作方"
+      ]
     },
     "authors": {
       "value": [
@@ -390,15 +400,17 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官网评测页链接的实现代码是一个 GitHub Gist，包含 agent.py（评测循环，提供 python 与 submit_answer 两个工具）、scorer.py（在沙箱中运行 answer 与验证代码，并按退出码判定结果）、compose.yaml（禁用网络、内存上限 512 MB 的容器）、Dockerfile（Python 3.10 镜像）和固定版本的依赖清单，官网页面列出的允许库版本包括 sympy 1.13.3、numpy 2.1.3 和 scipy 1.15.2。脚本默认硬上限为 100000 token、强制提交阈值为 66000 token，与官网页面所述当前方法的 1000000 和 660000 token 不同。该 Gist 未标注许可证。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2411.04872",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/frontiermath",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/7b3a45d0d5d35f758bb6deb8000731bb",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "尚未定位并固定当前官方评测脚本；官方协议见来源"
+      ]
     },
     "comparability_warning": {
       "value": "v1与v2、Tiers1–3与Tier4、私有与公开样例、不同工具/token预算不可混排。",
@@ -416,11 +428,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07 （资料快照日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://epoch.ai/frontiermath",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2411.04872",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2411.04872",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -817,15 +837,26 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2411.04872",
-          "accessed": "2026-11-07"
+          "url": "https://epoch.ai/benchmarks/frontiermath",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/frontiermath",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://gist.github.com/tadamcz/7b3a45d0d5d35f758bb6deb8000731bb",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "未核实官方Issues入口"
+      "status": "未公开"
     },
     "official_social": {
       "value": "https://x.com/EpochAIResearch（机构账号，官网页脚链接；不是专门的FrontierMath账号）",
@@ -947,6 +978,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

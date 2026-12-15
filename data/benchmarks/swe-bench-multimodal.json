@@ -401,11 +401,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2410.03859",
-          "accessed": "2026-11-08"
+          "url": "https://www.swebench.com/multimodal.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/contact.html",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -875,26 +879,43 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官方社交与社区渠道包括 GitHub（https://github.com/swe-bench/SWE-bench）、YouTube（https://www.youtube.com/@SWE-bench）、Twitter（https://twitter.com/SWEbench）和 Slack 邀请链接（https://join.slack.com/t/swe-bench/shared_invite/zt-3rljl10bn-WED_gNRuFQu6YcILJMgeSw）。官网主页以图标形式列出这些渠道，联系页也列出了同样的链接；两页均未列出 Discord、LinkedIn 等其他账号。",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://www.swebench.com/multimodal.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/contact.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "accessed": "2026-11-07"
+          "url": "https://www.swebench.com/multimodal.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/contact.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multimodal",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2410.03859",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -998,6 +1019,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

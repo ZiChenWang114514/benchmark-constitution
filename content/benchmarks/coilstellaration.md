@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**官方主页**：待核实
+**官方主页**：论文、README 与数据卡均未给出单独的项目主页。开发方 Proxima Fusion 的企业官网为 https://www.proximafusion.com，其首页未链接本基准的项目页面。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.12689) [2](https://github.com/proximafusion/coilstellaration) [3](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [4](https://www.proximafusion.com) (访问 2026-12-15)
 
 **论文题名**：CoilStellaration: A Dataset and Benchmark for Engineering-Aware Stellarator Coilset Generation
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**协作机构**：待核实
+**协作机构**：论文与数据卡只列出 Proxima Fusion 为开发方和整理方，未另列协作机构。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (访问 2026-12-15)
 
 **作者**：Jan-Hendrik Ewers、Santiago A. Cadena、Nicolò Foppiani、Andrea Merlo（共4位作者）
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：数据卡称数据集由 Proxima Fusion 整理，代码仓库归属其 GitHub 组织 proximafusion。README 未列出个人维护者。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 **资助方**：Proxima Fusion 独立资助，并获德国联邦研究、技术与航天部（BMFTR）资助（项目号 13F1012A，联合项目 FUSKI）
 
@@ -94,21 +94,21 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 **质量控制**：筛除优化完全未达要求或指标计算失败的线圈组，共滤掉 21.8% 的 DESC 线圈组，其中 7.6% 为指标计算失败；由于 REGCOIL 线圈组几乎达不到金标准误差，后续分析只用 DESC 线圈组。
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**去污染**：待核实
+**去污染**：论文与数据卡未描述去污染流程。训练集与评测集按等离子体边界互斥划分，两者不共享任何边界。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**语言**：待核实
+**语言**：Hugging Face 数据卡的语言标签为英文（en），模态标签为表格与文本。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未给出难度等级。论文称所有基线远未饱和，在紧（tight）分层上所有架构的严格可行率均为 0%，场误差是主要失败模式。紧、中、松三档分层按参考线圈组平均场误差的三分位划分。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 **公开与隐藏划分**：训练与评测划分按等离子体边界互斥：每个边界有唯一哈希编号，按 95%/5% 划分。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：模型输入为等离子体边界与工程要求向量（d̃CC、d̃CP、κ̃max、ϵmax），论文未描述文本提示。模型需一次前向推理给出线圈组，推理时不做迭代优化。可变形状赛道另在输入后拼接 NFP 与 NC 的独热编码，模型输出线圈系数与电流。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：仓库 examples 目录提供 run_regcoil.py、run_desc.py、run_model_training.py、run_model_prediction.py 与 run_benchmark_scoring.py。其中 run_benchmark_scoring.py 只在评测划分的小子集上做本地快速检查。正式评测由 Hugging Face 上的评测 Space（proxima-fusion/coilstellaration-bench-evaluator）执行，正式分数以榜单 Space 为准。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://github.com/proximafusion/coilstellaration) [2](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：两个赛道（fixed_shape 与 variable_shape）各自独立评分。README 认为，只针对一个赛道训练的模型不太可能迁移到另一个赛道。本地评分脚本只是评测划分小子集上的快速检查，正式结果以 Hugging Face Space 为准。README 还提醒，只根据边界重建的平衡，其小半径和磁轴位置可能与原平衡不符。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/abs/2611.12689) [2](https://github.com/proximafusion/coilstellaration) [3](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [4](https://www.proximafusion.com) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-09 16:50:14 UTC。
 
@@ -176,13 +176,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**污染与争议**：待核实
+**污染与争议**：论文、数据卡与 README 均未记载数据污染或争议事件。论文列出的局限包括：仅含丝状线圈，工程约束种类有限，评测基于目标边界，未评估线圈产生的自由边界平衡。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.12689) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://github.com/proximafusion/coilstellaration) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**官方榜**：待核实
+**官方榜**：官方榜为 Hugging Face Space：https://huggingface.co/spaces/proxima-fusion/coilstellaration-bench，两个赛道分别排名。榜单先按满足全部目标的实例占比（严格可行率）排序，同分时按平均分排序。提交方式为公开的 Hugging Face 模型仓库，内含不超过 50 MiB 的 model.onnx 文件。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://huggingface.co/spaces/proxima-fusion/coilstellaration-bench) [3](https://github.com/proximafusion/coilstellaration) [4](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/Oursdesvosges/coilstellaration-phys-resnet-loopfree-universal) [2](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [3](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (访问 2026-12-15)
 
 **结果快照**：论文作者自测基线：最佳平均软可行性分数 0.13，最佳严格可行率 4.4%。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**官方社交账号**：待核实
+**官方社交账号**：本基准没有单独的社交账号。开发方 Proxima Fusion 官网列出的企业账号为 LinkedIn（https://www.linkedin.com/company/proximafusion）、YouTube（https://www.youtube.com/@proximafusion）和 Instagram（https://www.instagram.com/proximafusion），官网未将其标注为本基准专用。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://www.proximafusion.com) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：数据卡称数据集不含个人可识别信息。开发方 Proxima Fusion GmbH 的隐私政策页面为 https://www.proximafusion.com/legal/privacy-policy，适用于网站访客及客户、供应商、求职者等业务往来人员，未提及本数据集。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://huggingface.co/datasets/proxima-fusion/coilstellaration/raw/main/README.md) [2](https://www.proximafusion.com/legal/privacy-policy) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
 
-**其他文件**：待核实
+**其他文件**：仓库还包含 LICENSE 许可证文件（MIT）、leaderboard/HOSTING.md 榜单托管说明、README 提及的 CITATION.cff 引用文件，以及附带的模型检查点 mlp_DHmCARHZ4ay9rsMDPdjVCu3.json（覆盖 fixed_shape 赛道）。
 
-来源: [1](https://arxiv.org/abs/2611.12689) [2](https://arxiv.org/pdf/2611.12689) [3](https://github.com/proximafusion/coilstellaration) [4](https://huggingface.co/datasets/proxima-fusion/coilstellaration) (访问 2026-11-16)
+来源: [1](https://github.com/proximafusion/coilstellaration) [2](https://github.com/proximafusion/coilstellaration/tree/main/leaderboard) [3](https://raw.githubusercontent.com/proximafusion/coilstellaration/main/leaderboard/HOSTING.md) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-16：初次收录。
+2026-11-16：最近复核；2026-12-15：按官方发布页补全 19 个字段。

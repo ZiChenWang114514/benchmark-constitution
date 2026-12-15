@@ -350,22 +350,17 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "数据卡写明基准数据不应出现在训练语料中，并附有 canary 字符串（harbor-canary GUID）。数据卡称任务代码、参考解、校验器与环境镜像与仓库分开分发。数据卡未描述去污染流程或留出划分。",
       "sources": [
         {
-          "url": "https://aisle.science/",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "data_format": {
@@ -517,31 +512,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-10",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://aisle.science/",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://ai123.com/newshub/17728",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://feng.ifeng.com/c/8xupEkUBbFb",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://mittrchina.com/news/detail/17220",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -589,22 +568,17 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "待核实",
+      "value": "主页与榜单页没有勘误、争议或污染相关的说明。两页将部分模型标为“进行中”或“多模态不支持”，并写明后续将评测更多模型、增加实验任务。",
       "sources": [
         {
           "url": "https://aisle.science/",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://aisle.science/leaderboard.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "相关湿实验评测可对照本库已收录的BioBasicsBench：后者侧重日常湿实验原始数据判读与错误识别，AISLE侧重干湿闭环中的连续实验决策与物理反馈。",
@@ -656,22 +630,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "主页与榜单页只链接到项目自己的榜单、GitHub 仓库和 Discord，未列出第三方榜单或独立复测结果。",
       "sources": [
         {
           "url": "https://aisle.science/",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://aisle.science/leaderboard.html",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": "湿实验总分（完成全部维度者）：GPT 5.5为41.19，Qwen 3.6 Plus为32.52，Claude Sonnet 4.6为26.23，Gemini 3.1 Pro Preview为24.27，Kimi K2.6为21.24。GPT 5.5湿实验优化16.46、干实验优化90.74；GPT-6 Astra干实验优化96.53、干实验安全24.98。安全约束任务完整通过率0%。",
@@ -733,22 +702,17 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "主页页脚只有“© 2026 AISLE”版权声明和导航链接，未见隐私政策链接。Hugging Face 数据卡也没有个人信息或数据处理说明。",
       "sources": [
         {
           "url": "https://aisle.science/",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
-          "accessed": "2026-11-10"
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "original_files": {
@@ -845,6 +809,10 @@
       {
         "date": "2026-11-12",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

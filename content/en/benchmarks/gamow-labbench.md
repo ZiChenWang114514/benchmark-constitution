@@ -24,7 +24,7 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
@@ -66,7 +66,7 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Authors**：Ben Reilly; Leah Damon; Daniel McKinnon
+**Authors**：Ben Reilly；Leah Damon；Daniel McKinnon
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
@@ -160,9 +160,9 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
 **Latest data version**：v1; benchmarks page selected scorecard around 2026-10-08
 
@@ -176,9 +176,9 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The official pages include no formal contamination analysis, and the blog says the tasks come from internal lab records that the authors consider unlikely to be recalled from the open internet. The blog reports that a one-sentence hint raised GPT-6 Astra's score on five tasks where the core decision had failed, with one run for each hinted task. The benchmark page says that 52 of 182 tasks were finished on Opus after a safeguard refusal from Fable 5.2, and that these count as Fable 5.2's results. The benchmark page's scorecard lists 182 tasks across 13 configurations, while the blog describes 20 held-out tasks; the pages checked do not explain how the two relate, and the scores also differ between them.
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions.html) [3](https://gamowlabs.com/benchmarks) (accessed 2026-12-15)
 
 **Related benchmarks**：Easily confused with FutureHouse LAB-Bench (id lab-bench here) but different source and task type. Related peers include AISLE, LabRobotBench, and BioBasicsBench.
 
@@ -194,9 +194,9 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Third-party board**：Unverified
+**Third-party board**：The only third-party listing found is the Gamow Labs LabBench entry on the Stubbi aggregator, at https://stubbi.ai/people/gamow-labs. The entry describes the task as testing whether agents can pick the next experiment from real wet-lab records, and the page lists no scores or update dates. Stubbi says its content is compiled from public papers and project pages and is not created or endorsed by Gamow Labs.
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://stubbi.ai/people/gamow-labs) (accessed 2026-12-15)
 
 **Results snapshot**：Post: GPT-6 Astra 40.8% (median about 5 min/task), Claude Opus 5.5 40.5% (about 35 min), Grok 4.7 29.6%, Muse Spark 1.3 28.2%, Gemini 3.8 Flash 18.4%. Of 406 criteria, 182 were passed by no agent.
 
@@ -208,21 +208,21 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：The public email is daniel@gamowlabs.com. The site's general contact, partnership and work-inquiry links all point to this address, and privacy questions are sent here too.
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
 **Code discussion**：Unverified
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official X account is https://x.com/gamowlabs, which is linked from both the homepage and the benchmark page.
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/benchmarks) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：The privacy notice is at https://gamowlabs.com/privacy and took effect on October 21, 2026. It covers the public website gamowlabs.com and emails sent through its contact and careers links, and excludes separate research or clinical services. The site uses no cookies, analytics or advertising trackers, and its host Vercel receives technical data such as IP address, browser details and requested URL, and may keep request and security logs under its own policies. Questions about, corrections to, or deletion of personal information go to daniel@gamowlabs.com.
 
-Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
+Sources: [1](https://gamowlabs.com/privacy) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Other documents**：https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions; https://gamowlabs.com/assets/labbench-preprint.pdf; https://gamowlabs.com/benchmarks
+**Other documents**：https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions；https://gamowlabs.com/assets/labbench-preprint.pdf；https://gamowlabs.com/benchmarks
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 5 fields from the official release pages.

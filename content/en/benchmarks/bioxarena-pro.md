@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：The code repository and the Hugging Face dataset both sit under the mbzuai-ai4bio organization. The paper describes the benchmark as a versioned, living benchmark that keeps a public audit log and a private-label evaluation server. The official materials name no separate maintainer; the project page marks Duzhen Zhang and Le Song as corresponding authors.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [3](https://arxiv.org/html/2611.13994) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [5](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：The Hugging Face dataset card lists English as the language. The paper and the README do not state a natural language for the task descriptions. Inputs keep their original scientific formats, covering images, volumes, structures, expression matrices and graphs.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [2](https://arxiv.org/html/2611.13994) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper sets no difficulty levels or labels, and the homepage lists no difficulty labels either. Difficulty comes from construction, including whole biological units held out, multi-modal inputs and data volume. The paper selected tasks to be 'difficult' and uses 90 points as the near-saturation threshold; taking the best of the 22 configurations per task, 0 of the 64 tasks reach it. The project page says the Pro tasks are harder by construction than BioXArena, and that only 16% of tasks can be solved from a single train/test table, against 50% in BioXArena.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.13994) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) (accessed 2026-12-15)
 
 **Public and hidden split**：Public capsules contain training data, unlabelled test inputs, native assets and descriptions; test labels are private. 83% of tasks hold out whole groups (species, cohorts, donors, patients, cell lines, protein families), versus 66% in BioXArena.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The shared task prompt forbids agents from accessing private data, labels, answer files, graders and non-public material, and 62 of the 64 task descriptions state which external data and lookups are disallowed. A prompt ablation compares a forbid prompt, which bans pretrained weights and embeddings, with an encourage prompt, which recommends pretrained models and points to a local zoo of 99 models, with each task's own rules taking precedence. The README says every scaffold uses one prompt file, prompts/unified_prompt_v5.py, and tool-using CLIs add a short appendix that names the tool. Each task has a 7,200 second wall-clock limit on one NVIDIA A100 (80 GB) with 16 AMD EPYC 7713P cores and 96 GB RAM, network access is not blocked, and a Landlock sandbox makes the public directory read-only and the output directory writable.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：The official repository mbzuai-ai4bio/BioXArena-Pro is released under the MIT License and contains the evaluation harness, adapters for seven agent scaffolds, the shared prompt, the graders, the normalization and scoring code, and the leaderboard scripts. The README lists run scripts make_runs.py, run_agent.py, worker.sh and status.py, scoring scripts scoring/score_final.py, scoring/make_leaderboard.py and scoring/make_leaderboard_page.py, and a grade.py for each task under tasks/<domain>/<task>/. The paper says a Zenodo archive is planned for release after acceptance. Test labels stay private, and scores come from submitting predictions to the Codabench competition.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://arxiv.org/html/2611.13994) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：GPT and Claude backbones went through an institutional proxy, DeepSeek and Biomni with Gemini went through OpenRouter, other Gemini runs used a native-protocol gateway, and ten Gemini runs were rerun after failures. The Gemini runs used a gateway on separate hardware, and the homepage and README say their scores are comparable but their agent times are not. For MLEvolve with Opus 5.5, two tasks returned empty completions and their scores were taken from Opus 5, and the paper says that without these two tasks the mean is 51.3 rather than 52.7; Claude Code also declined two tasks flagged for biosafety, and its refusal fallback completed them with Opus 5. Most configurations ran once per task, and the top configuration's two repeat runs gave 54.5 ± 0.5 and 53.5 ± 0.3 (mean ± s.d.), with single tasks able to vary by more than 15 points between runs; the paper also says gaps among the top configurations are smaller than their bootstrap intervals.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.13994) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [3](https://arxiv.org/html/2611.13994) [4](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (accessed 2026-12-15)
 
 **Latest data version**：v5.1.2 (public capsule version stated in the paper's data availability section)
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [3](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) (accessed 2026-12-15)
 
 **Results snapshot**：Author-run, 22 configurations. Codex CLI with GPT-6 Astra is highest at 55.1 (95% CI 50.0 to 59.8; 54.5 averaged over three runs); Claude Code with Opus 5.5 and OpenCode with GPT-6 Astra or Opus 5.5 each score 53.2; the minimal scaffold with DeepSeek V4.1 Flash is last at 33.6. Reproduced published-method references average 48.6, and the agent is higher on 53 of 64 tasks.
 
@@ -216,13 +216,13 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The official materials list no social accounts for the project or the organization. The project page links to some authors' personal pages and to Leonard Song's LinkedIn profile, and shows no X account.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://mbzuai-ai4bio.github.io/BioXArena-Pro-ProjectPage/) [2](https://github.com/mbzuai-ai4bio/BioXArena-Pro) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：The official repository, the Hugging Face dataset card and the project homepage provide no separate privacy policy document. Section 3.3 of the paper says the study analyzed only previously published, de-identified data and involved no human participants, and that all 27 tasks with human-derived data use openly distributed, de-identified resources. Identifiers are replaced with opaque codes, free-text and date fields are removed, the authors made no attempt at re-identification or record linkage, and users must comply with each source's terms. The dataset card also asks users not to attempt re-identification, and the paper says tasks are removed or replaced at a data provider's request.
 
-Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
+Sources: [1](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [2](https://mbzuai-ai4bio.github.io/BioXArena-Pro/) [3](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) [4](https://arxiv.org/html/2611.13994) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 10 fields from the official release pages.

@@ -70,13 +70,13 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：发布方为 THUSI-Lab（清华空间智能实验室），是 Hugging Face 数据集的发布方，代码仓库也托管在 GitHub 的 THUSI-Lab 组织下。官方页面未单独列出个人维护者。
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/html/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30771) [2](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本，与 Hugging Face 数据集 THUSI-Lab/GameDojo 及模型 THUSI-Lab/GameDojo-4B 同期发布
 
@@ -180,9 +180,9 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30771) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.30771) [2](https://github.com/THUSI-Lab/GameDojo) [3](https://gamedojo-benchmark.github.io/) (访问 2026-12-15)
 
 **结果快照**：论文报告：中等难度、时间暂停时，GPT-6.1-Sol 的平均胜率与进度为4.6%与44.8%，实时下胜率为0.0、进度约2.7%。在计算机使用接口上，GameDojo-4B 经240小时轨迹监督微调后，时间暂停平均胜率从0.09%升至21.39%、进度从3.04%升至42.92%，胜率比 GPT-6.1-Sol 高0.83个百分点、进度低2.36个百分点；实时下该模型在简单、中等与困难档的进度分别为26.26%、8.18%与2.48%，为各档最高。动作格式通过率由微调前的8.94%至11.88%升至99.96%至99.98%。首领专用脚本在中等难度实时下胜率与进度为99.8%与100.0%。
 
@@ -212,17 +212,17 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**代码讨论**：待核实
+**代码讨论**：代码仓库 github.com/THUSI-Lab/GameDojo 设有 Issues 与 Pull requests 标签页。README 没有说明问题反馈或讨论的规则，也没有给出其他联系方式。
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://github.com/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://gamedojo-benchmark.github.io/) [2](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [3](https://github.com/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://github.com/THUSI-Lab/GameDojo) [2](https://gamedojo-benchmark.github.io/) [3](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ GameDojo 在20个独立重建的游戏环境中设置120场首领对战，并提
 
 来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
 
-**其他文件**：待核实
+**其他文件**：论文附录 A 至 C 含表 S1 至 S4，另有补充材料记录推理设置与输出限制。论文在 arXiv 上提供 PDF、HTML（实验版）与 TeX 源文件。Hugging Face 数据集仓库的 environments 目录含 LICENSE、THIRD_PARTY_NOTICES.md（第三方声明）与 README.md（环境安装说明）。数据集的 dataset 目录下，每条对战记录含 replay.json、report.json 与视频。
 
-来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/pdf/2611.30771) [3](https://gamedojo-benchmark.github.io/) [4](https://github.com/THUSI-Lab/GameDojo) [5](https://huggingface.co/datasets/THUSI-Lab/GameDojo) [6](https://huggingface.co/THUSI-Lab/GameDojo-4B) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.30771) [2](https://arxiv.org/html/2611.30771) [3](https://github.com/THUSI-Lab/GameDojo) [4](https://huggingface.co/datasets/THUSI-Lab/GameDojo) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 9 个字段。

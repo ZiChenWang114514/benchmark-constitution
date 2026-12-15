@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Paper version**：arXiv:2611.11794v1 (2026-11-09)
+**Paper version**：arXiv:2611.11794v1（2026-11-09）
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/html/2611.11794v1) [2](https://huggingface.co/datasets?search=cheminsight) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 **Paper title**：ChemInsight: A Comprehensive Benchmark for Evaluating and Diagnosing Chemistry Understanding and Reasoning in Large Language Models
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -132,9 +132,9 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/html/2611.11794v1) [2](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (accessed 2026-12-15)
 
 **Comparability note**：LLM-judge grading of open-ended answers is uncertain, and correct reasoning that departs from the reference may be misgraded; scope and depth use different normalizers, and their sum is not capped at 100
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 ## Current status
 
-**Checked on**：2026-11-12
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) [3](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1: 203 benchmark-set questions and 50 diagnosis-set questions
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/html/2611.11794v1) [2](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) [3](https://huggingface.co/datasets?search=cheminsight) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 **Results snapshot**：Paper Table 1 (mean of eight runs): Gemini 3 Pro scope 0.278, depth 0.107; GPT-5 scope 0.215, depth 0.069; Gemini 2.5 Pro scope 0.212, depth 0.059; DeepSeek-V3.2-Speciale scope 0.208, depth 0.067; DeepSeek-V3.2 scope 0.181, depth 0.047; DeepSeek-V3.1 (non-thinking) scope 0.116, depth 0.024; human experts scope 36.3%
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://github.com/search?q=ChemInsight+2611.11794&type=repositories) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the arXiv page offers an experimental HTML version (https://arxiv.org/html/2611.11794v1), the TeX source (https://arxiv.org/src/2611.11794) and a DOI link (https://doi.org/10.48550/arXiv.2611.11794). The appendix cites two example file names, examples/essence.txt and examples/ordinary.txt, but the paper gives no download address for either file.
 
-Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
+Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/html/2611.11794v1) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-12: Initial filing.
+2026-11-12: Latest review; 2026-12-15: Filled 14 fields from the official release pages.

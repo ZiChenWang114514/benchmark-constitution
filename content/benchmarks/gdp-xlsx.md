@@ -62,9 +62,9 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://surgehq.ai/benchmarks/gdp-xlsx) (访问 2026-12-15)
 
 **作者**：Suhaas Garre、Sushant Mehta、Edwin Chen（共3位作者）
 
@@ -74,9 +74,9 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -124,13 +124,13 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：数据卡的语言标签为英语。论文未明确说明任务的自然语言，正文示例请求为英文（图 1）。评测工具仓库要求 Python 3.12 或更高版本。
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/surgeai/GDP.xlsx) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未设定难度等级或分层。难度通过任务要求来刻画：论文将任务对阅读者的要求分为八类，大多数任务组合多类要求，平均约三类。每项任务有 3 至 30 条准则，平均约 11 条。最高配置的严格 pass@1 为 38.3%，中位数为 19.3%，论文称基准仍留有较大空间。
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17766) [2](https://arxiv.org/abs/2611.17766) (访问 2026-12-15)
 
 **公开与隐藏划分**：公开 3 项任务，其余 67 项留出。论文中的统计与分数覆盖全部 70 项；公开任务与留出任务使用相同格式和评委说明。
 
@@ -160,9 +160,9 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/html/2611.17766) [3](https://github.com/surge-ai/gdp-xlsx) [4](https://surgehq.ai/benchmarks/gdp-xlsx) (访问 2026-12-15)
 
 **最新数据版本**：公开任务发布于 Hugging Face 数据集 surgeai/GDP.xlsx，采用 Harbor 格式；2026-11-19 访问时数据卡标注 license 为 apache-2.0。
 
@@ -180,9 +180,9 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：论文、数据卡和官方页面均未列出由 GDP.xlsx 派生的衍生基准，数据卡的相关数据集一栏为空。论文第 2 节列出同一团队的 GDP.pdf、Chartography、HANDBOOK.md 和 DAYJOB，称其为同系列工作，并非本基准的衍生版本。数据卡要求其任务、文件、准则及衍生内容不得用于训练、微调或检查点选择。
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17766) [2](https://huggingface.co/datasets/surgeai/GDP.xlsx) [3](https://surgehq.ai/benchmarks/gdp-xlsx) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://surgehq.ai/benchmarks/gdp-xlsx) [2](https://arxiv.org/html/2611.17766) [3](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，评测截至 2026 年 9 月的 20 种模型配置（来自 12 家开发者），每项任务五次尝试。Gemini 4 Argon 最高，严格 pass@1 为 38.3%（任务抽样标准误至多 5.8 个百分点），随后为 Claude Opus 5.5（30.3%）和 Claude Sonnet 5.5（29.1%）；其余配置均不超过 25%，中位数为 19.3%。Gemini 4 Argon 比 Gemini 3.1 Pro 高 28 个百分点。完整榜单见 https://surgehq.ai/benchmarks/gdp-xlsx ，启动榜日期为 2026-09-30。
 
@@ -216,13 +216,13 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：官方主页页脚链接到 Surge AI 公司的 X 账号（https://x.com/HelloSurgeAI）和 LinkedIn 公司页（https://www.linkedin.com/company/surge-ai/）。页面未列出本基准单独的社交账号，也没有 YouTube 等其他账号。
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://surgehq.ai/benchmarks/gdp-xlsx) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：官方主页页脚的“Privacy Policy”链接指向 https://app.surgehq.ai/surge-privacy-policy。这是 Surge AI 公司层面的隐私政策，页面未列出仅针对本基准的政策。
 
-来源: [1](https://arxiv.org/abs/2611.17766) [2](https://arxiv.org/pdf/2611.17766) [3](https://surgehq.ai/benchmarks/gdp-xlsx) [4](https://github.com/surge-ai/gdp-xlsx) [5](https://huggingface.co/datasets/surgeai/GDP.xlsx) (访问 2026-11-19)
+来源: [1](https://surgehq.ai/benchmarks/gdp-xlsx) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@ GDP.xlsx 用 70 项由专业人士撰写的工作请求评测智能体能否在�
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 8 个字段。

@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://gradient-dynamics.com) (accessed 2026-12-15)
 
 **Authors**：James Sadler, Rotimi Alabi, Kotub Uddin (3 authors; corresponding author James Sadler)
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：The dataset belongs to the Gradient Dynamics organization (Hugging Face namespace GradientDynamics). The dataset card lists that organization as author in the citation and names no individual maintainer. The organization page lists one team member, James Sadler.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/GradientDynamics) (accessed 2026-12-15)
 
 **Funders**：The dataset documentation in the paper states that EJBench was created and funded by Gradient Dynamics
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper gives no author biographies. James Sadler and Rotimi Alabi are affiliated with Gradient Dynamics in London, and Kotub Uddin with AESC in London. Section 3 says the ground-truth data came from the company's own design and simulation software.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://arxiv.org/html/2611.21707) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Generation gates require each task to be solvable by a reference method that uses only the prompt, to defeat quick shortcuts, and to stay balanced across outcomes and task families, and evidence tasks are checked at generation. A simulation must converge and pass mass, flow-rate and energy-balance checks, and runs that fail are excluded rather than repaired. An independent OpenFOAM comparison covers 25 cases, and no error exceeds its task tolerance, while shortcut audits use measured best-constant and random baselines. Splits are made by geometry, and a private set detects contamination. The paper does not mention review of questions by human experts.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) (accessed 2026-12-15)
 
 **Quality control**：A run becomes an answer only if it converges and passes mass, flow-rate and energy-balance checks. Test designs were unpublished before this release. The scored-task list and its SHA-256 hash ship with the release. Official scores include a 95% percentile bootstrap interval from 1,000 resamples.
 
@@ -128,9 +128,9 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper reports that the ten frontier models' macro scores range from 0.36 to 0.71, with GPT-6 Astra highest at 0.710, and that no model is close to the ceiling. Of the 228 scored tasks, 24 are solved by none of the ten models, and 21 are solved by all of them. Envelope tasks are the easiest family for every model. The dataset card says the difficulty field is not set in v0.1.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-12-15)
 
 **Public and hidden split**：The test split is the official frozen benchmark. Train and validation are for fine-tuning and come from designs outside the evaluation splits. A score over all 272 test tasks is not the official benchmark score.
 
@@ -146,23 +146,23 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The system prompt begins with “You are an experienced thermal engineer.” (Appendix B). Single-turn tasks ask for a JSON object with specified fields, and the harness parses the last JSON object in the reply. Evidence tasks run a multi-turn loop with one JSON tool call per reply: get_run_result reveals stored runs up to three times, submit ends the answer, and at most eight turns are allowed. API models answer each task once at high reasoning effort, with a reply limit of 128,000 tokens (131,072 for DeepSeek V4.1 Flash and Muse Spark 1.3). Qwen3.5-9B is self-hosted with thinking on, temperature 0.6, top-p 0.95, top-k 20 and a 65,536-token limit, answers each task four times, and scores replies cut off at the limit as 0.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-12-15)
 
 **Official scripts**：https://huggingface.co/datasets/GradientDynamics/EJBench (release includes eval/ and leaderboard/)
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Comparability note**：Unverified
+**Comparability note**：Each run records its reasoning effort, whether thinking was on, and the task-set hash, so scores on different task sets are never mixed. The leaderboard uses a fixed set of 228 scored tasks, and a score over all 272 tasks is not the benchmark score; an entry must answer every scored task with the released harness and report its settings. Reasoning effort means different things for different providers, and the 95% intervals cover task choice rather than run-to-run variation. Train and validation use easier formats and are not comparable to test, and the Qwen rows are means of four runs.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://gradient-dynamics.com) (accessed 2026-12-15)
 
 **Latest data version**：v0.1 (test frozen; train and validation may be rebuilt)
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper calls v0.1 the first suite of the benchmark. The train and validation splits may be rebuilt as more simulations finish, and the dataset also provides a combined train_val.csv file for fine-tuning. The Qwen3.5-9B model post-trained with LoRA and reinforcement learning on the training split is a model, not a benchmark. A private held-out set built the same way is not released, and any new test draws would be published as new versions.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 ## Contact
 
-**Public email**：james.sadler@gradient-dynamics.com, rotimi.alabi@gradient-dynamics.com, kotub.uddin@envision-energy.com
+**Public email**：james.sadler@gradient-dynamics.com、rotimi.alabi@gradient-dynamics.com、kotub.uddin@envision-energy.com
 
 Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
 
-**Code discussion**：Unverified
+**Code discussion**：The dataset card links no GitHub repository or issue tracker, and the evaluation code ships in the dataset repository. Discussion takes place on the Discussions tab of the Hugging Face dataset page, which currently shows only a generic welcome placeholder with no EJBench threads.
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/datasets/GradientDynamics/EJBench/discussions) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) [3](https://huggingface.co/GradientDynamics) [4](https://gradient-dynamics.com) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datasets/GradientDynamics/EJBench) (accessed 2026-11-19)
+Sources: [1](https://huggingface.co/datasets/GradientDynamics/EJBench) [2](https://huggingface.co/GradientDynamics) [3](https://gradient-dynamics.com) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.21707) [2](https://huggingface.co/datase
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

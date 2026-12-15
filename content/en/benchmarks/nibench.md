@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 **Paper title**：NIBench: benchmarking autonomous AI agents for execution, skill evolution and scientific judgment in neuroimaging
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Partners**：Unverified
+**Partners**：Among the authors, the tenth, Junhan Zhao, is affiliated with the Department of Pediatrics at the University of Chicago, the Department of Biomedical Informatics at Harvard Medical School, and the Comprehensive Cancer Center at UChicago Medicine. The acknowledgements thank the contributors of the IXI dataset, the OpenNeuro datasets ds000114 and ds002898, and the UPENN-GBM collection, which was accessed through the National Cancer Institute Imaging Data Commons.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15831) [2](https://arxiv.org/html/2611.15831v1) (accessed 2026-12-15)
 
 **Authors**：Lujia Zhong, Yihao Xia, Jianwei Zhang, Shuo Huang, Xinyu Nie, Mingyang Xia, Zhiwei Deng, Jiaxin Yue, Xinkai Wang, Junhan Zhao, Yonggang Shi (11 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 **Funders**：US National Institutes of Health; the acknowledgements list grants R01EB022744, R01AG077578, R01AG064584, S10OD032285, U19AG078109 and P30AG066530. Evaluation data come from the Alzheimer's Disease Neuroimaging Initiative (ADNI) database
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Author background**：Unverified
+**Author background**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Reference outputs for the workflow tasks are generated from recorded commands in fixed software environments, then checked against the graders and regenerated before the suite is frozen. Operations without reproducible references were removed or given tolerances. Experts reviewed the numerical results of a reference analysis, including sensitivity analyses, and labelled each scientific claim as supported, contradicted or undetermined with a justification that cites those numbers; the paper does not name the experts.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15831) [2](https://arxiv.org/html/2611.15831v1) (accessed 2026-12-15)
 
 **Quality control**：Each workflow task is evaluated with and without an analysis protocol. Inputs are checked for image and diffusion-gradient problems and for answer leakage.
 
@@ -124,13 +124,13 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Languages**：Unverified
+**Languages**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper gives no overall difficulty rating or difficulty score. The paper analyzes tasks in four tiers, atomic, pipeline, group and adversarial, and the number of tasks is given in the size field. The paper cautions that group analysis refers to a different analytical scope, not a uniform rise in computational difficulty.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 **Public and hidden split**：Skill evolution distils skills from trajectories on 28 tasks and evaluates them on those tasks and on 28 held-out tasks, plus cross-model transfer.
 
@@ -146,27 +146,27 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Prompt settings**：Unverified
+**Prompt settings**：The paper uses two conditions: when an analysis plan is supplied, agents receive procedural instructions that specify the tools, processing steps and parameter settings; when no plan is supplied, the objective, inputs and outputs stay the same and agents fall back on standard tool defaults for unspecified choices. Agents read a skill catalogue first and then choose which skills to open, and an ablation without the catalogue still provides the tools. Agents are instructed not to access the network. The paper does not include the prompt text.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15831) [2](https://arxiv.org/html/2611.15831v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Comparability note**：Unverified
+**Comparability note**：The paper notes that all models were evaluated inside one shared agent framework, so their performance may change under other configurations. The workflow suite relies on fixed reference outputs, which can mark down scientifically defensible alternatives. Most comparisons come from a single run per condition. The scientific judgment part assesses only two models, its claims from three studies all come from one heavily studied cohort, and the reference conclusions rest on expert assessment.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/html/2611.15831) [2](https://arxiv.org/html/2611.15831v1) (accessed 2026-12-15)
 
 ## Current status
 
-**Checked on**：2026-11-16
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-11 18:44:56 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run, 19 models (11 closed-weight, 8 open-weight). Claude Opus 5.5 is highest in both conditions: 0.994 with the protocol and 0.949 without. With the protocol, closed-weight models range 0.935 to 0.994 and open-weight 0.497 to 0.845; without it, 0.810 to 0.949 and 0.125 to 0.658. Best open-weight scores: qwen3.5:122b-a10b (0.845, protocol given) and qwen3.5:27b (0.658, protocol withheld).
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/html/2611.15831) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
 
-**Other documents**：Unverified
+**Other documents**：Besides the PDF, the abstract page lists an HTML version at https://arxiv.org/html/2611.15831v1 and the TeX source at https://arxiv.org/src/2611.15831. The abstract page gives the DOI as https://doi.org/10.48550/arXiv.2611.15831 and lists no supplementary material or data files.
 
-Sources: [1](https://arxiv.org/abs/2611.15831) [2](https://arxiv.org/pdf/2611.15831) (accessed 2026-11-16)
+Sources: [1](https://arxiv.org/abs/2611.15831) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-16: Initial filing.
+2026-11-16: Latest review; 2026-12-15: Filled 20 fields from the official release pages.

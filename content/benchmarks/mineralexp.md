@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-12-15)
 
 **作者**：Bing Wang、Mingyang Wang、Yuanhang Mi、Yue Xu、Kaibo Su、Li'ang Xiao、Chunguo Wu、Changchun Li、Ximing Li、Kun-Feng Qiu、Bo Yang（共11位作者；Bing Wang 与 Mingyang Wang 为共同第一作者；通讯作者为 Changchun Li 与 Ximing Li）
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：仓库维护者为 GitHub 用户 wangbing1416。README 未给出联系邮箱等其他联系方式，只显示一个仓库报告链接。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://github.com/wangbing1416/MineralExp) (访问 2026-12-15)
 
 **资助方**：新一代人工智能国家科技重大专项 2026ZD0126104
 
@@ -94,13 +94,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文称，案例由已发表的矿床文献构建，并由经济地质学与地球化学领域的专家审阅。论文未说明参与的专家或标注人员人数。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：大语言模型先起草结构化记录，再由人工核对，并经自动化模式校验检查完整性、标签一致性和来源可追溯性。领域专家独立审阅候选案例、重建输入并核对方案与任务的映射，维护者于 2026-10-27 确认数据集已经专家审阅。仓库未提供签署的审核报告，也未提供标注者一致性统计。仓库记录显示，G19-0161 的 O05 经专家反馈后由 S1 改为 M1；共排除 76 个案例（54 个输入不完整，22 个超出范围）；抽取的 1,928 条方案中 1,572 条保留为参考方案；完整的 353 篇文献存档仅保存在本地。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json) (访问 2026-12-15)
 
 **质量控制**：参考标注经专家审核并需有源文献支持。项目页写明公开浏览器展示参考标注供检查，而评测请求只提供三个输入字段、共享分类体系和输出说明，不含出版元数据或参考答案。
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文称，当前智能体普遍“高召回、低精确率”，过度提出实验是主要失败模式。总体召回为 70.76% 至 91.56%，但最高总体 F1 仅为 63.84%；DeepSeek-V4.1-Flash 平均每个案例预测近 10 个实验，精确率约为 32%。保存过程（46 个案例）对过度提出实验的模型较难，宏平均 F1 始终低于微平均 F1。严格覆盖率为 22.65% 至 36.83%，部分覆盖率为 83.59% 至 93.51%。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.17931) [2](https://arxiv.org/html/2611.17931) (访问 2026-12-15)
 
 **公开与隐藏划分**：数据与代码在 GitHub 发布，项目页提供案例浏览器和 JSONL 下载入口。论文未另述隐藏测试划分。
 
@@ -146,27 +146,27 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：智能体输入为假说、初始信息和可用条件，不含源文献元数据与标准标签。共享指令要求为 19 个类别各给出一条判断，选中的类别至少给出一个实验，每个实验包含 name、design、why_needed、expected_evidence、supports_hypothesis_if、weakens_hypothesis_if 和 limitations 七个字段，并避免默认选中全部类别。各框架保留其原生执行机制，并遵循统一的输出格式。Biomni 的采样温度为 0.7，补全预算为 8,192 至 32,768 个 token；ChemToolAgent 每个案例最多迭代 40 轮，格式校验失败时最多重试两次。论文未给出 OpenCode、OpenHands 及其他模型的温度与轮数。GPT 模型的推理设置为 reasoning_effort=medium，DeepSeek、Claude 与 Qwen3.8-27B 启用思考模式，其他模型的最大补全预算为 65,536 个 token。评判模型为 gpt-6-luna，reasoning_effort=medium，最大补全 12,000 个 token；覆盖评判不知道候选方案来自哪个模型，并按 1、0.5、0 三档评分。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-12-15)
 
 **官方评测脚本**：https://github.com/wangbing1416/MineralExp
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：评判模型 gpt-6-luna 同时也是被评测的七个模型之一，尽管覆盖评判不知道候选方案来自哪个模型。各框架的温度、token 预算与迭代轮数并不一致；Table 4 只覆盖两个模型与四个框架，Figure 3 只覆盖四个模型且仅在 OpenCode 上运行。固定标签宏 F1 包含无正例的 S4，因此完美预测的总体得分为 18/19；官方另报告仅计入有正例标签的宏平均，二者不应混用。仓库中唯一保存的 gpt-6.1-sol 运行示例只有一个案例（G19-0002），不是全量分数，也不是排行榜成绩。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) [3](https://wangbing1416.github.io/projects/mineralexp) [4](https://github.com/wangbing1416/MineralExp) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：仓库 data/summary.json 记录的发布版本为 0.2.0，状态为“未上传的 GitHub 提交候选版”，可评测样本为 277 个（此前为 276 个），新增纳入的案例编号为 G19-0161。仓库目前只有一次提交（2026-11-02，提交信息为“Add files via upload”），未列出 Releases 或标签；论文在 arXiv 仅有 v1。
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://raw.githubusercontent.com/wangbing1416/MineralExp/main/data/summary.json) [2](https://github.com/wangbing1416/MineralExp/commits/main) [3](https://arxiv.org/abs/2611.17931) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，首次提交日期为 2026-11-13。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://github.com/wangbing1416/MineralExp) [2](https://wangbing1416.github.io/projects/mineralexp) [3](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://github.com/wangbing1416/MineralExp) [2](https://wangbing1416.github.io/projects/mineralexp) [3](https://github.com/wangbing1416/MineralExp/blob/main/docs/EVALUATION.md) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，四个开源框架乘以七个模型。最高总体 F1 为 63.84%，由 GPT-6.1 Sol 搭配 OpenCode 取得；Claude Sonnet 5.5 在 OpenCode 上为 60.42%。这两类旗舰推理模型在全部四个框架上的 F1 都更高，例如在另一框架上分别为 60.73% 与 60.51%。总体召回范围为 70.76% 至 91.56%。
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://wangbing1416.github.io/projects/mineralexp) [2](https://github.com/wangbing1416/MineralExp) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-11-19)
+来源: [1](https://wangbing1416.github.io/projects/mineralexp) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 13 个字段。

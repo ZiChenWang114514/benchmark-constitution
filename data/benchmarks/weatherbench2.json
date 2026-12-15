@@ -286,27 +286,29 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "官方谷歌研究院博客的致谢部分感谢 John Anderson 赞助 WeatherBench 2，博文中未列出资助机构或基金编号。arXiv 摘要页、论文 HTML 正文、README 和 FAQ 中未见其他资助声明。",
       "sources": [
         {
+          "url": "https://research.google/blog/weatherbench-2-a-benchmark-for-the-next-generation-of-data-driven-weather-models/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2308.15560",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2308.15560",
-          "accessed": "2026-11-08"
+          "url": "https://ar5iv.labs.arxiv.org/html/2308.15560",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://sites.research.google/weatherbench/",
-          "accessed": "2026-11-08"
+          "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://weatherbench2.readthedocs.io/en/latest/",
-          "accessed": "2026-11-07"
+          "url": "https://sites.research.google/gr/weatherbench/faq/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     }
   },
   "design_goals": {
@@ -593,15 +595,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
+          "url": "https://research.google/blog/weatherbench-2-a-benchmark-for-the-next-generation-of-data-driven-weather-models/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2308.15560",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://ar5iv.labs.arxiv.org/html/2308.15560",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/README.md",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sites.research.google/gr/weatherbench/faq/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -704,27 +718,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "BenchmarkList 聚合站的 WeatherBench 2 页面（benchmarklist.com/benchmarks/weatherbench_2/）为第三方榜，2026年5月27日采样，条目标注为“导入”，数据链接指向谷歌研究站点，共收录 24 个模型，指标为 850 hPa 温度全球 RMSE 的第 5 天与第 10 天。另有 SOTA2 Research 的 WeatherBench 2 页面（www.sota2.com/research/sota/global-weather-forecasting-on-weatherbench-2），按每步耗时排序，页面未说明数据来源。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.15560",
-          "accessed": "2026-11-08"
+          "url": "https://benchmarklist.com/benchmarks/weatherbench_2/",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2308.15560",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://sites.research.google/weatherbench/",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://weatherbench2.readthedocs.io/en/latest/",
-          "accessed": "2026-11-07"
+          "url": "https://www.sota2.com/research/sota/global-weather-forecasting-on-weatherbench-2",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -3869,27 +3873,26 @@
       "note": "官方公开仓库的问题反馈入口；未发送消息。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2308.15560",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2308.15560",
-          "accessed": "2026-11-08"
-        },
-        {
           "url": "https://sites.research.google/weatherbench/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://weatherbench2.readthedocs.io/en/latest/",
-          "accessed": "2026-11-07"
+          "url": "https://research.google/blog/weatherbench-2-a-benchmark-for-the-next-generation-of-data-driven-weather-models/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.15560",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -3944,11 +3947,27 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文外，官方文件包括数据指南（weatherbench2.readthedocs.io 的 data-guide 页）、快速上手评测页（evaluation 页）、模型提交指南（submit 页）、常见问题页（FAQ），以及谷歌研究院发布博客和 GitHub README。README 同时指向后继评测代码 WeatherBench-X，博客还列出了 2020 年的原版 WeatherBench 论文。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://weatherbench2.readthedocs.io/en/latest/data-guide.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://weatherbench2.readthedocs.io/en/latest/submit.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sites.research.google/gr/weatherbench/faq/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://research.google/blog/weatherbench-2-a-benchmark-for-the-next-generation-of-data-driven-weather-models/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -3975,6 +3994,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

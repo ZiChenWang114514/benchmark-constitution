@@ -40,15 +40,18 @@
       "note": "三处“v1.1”分属不同实现，彼此不可比。"
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2026-05-06（Harvey 官方博客）",
@@ -91,15 +94,18 @@
       ]
     },
     "paper_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "官方以博客发布，未见独立论文。"
+      "status": "未公开"
     },
     "code_url": {
       "value": "https://github.com/harveyai/harvey-labs",
@@ -130,15 +136,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -183,15 +192,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/hlab",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -264,15 +284,21 @@
       ]
     },
     "decontamination": {
-      "value": "待核实",
+      "value": "官方博客、仓库 README 与评分文档均未说明去污染或污染检查。Vals 页面仅写明其与 Harvey 使用相同的生成与评分协议，运行环境禁用互联网访问，页面未就此说明去污染。",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harveyai/harvey-labs/HEAD/docs/eval-strategies.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/hlab",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "data_format": {
@@ -323,15 +349,26 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/hlab",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "difficulty": {
       "value": "长程专业法律交付物；all-pass要求一位裁判判定全部标准通过，不能用criteria pass rate代替任务解决率。AA另加实质性幻觉门控。",
@@ -433,11 +470,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（指定采集日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/harveyai/harvey-labs/HEAD/README.md",
-          "accessed": "2026-11-07"
+          "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -486,26 +527,32 @@
       "note": "近期热门证据取自候选研究与重开页面；A级：多家前沿实验室或评测机构独立采用。"
     },
     "paper_revision_history": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harveyai/harvey-labs/HEAD/docs/eval-strategies.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "公开任务可用于研究和训练，不能视为无污染。当前开源评分受harness、SDK及DOCX修订解析变更影响；11月5日以前/以后的修订文档任务结果应分版。AA/Vals private hold-out与公开全集不是同一数据范围。",
@@ -529,15 +576,21 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "Harvey 官方博客未描述衍生基准。第三方实现包括：Artificial Analysis 的 LAB-AA，页面称其为 Harvey LAB 的实现，使用 Harvey 的 120 个私有任务，并与 Harvey 合作加入幻觉检查；Vals AI 的 HLAB-Vals-1.1，页面称其沿用 Harvey 的生成与评分协议，结果取自 held-out 测试集。",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/harvey-lab-aa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/hlab",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "leaderboard": {
@@ -709,15 +762,18 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "github_issues": {
       "value": "https://github.com/harveyai/harvey-labs/issues",
@@ -729,39 +785,46 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Harvey 公司在官方博客页脚列出的社交账号：X（https://x.com/harvey）、LinkedIn（https://www.linkedin.com/company/harvey-ai/）、YouTube（https://www.youtube.com/@harvey-ai）、Instagram（https://www.instagram.com/askharvey/）。仓库 README 未列社交账号。",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Harvey 官网的通用隐私政策，页面标题为 Privacy Policy，标注最后更新于 2026 年 7 月 13 日，适用主体为 Harvey AI Corporation 及其关联方。",
       "sources": [
         {
+          "url": "https://www.harvey.ai/legal/privacy-policy",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/harveyai/harvey-labs",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -847,6 +910,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 13 个字段"
       }
     ],
     "sources": [

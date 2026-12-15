@@ -16,7 +16,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2608.02595v1 (2026-08-03)
+**Paper version**：arXiv:2608.02595v1（2026-08-03）
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Section**：Chemistry
+**Section**：化学
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -32,19 +32,19 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**License**：Pending verification
+**License**：The official blog, the benchmark results page and the arXiv abstract page do not state a license for the benchmark or its data. The arXiv abstract page lists the arXiv non-exclusive distribution license 1.0, which applies to the paper itself. The official GitHub organization and the Hugging Face user page currently show no public repositories or datasets.
 
-Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.02595) [2](https://www.onepot.ai/blog/onepot-bench-0) [3](https://www.onepot.ai/benchmarks) [4](https://github.com/onepot-ai) [5](https://huggingface.co/onepot) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2608.02595
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Code**：Not public
+**Code**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Dataset**：Not public
+**Dataset**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -74,7 +74,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：Unverified
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -98,7 +98,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Review process**：Pending verification
+**Review process**：Unverified
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -160,9 +160,9 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.02595) [2](https://www.onepot.ai/blog/onepot-bench-0) [3](https://www.onepot.ai/benchmarks) [4](https://github.com/onepot-ai) [5](https://huggingface.co/onepot) (accessed 2026-12-15)
 
 **Latest data version**：onepot-Bench 0 (arXiv:2608.02595v1; blog 2026-08-04).
 
@@ -194,7 +194,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -212,15 +212,15 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Code discussion**：Not public
+**Code discussion**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
@@ -238,14 +238,14 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Other documents**：https://www.onepot.ai/blog/onepot-bench-0; https://arxiv.org/abs/2608.02595
+**Other documents**：https://www.onepot.ai/blog/onepot-bench-0；https://arxiv.org/abs/2608.02595
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 1 fields from the official release pages.

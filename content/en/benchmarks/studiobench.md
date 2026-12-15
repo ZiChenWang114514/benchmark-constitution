@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.28902v1 (2026-11-21)
+**Paper version**：arXiv:2611.28902v1（2026-11-21）
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
@@ -44,9 +44,9 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Dataset**：Unverified
+**Dataset**：The dataset is hosted on Hugging Face at https://huggingface.co/datasets/OpenRaiser/StudioBench under the OpenRaiser namespace. The dataset card shows one default subset with one test split of 160 rows and lists the license as cc-by-4.0. The GitHub README gives an hf download command with --include tasks_sample160/* and a load_dataset call that reads the test split. The README also states that the repository contains only the generator and the schema, not the production data.
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://huggingface.co/datasets/OpenRaiser/StudioBench) (accessed 2026-12-15)
 
 **Homepage**：https://openraiser.github.io/StudioBench/
 
@@ -70,13 +70,13 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [3](https://openraiser.github.io/StudioBench/) [4](https://arxiv.org/abs/2611.28902) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench) [3](https://openraiser.github.io/StudioBench/) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://huggingface.co/datasets/OpenRaiser/StudioBench) (accessed 2026-12-15)
 
 **Latest data version**：The version described in paper v1
 
@@ -176,13 +176,13 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Contamination and disputes**：Unverified
+**Contamination and disputes**：The paper text read so far, the GitHub README, the contributing guide, and the project page record no data contamination or public dispute. The paper says the tasks are rewritten from public AIGC videos and that each task's source video is blocked from search during evaluation. The README calls this an early public release whose packaging and documentation are still being cleaned up. The project page states it is an anonymous manuscript under review with the author list, affiliations, and release links pending, which does not match the author list on the arXiv page.
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench) [3](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [4](https://openraiser.github.io/StudioBench/) [5](https://arxiv.org/abs/2611.28902) (accessed 2026-12-15)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：At the time of reading, the GitHub repository shows 0 forks, and the README lists no derivative projects. The project page does not list derivative benchmarks either.
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://openraiser.github.io/StudioBench/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://openraiser.github.io/StudioBench/leaderboard/) [2](https://openraiser.github.io/StudioBench/) [3](https://arxiv.org/abs/2611.28902) (accessed 2026-12-15)
 
 **Results snapshot**：Reported in the paper: Claude Opus 5.5 scores 92.2 and Gemini 4 Argon 92.0, without a significant difference, followed by GPT-6 Astra at 88.8, DeepSeek V4.1 Flash at 88.3, Doubao Seed 2.1 Pro at 86.9, Qwen3.8 Max at 83.9, and MiMo v2.6 Pro at 63.4, which trails because it delivers only 75% of its tasks. The mean film satisfies 98.1% of requirement items, and 81% of films satisfy every checklist item. The largest inter-model gap is in clarity and composition, followed by body and object structure, motion, background audio, cross-shot consistency and lip sync.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28902v2) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) [3](https://openraiser.github.io/StudioBench/) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：The README and the contributing guide ask contributors to open a GitHub issue in the repository before a large change. The README also asks contributors to run pytest and ./sb selftest --mock before sending a pull request.
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://openraiser.github.io/StudioBench/) [2](https://arxiv.org/abs/2611.28902) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://github.com/openraiser/StudioBench) [2](https://openraiser.github.io/StudioBench/) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Other documents**：Unverified
+**Other documents**：Besides the paper PDF, the official files include the arXiv HTML version and the TeX source at https://arxiv.org/src/2611.28902. The GitHub repository also has CONTRIBUTING.md and docs/protocol.md, which the README links to. The contributing guide also refers to docs/tool-contract.md.
 
-Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://github.com/openraiser/StudioBench) [3](https://github.com/openraiser/StudioBench/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 11 fields from the official release pages.

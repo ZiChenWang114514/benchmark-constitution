@@ -472,11 +472,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://github.com/vis-nlp/ChartQA",
-          "accessed": "2026-11-08"
+          "url": "https://llm-stats.com/benchmarks/chartqa",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -584,15 +588,17 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜选用 llm-stats.com 的 ChartQA 页面（https://llm-stats.com/benchmarks/chartqa）。该页列出27个模型的分数，刻度为0到1，页面称已验证结果为0条、自报结果为27条，状态标为未验证，并注明最近更新于2026年12月15日。Artificial Analysis 的多模态评测目录（https://artificialanalysis.ai/evaluations?skill=multimodal）未列出 ChartQA。",
       "sources": [
         {
+          "url": "https://llm-stats.com/benchmarks/chartqa",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": [
@@ -676,26 +682,29 @@
       ]
     },
     "coverage_note": {
-      "value": "重新检查官方README、Full Version数据卡及AA评测目录，未核实持续更新的原版ChartQA独立榜单。以下新采集官方论文Table5历史基线（无gold table），与2026-H2作者复测分组；这些不是2026实时前三。当前官方排名仍待核实。",
+      "value": "官方GitHub README没有榜单或结果表，官方论文摘要页与ACL摘要页也未提供榜单或公开评测服务器。MMVistaReason v2 表2由该论文作者自行评测ChartQA，列出11个模型，其中MVR-4B为86.2，MVR-9B为87.6，评测框架为VLMEvalKit，贪心解码，温度设为0，最大生成长度16,384。第三方页面 llm-stats.com 列出的27个模型分数同为自报且未验证，这两处结果都不是 ChartQA 官方发布的榜单。",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2203.10244",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/2022.findings-acl.177/",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://raw.githubusercontent.com/vis-nlp/ChartQA/main/README.md",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://aclanthology.org/2022.findings-acl.177.pdf",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://artificialanalysis.ai/evaluations?skill=multimodal",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://arxiv.org/html/2610.01352v2",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://llm-stats.com/benchmarks/chartqa",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "contact": {
@@ -782,11 +791,15 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文PDF外，ACL Anthology 页面列出一个会议视频（mp4格式）。HF 数据卡说明图像需从“Files and versions”页面手动下载zip包，数据不能直接用 load_dataset 加载。另有不含图像的配套仓库 chartqa_without_images，它可以用 load_dataset 加载，但仍需单独下载图像zip包。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/2022.findings-acl.177/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ahmed-masry/ChartQA/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -813,6 +826,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 3 个字段"
       }
     ],
     "sources": [

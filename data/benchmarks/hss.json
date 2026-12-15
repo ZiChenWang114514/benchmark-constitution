@@ -97,15 +97,18 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/ScaleAI/HSS",
@@ -291,18 +294,25 @@
       ]
     },
     "languages": {
-      "value": "公开prompt/参考答案及官方提示以英语呈现；完整语种分布统计待核实。",
+      "value": "数据卡元数据和 README 的 YAML 头都把语言标为英语（English）。论文和官网页面未单独说明题目与提示的语言，也未提及多语种覆盖。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/ScaleAI/HSS",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2610.08966",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/ScaleAI/HSS/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/hss",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "人类标注者93.1%；首发最佳模型53.6%，模型中位30.9%",
@@ -377,15 +387,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2610.08966",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -440,15 +450,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/introducing-humanitys-sixth-sense",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/HSS/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -471,86 +492,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "BenchLM（benchlm.ai）和 Village LLM Atlas（atlas.village.dev）是两个第三方站点，收录了 HSS 榜单。BenchLM 页面标注快照日期为 2026 年 12 月 15 日，列出 38 个模型，首位为 Gemini 4 Neon xhigh，得分 75.86。Atlas 页面标注更新于 2026 年 11 月 5 日，列出 37 个模型，首位同为 Gemini 4 Neon，得分 75.9，并链接到官方榜单。其分数所引用的官方快照标注为 2026 年 12 月 9 日。",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-07"
+          "url": "https://benchlm.ai/benchmarks/scale-hss",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://atlas.village.dev/benchmarks/humanitys-sixth-sense",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
+      ]
     },
     "results": {
-      "value": [
-        {
-          "rank": 1,
-          "model": "Gemini-4-Argon (high)",
-          "score": "55.40 ± 4.20",
-          "metric": "Pass@1",
-          "result_type": "官方榜单快照",
-          "source_date": "待核实（页面未标榜单更新日）",
-          "collected_at": "2026-11-08",
-          "source_url": "https://labs.scale.com/leaderboard/hss",
-          "track": "官方当前522题，pass@1，按模型行保留推理设置",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 2,
-          "model": "GPT-6-Astra (max)",
-          "score": "53.60 ± 4.10",
-          "metric": "Pass@1",
-          "result_type": "官方榜单快照",
-          "source_date": "待核实（页面未标榜单更新日）",
-          "collected_at": "2026-11-08",
-          "source_url": "https://labs.scale.com/leaderboard/hss",
-          "track": "官方当前522题，pass@1，按模型行保留推理设置",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 3,
-          "model": "GPT-6.1-Sol (max)",
-          "score": "46.60 ± 3.80",
-          "metric": "Pass@1",
-          "result_type": "官方榜单快照",
-          "source_date": "待核实（页面未标榜单更新日）",
-          "collected_at": "2026-11-08",
-          "source_url": "https://labs.scale.com/leaderboard/hss",
-          "track": "官方当前522题，pass@1，按模型行保留推理设置",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 4,
-          "model": "Claude-Opus-5.5 (xhigh)",
-          "score": "44.60 ± 3.80",
-          "metric": "Pass@1",
-          "result_type": "官方榜单快照",
-          "source_date": "待核实（页面未标榜单更新日）",
-          "collected_at": "2026-11-08",
-          "source_url": "https://labs.scale.com/leaderboard/hss",
-          "track": "官方当前522题，pass@1，按模型行保留推理设置",
-          "snapshot_date": "2026-11-08"
-        },
-        {
-          "rank": 5,
-          "model": "Muse Wonder 1.0 (max)",
-          "score": "43.70 ± 4.20",
-          "metric": "Pass@1",
-          "result_type": "官方榜单快照",
-          "source_date": "待核实（页面未标榜单更新日）",
-          "collected_at": "2026-11-08",
-          "source_url": "https://labs.scale.com/leaderboard/hss",
-          "track": "官方当前522题，pass@1，按模型行保留推理设置",
-          "snapshot_date": "2026-11-08"
-        }
-      ],
+      "value": "官方榜单页面未标注更新日期，本次于 2026 年 12 月 15 日采集。表格列出 38 行，主指标为 Pass@1，± 为按题聚类 bootstrap 的 95% 区间半宽。前五名依次为：Gemini 4 Neon xhigh 75.86 ± 3.40，Gemini 4 Carbon high 71.10 ± 3.60，Gemini 4 Hydrogen xhigh 63.35 ± 3.70，GPT 6.2 Astra xhigh 63.22 ± 3.90，Claude Fable 5.2 max 59.50 ± 3.80。页面关键数据区写有“25 models from eight vendors on the leaderboard”，与表格的 38 行不一致。",
       "sources": [
         {
           "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "coverage_note": {
       "value": "官网当前可读29行模型，方法摘要的25模型指首发论文。±为按题聚类bootstrap的95%区间半宽，不是标准差或三次重复的标准误。当前官网榜与论文首发结果不能冒充同日实验。",
@@ -568,30 +529,44 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-07"
-        }
-      ],
-      "status": "待核实",
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。"
-    },
-    "github_issues": {
-      "value": "待核实",
-      "sources": [
-        {
-          "url": "https://labs.scale.com/leaderboard/hss",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/ScaleAI/HSS",
-          "accessed": "2026-11-08"
+          "url": "https://labs.scale.com/leaderboard/hss",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/introducing-humanitys-sixth-sense",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/HSS/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "官网提到evaluation harness，但公开页面/论文未提供可验证GitHub仓库地址；不编造仓库。",
-      "status": "待核实"
+      "status": "未公开"
+    },
+    "github_issues": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/hss",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/blog/introducing-humanitys-sixth-sense",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "未公开"
     },
     "official_social": {
       "value": "待核实",
@@ -696,6 +671,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 7 个字段"
       }
     ],
     "sources": [

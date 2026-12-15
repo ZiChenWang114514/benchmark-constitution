@@ -348,48 +348,48 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -780,23 +780,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-22",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -885,26 +885,25 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "论文提到，一个基本智能体加参考资料的变体随装具一同发布，但其评测留待后续工作。除此之外，论文和 Zenodo 记录中未列出基于本基准的其他衍生基准。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -951,26 +950,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://benchlm.ai/benchmarks/stembench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文报告基本智能体、三次高力度保留运行的均值（含零分）：DeepSeek V4 Pro 高能物理领域均值最高，为0.60；Gemini 3.1 Pro 在天体物理为0.84、在神经科学为0.32，均居领域首位。Opus 5 与 Gemini 3.1 Pro 各在12项中的5项上领先，但 Opus 5 不领先任何领域均值（高能物理为0.55）。任务层面，Gemini 3.1 Pro 在模拟 Stokes 反演上均分为0.78、在真实 Stokes 反演上为0.82，Opus 5 在顶夸克标记上为0.94。结果为作者自测",
@@ -1017,92 +1012,76 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/aayushkrm/llm-stembench",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/doi/10.5281/zenodo.22959834",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
+          "url": "https://arxiv.org/html/2611.24321",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1192,26 +1171,17 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "数据记录中另有任务说明压缩包 stembench-task-descriptions-v1.zip，大小为 157.6 kB，与 11 个任务数据压缩包并列。论文另在 arXiv 提供 HTML 版和 TeX 源文件。",
       "sources": [
         {
+          "url": "https://zenodo.org/records/22960135",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2611.24321",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.24321",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22959834",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://doi.org/10.5281/zenodo.22960135",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1240,6 +1210,10 @@
       {
         "date": "2026-11-22",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

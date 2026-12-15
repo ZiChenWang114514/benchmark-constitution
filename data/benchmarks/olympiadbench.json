@@ -30,18 +30,26 @@
       "note": "使用官方名称；未有已核实全称扩展时保留原名，不把论文标题误当基准全称。"
     },
     "version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2402.14008",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2402.14008",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2402.14008",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/OpenBMB/OlympiadBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "paper_version": {
       "value": "arXiv v2",
@@ -456,11 +464,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2402.14008",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2402.14008",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/OpenBMB/OlympiadBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -518,19 +538,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2402.14008",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2402.14008",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2402.14008",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/OpenBMB/OlympiadBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -553,19 +580,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方榜单为 SOTA2 的 Mathematical and Scientific Reasoning on OlympiadBench 页面，网址为 https://www.sota2.com/research/sota/mathematical-and-scientific-reasoning-on-olympiadbench。该页按 Mean Accuracy 排名，榜首为 INFUSER（Qwen3-8B-Base）50.24，其后为 AZR（Qwen3-8B-Base）47.92 等方法，每行链接到对应论文。页面未说明分数是自报还是复现，其多数行的模型设定为 Qwen3 基座模型，与官方 README 表格中的模型不同。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2402.14008",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2402.14008",
-          "accessed": "2026-11-08"
+          "url": "https://www.sota2.com/research/sota/mathematical-and-scientific-reasoning-on-olympiadbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "results": {
       "value": [
@@ -1121,19 +1142,22 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2402.14008",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/OpenBMB/OlympiadBench",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2402.14008",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2402.14008",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Hothan/OlympiadBench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
       "value": "Benchmark Constitution仅收录论文/官方站公开的项目联系渠道，不收集私人信息；这不是对外站隐私政策的认证。",
@@ -1219,6 +1243,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

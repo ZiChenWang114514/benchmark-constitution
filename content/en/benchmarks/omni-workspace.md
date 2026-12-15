@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Section**：Multimodal
+**Section**：多模态
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Paper title**：Omni-Workspace: Benchmarking Omni-Modal AI Assistants on Multimodal Workspace Tasks
 
@@ -62,17 +62,17 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Authors**：Yuhao Wang, Yucheng Zhao, Yiran Zhong, Feida Zhu, Hongcheng Liu, Qichao Wang, Ming Ma, and Yu Wang (8 authors). Corresponding authors: Yiran Zhong and Yu Wang.
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Funders**：Unverified
 
@@ -94,13 +94,13 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The Task-Generation Agent, GPT-5.5, drafted the initial tasks. Human review was carried out by three annotators with graduate-level research experience. The annotators were told the purpose of the research and how their feedback would be used. Annotators' personal identifiers are excluded from the public release.
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：The paper has two review stages. The first is automated checking by LLM-based checkers for solvability and necessity, answer leakage, and evaluation correctness. The second is human review, in which three annotators with graduate-level research experience assess task clarity, feasibility, and rubric quality. A task passes when at least two of the three annotators mark it as pass. Problems found in either stage are revised by the task-generation agent and then rechecked, and tasks whose problems cannot be reliably repaired are discarded.
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Quality control**：Construction includes checks for solvability and necessity, answer leakage, and evaluation correctness; failed cases are repaired or removed, followed by human review. Tasks are drafted with a GPT-5.5 task-generation agent and then checked for clarity and feasibility.
 
@@ -146,13 +146,13 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Prompt settings**：Unverified
+**Prompt settings**：Each task allows at most 50 agent steps. Thinking mode is on for every evaluated model except MiMo-V2.5, Qwen3-VL-30B-A3B-Instruct, Qwen3-VL-8B-Instruct, MiniCPM-o-4.5, Nemotron-3-Nano-Omni, and Qwen3-Omni. Deterministic checks are scored programmatically, and Qwen3.7-Max judges the semantic checks. The remaining inference settings and the full judge prompt are given in Appendix C.2.
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Comparability note**：Scores use S = 0.9C + 0.1F. L1 and L2, and the four workspace types, should be reported separately. OmniFocus, introduced in the same paper, is a method rather than a new benchmark.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-14 06:49:09 UTC.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,13 +190,13 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 **Results snapshot**：All author-run, 18 representative models. Gemini 3.5 Flash has the highest overall score at 65.93, followed by Qwen3.7-Plus at 64.78. Gemini 3.5 Flash reaches its highest workspace score of 68.42 on A+I+T, and scores 72.77 on L1 and 57.38 on L2; Qwen3.7-Plus scores 68.70 and 59.88 on L1 and L2 and leads on V+A+T, V+I+T, and L2. The paper states that among native omni-modal agents the strongest results concentrate in the Gemini family, while smaller open-weight models score substantially lower.
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/html/2611.19202v1) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19
 
 Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The arXiv page also lists an experimental HTML version of the paper (https://arxiv.org/html/2611.19202v1) and its TeX source (https://arxiv.org/src/2611.19202). Apart from the paper itself, the page lists no other files.
 
-Sources: [1](https://arxiv.org/abs/2611.19202) [2](https://arxiv.org/pdf/2611.19202) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.19202) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 18 fields from the official release pages.

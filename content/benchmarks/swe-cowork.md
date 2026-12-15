@@ -74,9 +74,9 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,21 +94,21 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.20218) [2](https://tokenwave-ai.github.io/swe-cowork-page) (访问 2026-12-15)
 
-**审核流程**：待核实
+**审核流程**：官方仓库 README 说明，可使用 release 目录中的检查工具，确认基线让全部 F2P 节点失败、同时保留全部 P2P 节点通过。运行器在启动前核对每项任务的文件与其固定运行时是否一致，FILES.sha256 覆盖整个发布包。README 与项目页未描述任务撰写过程，也未描述人工审核流程。
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://github.com/TokenWave-AI/swe-cowork-bench) [2](https://tokenwave-ai.github.io/swe-cowork-page) (访问 2026-12-15)
 
 **质量控制**：每项任务维护完整的 Oracle-Spec 文档，枚举与可执行合约相同的需求。测试节点在评测中作为私有验证器使用。
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://tokenwave-ai.github.io/swe-cowork-page) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -124,13 +124,13 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**语言**：待核实
+**语言**：官方 README 列出 11 种程序语言及对应任务数：JavaScript 21 项、Python 19 项、TypeScript 10 项、PHP 10 项、Ruby 9 项、C# 9 项、Java 8 项、Go 6 项、C++ 4 项、Rust 4 项、Kotlin 1 项，合计 101 项。论文另报告，有 11 项任务涉及一种以上编程语言的实质性修改。
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://github.com/TokenWave-AI/swe-cowork-bench) [2](https://arxiv.org/html/2611.20218) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：官方未给出难度等级。论文报告的规模指标为：中位数解决方案新增 2,955 行生产代码，涉及 60 个文件（不含测试、文档与配置）；每项任务中位数有 32 个验证测试节点。README 称每项任务有 16 到 32 条需求，中位数为 28 条，执行预算为 8 小时。
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) (访问 2026-12-15)
 
 **公开与隐藏划分**：官方代码与数据集已公开：https://github.com/TokenWave-AI/swe-cowork-bench 与 https://huggingface.co/datasets/Tokenwave-AI/swe-cowork 。验证测试对受评智能体保持私有。
 
@@ -146,9 +146,9 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：论文在 CoWork 设定下以 max 推理强度评测 11 个模型，同事由 GPT-5.6 Terra 以 high 推理强度驱动。GPT-6 Astra 使用 Codex 脚手架，其余 10 个模型使用 Claude Code 脚手架。智能体在 /task/README.md 读到简短团队说明，在 /app/code 获得仓库，并通过一个 MCP 服务器获得终端与 17 个职场工具。README 给出的 Claude Code 示例设置为 claude-opus-5-5、effort 为 max，每项任务执行预算为 8 小时。已读取的论文部分、README 与项目页均未给出完整系统提示词和逐步超时。
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) (访问 2026-12-15)
 
 **官方评测脚本**：官方评测代码：https://github.com/TokenWave-AI/swe-cowork-bench 。项目页：https://tokenwave-ai.github.io/swe-cowork-page 。
 
@@ -160,9 +160,9 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face 数据集 Tokenwave-AI/swe-cowork 在 2026-11-19 标注 pretty_name 为 SWE-CoWork Bench，许可证为 other，配置 tasks 的默认拆分为 test。
 
@@ -180,9 +180,9 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.20218) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -208,21 +208,21 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/html/2611.20218) [3](https://github.com/TokenWave-AI/swe-cowork-bench) [4](https://tokenwave-ai.github.io/swe-cowork-page) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/TokenWave-AI/swe-cowork-bench/issues ；2026-11-19 经 GitHub API 读取，open_issues_count 为 0（该字段可能包含未关闭的拉取请求）。
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://tokenwave-ai.github.io/swe-cowork-page) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://tokenwave-ai.github.io/swe-cowork-page) [2](https://github.com/TokenWave-AI/swe-cowork-bench) [3](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ SWE-CoWork 把编码智能体放进模拟工程组织中评测：101 项任务�
 
 来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：项目页提供的其他材料：演示视频（assets/swe-cowork-demo.mp4）；4 张截图（mempool-board.png、mempool-clarification.png、mempool-patch.png、mempool-checks.png）；图 fig01.webp 至 fig10.webp，以及 3 张分析图（usage_medians_vs_f2p.webp、tool_compaction_vs_f2p.webp、workplace_exploration_vs_f2p.webp）；数据文件 static/data/workplace-medians.json；交互式分析页 original/index.html，含 #usage 与 #workplace 两个锚点。项目页还链接了评测工具仓库 cowork-bench-harness。
 
-来源: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (访问 2026-11-19)
+来源: [1](https://tokenwave-ai.github.io/swe-cowork-page) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 12 个字段。

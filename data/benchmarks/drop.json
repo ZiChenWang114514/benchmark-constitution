@@ -394,15 +394,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://allennlp.org/drop",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/1903.00161",
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/allenai/allennlp-reading-comprehension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -439,19 +443,22 @@
       ]
     },
     "saturation": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/1903.00161",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/html/2609.27284v1",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/allenai/allennlp-reading-comprehension",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "是否饱和依赖具体split、工具和协议；下方分数仅为限定来源快照，不作整体饱和或SOTA判断"
+      "status": "未公开"
     },
     "contamination_and_issues": {
       "value": "Wikipedia与公开问答长期可获得，无法由当前得分排除记忆效应。",
@@ -501,15 +508,17 @@
       "note": "官方榜WebFetch返回500，公开网页curl又遇TLS错误；搜索索引可见历史表，不冒充实时成功读取。"
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 SOTA2 的 Reading Comprehension on DROP (F1 Score) 页面（https://www.sota2.com/research/sota/reading-comprehension-on-drop-f1-score），逐条列出 F1、日期与来源论文编号，首位为 ScoreFlow 86.2（2026.06），其余条目日期在 2026.05 到 2026.06 之间。页面未说明数据快照日期与收集方法，因此只作快照参考，不是官方榜单。同一基准的 Codesota 页面当时显示暂无结果。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1903.00161",
-          "accessed": "2026-11-07"
+          "url": "https://www.sota2.com/research/sota/reading-comprehension-on-drop-f1-score",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.codesota.com/benchmark/drop",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "未定位同一版本与可比协议下独立第三方成绩榜；论文被引用或模型卡自报不等于独立复现。"
+      ]
     },
     "results": {
       "value": [
@@ -583,26 +592,26 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "Ai2 官网页脚列出的通用社区账号有 X（https://x.com/allen_ai）、LinkedIn（https://www.linkedin.com/company/allen-ai/）、Bluesky（https://bsky.app/profile/ai2.bsky.social）、Reddit（https://www.reddit.com/r/allenai/）、Discord（https://discord.gg/ai2）、GitHub（https://github.com/allenai）和 Hugging Face（https://huggingface.co/allenai）。页面上未找到 DROP 专属的社交账号。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1903.00161",
-          "accessed": "2026-11-07"
+          "url": "https://allenai.org/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所查正式论文、README、官网链接中，未定位可确认对应维护方的这一公开联系渠道；不猜测邮箱或政策路径。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "Ai2 的通用隐私声明位于 https://allenai.org/privacy-policy ，适用于 www.allenai.org 网站及其他网站，并写明个人数据可能用于创建公开研究数据集；隐私事务联系邮箱为 legal@allenai.org。该声明未提及 DROP，HF 数据卡中个人与敏感信息一节仍写 [More Information Needed]。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/1903.00161",
-          "accessed": "2026-11-07"
+          "url": "https://allenai.org/privacy-policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "所查正式论文、README、官网链接中，未定位可确认对应维护方的这一公开联系渠道；不猜测邮箱或政策路径。"
+      ]
     }
   },
   "drive_pdf": {
@@ -654,14 +663,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，ACL Anthology 页面为该论文列出一份补充材料 PDF，链接为 https://aclanthology.org/attachments/N19-1246.Supplementary.pdf 。页面只给出文件链接，未说明其内容，内容未核实。Hugging Face 数据卡 README 同为说明文档，链接为 https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md 。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://aclanthology.org/N19-1246/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/attachments/N19-1246.Supplementary.pdf",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "changelog": {
@@ -674,7 +690,11 @@
         "date": "2026-11-07",
         "change": "最近复核"
       },
-      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。"
+      "2026-11-07：逐源深核；重读官方方法、已定位论文PDF、仓库README/LICENSE和HF卡，补齐事实、区分相互冲突版本，重采可读榜单。原游戏私有材料及未定位正式产物继续留空。",
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
+      }
     ],
     "sources": [
       {

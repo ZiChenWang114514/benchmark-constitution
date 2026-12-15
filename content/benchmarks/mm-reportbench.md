@@ -40,17 +40,17 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**官方代码**：待核实
+**官方代码**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://github.com/search?q=2611.22514&type=repositories) [4](https://github.com/search?q=MM-ReportBench&type=repositories) (访问 2026-12-15)
 
-**数据地址**：待核实
+**数据地址**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://huggingface.co/datasets?search=MM-ReportBench) (访问 2026-12-15)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 **论文题名**：MM-ReportBench: A Comprehensive Benchmark for Multimodal Report Generation from Tables
 
@@ -62,21 +62,21 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 **作者**：Teng Lin、Nan Tang（共2位作者）
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -94,9 +94,9 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文没有描述标注人员的背景，只写明他们的角色。查询候选由两名独立的领域专家和一名资深专家评审。报告由两名标注员选出最佳候选并协作修订，分歧由资深专家裁决。复现审计中，50 项任务由三名标注员各自独立重新推导，与原参考的 Fleiss κ 为 0.85。
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 **审核流程**：表由人工审阅；参考报告经蒙特卡洛树搜索生成候选后由人类专家策划与验证。
 
@@ -106,9 +106,9 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -128,13 +128,13 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文未定义正式的难度等级，只按领域比较。论文称金融与医疗始终比零售与信息技术运维更难。以 DeepSeek-R1 为例，零售得分 72.5，医疗得分 61.8，差距超过 10 分。论文把医疗的难点归于幻觉数值（包括不良事件被错误归属），把金融的难点归于多表报告中的结构混淆。
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
-**公开与隐藏划分**：待核实
+**公开与隐藏划分**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 评测方法
 
@@ -146,13 +146,13 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：附录给出了跨模态一致性（CMC）提示词、数值核验问题生成提示词和 V-Judge 提示词的全文，结构完整性（SC）与新颖性分析（NA）只给出片段。文本报告最多 4096 个 token，图表最多 8 张。T-Judge 和 V-Judge 评分所用的评委模型温度设为 0.2，以提高可复现性。
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 **可比性说明**：总体分来自双评委协议；论文显示单一评委会抬高 8 至 12 分，不宜与单评委分数混比。人类基线 92.3 应一并报告。
 
@@ -160,13 +160,13 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) [3](https://github.com/search?q=2611.22514&type=repositories) [4](https://github.com/search?q=MM-ReportBench&type=repositories) (访问 2026-12-15)
 
-**最新数据版本**：待核实
+**最新数据版本**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) (访问 2026-12-15)
 
 **论文修订**：arXiv 仅有 v1，v1 提交于2026-11-17 10:06:56 UTC。
 
@@ -180,9 +180,9 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://huggingface.co/spaces?search=MM-ReportBench) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，共 20 个模型。DeepSeek-R1 总体分最高，为 68.9，超过最强视觉语言模型 Gemini-2.5-Pro 的 66.8，但仍低于人类基线 92.3。消融显示，去掉可视化的纯文本设定使总体分从 66.8 降至 38.2。论文还写审美维度最高为 76.0。
 
@@ -212,17 +212,17 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**代码讨论**：待核实
+**代码讨论**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://github.com/search?q=MM-ReportBench&type=repositories) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@ MM-ReportBench 评测由结构化表格生成带图表的多模态商业报告�
 
 来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
 
-**其他文件**：待核实
+**其他文件**：除论文 PDF 外，arXiv 页面还提供 HTML 版（https://arxiv.org/html/2611.22514v1）和 TeX 源码（https://arxiv.org/src/2611.22514）。未见数据文件或其他补充材料的下载入口。
 
-来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/pdf/2611.22514) (访问 2026-11-19)
+来源: [1](https://arxiv.org/abs/2611.22514) [2](https://arxiv.org/html/2611.22514v1) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 20 个字段。

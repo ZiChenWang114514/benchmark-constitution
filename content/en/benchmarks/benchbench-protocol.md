@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2608.23898v1 (2026-08-24)
+**Paper version**：arXiv:2608.23898v1（2026-08-24）
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Section**：Biology and medicine
+**Section**：生物与医学
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -32,19 +32,19 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**License**：Pending verification
+**License**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (accessed 2026-12-15)
 
 **Paper or report**：https://arxiv.org/abs/2608.23898
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Code**：Not public
+**Code**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Dataset**：Not public
+**Dataset**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -74,9 +74,9 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Funders**：Pending verification
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -106,9 +106,9 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Decontamination**：Pending verification
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (accessed 2026-12-15)
 
 ## Data format
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Official scripts**：Pending verification
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [5](https://github.com/benchling) (accessed 2026-12-15)
 
 **Comparability note**：Scores come from the authors' paper, not independent third-party reruns; tasks are based on real Benchling platform edits.
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
+Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://arxiv.org/html/2608.23898) [3](https://neurips.cc/virtual/2026/178287) [4](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) (accessed 2026-12-15)
 
 **Latest data version**：149 tasks as reported in arXiv:2608.23898v1.
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Paper revisions**：arXiv:2608.23898v1, 2026-08-24.
+**Paper revisions**：arXiv:2608.23898v1，2026-08-24。
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -176,7 +176,7 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Contamination and disputes**：Pending verification
+**Contamination and disputes**：Unverified
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -190,11 +190,11 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Official board**：Not public
+**Official board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Third-party board**：Not public
+**Third-party board**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -212,15 +212,15 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Code discussion**：Not public
+**Code discussion**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Official social accounts**：Not public
+**Official social accounts**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Privacy policy**：Not public
+**Privacy policy**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
@@ -238,14 +238,14 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Folder**：Not public
+**Folder**：Not disclosed
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Other documents**：https://arxiv.org/abs/2608.23898; https://www.benchling.com/blog/can-llms-work-in-the-wet-lab
+**Other documents**：https://arxiv.org/abs/2608.23898；https://www.benchling.com/blog/can-llms-work-in-the-wet-lab
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review; 2026-12-15: Filled 4 fields from the official release pages.

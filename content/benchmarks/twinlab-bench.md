@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
 
-**当前维护方**：待核实
+**当前维护方**：仓库、数据集与排行榜托管于 ZJUSCL 组织名下，分别位于 GitHub 与 Hugging Face。该组织在 GitHub 上未列出公开成员，页面也未单独标注维护人员。
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (访问 2026-12-15)
 
 **资助方**：待核实
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 与官方 GitHub、Hugging Face 数据集所述版本
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) [4](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) [3](https://huggingface.co/spaces/ZJUSCL/TwinLab-Bench_Leaderboard) (访问 2026-12-15)
 
 **结果快照**：论文报告（作者自测，DeepSeek-flash 作为 TwinLab 与裁判智能体）：Claude Fable 5.2 高力度均分45.0（物理科学34.0、生命科学48.0、工程58.3），被试成本424美元；Claude Opus 5.5 高力度40.2（成本141美元）；GPT-6.1-sol 高力度31.7（成本46美元）；其余被试智能体均分介于5.4与30.9之间。专家路线回放均分为97.8。官方排行榜见 Hugging Face Spaces
 
@@ -216,13 +216,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://twinlab-bench.github.io/) [2](https://github.com/ZJUSCL/TwinLab-Bench) [3](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：代码仓库另含 README.md、machine.example.yaml 与 requirements.txt 等文件。项目主页提供任务看板，页面标注为 52 项任务，每项任务一次 Opus 5.5 运行。
 
-来源: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (访问 2026-11-22)
+来源: [1](https://github.com/ZJUSCL/TwinLab-Bench) [2](https://twinlab-bench.github.io/) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 6 个字段。

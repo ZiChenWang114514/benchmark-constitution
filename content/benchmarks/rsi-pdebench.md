@@ -70,9 +70,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
 
-**当前维护方**：待核实
+**当前维护方**：官方页面未单独写出维护方名称。项目主页称，维护方在隐藏测试集上为提交结果评分，并列出通讯作者与联系邮箱。论文第 6 节还提到，维护方在选择设计方案时查看过基准结果。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) (访问 2026-12-15)
 
 **资助方**：致谢列出美国国防高级研究计划局 MATHBAC 项目（HR0011-26-3-E152）、美国国家科学基金会（DMS-2533878、DMS-2053746、DMS-2134209、ECCS-2328241、CBET-2347401、OAC-2311848）及美国能源部科学办公室
 
@@ -98,9 +98,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
 
-**审核流程**：待核实
+**审核流程**：论文与主页未描述人工审核或同行评议流程；案例生成保留稳定编号与模板谱系，并分开维护公开视图与评测视图。模型运行前，早期 2 小时运行得到的固定求解器在扩展版的 1001 个案例上全部解出，共进行 2856 次沙箱求解且不调用模型；能被所有强探针解出的模板被“加固”，带星号的模板则因其全部校准变体都被强探针解出而数值更难。有 10 个模板没有早期求解器，由基线运行完成校准。论文称，固定探针只用于校准与加固，不改变单个参赛者的验收容差。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (访问 2026-12-15)
 
 **质量控制**：参考解生成与阈值独立固定；解析参考直接在评分网格上采样，数值参考做加密与收敛检查；同一设置下所有程序由同一冻结评测器检查。
 
@@ -124,13 +124,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
 
-**语言**：待核实
+**语言**：论文与主页未说明任务或提示使用的自然语言。正文没有明确写出编程语言，Python 只出现在主页的命令与文件名中。参赛者需编写 solve(problem) 接口。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (访问 2026-12-15)
 
-**难度**：待核实
+**难度**：论文未给出统一的难度等级。论文称，同时隐藏方程族与系数会使求解器构建更难；Hard-OOD 设置考察对未见模板与偏移系数范围的泛化。Noisy 设置从经固定校准探针判定最容易的 200 个案例中选取，用以区分观测鲁棒性与基线数值难度。主页按难度从高到低排列模板，并显示每个模板与探针的通过率。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (访问 2026-12-15)
 
 **公开与隐藏划分**：三种设置：Full 中每个模板贡献 1 个训练、1 个验证与 5 个隐藏测试案例（共 42/42/210）；Noisy 共 200 个案例，其中 160 个为测试，加入标准差为干净信号均方根 50% 的高斯噪声；Hard-OOD 含 188 个未见模板案例与 90 个系数偏移案例。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
 
-**提示设置**：待核实
+**提示设置**：论文与主页未列出提示模板的原文。每轮向智能体提供当前程序、策略、记忆、近期历史、公开诊断信息与剩余资源，且每轮至多两次分析与三次方案尝试。主页称循环最多 30 轮，每一轮都是一次经门控的验证提交。原生框架基线中，Claude 模型使用 Claude Code，GPT 模型使用 Codex，两者的工具与提示方式不同。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14949v1) [2](https://jeremylu916.github.io/RSI-PDE/) (访问 2026-12-15)
 
-**官方评测脚本**：待核实
+**官方评测脚本**：主页给出的命令为 python scripts/bench.py run、score 与 report；安装时克隆仓库并执行 pip install -e .，设置环境变量 PDE_RSI_PROJECT_ROOT，并在带 bubblewrap 的 GPU 节点上运行。论文称，标准门控位于 src/pde_rsi/evaluator.py，同一设置下所有报告程序都由同一冻结评测器检查。主页称维护方在隐藏测试集上为提交评分，论文则描述由独立评测器对冻结程序在隐藏案例上评分。论文的数据与代码可用性部分称，发布内容包括案例生成程序、参考解、评测代码与 RSI-PDE 框架。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) [3](https://arxiv.org/html/2611.14949) (访问 2026-12-15)
 
-**可比性说明**：待核实
+**可比性说明**：论文提醒，解释比较结果时应考虑重复次数与输出额度不同的问题，多数原生框架单元格只有一次运行；原生框架与 RSI-PDE 共享资源上限和评测器，但工具与提示方式不同。论文称，各项差异是描述性的，并非显著性结果；Full、Noisy 与 Hard-OOD 的通过率描述的是不同的案例群体，不应视为同一案例分布的估计。论文称 Noisy 设置是诊断性测试，而非全新的保密留出集；Hard-OOD 的可行性筛选会限制结果可推广的范围；第 6 节还提到，维护方在选择设计方案时查看过基准结果，因此当前记录是开发性的，并非未触碰的留出估计。论文称，当前结果不足以证明普遍的迁移行为；模型调用与成本的比较也不意味着每个模型或设置成本都更低。
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://arxiv.org/html/2611.14949v1) [2](https://arxiv.org/html/2611.14949) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-16
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.14949) [2](https://arxiv.org/pdf/2611.14949) [3](https://github.com/jeremylu916/RSI-PDE) [4](https://huggingface.co/datasets/JeremyLu1017/PDE-RSI) (访问 2026-11-16)
+来源: [1](https://jeremylu916.github.io/RSI-PDE/) [2](https://arxiv.org/html/2611.14949v1) (访问 2026-12-15)
 
 **最新数据版本**：论文所用数值记录为 2026-11-07 的冻结网站快照。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-16：初次收录。
+2026-11-16：最近复核；2026-12-15：按官方发布页补全 7 个字段。

@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
-**Paper version**：arXiv:2607.04434v3 (v1 2026-07-05, v3 2026-07-08)
+**Paper version**：arXiv:2607.04434v3（v1 2026-07-05，v3 2026-07-08）
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
-**Section**：Robotics and embodied AI
+**Section**：机器人与具身
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
@@ -76,7 +76,7 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 **Funders**：The official code repository says the project is operated by the non-profit AI MMLab Club and jointly maintained and supported by a global consortium of academic institutional partners, with no commercial companies involved in governance, operation, funding, sponsorship, compute or hardware; the repository does not list individual funders
 
-Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
+Sources: [1](https://github.com/RoboDojo-Benchmark/RoboDojo) (accessed 2026-11-16)
 
 ## Design goals
 
@@ -160,15 +160,15 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 ## Current status
 
-**Checked on**：2026-11-10
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
+Sources: [1](https://robodojo-benchmark.com/doc/) (accessed 2026-12-15)
 
 **Latest data version**：Evaluation protocol 2026.11.03
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
-**Paper revisions**：v1 (2026-07-05); v3 (2026-07-08)
+**Paper revisions**：v1（2026-07-05）；v3（2026-07-08）
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The Future Extensions section of the official documentation site lists four planned benchmark lines that share the unified evaluation pipeline used by RoboDojo: Mobile Manipulation, Dexterous Manipulation, Tactile Manipulation and Humanoid Robotics. The site lists no released derivative benchmark. XPolicyLab is companion infrastructure, not a derivative benchmark.
 
-Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
+Sources: [1](https://robodojo-benchmark.com/doc/) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -210,15 +210,15 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 **Public email**：The collaboration and resource-support inquiry email given in the Affiliations section of the official code repository: RoboDojoCommittee@gmail.com; for general questions and suggestions the repository points to Tianxing Chen or Yue Chen via links to their personal homepages
 
-Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
+Sources: [1](https://github.com/RoboDojo-Benchmark/RoboDojo) (accessed 2026-11-16)
 
 **Code discussion**：https://github.com/RoboDojo-Benchmark/RoboDojo/issues
 
 Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
 
-**Official social accounts**：Unverified
+**Official social accounts**：The Community section of the official documentation site lists four channels: WeChat, Discord, Feishu and QQ, each linked to its anchor on the community page. Neither the documentation site nor the GitHub repository lists social media accounts such as X.
 
-Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.com/) [3](https://robodojo-benchmark.com/leaderboard) (accessed 2026-11-10)
+Sources: [1](https://robodojo-benchmark.com/doc/) [2](https://github.com/RoboDojo-Benchmark/RoboDojo) (accessed 2026-12-15)
 
 **Privacy policy**：Unverified
 
@@ -248,6 +248,4 @@ Sources: [1](https://arxiv.org/abs/2607.04434) [2](https://robodojo-benchmark.co
 
 ## Changelog
 
-2026-11-10: Initial filing.
-
-2026-11-16: Added public contact email and funding statement.
+2026-11-10: Latest review; 2026-11-16: Latest review; 2026-11-16: Latest review; 2026-12-15: Filled 2 fields from the official release pages.

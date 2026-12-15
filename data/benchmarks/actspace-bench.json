@@ -411,56 +411,43 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "官方代码仓库归 GitHub 账号 Xiwei-web 所有，项目页未单独注明维护方。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/Xiwei-web/ActSpace",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.31215v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://xiwei-web.github.io/actspace-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -923,27 +910,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/Xiwei-web/ActSpace",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -1048,30 +1023,26 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "url": "https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://xiwei-web.github.io/actspace-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "leaderboard": {
@@ -1126,30 +1097,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表2报告（百分制）：主动主设定中 Claude Opus 5.5 为74.0（相对随机游走加3.9，距先知路线差11.6），GPT-6.1 Sol 为68.7（加6.9，差21.0），Claude Sonnet 5.5 为61.2。先知路线上 GPT-6.1 Sol 为89.7、GPT-6.1 Terra 为86.9、Claude Opus 5.5 为85.6；被动40步上 Sol 为82.6。人类参考（先知视图）为82.5。随机猜测约为26.2至28.0。主动设定重排了模型：Sol 与 Terra 在被动与先知路线上领先，但自主收集视图时由 Opus 领先。",
@@ -1204,108 +1167,67 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench/raw/main/README.md",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "代码仓库设有 Issues 与 Pull requests 页签，页面未说明问题与贡献的处理方式。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
+          "url": "https://github.com/Xiwei-web/ActSpace",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1411,30 +1333,21 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "代码仓库的 docs 目录提供评测协议文档 evaluation_protocol.md（含全部提示模板）、数据构建文档 data_construction.md（步骤 0 到 10 与人工检查点），以及 docs/models 下的开源模型仓库、版本、服务设置与逐文件 SHA-256 清单。标注包标为“即将发布”，将另行提供，许可条款与源数据集许可兼容，具体条款待定。arXiv 另提供 HTML 版与 TeX 源码。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.31215",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://xiwei-web.github.io/actspace-bench/",
-          "accessed": "2026-11-25"
+          "url": "https://raw.githubusercontent.com/Xiwei-web/ActSpace/main/README.md",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/Xiwei-web/ActSpace",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://huggingface.co/datasets/Belmont111/ActSpace-Bench",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -1467,6 +1380,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 9 个字段"
       }
     ],
     "sources": [

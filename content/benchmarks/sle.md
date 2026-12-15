@@ -16,9 +16,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**论文版本**：待核实
+**论文版本**：未公开
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org/docs) [3](https://sciences-last-exam.org/contribute) [4](https://github.com/Gen-Verse/Science-Last-Exam) [5](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **发布日期**：2026-11-06
 
@@ -36,9 +36,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**论文或技术报告**：待核实
+**论文或技术报告**：未公开
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org/docs) [3](https://sciences-last-exam.org/contribute) [4](https://github.com/Gen-Verse/Science-Last-Exam) [5](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **官方代码**：https://github.com/Gen-Verse/Science-Last-Exam
 
@@ -74,9 +74,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org/docs) [3](https://sciences-last-exam.org/privacy) [4](https://aitonomy.org/projects/sle) [5](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**去污染**：待核实
+**去污染**：官方页面没有单独的去污染流程说明。相关隔离措施包括：参考解与隐藏资源不进入智能体环境，封存的参考解与独立校验器分开保存，README 写明网络搜索与网页抓取被禁用。假设发现的结论以截止日期之后发表的研究来检验。污染标记 canary GUID 为 dd6a4d3e-c5be-5676-a5ef-46e6c568624b，2026-10-30 的命名修订保留了原有污染标记。
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/docs) [2](https://github.com/Gen-Verse/Science-Last-Exam) [3](https://github.com/Gen-Verse/Science-Last-Exam/blob/main/docs/releases/v1.md) [4](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) [5](https://aitonomy.org/projects/sle) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-10
+**核验日期**：2026-12-15
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org/docs) [3](https://sciences-last-exam.org/contribute) [4](https://github.com/Gen-Verse/Science-Last-Exam) [5](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **最新数据版本**：v1，2026-11-06公开下载；湿实验执行仍在建设。
 
@@ -176,9 +176,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**污染与争议**：待核实
+**污染与争议**：官方页面未列出勘误或争议。已公开的问题包括：湿实验执行仍在建设，无可运行任务且不计分；端到端科研对所列模型均记0分，其评分规则尚不判断结论的科学正确性。Claude Opus 5.5 与 GPT-6 Astra 尚未评测，官方页面称供应商的生物安全防护可能限制生物研究流程；Gemini 4 Argon 的假设发现评测仍在进行，榜单页将其结果标为临时值，数据卡则称尚未报告综合分。预构建镜像中109道题目目前为私有，桌面虚拟机镜像不分发，4道假设发现题因需单独数据库授权未纳入预构建镜像。
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/docs) [2](https://sciences-last-exam.org/leaderboard) [3](https://github.com/Gen-Verse/Science-Last-Exam) [4](https://github.com/Gen-Verse/Science-Last-Exam/blob/main/docs/releases/v1.md) [5](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **衍生基准**：同属湿实验与科研智能体方向，可对照本库AISLE、BioBasicsBench与LAB-Bench：AISLE侧重真实湿实验闭环决策，BioBasicsBench侧重原始数据判读，LAB-Bench侧重生物学研究能力问答，SLE则把实验观察计入v1并规划湿实验执行。
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/leaderboard) [2](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **结果快照**：综合分：GPT-6.1 Sol约44.66，Claude Opus 5约37.50，Kimi K3.1 Pro约28.92，DeepSeek V4.1 Flash约26.83，MiMo-V2.6-Pro约26.40。实验观察通过率最高为Gemini 4 Argon的50，其次GPT-6.1 Sol约46.67。湿实验执行v1未计分。
 
@@ -216,9 +216,9 @@
 
 来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
 
-**官方社交账号**：待核实
+**官方社交账号**：aitonomy.org 的 SLE 项目页在社交媒体项下列出 GitHub 组织 aitofound（AItonomy 基金会）。SLE 主页、文档和 GitHub README 未列出社交账号。
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://aitonomy.org/projects/sle) [2](https://github.com/aitofound) [3](https://sciences-last-exam.org/) [4](https://sciences-last-exam.org/docs) [5](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **隐私政策**：https://sciences-last-exam.org/privacy
 
@@ -226,9 +226,9 @@
 
 ## 原始文件
 
-**论文PDF**：待核实
+**论文PDF**：未公开
 
-来源: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (访问 2026-11-10)
+来源: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org/docs) [3](https://sciences-last-exam.org/contribute) [4](https://github.com/Gen-Verse/Science-Last-Exam) [5](https://huggingface.co/datasets/Gen-Verse/Science-Last-Exam) (访问 2026-12-15)
 
 **文件校验**：待核实
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-10：初次收录。
+2026-11-10：最近复核；2026-12-15：按官方发布页补全 8 个字段。

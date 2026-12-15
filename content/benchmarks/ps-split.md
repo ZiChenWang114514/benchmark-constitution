@@ -62,9 +62,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
 
-**协作机构**：待核实
+**协作机构**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (访问 2026-12-15)
 
 **作者**：Christian Lange、Joakim Bruslund Haurum、Bingchen Zhao、Oisin Mac Aodha
 
@@ -160,9 +160,9 @@
 
 ## 最新情况
 
-**核验日期**：2026-11-22
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (访问 2026-12-15)
 
 **最新数据版本**：Kaggle 数据集 pssplits/ps-splits 与 GitHub 仓库 main 分支所述版本
 
@@ -194,9 +194,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24672) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (访问 2026-12-15)
 
 **结果快照**：论文报告：在 PS-SPLIT-Small 上，方法可达到聚类精度0.78，而使用真 K* 的上限约为0.93至0.94。视觉-only 骨干的聚类精度约在0.65至0.77；在 Transformer K 估计器下，拼接 SINR 与 DINOv2 特征是最强配置，SelEx+SINR 的 Transformer 达到聚类精度0.78、仅拆分精度0.72。调参式 K 估计在该基准上偏弱，并严重高估总 K。结果为作者自测
 
@@ -208,21 +208,21 @@
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/html/2611.24672) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [4](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff) (访问 2026-12-15)
 
 **代码讨论**：https://github.com/PS-SPLIT/PSSPLIT/issues
 
 来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://github.com/PS-SPLIT) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://neurips.cc/virtual/2026/poster/139811) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://arxiv.org/html/2611.24672) [2](https://github.com/PS-SPLIT/PSSPLIT) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -242,10 +242,10 @@
 
 来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
 
-**其他文件**：待核实
+**其他文件**：仓库中另有 LICENSE（代码为 MIT 许可）、THIRD_PARTY_NOTICES.md（上游代码的许可说明）、CITATION.cff（引用信息）与 croissant_rai.json（含责任 AI 字段的 Croissant 元数据）。数据集通过 Kaggle 下载。
 
-来源: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (访问 2026-11-22)
+来源: [1](https://github.com/PS-SPLIT/PSSPLIT) [2](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/README.md) [3](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/CITATION.cff) [4](https://raw.githubusercontent.com/PS-SPLIT/PSSPLIT/main/croissant_rai.json) (访问 2026-12-15)
 
 ## 变更记录
 
-2026-11-22：初次收录。
+2026-11-22：初次收录；2026-12-15：按官方发布页补全 6 个字段。

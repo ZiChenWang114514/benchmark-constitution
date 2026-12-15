@@ -435,11 +435,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://proceedings.mlr.press/v267/patil25a.html",
-          "accessed": "2026-11-07"
+          "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/main/berkeley-function-call-leaderboard/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -982,15 +990,22 @@
       "note": "官方Discord公开邀请，README指定#leaderboard频道；未加入或发送消息。"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://proceedings.mlr.press/v267/patil25a.html",
-          "accessed": "2026-11-07"
+          "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/main/berkeley-function-call-leaderboard/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已重新检查官方README/项目页及可读论文；该字段仍未取得足够的明确官方声明，保留待核实，不推断未公开或不存在。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1033,14 +1048,21 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官网还收录了 BFCL V1 至 V4 各版本的博客，其中 V4 分为三篇，分别介绍网页搜索、记忆管理和格式敏感性。GitHub 仓库 berkeley-function-call-leaderboard 中包含 CHANGELOG、支持模型清单、测试类别说明、日志指南和贡献指南。模型回复单独存放在 BFCL-Result 仓库，页面标示的评测提交编号为 f7cf7359b7ac615a0b294831c5ba2bc95ee4a000。另有一组 Hugging Face 数据集合集。",
       "sources": [
         {
           "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/main/berkeley-function-call-leaderboard/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+          "accessed": "2026-12-15"
         }
-      ],
-      "note": "官方原始材料与中文改写介绍分别标示；HTML方法页不是原始论文PDF。"
+      ]
     }
   },
   "drive_pdf": {
@@ -1095,6 +1117,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

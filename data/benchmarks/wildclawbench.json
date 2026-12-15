@@ -347,48 +347,47 @@
       ]
     },
     "maintainer": {
-      "value": "待核实",
+      "value": "官方代码仓库与 Hugging Face 数据卡将 Shuangrui Ding 列为项目负责人（Project Lead）。官方主页署名为“WildClawBench Team”。代码仓库位于 InternLM 组织下。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -458,26 +457,13 @@
       ]
     },
     "author_background": {
-      "value": "待核实",
+      "value": "论文称 8 名研究者用两周完成任务编写、参考答案构建、筛选与修改，但没有逐一介绍他们的背景。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "review_process": {
       "value": "四阶段构建流程；专家在模型评测前为每项候选任务给出参考答案或可供视觉或语言模型裁判使用的评分点，再由专家人工筛选，审阅提示、参考答案、评分输出、模型记录、运行日志与失败案例，重新设计因歧义、评分脆弱、隐藏泄漏或环境不可复现而变难的任务。",
@@ -501,26 +487,13 @@
       ]
     },
     "quality_control": {
-      "value": "待核实",
+      "value": "候选任务先在一组前沿模型上试跑，只有最大两两得分差不小于 0.2 的任务才会保留，之后再由专家审阅。论文还抽取 5 项任务，核查 GPT-5.4 评分与人工评分的一致性（附录 H），偏差一般小于 3 分。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "decontamination": {
       "value": "每项任务在独立 Docker 容器中运行，真值数据与评分资源仅在智能体退出后挂载，防止执行期间泄漏。",
@@ -609,70 +582,56 @@
       ]
     },
     "languages": {
-      "value": "待核实",
+      "value": "任务使用英文和中文两种语言，其中英文 36 项、中文 24 项。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
-      "value": "待核实",
+      "value": "每项任务的时间预算为 300 到 1200 秒，平均 881 秒。摘要称每项任务约 8 分钟、超过 20 次工具调用；正文报告 Claude Opus 4.6 的实测平均约为 8.5 分钟、26 次工具调用。论文报告，对多数模型而言多模态任务得分低于纯文本任务，例如 GPT-5.4 的多模态与纯文本得分分别为 40.2% 与 58.0%。",
       "sources": [
         {
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "public_hidden_split": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "evaluation": {
@@ -719,48 +678,34 @@
       ]
     },
     "prompt_settings": {
-      "value": "待核实",
+      "value": "每项任务是一份 Markdown 说明文件，包含 YAML 元数据（编号、类别、时间预算）、面向智能体的提示、预期行为、可读的评分细则、工作区路径，以及可选的技能与环境变量。同一框架内，工具模式、系统提示与上下文管理策略保持固定，所有模型经统一的 OpenRouter 接口调用。任务提示正文保存在官方 GitHub 仓库中，仓库的 tasks 目录提供新任务模板。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "官方仓库中，script/prepare.sh 下载 YouTube 视频、解压归档并获取 SAM3 权重；script/run.sh 按框架运行整套任务，框架参数可为 openclaw、claudecode、codex 或 hermesagent。eval/check_setup.py 用于检查环境，eval/run_batch.py 用于批量运行。结果写入 output/<框架>/<类别>/<任务编号>/，并汇总到 output/summary_all.json；仓库同时给出 Harbor 格式版本的 harbor run 运行命令。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
-        },
-        {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "comparability_warning": {
       "value": "待核实",
@@ -787,23 +732,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-16",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://arxiv.org/html/2605.10912",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -937,26 +882,13 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "第三方聚合站 llm-stats.com 的 WildClawBench 页面以 0 到 1 的分数列出 7 个模型，全部为自报且未核实。最高分为 Qwen3.8 Omni Flash 的 0.710，最低分为 MiMo-V2.5-Pro 的 0.430。该页面把本基准归为 InternLM/Claw-Eval 的智能体编程基准，模型集合与官方榜单不同，页面标注的最后更新日期为 2026 年 12 月 15 日。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "url": "https://llm-stats.com/benchmarks/wildclawbench",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "results": {
       "value": "技术报告快照：19 个前沿模型在 OpenClaw 框架下，Claude Opus 4.7 最高，为 62.2%，其余均低于 60%，得分区间为 19.3% 至 62.2%。官方仓库 OpenClaw 模型榜（2026-11-16 访问）：GPT-5.6 Sol 67.2%、Claude Opus 4.8 64.7%、Claude Opus 4.7 62.2%、Claude Fable 5 62.0%、GPT-5.5 58.2%。",
@@ -1029,48 +961,40 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2605.10912",
-          "accessed": "2026-11-16"
+          "url": "https://internlm.github.io/WildClawBench/",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/InternLM/WildClawBench",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/internlm/WildClawBench",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
-          "accessed": "2026-11-16"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1212,6 +1136,10 @@
       {
         "date": "2026-11-19",
         "change": "补充公开联系邮箱"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 12 个字段"
       }
     ],
     "sources": [

@@ -48,9 +48,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**官方主页**：待核实
+**官方主页**：论文没有单独的项目主页。NeurIPS 2026 会议页把 GitHub 仓库列为 Project Page：https://github.com/yuhu990424/RAVEN-Bench。数据卡另列机构网站 http://www.terrasense.ca，并标注为署名要求所列。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://neurips.cc/virtual/2026/poster/138877) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-12-15)
 
 **论文题名**：RAVEN-Bench: A Paired EO-IR Video QA Benchmark for Aerial Multimodal Understanding
 
@@ -62,17 +62,17 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**协作机构**：待核实
+**协作机构**：除已列为发起方的机构外，GitHub README 未列出其他协作机构，贡献者名单为空。数据由 TerraSense Analytics Ltd. 提供，论文第 3.1 节称视频归该公司所有，且部分作者隶属该公司。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-12-15)
 
 **作者**：Yu Hu、Jianyang Gu、Yue Cao、Hao Liu、Kangnan Wang、Jozsef Hamari、Zheng Liu、Mohsen Zardadi（共8位作者；通讯作者为 Zheng Liu 与 Mohsen Zardadi）
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**当前维护方**：待核实
+**当前维护方**：数据访问申请由维护方审批，数据卡未具名维护方。数据卡列出 Zheng Liu 与 Mohsen Zardadi 为访问与授权问题的通讯作者，数据集位于 TerraSenseAnalytics 组织下，数据由 TerraSense Analytics Ltd. 提供。GitHub 代码仓库的所有者账号为 yuhu990424，README 未列维护者联系方式。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) [2](https://github.com/yuhu990424/RAVEN-Bench) (访问 2026-12-15)
 
 **资助方**：Mitacs Accelerate 项目 IT42711、TerraSense Analytics，以及美国国家科学基金会 OAC-2118240（HDR Institute: Imageomics）的部分资助；并感谢不列颠哥伦比亚大学 Survive and Thrive Applied Research（UBC STAR）倡议。数据由 TerraSense Analytics Ltd. 提供。
 
@@ -94,9 +94,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**出题人背景**：待核实
+**出题人背景**：论文附录 A.3 写明，保留下来的问答由三名经过培训的标注员完成构建，三人均熟悉计算机视觉或遥感，正式标注前先用试标片段校准。标注工作由作者或受机构监督的付费研究人员完成，未使用无偿众包。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) (访问 2026-12-15)
 
 **审核流程**：待核实
 
@@ -128,9 +128,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**难度**：待核实
+**难度**：论文使用“能力层级”而非难度评级。L1 为接地与跨光谱证据聚合，L2 为模态变化下的时序与空间推理，L3 为模态感知的事件推理。标注员依据统一的逐题评分标准定级，未设各层配额。各层题数为 L1 386、L2 560、L3 254（论文表 4 与附录 A.4，数据卡一致），GitHub README 给出的划分为 450、720、30，且未定义各层含义。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) [3](https://github.com/yuhu990424/RAVEN-Bench) (访问 2026-12-15)
 
 **公开与隐藏划分**：门禁的研究评测发布包含评测代码、Croissant 元数据和数据卡。论文未另设对外隐藏排行榜划分；未来版本计划在保持输入条件和分组指标不变的前提下扩展覆盖。
 
@@ -146,23 +146,23 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**提示设置**：待核实
+**提示设置**：协议为零样本四选一，覆盖仅光电、仅红外和光电加红外三种输入；模型只看到视频、问题和选项，输出 A 到 D 中的一个选项，不接收字幕、标准答案、证据或标注时间戳。论文第 4.2 节写明每个模态取 16 个同步时间戳，光电加红外最多 32 帧；数据卡则写明使用完整视频、每秒 1 帧、不设默认帧数上限、每帧像素面积预算为 262,144，并要求报告实际使用的策略；两者的帧设置不一致，GitHub README 只写完整视频采样，未给帧数。解析时取输出中第一个有效选项，无效输出计为错误，不使用外部大模型裁判；API 模型以温度 0 解码、最多输出 16 个词元，开源模型以贪心解码、最多生成 16 个新词元。数据卡另注明选项按 eo_ir_option_shuffle_v1 置换，计分以题表中的 correct_answer 字段为准。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) [3](https://github.com/yuhu990424/RAVEN-Bench) (访问 2026-12-15)
 
 **官方评测脚本**：https://github.com/yuhu990424/RAVEN-Bench
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**可比性说明**：待核实
+**可比性说明**：论文第 5.1 节称，受约束的证据预算用于隔离诊断行为，服务效率与原生视频利用不在比较范围内；表 2 的说明写明，排名只反映该协议下的结果，不代表跨服务接口的绝对模型能力，论文也不意在形成单一排行榜。第 4.3 节与第 5.2 节强调，跨模态增益不能证明跨模态整合，正向的配对增益本身也不足以证明传感器融合。第 6 节指出，所有视频来自同一飞机、同一云台和同一地区，条件子集过小，不能做稳健性比较。GitHub README 要求每次实验使用独立输出目录并保留运行回执，说明旧路径已不是当前的配置接口，并注明非 Linux 平台的依赖解析不在 Linux 锁定文件之内。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) (访问 2026-12-15)
 
 ## 最新情况
 
-**核验日期**：2026-11-19
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://neurips.cc/virtual/2026/poster/138877) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-12-15)
 
 **最新数据版本**：Hugging Face 数据集 TerraSenseAnalytics/RAVEN-Bench；接口记录最近修改时间为 2026-11-06，许可为 other，门禁为 auto。
 
@@ -180,9 +180,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**衍生基准**：待核实
+**衍生基准**：论文未命名任何衍生基准，只在第 6 节说明未来版本将扩展覆盖范围，同时保持输入条件、对应性控制和分组指标不变。GitHub README 的 Releases 栏目为空，其 releases/catalog.json 记录当前选取与不可变的历史版本位置，早期一次两对视频的替换仍计入版本脉络。数据卡标注当前版本为 1.0.0，要求数据或修改版本的再分发者沿用同样条款并注明改动，模型输出与训练权重不受限制。脚本 examples/download_sample.py 可获取四对示例视频组成的子集。
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -190,13 +190,13 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**官方榜**：待核实
+**官方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) [4](https://neurips.cc/virtual/2026/poster/138877) (访问 2026-12-15)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) [4](https://neurips.cc/virtual/2026/poster/138877) (访问 2026-12-15)
 
 **结果快照**：均为论文作者自测，26 个模型。表 2 中 Gemini 3.1 Pro 的仅光电、仅红外和配对汇总准确率分别为 46.2、44.9 和 49.6，Gcm 为 3.4，Scons 为 36.8，Scoh 为 30.2。GPT-5.4 的配对汇总准确率为 46.1，Qwen3-VL-235B-A22B-Instruct 为 47.8，UniRS 为 47.0。UniRS 的 Scons 为 37.2、Scoh 为 33.4，能力差距最小为 1.6。在需要配对输入的切片上，UniRS 的 Gcm 为 7.8，Gemini 3.1 Pro 为 6.8，Qwen3-VL-235B 为 5.4。最佳纯文本对照的 Smain 为 28.4。
 
@@ -216,9 +216,9 @@
 
 来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-11-19)
+来源: [1](https://arxiv.org/html/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (访问 2026-12-15)
 
 **隐私政策**：数据发布条款限制再识别以及对特定个人的监视、跟踪或画像；详细风险与维护计划见论文附录 E.3。
 
@@ -248,4 +248,4 @@
 
 ## 变更记录
 
-2026-11-19：初次收录。
+2026-11-19：初次收录；2026-12-15：按官方发布页补全 11 个字段。

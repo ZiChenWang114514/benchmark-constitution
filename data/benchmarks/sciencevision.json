@@ -249,22 +249,22 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2611.04087v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": "核心贡献者 Tianyi Ma、Jing Gu（同等贡献），项目负责人 Haozhe Zhao、Liang Chen，通讯作者 Andrew Dai、Kuan Li；其余作者包括 Yunfan Zhang、Haijun Su、Jialong Wu、Le Xue、Arnav Das、Dustin Tran、Yinfei Yang，以及 Liangkun He、Zihao Guo 等贡献者",
@@ -301,22 +301,26 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2611.04087v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UnipatAI/ScienceVision",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -635,19 +639,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-11",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
+          "url": "https://arxiv.org/html/2611.04087v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -720,22 +724,17 @@
       ]
     },
     "derivatives": {
-      "value": "待核实",
+      "value": "官方页面未列出基于 ScienceVision 的衍生基准或后续版本。博客展望称将扩大覆盖的学科范围，并探索把评测延伸到真实生产环境，但未命名具体的后续基准。代码仓库中的评测框架是 UniPat-AI/BabyVision-v2 仓库 eval-baseline 分支的一份副本。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
-        },
-        {
           "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "leaderboard": {
@@ -774,22 +773,26 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
-        },
-        {
-          "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "url": "https://unipat.ai/blog/ScienceVision",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04087v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UnipatAI/ScienceVision",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": "论文表4（同一250题、12个模型、三种证据获取设定）：三维设定下 GPT-6 Astra 0.5291、GPT-6.1 Sol 0.4893、Claude Fable 5.1 0.4619、Claude Opus 5.5 0.4539、Gemini 4 Argon 0.4256；三维加检视工具设定下相应为0.5282、0.5110、0.4631、0.4343、0.4283；二维设定下 Claude Fable 5.1 最高，为0.2965，Astra 为0.2498。所有12个模型的三维分均高于二维分，差距为7.73至28.49个百分点。领域上看，Astra 在建筑、化学与机械CAD最高，Claude Fable 5.1 在生物学为0.6500，Claude Opus 5.5 在医学影像为0.3994",
@@ -879,22 +882,26 @@
       ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.04087",
-          "accessed": "2026-11-11"
-        },
-        {
           "url": "https://www.unipat.ai/blog/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://github.com/UniPat-AI/ScienceVision",
-          "accessed": "2026-11-11"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UnipatAI/ScienceVision",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04087v1",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -1007,6 +1014,10 @@
       {
         "date": "2026-11-11",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 5 个字段"
       }
     ],
     "sources": [

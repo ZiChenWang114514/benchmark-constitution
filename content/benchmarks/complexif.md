@@ -48,9 +48,9 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
 
-**官方主页**：待核实
+**官方主页**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
 **论文题名**：ComplexIF: A Challenging Multi-Turn, Multi-Constraint Instruction-Following Benchmark
 
@@ -70,13 +70,13 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
 
-**当前维护方**：待核实
+**当前维护方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
-**资助方**：待核实
+**资助方**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
 ## 设计目标
 
@@ -106,9 +106,9 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
 
-**去污染**：待核实
+**去污染**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) (访问 2026-12-15)
 
 ## 数据形式
 
@@ -160,9 +160,9 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 ## 最新情况
 
-**核验日期**：2026-11-25
+**核验日期**：2026-12-15
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/html/2611.29775v1) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
 **最新数据版本**：论文 v1 所述版本；公开数据发布情况待核实
 
@@ -180,9 +180,9 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
 
-**衍生基准**：待核实
+**衍生基准**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29775v1) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
 ## 榜单快照
 
@@ -194,9 +194,9 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
 
-**第三方榜**：待核实
+**第三方榜**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/html/2611.29775v1) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) [3](https://llm-stats.com/benchmarks/complexif) [4](https://benchmarklist.com/benchmarks/complexif/) (访问 2026-12-15)
 
 **结果快照**：论文报告：Gemini 3.1 Pro 在可核验划分上任务级通过率为48.4%，为最强模型，14个模型平均为25.1%；约束级平均通过率为37.5%。量表划分上，模型平均满足90.6%的单个量表条目，超过可核验约束率的两倍；Claude Opus 4.6 在量表划分上领先，但没有模型在两个划分上都领先。开源权重中表现最好的 Qwen3.6 27B 已与两个 Sonnet 模型相当。
 
@@ -208,21 +208,21 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 ## 联系方式
 
-**公开邮箱**：待核实
+**公开邮箱**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
-**代码讨论**：待核实
+**代码讨论**：仓库页面可以打开 Issues 标签，核验时未关闭议题为 0。README 没有写明提问或反馈的方式。
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark/issues) [2](https://raw.githubusercontent.com/zhichaoxu-shufe/ComplexIF-Benchmark/main/README.md) (访问 2026-12-15)
 
-**官方社交账号**：待核实
+**官方社交账号**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://arxiv.org/abs/2611.29775) [2](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-12-15)
 
-**隐私政策**：待核实
+**隐私政策**：未公开
 
-来源: [1](https://arxiv.org/abs/2611.29775) [2](https://arxiv.org/pdf/2611.29775) [3](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) (访问 2026-11-25)
+来源: [1](https://github.com/zhichaoxu-shufe/ComplexIF-Benchmark) [2](https://arxiv.org/abs/2611.29775) (访问 2026-12-15)
 
 ## 原始文件
 
@@ -248,4 +248,4 @@ ComplexIF 评测多轮对话中同时满足多项约束的指令遵循，含1,24
 
 ## 变更记录
 
-2026-11-25：初次收录。
+2026-11-25：初次收录；2026-12-15：按官方发布页补全 10 个字段。

@@ -71,15 +71,21 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "论文在 arXiv 页面标注为 CC BY 4.0。官网链接的 Hugging Face 数据卡 Chartography-harbor 标注为 cc-by-4.0，其中题目提示、标准答案、元数据和专家制作的图表按 CC BY 4.0 发布，公开来源的图表仍归原作者或出版方所有，仅限非商业的研究与评测用途。权利人可通过仓库讨论区申请移除。GitHub 仓库根目录没有 LICENSE 文件，README 也未声明代码许可。",
       "sources": [
         {
-          "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/Chartography-harbor",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.10677",
@@ -138,15 +144,30 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/Chartography-harbor",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -172,15 +193,30 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/Chartography-harbor",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -366,11 +402,19 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/Chartography-harbor",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -482,15 +526,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -616,26 +667,34 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "官网页脚链接了 Surge AI 的 X 账号（https://x.com/HelloSurgeAI）和 LinkedIn 公司主页（https://www.linkedin.com/company/surge-ai/）。这两个是公司层面的账号，并非本基准专属；GitHub 仓库 README 未链接社交账号。",
       "sources": [
         {
           "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "官网页脚的隐私政策为 Surge Labs Website Privacy Notice，生效日期为 2026-06-23，网址 https://app.surgehq.ai/surge-privacy-policy。该政策是公司层面的通用文件，并非专为本基准制定。GitHub 仓库页面未链接项目级隐私政策，只有 GitHub 自身的条款与隐私声明。",
       "sources": [
         {
           "url": "https://surgehq.ai/benchmarks/chartography",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://app.surgehq.ai/surge-privacy-policy",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已检查所列材料，尚未精确核实此字段；不代表官方没有公开。"
+      ]
     }
   },
   "original_files": {
@@ -713,6 +772,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 6 个字段"
       }
     ],
     "sources": [

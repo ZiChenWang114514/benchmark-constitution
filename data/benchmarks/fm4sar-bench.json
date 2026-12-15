@@ -195,18 +195,13 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文标题页只列出一个单位，即中国长沙国防科技大学电子科学学院，未列其他协作机构。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.27158",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.27158",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.27158v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "authors": {
       "value": "Mingyao Chen、Yongxiang Liu、Tianpeng Liu、Yuchen Yong、Jie Zhou、Zhenhao Yang、Pinyi Huang、Weijie Li、Jiehua Zhang、Bowen Peng、Zhimao Peng、Zhiyuan Zhang、Li Liu",
@@ -494,15 +489,11 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-25",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.27158",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.27158",
-          "accessed": "2026-11-25"
+          "url": "https://arxiv.org/html/2611.27158v1",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -755,18 +746,13 @@
       "status": "待核实"
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "arXiv 摘要页列出的其他文件有 TeX 源码包（https://arxiv.org/src/2611.27158）和实验性 HTML 版本（https://arxiv.org/html/2611.27158v3）。",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.27158",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.27158",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "drive_pdf": {
@@ -787,6 +773,10 @@
       {
         "date": "2026-11-25",
         "change": "初次收录"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 2 个字段"
       }
     ],
     "sources": [

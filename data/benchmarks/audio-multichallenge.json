@@ -97,15 +97,30 @@
       ]
     },
     "code_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2512.14865",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2512.14865v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://huggingface.co/datasets/ScaleAI/audiomc",
@@ -189,15 +204,22 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/abs/2512.14865",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2512.14865v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/audiomc",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -329,22 +351,21 @@
       ]
     },
     "public_hidden_split": {
-      "value": "官方HF公开452对话及rubric数据；用户各轮音频、转录与历史助手文本用于固定历史输入。最后助手回复由受测模型新生成；不能把历史助手回答当该模型自由交互轨迹。未核实独立训练集/隐藏测试划分。",
+      "value": "官方数据卡只列一个“test”划分，共452行，没有train或validation划分。每行包含 id、axis 标签、最多 8 个用户与助手轮次、逐轮用户音频、用户与助手转录以及 rubric 字段。论文称作者发布了一组真人录制、非脚本的测试样例。官方材料未提及隐藏测试集或私有划分，也未说明是否保留部分数据。",
       "sources": [
         {
           "url": "https://huggingface.co/datasets/ScaleAI/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://huggingface.co/datasets/ScaleAI/audiomc/raw/main/README.md",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         },
         {
-          "url": "https://arxiv.org/pdf/2512.14865",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2512.14865v1",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     }
   },
   "evaluation": {
@@ -397,11 +418,27 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07（采集日，不是实验日）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2512.14865",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2512.14865v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/audiomc",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -469,18 +506,25 @@
       ]
     },
     "contamination_and_issues": {
-      "value": "官网四轴题数将Self-Coherence/Voice Editing写成83/117，论文表1写117/83；452总数一致，两个轴归属冲突仍待核实。Audio轨只以输出文本流评分，不检查原始音频自然度或音色；不能把分数解释为全面语音质量。",
+      "value": "论文中未见数据污染、去污染或训练数据重叠的分析，也没有勘误页。论文结论中写明的关键局限是评测不直接作用于原始音频输出，音频输出模式只对模型输出的文本流评分。论文表1的 Conversations 行记 Self Coherence 为117、Voice Editing 为83，Scale 官方榜单页则为 Self-Coherence 83、Voice Editing 117，两处总数都是452，但轴的归属不一致。论文报告裁判与人工评价者的一致率为93%，未讨论人工标注者之间的分歧，并注明最后一个分组只有3个样本。",
       "sources": [
         {
-          "url": "https://arxiv.org/pdf/2512.14865",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2512.14865",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2512.14865v1",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/audiomc-text",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "derivatives": {
       "value": "不是已有mmau的新版本；MMAU侧重音频理解问答，本条为自然多轮语音对话；Text/Audio输出子轨不重复新建。",
@@ -513,15 +557,22 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "url": "https://labs.scale.com/leaderboard/audiomc-text",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/audiomc-audio",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/audiomc",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -754,37 +805,61 @@
       ]
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://arxiv.org/abs/2512.14865",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/audiomc",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/audiomc",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "AudioMultiChallenge 研究页页脚链接到 Scale 公司隐私政策 https://scale.com/legal/privacy，该政策最后更新于2024年7月1日。政策覆盖 Scale 网站、产品、服务和应用中收集的个人信息，正文未点名 labs.scale.com；榜单页未给出隐私政策链接。",
       "sources": [
         {
+          "url": "https://labs.scale.com/papers/audiomc",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://scale.com/legal/privacy",
+          "accessed": "2026-12-15"
+        },
+        {
           "url": "https://labs.scale.com/leaderboard/audiomc",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "已查所列官方材料，尚未完成本字段精确核验；不等于官方未公开。"
+      ]
     }
   },
   "original_files": {
@@ -862,6 +937,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 8 个字段"
       }
     ],
     "sources": [

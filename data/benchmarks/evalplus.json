@@ -146,15 +146,26 @@
       ]
     },
     "partners": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2305.01210",
-          "accessed": "2026-11-07"
+          "url": "https://evalplus.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.01210",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "authors": {
       "value": [
@@ -376,11 +387,23 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07 （资料快照日期）",
+      "value": "2026-12-15",
       "sources": [
         {
           "url": "https://evalplus.github.io/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.01210",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -482,15 +505,30 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://evalplus.github.io/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://evalplus.github.io/leaderboard.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.01210",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "未在本次来源中核实 AA / Epoch / LMArena 对该基准的独立同口径榜单覆盖；不以其他任务替代。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -667,26 +705,48 @@
       "note": "公开仓库反馈入口；未发送问题。"
     },
     "official_social": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2305.01210",
-          "accessed": "2026-11-07"
+          "url": "https://evalplus.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.01210",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "privacy_policy": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2305.01210",
-          "accessed": "2026-11-07"
+          "url": "https://evalplus.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2305.01210",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "original_files": {
@@ -775,6 +835,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

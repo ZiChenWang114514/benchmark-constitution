@@ -36,15 +36,18 @@
       ]
     },
     "paper_version": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/search/?query=FrontierCode&searchtype=all",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "release_date": {
       "value": "2.0：2026-10-27（官方文章仅给日期，无时区或时刻）",
@@ -82,37 +85,50 @@
       ]
     },
     "license": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
-        }
-      ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
-    },
-    "paper_url": {
-      "value": "待核实",
-      "sources": [
+          "accessed": "2026-12-15"
+        },
         {
           "url": "https://cognition.com/blog/frontier-code-2.0",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
-    "code_url": {
-      "value": "待核实",
+    "paper_url": {
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/search/?query=FrontierCode&searchtype=all",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
+    },
+    "code_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cognition.com/frontiercode",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "未公开"
     },
     "dataset_url": {
       "value": "https://cognition.com/frontiercode#methodology（私有132题的官方说明与部分任务展示，不是完整公开下载）",
@@ -134,15 +150,18 @@
       ]
     },
     "paper_title": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/blog/frontier-code-2.0",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/search/?query=FrontierCode&searchtype=all",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "organization": {
@@ -183,15 +202,18 @@
       ]
     },
     "funders": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     }
   },
   "design_goals": {
@@ -298,14 +320,17 @@
       ]
     },
     "languages": {
-      "value": "官方公开示例涵盖JavaScript（Mock Service Worker）和Kotlin（PostHog Android SDK）；完整语言分布待核实，不由示例外推全套覆盖。",
+      "value": "官方2.0方法文章的示例涉及 JavaScript（Mock Service Worker 库）、Python（任务要求构建 fast_networkx，作为 NetworkX 部分子集的更快替代，并保持 Python 相等语义）和 Kotlin（PostHog Android SDK，文中可见 .kt 源文件名）。1.0 方法文章的示例另涉及 C++（jsonschema 仓库）。官方未公开完整语言分布。",
       "sources": [
         {
-          "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
-          "accessed": "2026-11-07"
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code",
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实"
+      ]
     },
     "difficulty": {
       "value": "强调隐含约束、完整修复和可合并标准；2.0非简单同题扩量。",
@@ -355,15 +380,22 @@
       ]
     },
     "official_scripts": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/articles/frontiercode",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "comparability_warning": {
       "value": "Cognition官方harness与AA Stirrup独立实现不同；1.1与2.0不同；评分不是简单任务全对率，推理effort增加也可能因scope变化降分。",
@@ -377,11 +409,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-07 （资料快照日期）",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/search/?query=FrontierCode&searchtype=all",
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -756,26 +792,32 @@
   },
   "contact": {
     "public_emails": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "github_issues": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/frontiercode",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://cognition.com/blog/frontier-code-2.0",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "本次已检索所列官方材料，但未完成该字段的精确核验；不代表官方没有公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "official_social": {
       "value": "https://x.com/cognition（官方组织账号，官网sameAs元数据/页脚）",
@@ -798,15 +840,18 @@
   },
   "original_files": {
     "paper_pdf_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
           "url": "https://cognition.com/blog/frontier-code-2.0",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/search/?query=FrontierCode&searchtype=all",
+          "accessed": "2026-12-15"
         }
       ],
-      "note": "已打开官方方法与榜页，未从已读取的一手资料定位相应论文/公开代码资产；保留待核实，不把未定位写成官方未公开。",
-      "status": "待核实"
+      "status": "未公开"
     },
     "sha256": {
       "value": "待核实",
@@ -900,6 +945,10 @@
       {
         "date": "2026-11-07",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 11 个字段"
       }
     ],
     "sources": [

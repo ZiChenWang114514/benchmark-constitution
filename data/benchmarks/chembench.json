@@ -218,23 +218,17 @@
       "note": "主要依据论文作者单位/官方团队介绍；不据此推断法律所有权或唯一发起方。文本已明确标注未核实的正式发起关系。"
     },
     "partners": {
-      "value": "待核实",
+      "value": "论文作者单位包括：弗里德里希席勒耶拿大学下属的多个研究所与中心（有机与大分子化学实验室、耶拿软物质中心、耶拿能源与环境化学中心、技术与环境化学研究所、无机与分析化学研究所）；亥姆霍兹聚合物能源应用研究所耶拿分所（HIPOLE Jena）；瑞士洛桑联邦理工学院（人工化学智能实验室、NCCR Catalysis 中心与分子模拟实验室）；剑桥大学化学工程与生物技术系；拜罗伊特大学大分子化学；西班牙国家研究委员会（CSIC）碳科学与技术研究所（奥维耶多）；德累斯顿工业大学理论化学；QpiVolta Technologies；英特尔实验室；OpenBioML.org 与 Stability AI。致谢另提到 FutureHouse 为 PaperQA2 运行提供 API 访问，Stability AI 提供 HPC 集群访问，并感谢 OpenBioML.org 社区及其 ChemNLP 团队的讨论与支持。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.01475",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2404.01475",
-          "accessed": "2026-11-07"
+          "url": "https://arxiv.org/html/2404.01475v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://chembench.lamalab.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "authors": {
       "value": [
@@ -544,19 +538,15 @@
   },
   "latest_status": {
     "checked_at": {
-      "value": "2026-11-08",
+      "value": "2026-12-15",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.01475",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2404.01475",
-          "accessed": "2026-11-08"
+          "url": "https://arxiv.org/html/2404.01475v2",
+          "accessed": "2026-12-15"
         },
         {
           "url": "https://chembench.lamalab.org/",
-          "accessed": "2026-11-08"
+          "accessed": "2026-12-15"
         }
       ]
     },
@@ -657,23 +647,30 @@
       ]
     },
     "third_party_url": {
-      "value": "待核实",
+      "value": "未公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.01475",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2404.01475",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://chembench.lamalab.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/lamalab-org/chembench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/spaces/jablonkagroup/ChemBench-Leaderboard",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2404.01475",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2404.01475v2",
+          "accessed": "2026-12-15"
         }
       ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      "status": "未公开"
     },
     "results": {
       "value": [
@@ -827,23 +824,13 @@
       ]
     },
     "official_social": {
-      "value": "待核实",
+      "value": "项目主页的社交媒体栏列出 X 账号 https://x.com/jablonkagroup 与 Bluesky 账号 https://bsky.app/profile/jablonkagroup.bsky.social，并列出 GitHub 组织页 https://github.com/lamalab-org。账号名为 jablonkagroup，主页未注明这些账号专属于 ChemBench。",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2404.01475",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2404.01475",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://chembench.lamalab.org/",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-15"
         }
-      ],
-      "status": "待核实",
-      "note": "该字段尚未完成精确核验，不表示官方未公开。"
+      ]
     },
     "privacy_policy": {
       "value": "只使用论文、官方站点或仓库公开联系方式；不收集私人渠道。",
@@ -898,11 +885,19 @@
       ]
     },
     "other_documents": {
-      "value": "待核实",
+      "value": "除论文 PDF 外，官方资源还包括：GitHub 仓库 README 链接的 Eval Card 文件 eval-card.md；Hugging Face 数据卡 README.md，载明许可、引用与九个数据配置；以及发表于 Nature Chemistry 的正式版（DOI 10.1038/s41557-025-01815-x）。仓库 README 另列一篇关于多模态语言模型在化学与材料研究中局限性的独立论文 arXiv:2411.16955。",
       "sources": [
         {
-          "url": "urn:benchmark-constitution:record",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/lamalab-org/chembench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://chembench.lamalab.org/",
+          "accessed": "2026-12-15"
         }
       ]
     }
@@ -929,6 +924,10 @@
       {
         "date": "2026-11-08",
         "change": "最近复核"
+      },
+      {
+        "date": "2026-12-15",
+        "change": "按官方发布页补全 4 个字段"
       }
     ],
     "sources": [

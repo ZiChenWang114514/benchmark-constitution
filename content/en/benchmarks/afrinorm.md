@@ -40,17 +40,17 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Code**：Unverified
+**Code**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (accessed 2026-12-15)
 
-**Dataset**：Unverified
+**Dataset**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://huggingface.co/api/datasets?search=afrinorm) (accessed 2026-12-15)
 
-**Homepage**：Unverified
+**Homepage**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Paper title**：AfriNORM: An Evaluation Benchmark for Normative Reasoning of LLMs Across African Cultures
 
@@ -62,21 +62,21 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Partners**：Unverified
+**Partners**：The paper does not list partner organizations separately. It lists only the author affiliations: Independent Researcher (Ahmad Samuel Gali); Instituto Politécnico Nacional (Tadesse Destaw Belay); University of Pretoria (Idris Abdulmumin); University of Hamburg (Seid Muhie Yimam); Bayero University Kano and Imperial College London (Shamsuddeen Hassan Muhammad).
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Authors**：Ahmad Samuel Gali, Tadesse Destaw Belay, Idris Abdulmumin, Seid Muhie Yimam, Shamsuddeen Hassan Muhammad (5 authors)
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
-**Funders**：Unverified
+**Funders**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580) [2](https://arxiv.org/abs/2611.22580) (accessed 2026-12-15)
 
 ## Design goals
 
@@ -94,21 +94,21 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Author background**：Unverified
+**Author background**：The paper only states that the questions were written by local experts from each target culture. It gives no number of experts and no information on their background, occupation, recruitment or training.
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
-**Review process**：Unverified
+**Review process**：Each item is written in English or in the local African language and then translated into the other language. The translations are first produced by machine translation and then checked and corrected by humans. The paper does not say who performed the verification or how many people took part, and it reports no agreement measure.
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Quality control**：Questions are curated by local experts from each target culture. Adversarial distractors are used to reduce success by simple pattern recognition. The limitations section notes that the Yoruba set has only 65 questions, which may limit statistical power.
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Decontamination**：Unverified
+**Decontamination**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 ## Data format
 
@@ -128,13 +128,13 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Difficulty**：Unverified
+**Difficulty**：The paper says an adversarial distractor generation technique is used to make the questions sufficiently challenging. Each question has three options: the correct cultural norm, the commonsense default answer and a cultural distractor. Where possible, the three options share similar sentence structure and length.
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
-**Public and hidden split**：Unverified
+**Public and hidden split**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580) [2](https://arxiv.org/abs/2611.22580) (accessed 2026-12-15)
 
 ## Evaluation
 
@@ -150,9 +150,9 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Official scripts**：Unverified
+**Official scripts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Comparability note**：Results come from a 65-question Yoruba pilot and should not be generalized directly to other African languages or cultures. English and Yoruba scores should be reported separately.
 
@@ -160,13 +160,13 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 ## Current status
 
-**Checked on**：2026-11-19
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (accessed 2026-12-15)
 
-**Latest data version**：Unverified
+**Latest data version**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Paper revisions**：Only arXiv v1 is available; it was submitted at 2026-11-17 11:04:36 UTC. The arXiv comment lists 8 pages, 3 figures, and 5 tables.
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：The paper lists no derivative benchmark. The authors plan to extend the construction process to 20 other African languages, and they suggest that AfriNORM and later work could serve as a basis for instruction-tuning datasets.
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/html/2611.22580v1) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -190,9 +190,9 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Official board**：Unverified
+**Official board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 **Third-party board**：Unverified
 
@@ -208,21 +208,21 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 ## Contact
 
-**Public email**：Unverified
+**Public email**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
-**Code discussion**：Unverified
+**Code discussion**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) [3](https://api.github.com/search/repositories?q=afrinorm) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/html/2611.22580) (accessed 2026-12-15)
 
 ## Original files
 
@@ -242,10 +242,10 @@ Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
 
-**Other documents**：Unverified
+**Other documents**：The arXiv page also offers an HTML (experimental) version, the TeX source and an audio summary, and gives the DOI 10.48550/arXiv.2611.22580 (pending registration).
 
-Sources: [1](https://arxiv.org/abs/2611.22580) [2](https://arxiv.org/pdf/2611.22580) (accessed 2026-11-19)
+Sources: [1](https://arxiv.org/abs/2611.22580) (accessed 2026-12-15)
 
 ## Changelog
 
-2026-11-19: Initial filing.
+2026-11-19: Initial filing; 2026-12-15: Filled 20 fields from the official release pages.

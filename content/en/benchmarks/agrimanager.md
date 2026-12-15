@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Section**：General science
+**Section**：综合科学
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
@@ -66,13 +66,13 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Authors**：Chi Gui, Junwen Zheng, Ritwik Nigam, Qianlan Yang, Meagan Lang, Vardhan Dongre, Jeremiah Barr, Yu-Xiong Wang, Vikram S. Adve
+**Authors**：Chi Gui、Junwen Zheng、Ritwik Nigam、Qianlan Yang、Meagan Lang、Vardhan Dongre、Jeremiah Barr、Yu-Xiong Wang、Vikram S. Adve
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Maintainer**：Unverified
+**Maintainer**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/croissant.json) (accessed 2026-12-15)
 
 **Funders**：This work was supported by the AIFARMS National AI Institute (USDA NIFA Award Number 2020-67021-32799) and the Center for Digital Agriculture at the University of Illinois. It used the Delta advanced computing system through the ACCESS program, which is supported by U.S. National Science Foundation grants 2138259, 2138286, 2138307, 2137603 and 2138296
 
@@ -160,9 +160,9 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 ## Current status
 
-**Checked on**：2026-11-25
+**Checked on**：2026-12-15
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/croissant.json) (accessed 2026-12-15)
 
 **Latest data version**：Paper v1 and the released frozen test suite; the suite was frozen on 25–27 July 2026, and the three Cycles suites were rebuilt on 26 September 2026
 
@@ -180,9 +180,9 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Related benchmarks**：Unverified
+**Related benchmarks**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28844) [2](https://github.com/AgriManager-Framework/AgriManager) [3](https://agrimanager-framework.github.io/) [4](https://agrimanager-framework.github.io/docs/test-suite.html) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) (accessed 2026-12-15)
 
 ## Leaderboard snapshot
 
@@ -194,9 +194,9 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Third-party board**：Unverified
+**Third-party board**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/html/2611.28844) [2](https://agrimanager-framework.github.io/results.html) [3](https://agrimanager-framework.github.io/docs/test-suite.html) [4](https://agrimanager-framework.github.io/docs/models-data.html) [5](https://github.com/AgriManager-Framework/AgriManager) (accessed 2026-12-15)
 
 **Results snapshot**：Within fixed schemas, Qwen3-4B trained by reinforcement learning with explicit reasoning exceeds the untrained model in every seed and split of the weather, crop and price shifts, and every reasoning seed scores above every seed of neural-network proximal policy optimization. On weather-regime shift, the reasoning policy leads proximal policy optimization by 1.16 to 3.54 profit-equivalent tonnes per hectare on every split. On price-regime shift, both the reasoning and non-reasoning policies reach 1.07, above 0.99 for proximal policy optimization. Under compositional schema shift, a unified policy trained only on other component combinations scores 0.81 ± 0.13 on DSSAT, against 0.94 ± 0.11 for a specialist trained on the same tuple and scored on the same scenarios, about 86% of the specialist's gain; on the WOFOST and Cycles profit targets it ends below the untrained model. These figures are the authors' own runs
 
@@ -212,17 +212,17 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Code discussion**：Unverified
+**Code discussion**：The repository AgriManager-Framework/AgriManager has Issues and Pull requests tabs, but its README does not say whether issues are accepted or how to file one. CONTRIBUTING.md asks bug reports to name the failing command, the simulator and its path variable, and to attach the log file the command printed. Before a pull request, each experiment run stays a fixed experiments/<setting>/run_*.sh script, generated data, results, logs and simulator runtimes stay out of git, and python tools/release_identity_scan.py is run on the change.
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://github.com/AgriManager-Framework/AgriManager) [2](https://github.com/AgriManager-Framework/AgriManager/blob/main/CONTRIBUTING.md) (accessed 2026-12-15)
 
-**Official social accounts**：Unverified
+**Official social accounts**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://agrimanager-framework.github.io/) [2](https://huggingface.co/AgriManager-Framework) [3](https://arxiv.org/html/2611.28844) [4](https://github.com/AgriManager-Framework/AgriManager) (accessed 2026-12-15)
 
-**Privacy policy**：Unverified
+**Privacy policy**：Not disclosed
 
-Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
+Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://agrimanager-framework.github.io/) [3](https://github.com/AgriManager-Framework/AgriManager/blob/main/CONTRIBUTING.md) [4](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite/blob/main/README.md) (accessed 2026-12-15)
 
 ## Original files
 
@@ -248,4 +248,4 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 ## Changelog
 
-2026-11-25: Initial filing.
+2026-11-25: Initial filing; 2026-12-15: Filled 6 fields from the official release pages.
