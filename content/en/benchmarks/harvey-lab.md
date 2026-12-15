@@ -1,4 +1,4 @@
-# Harvey LAB（Legal Agent Benchmark）
+# Harvey LAB (Legal Agent Benchmark)
 
 > Benchmark Constitution, check date: 2026-11-07. Unknowns remain Unverified; the access date is not presented as the experiment date.
 
@@ -10,7 +10,7 @@ Sources for the reading guide: [https://artificialanalysis.ai/evaluations/harvey
 
 ### Short name
 
-Harvey LAB（Legal Agent Benchmark）
+Harvey LAB (Legal Agent Benchmark)
 
 Sources: [1](https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark) (accessed 2026-11-07)
 

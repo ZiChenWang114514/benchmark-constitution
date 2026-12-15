@@ -1,4 +1,4 @@
-# SRE Bench（SRE-Bench）
+# SRE Bench (SRE-Bench)
 
 > Benchmark Constitution, in-depth review 2026-11-08.
 
@@ -10,7 +10,7 @@ SRE-Bench evaluates the ability to recover program semantics from an unknown bin
 
 ### Short name
 
-SRE Bench（SRE-Bench）
+SRE Bench (SRE-Bench)
 
 > Here SRE means software reverse engineering, not site reliability engineering.
 

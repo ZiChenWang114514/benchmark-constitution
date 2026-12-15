@@ -1,4 +1,4 @@
-# Harvey LAB（Legal Agent Benchmark）
+# Harvey LAB (Legal Agent Benchmark)
 
 > Benchmark Constitution，核查日期：2026-11-07。未知仍保留待核实；访问日不冒充实验日。
 
@@ -10,7 +10,7 @@ Harvey LAB要求agent处理案卷并交付可审核的法律文件，测的是�
 
 ### 简称
 
-Harvey LAB（Legal Agent Benchmark）
+Harvey LAB (Legal Agent Benchmark)
 
 来源：[1](https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark)（访问 2026-11-07）
 

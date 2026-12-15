@@ -1,4 +1,4 @@
-# SRE Bench（SRE-Bench）
+# SRE Bench (SRE-Bench)
 
 > Benchmark Constitution，深度复核 2026-11-08。
 
@@ -10,7 +10,7 @@ SRE-Bench评测从未知二进制恢复程序语义的能力，不是站点可�
 
 ### 简称
 
-SRE Bench（SRE-Bench）
+SRE Bench (SRE-Bench)
 
 > 此处 SRE 指软件逆向工程，不是站点可靠性工程。
 
