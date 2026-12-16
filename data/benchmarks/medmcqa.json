@@ -104,6 +104,27 @@
       ],
       "note": "已通过官方目录查到LICENSE.md；最初请求无扩展名LICENSE的404不代表缺许可证。"
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/medmcqa/medmcqa/blob/main/LICENSE.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/medmcqa/medmcqa/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openlifescienceai/medmcqa/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2203.14371",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2203.14371",
       "sources": [

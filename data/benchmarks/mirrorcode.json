@@ -87,6 +87,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/MirrorCode/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/MirrorCode/main/pyproject.toml",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/mirrorcode",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/MirrorCode/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2606.30182",
       "sources": [

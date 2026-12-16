@@ -86,6 +86,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://epoch.ai/publications/furniture-assembly",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/furniture-assembly",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/orgs/epoch-research/repositories?q=furniture",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/data/benchmarks.csv",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://epoch.ai/publications/furniture-assembly",
       "sources": [

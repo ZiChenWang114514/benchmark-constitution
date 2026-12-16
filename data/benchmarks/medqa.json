@@ -95,6 +95,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/jind11/MedQA/master/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2009.13081",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bigbio/med_qa/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2009.13081",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2009.13081",
       "sources": [

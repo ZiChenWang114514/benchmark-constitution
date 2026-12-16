@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.15049) [2](https://arxiv.org/pdf/2611.15049.pdf) [3](https://spu.unipat.ai/) [4](https://github.com/UniPat-AI/SPU) [5](https://huggingface.co/datasets/UnipatAI/SPU) (accessed 2026-11-14)
 

@@ -78,6 +78,19 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/UniPat-AI/PaperBenchX",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.39744",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.39744",
       "sources": [

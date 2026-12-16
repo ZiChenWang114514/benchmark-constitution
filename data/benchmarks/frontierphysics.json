@@ -85,6 +85,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.06910",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.06910v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://benchflow.ai/frontierphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/benchflow",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.06910",
       "sources": [

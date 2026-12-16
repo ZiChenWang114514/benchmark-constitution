@@ -950,6 +950,10 @@ a.card:hover, a.trend-card:hover, .trend-card.is-linked:hover, .news-feature.is-
 }
 .badge-pending { background: var(--pending-bg); color: var(--pending-fg); }
 .badge-muted { background: var(--closed-bg); color: var(--closed-fg); }
+.badge-open-full { background: light-dark(#d6f0dc, #10301a); color: light-dark(#17582b, #86efac); }
+.badge-open-request { background: light-dark(#dbe8fb, #102540); color: light-dark(#1d4d8f, #93c5fd); }
+.badge-open-partial { background: light-dark(#fbe7cf, #3a260d); color: light-dark(#7a4310, #fdba74); }
+.board .badge { white-space: nowrap; }
 .badge-cite { background: var(--gold-bg); color: var(--gold); }
 .badge-hot, .badge-heat-a { background: light-dark(#f6d48a, #3b2a0c); color: light-dark(#6a3d08, #fcd34d); }
 .badge-heat-b { background: light-dark(#f3ead8, #2b251c); color: light-dark(#6a430c, #e6cfa0); }

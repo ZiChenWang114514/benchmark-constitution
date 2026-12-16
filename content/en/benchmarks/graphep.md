@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.26551) [2](https://arxiv.org/pdf/2611.26551) [3](https://doi.org/10.5281/zenodo.24085325) [4](https://zenodo.org/records/24085325) (accessed 2026-11-22)
 

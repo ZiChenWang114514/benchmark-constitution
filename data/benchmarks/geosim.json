@@ -144,6 +144,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.04517",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.04517",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/irenier/GeoSim",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/sea-dragon1/geosim-plume",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.04517",
       "sources": [

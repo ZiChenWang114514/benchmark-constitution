@@ -95,6 +95,27 @@
       ],
       "note": "许可证范围按页面声明记录；未将页面元数据外推为全部隐藏文件的再分发授权。"
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://www.vals.ai/benchmarks/emb-v1-1",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/vals-ai/emb-public-dataset",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/emb-public-dataset/tree/main/problems/06%20Dataroom%20Summaries",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/emb",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

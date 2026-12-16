@@ -104,6 +104,27 @@
       ],
       "status": "未公开"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://epoch.ai/benchmarks/chess-puzzles",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research/chess-puzzles-mirror",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/epoch-research/chess-puzzles-mirror/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

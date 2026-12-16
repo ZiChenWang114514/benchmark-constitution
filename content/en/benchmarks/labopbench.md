@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee0
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2610.19780) [2](https://github.com/johnnylee00/LabOPBench) [3](https://arxiv.org/pdf/2610.19780) (accessed 2026-11-10)
 

@@ -127,6 +127,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/deepchem/deepchem/blob/master/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/1703.00564",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://deepchem.readthedocs.io/en/stable/api_reference/moleculenet.html",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1703.00564",
       "sources": [

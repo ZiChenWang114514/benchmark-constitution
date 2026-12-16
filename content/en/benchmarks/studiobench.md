@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 
-**Section**：多模态
+**Section**：Multimodal
 
 Sources: [1](https://arxiv.org/abs/2611.28902) [2](https://arxiv.org/pdf/2611.28902) [3](https://github.com/openraiser/StudioBench) [4](https://openraiser.github.io/StudioBench/) (accessed 2026-11-25)
 

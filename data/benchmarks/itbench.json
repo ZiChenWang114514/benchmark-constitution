@@ -92,6 +92,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/itbench-hub/ITBench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2502.05352",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/itbench-aa",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/itbench-hub/ITBench/blob/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2502.05352",
       "sources": [

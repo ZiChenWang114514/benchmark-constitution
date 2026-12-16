@@ -152,6 +152,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.02595",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.onepot.ai/blog/onepot-bench-0",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.onepot.ai/benchmarks",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/onepot-ai",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.02595",
       "sources": [

@@ -107,6 +107,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/Physics-Automation/physdesignbench",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.40007",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://physdesignbench.com/run",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://physdesignbench.com/tasks",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.40007",
       "sources": [

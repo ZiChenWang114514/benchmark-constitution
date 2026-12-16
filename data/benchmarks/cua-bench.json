@@ -94,6 +94,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://www.vals.ai/benchmarks/cua_work",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/methodology",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/cua_bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

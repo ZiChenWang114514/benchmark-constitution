@@ -81,6 +81,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/google-deepmind/AQuA/master/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/google-deepmind/AQuA",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/1705.04146",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/deepmind/aqua_rat",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1705.04146",
       "sources": [

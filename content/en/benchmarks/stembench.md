@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.24321) [2](https://arxiv.org/pdf/2611.24321) [3](https://doi.org/10.5281/zenodo.22959834) [4](https://doi.org/10.5281/zenodo.22960135) (accessed 2026-11-22)
 

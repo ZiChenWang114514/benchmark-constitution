@@ -112,6 +112,28 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.41162",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.41162.pdf",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.41162v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.41162v1",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.41162",
       "sources": [

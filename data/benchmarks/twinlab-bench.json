@@ -208,6 +208,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26248",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://twinlab-bench.github.io/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZJUSCL/TwinLab-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.26248",
       "sources": [

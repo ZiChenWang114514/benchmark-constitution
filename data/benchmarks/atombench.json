@@ -82,6 +82,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/atomgptlab/atombench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2510.16165",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.16165",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2510.16165",
       "sources": [

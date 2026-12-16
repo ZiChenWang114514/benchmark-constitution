@@ -175,6 +175,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25673",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://compaction-eval.github.io/CompAct-Bench/",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/compaction-eval/CompAct-Bench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.25673",
       "sources": [

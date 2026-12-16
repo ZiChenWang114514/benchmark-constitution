@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 
-**Section**：安全
+**Section**：Safety
 
 Sources: [1](https://arxiv.org/abs/2611.25109) [2](https://arxiv.org/pdf/2611.25109) [3](https://github.com/ShwetanshuSingh/CoMPASS) (accessed 2026-11-22)
 

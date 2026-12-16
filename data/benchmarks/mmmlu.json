@@ -95,6 +95,19 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/openai/MMMLU",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2009.03300",
       "sources": [

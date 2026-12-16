@@ -83,6 +83,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/THUDM/LongBench-v2",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/THUDM/LongBench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2412.15204",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/THUDM/LongBench",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2412.15204",
       "sources": [

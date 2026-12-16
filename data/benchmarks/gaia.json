@@ -81,6 +81,27 @@
       ],
       "status": "待核实"
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/gaia-benchmark/GAIA",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/blob/main/app.py",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard/raw/main/scorer.py",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2311.12983",
       "sources": [

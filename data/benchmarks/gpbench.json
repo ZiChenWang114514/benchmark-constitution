@@ -144,6 +144,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1",
+          "accessed": "2026-11-11"
+        },
+        {
+          "url": "https://www.sdu-idea.cn/GPBench/",
+          "accessed": "2026-11-11"
+        },
+        {
+          "url": "https://github.com/xwzhang2118/GPBench",
+          "accessed": "2026-11-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1",
       "sources": [

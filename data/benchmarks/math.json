@@ -89,6 +89,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/hendrycks/math/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2103.03874",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qwedsacf/competition_math",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/hendrycks/math",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2103.03874",
       "sources": [

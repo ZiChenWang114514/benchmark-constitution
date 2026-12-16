@@ -78,6 +78,19 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/aitofound/ScienceIDE/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/aitofound/ScienceIDE",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2609.19134",
       "sources": [

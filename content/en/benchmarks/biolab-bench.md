@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/ne
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2606.31763) [2](https://www.prnewswire.com/news-releases/mgi-tech-and-shanghai-ai-laboratory-unveil-protopilot-and-biolab-bench-pioneering-physical-ai-for-life-sciences-302818081.html) [3](https://arxiv.org/pdf/2606.31763) (accessed 2026-11-10)
 

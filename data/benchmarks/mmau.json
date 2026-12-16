@@ -98,6 +98,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Sakshi113/MMAU/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/gamma-lab-umd/MMAU-test-mini/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://sakshi113.github.io/mmau_homepage/",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2410.19168",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2410.19168",
       "sources": [

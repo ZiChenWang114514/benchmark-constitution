@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.26248) [2](https://arxiv.org/pdf/2611.26248) [3](https://twinlab-bench.github.io/) [4](https://github.com/ZJUSCL/TwinLab-Bench) [5](https://huggingface.co/datasets/ZJUSCL/TwinLab-Bench) (accessed 2026-11-22)
 

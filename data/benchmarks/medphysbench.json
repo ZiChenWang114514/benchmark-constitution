@@ -112,6 +112,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.05340",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://github.com/onusrat/medphysbench",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/onusrat/medphysbench/main/README.md",
+          "accessed": "2026-11-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.05340",
+          "accessed": "2026-11-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.05340",
       "sources": [

@@ -144,6 +144,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yuxuanliang/SVUBench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.30541",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.30541",
       "sources": [

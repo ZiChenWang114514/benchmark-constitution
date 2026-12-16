@@ -95,6 +95,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://github.com/vals-ai/legal-research-bench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/vals-ai/legal-research-bench/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/legal_research",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.00609",
       "sources": [

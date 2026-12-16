@@ -83,6 +83,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/openai/human-eval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/openai_humaneval",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2107.03374v2",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2107.03374",
       "sources": [

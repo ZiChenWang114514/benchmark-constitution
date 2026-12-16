@@ -92,6 +92,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://epoch.ai/publications/earthborne-rangers-benchmark",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/ebr-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://epoch.ai/publications/earthborne-rangers-benchmark",
       "sources": [

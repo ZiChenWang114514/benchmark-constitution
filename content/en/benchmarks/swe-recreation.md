@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://arxiv.org/abs/2611.26311) [2](https://arxiv.org/pdf/2611.26311) [3](https://github.com/nologistic/recreate-anything) (accessed 2026-11-22)
 

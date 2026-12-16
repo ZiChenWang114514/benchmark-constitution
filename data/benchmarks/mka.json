@@ -100,6 +100,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/google/multimodal-knowledge-agent",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.25228",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/mka",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "arXiv 论文摘要页 https://arxiv.org/abs/2611.25228 ；博客称为技术报告、并链接到的 Google 技术报告 PDF https://storage.googleapis.com/deepmind-media/papers/mka_tech_paper.pdf 。",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://sciences-last-exam.org/) [2](https://sciences-last-exam.org
 
 Sources: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (accessed 2026-11-10)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://sciences-last-exam.org/) [2](https://aitonomy.org/projects/sle) [3](https://sciences-last-exam.org/docs) [4](https://github.com/Gen-Verse/Science-Last-Exam) (accessed 2026-11-10)
 

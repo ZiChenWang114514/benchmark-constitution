@@ -81,6 +81,19 @@
       ],
       "note": "题目数据集本身的许可另行待核实；simple-evals 已于2025年7月发布弃用公告。"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/openai/simple-evals",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals/blob/main/browsecomp_eval.py",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2504.12516",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2612.13502) [2](https://arxiv.org/pdf/2612.13502) (accessed 2026-12-11)
 

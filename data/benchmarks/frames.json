@@ -78,6 +78,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/google/frames-benchmark",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2409.12941",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://aclanthology.org/2025.naacl-long.243/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2409.12941",
       "sources": [

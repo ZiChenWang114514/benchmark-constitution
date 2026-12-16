@@ -104,6 +104,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ArtificialAnalysis/Stirrup",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/aa-briefcase",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

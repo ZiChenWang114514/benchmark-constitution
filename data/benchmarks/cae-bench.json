@@ -112,6 +112,19 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.21273",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://github.com/AXeonV/CAE-Bench",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.21273",
       "sources": [

@@ -105,6 +105,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/genebench-pro-public-package/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://openai.com/index/introducing-genebench-pro/",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://cdn.openai.com/pdf/6dc7175d-d9e7-4b8d-96b8-48fe5798cd5b/oai_genebench_benchmark.pdf",
       "sources": [

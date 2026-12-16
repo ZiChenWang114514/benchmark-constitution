@@ -175,6 +175,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.26335",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.26335",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/MatteoLeonesi/ClosureBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ML0037/ClosureBench",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.26335",
       "sources": [

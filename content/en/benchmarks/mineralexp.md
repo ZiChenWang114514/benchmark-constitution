@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing14
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.17931) [2](https://github.com/wangbing1416/MineralExp) [3](https://wangbing1416.github.io/projects/mineralexp) (accessed 2026-11-19)
 

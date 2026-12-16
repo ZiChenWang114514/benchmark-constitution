@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.24672) [2](https://arxiv.org/pdf/2611.24672) [3](https://github.com/PS-SPLIT/PSSPLIT) [4](https://www.kaggle.com/datasets/pssplits/ps-splits) (accessed 2026-11-22)
 

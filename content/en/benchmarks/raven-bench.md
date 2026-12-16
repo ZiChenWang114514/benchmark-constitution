@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424
 
 Sources: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (accessed 2026-11-19)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.18880) [2](https://github.com/yuhu990424/RAVEN-Bench) [3](https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench) (accessed 2026-11-19)
 

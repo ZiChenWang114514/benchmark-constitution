@@ -152,6 +152,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.19780",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2610.19780",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.19780",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/johnnylee00/LabOPBench",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.19780",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2107.03374) (accessed 2026-12-15)
 
 Sources: [1](https://arxiv.org/abs/2107.03374) (accessed 2026-12-15)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://arxiv.org/abs/2107.03374) (accessed 2026-12-15)
 

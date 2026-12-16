@@ -24,7 +24,7 @@ Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://gamowlabs.com/labbench-benchmarking-ai-wet-lab-decisions) [2](https://gamowlabs.com/assets/labbench-preprint.pdf) (accessed 2026-11-10)
 

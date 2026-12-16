@@ -110,6 +110,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/UGPhysics/ugphysics/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UGPhysics/ugphysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/YangLabHKUST/UGPhysics",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2502.00334",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2502.00334",
       "sources": [

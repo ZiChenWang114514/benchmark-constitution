@@ -96,6 +96,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.06687",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.06687v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://openai.com/index/lifeval",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/openai/lifeval",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "论文为 arXiv 预印本，摘要页为 https://arxiv.org/abs/2611.06687，HTML 全文为 https://arxiv.org/html/2611.06687v1。发布页的“Read the paper”链接指向同一摘要页。",
       "sources": [

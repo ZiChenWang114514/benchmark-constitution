@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.22652) [2](https://arxiv.org/pdf/2611.22652) (accessed 2026-11-19)
 

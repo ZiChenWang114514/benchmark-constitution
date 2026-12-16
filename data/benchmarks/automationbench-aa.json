@@ -95,6 +95,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/zapier/AutomationBench/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2604.18934",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/automationbench-aa",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2604.18934",
       "sources": [

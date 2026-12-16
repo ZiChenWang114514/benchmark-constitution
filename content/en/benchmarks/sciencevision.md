@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/Sc
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.04087) [2](https://www.unipat.ai/blog/ScienceVision) [3](https://github.com/UniPat-AI/ScienceVision) (accessed 2026-11-11)
 

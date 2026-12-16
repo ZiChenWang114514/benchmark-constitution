@@ -120,6 +120,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://github.com/OpenRSI-Foundation/openphysics-bench/blob/main/LICENSE",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.18501",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.18501",
       "sources": [

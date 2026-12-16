@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2612.13899) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13899) [2](https://arxiv.org/pdf/2612.13899) [3](https://github.com/SIDCLab/CaP-Safe) (accessed 2026-12-11)
 
-**Section**：安全
+**Section**：Safety
 
 Sources: [1](https://arxiv.org/abs/2612.13899) [2](https://arxiv.org/pdf/2612.13899) [3](https://github.com/SIDCLab/CaP-Safe) (accessed 2026-12-11)
 

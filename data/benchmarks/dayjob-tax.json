@@ -141,6 +141,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/surge-ai/dayjob",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://surgehq.ai/blog/dayjob-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-tax",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

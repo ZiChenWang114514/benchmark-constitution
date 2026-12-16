@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.04517) [2](https://arxiv.org/pdf/2611.04517) [3](https://huggingface.co/datasets/irenier/GeoSim) (accessed 2026-11-16)
 

@@ -143,6 +143,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
       "sources": [

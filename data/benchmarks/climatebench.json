@@ -114,6 +114,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://ueaeprints.uea.ac.uk/id/eprint/87693/1/WatsonParris_etal_2022_ClimateBench_AAM.pdf",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/duncanwp/ClimateBench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.7064308",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://doi.org/10.1029/2021MS002954",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://doi.org/10.1029/2021MS002954",
       "sources": [

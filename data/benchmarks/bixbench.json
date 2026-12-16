@@ -114,6 +114,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://github.com/Future-House/BixBench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/BixBench/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Future-House/BixBench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/futurehouse/BixBench",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2503.00096",
       "sources": [

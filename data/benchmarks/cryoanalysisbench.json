@@ -93,6 +93,23 @@
       ],
       "status": "未公开"
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://cdn.openai.com/pdf/cryoanalysisbench.pdf",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://benchlm.ai/benchmarks/cryo-analysis-bench",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "官方主页把 https://cdn.openai.com/pdf/cryoanalysisbench.pdf 标为预印本的链接。",
       "sources": [

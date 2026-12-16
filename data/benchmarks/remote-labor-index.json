@@ -113,6 +113,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/cais/rli-public-set",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.26787",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/centerforaisafety/rli_evaluation_platform",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2510.26787",
       "sources": [

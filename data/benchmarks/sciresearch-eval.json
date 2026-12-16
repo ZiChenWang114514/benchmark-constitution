@@ -175,6 +175,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.21541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.21541",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Btwestyo/sciresearch-eval",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://btwestyo.github.io/sciresearch-eval/",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.21541",
       "sources": [

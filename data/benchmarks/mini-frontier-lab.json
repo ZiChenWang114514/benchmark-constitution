@@ -120,6 +120,28 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://github.com/facebookresearch/mini-frontier-lab/blob/main/LICENSE",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mini-Frontier-Lab/mfl-in-07",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mini-Frontier-Lab/mfl-in-17",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mini-Frontier-Lab/mfl-in-31",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.17333",
       "sources": [

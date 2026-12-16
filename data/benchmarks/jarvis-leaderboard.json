@@ -102,6 +102,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/usnistgov/jarvis_leaderboard/blob/main/LICENSE.rst",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://pages.nist.gov/jarvis_leaderboard/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2306.11688",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2306.11688",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2306.11688",
       "sources": [

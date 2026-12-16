@@ -101,6 +101,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/MultiChallenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/ekwinox117/multi-challenge/blob/main/README.md",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2501.17399",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.16424) [2](https://arxiv.org/pdf/2611.16
 
 Sources: [1](https://arxiv.org/abs/2611.16424) [2](https://arxiv.org/pdf/2611.16424) [3](https://hfwang2001.github.io/physcapbench-site/) (accessed 2026-11-16)
 
-**Section**：多模态
+**Section**：Multimodal
 
 Sources: [1](https://arxiv.org/abs/2611.16424) [2](https://arxiv.org/pdf/2611.16424) [3](https://hfwang2001.github.io/physcapbench-site/) (accessed 2026-11-16)
 

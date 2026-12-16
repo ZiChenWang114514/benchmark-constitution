@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.15325) [2](https://arxiv.org/pdf/2611.15
 
 Sources: [1](https://arxiv.org/abs/2611.15325) [2](https://arxiv.org/pdf/2611.15325) [3](https://github.com/Wenchuan-Zhang/CaseScope) (accessed 2026-11-16)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.15325) [2](https://arxiv.org/pdf/2611.15325) [3](https://github.com/Wenchuan-Zhang/CaseScope) (accessed 2026-11-16)
 

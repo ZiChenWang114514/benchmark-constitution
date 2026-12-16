@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (accessed 2026-11-25)
 
-**Section**：安全
+**Section**：Safety
 
 Sources: [1](https://arxiv.org/abs/2611.30957) [2](https://arxiv.org/pdf/2611.30957) [3](https://github.com/Convergent-Robotics/saydo) [4](https://huggingface.co/datasets/convergent-robotics/saydo) [5](https://huggingface.co/datasets/convergent-robotics/saydo-results) (accessed 2026-11-25)
 

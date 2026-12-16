@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14
 
 Sources: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (accessed 2026-11-16)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2611.14511) [2](https://arxiv.org/pdf/2611.14511) [3](https://github.com/genesistherapeutics/pyrite) [4](https://huggingface.co/datasets/genesisml/pyrite) (accessed 2026-11-16)
 

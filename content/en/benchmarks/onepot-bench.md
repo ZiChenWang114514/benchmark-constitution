@@ -24,7 +24,7 @@ Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/ab
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://www.onepot.ai/blog/onepot-bench-0) [2](https://arxiv.org/abs/2608.02595) [3](https://arxiv.org/pdf/2608.02595) (accessed 2026-11-10)
 

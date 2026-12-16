@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2611.25041) [2](https://arxiv.org/pdf/2611.25041) [3](https://github.com/the-matter-lab/MolDraft-data) [4](https://the-matter-lab.github.io/MolDraft-data/) (accessed 2026-11-22)
 

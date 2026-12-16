@@ -102,6 +102,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/vals-ai/finance-agent-v2/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/vals-ai/finance_agent_benchmark",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/fabv2-1",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/vals-ai/finance-agent-v2/blob/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2508.00828",
       "sources": [

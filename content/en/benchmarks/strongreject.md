@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
 Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-08)
 
-**Section**：安全
+**Section**：Safety
 
 Sources: [1](https://arxiv.org/abs/2402.10260) (accessed 2026-11-07)
 

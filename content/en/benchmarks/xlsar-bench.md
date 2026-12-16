@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.19364) [2](https://huggingface.co/datasets/Jiaqikiki/XLSAR) (accessed 2026-11-19)
 

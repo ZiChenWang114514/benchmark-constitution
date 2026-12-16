@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 
-**Section**：多模态
+**Section**：Multimodal
 
 Sources: [1](https://arxiv.org/abs/2611.30541) [2](https://arxiv.org/pdf/2611.30541) [3](https://huggingface.co/datasets/yuxuanliang/SVUBench) (accessed 2026-11-25)
 

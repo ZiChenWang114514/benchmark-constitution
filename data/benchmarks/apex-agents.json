@@ -89,6 +89,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/mercor/apex-agents",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2601.14242",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/html/2601.14242v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/apex-agents-aa",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2601.14242",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-200
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2607.23704) [2](https://github.com/Su-ISE-2001/LabRobFail) [3](https://arxiv.org/pdf/2607.23704) (accessed 2026-11-10)
 

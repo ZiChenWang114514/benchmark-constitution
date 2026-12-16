@@ -93,6 +93,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/ServiceNow/EnterpriseOps-Gym/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://artificialanalysis.ai/evaluations/enterprise-ops-gym-aa",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ServiceNow-AI/EnterpriseOps-Gym",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/ServiceNow/EnterpriseOps-Gym/blob/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2603.13594",
       "sources": [

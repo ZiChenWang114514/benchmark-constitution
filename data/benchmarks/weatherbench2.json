@@ -125,6 +125,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://storage.googleapis.com/weatherbench2/datasets/era5/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://weatherbench2.readthedocs.io/en/latest/data-guide.html",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/weatherbench2/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2308.15560",
       "sources": [

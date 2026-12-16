@@ -87,6 +87,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/Chartography-harbor",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.10677",
       "sources": [

@@ -99,6 +99,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/vis-nlp/ChartQA/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ahmed-masry/ChartQA/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/vis-nlp/ChartQA",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2203.10244",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2203.10244",
       "sources": [

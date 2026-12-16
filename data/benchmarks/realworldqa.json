@@ -87,6 +87,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://x.ai/news/grok-1.5v",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/xai-org",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/xai-org/RealworldQA/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://spacexsi.com/news/grok-1.5v",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

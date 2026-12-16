@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2611.06911) [2](https://github.com/HydroSophy/BEAKER) [3](https://huggingface.co/datasets/HydroSophyTech/BEAKER) (accessed 2026-11-10)
 

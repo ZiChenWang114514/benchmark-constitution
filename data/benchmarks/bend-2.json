@@ -144,6 +144,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.03806",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://github.com/machinelearninglifescience/BEND2",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yhsure/BEND2",
+          "accessed": "2026-11-10"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.03806",
       "sources": [

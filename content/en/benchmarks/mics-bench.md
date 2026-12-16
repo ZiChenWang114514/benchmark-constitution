@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2612.13165) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13165) [2](https://arxiv.org/pdf/2612.13165) [3](https://github.com/hilab-git/MICS-Bench) (accessed 2026-12-11)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2612.13165) [2](https://arxiv.org/pdf/2612.13165) [3](https://github.com/hilab-git/MICS-Bench) (accessed 2026-12-11)
 

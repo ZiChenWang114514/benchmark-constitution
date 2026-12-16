@@ -81,6 +81,19 @@
       "status": "待核实",
       "note": "数据、代码、论文和原题权利分开；尚未核实对应发布文件许可证"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://maa.org/student-programs/amc/maa-american-mathematics-competitions-policies/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://maa.org/maa-invitational-competitions/",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "不适用：无单一原始论文；官方竞赛政策为协议来源",
       "sources": [

@@ -110,6 +110,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2411.04872",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2411.04872",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/frontiermath",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2411.04872",
       "sources": [

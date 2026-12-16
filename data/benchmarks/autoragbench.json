@@ -175,6 +175,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.25582",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.25582",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/ZhanGHanG9991/AutoRAGBench",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://zhanghang9991.github.io/AutoRAGBench_Website",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.25582",
       "sources": [

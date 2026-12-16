@@ -92,6 +92,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nuprl/MultiPL-E/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/nuprl/MultiPL-E",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/nuprl/MultiPL-E/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2208.08227",
       "sources": [

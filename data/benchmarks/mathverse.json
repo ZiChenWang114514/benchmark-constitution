@@ -99,6 +99,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVerse/blob/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://mathverse-cuhk.github.io/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2403.14624",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVerse",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2403.14624",
       "sources": [

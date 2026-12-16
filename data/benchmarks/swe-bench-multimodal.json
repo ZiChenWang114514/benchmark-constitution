@@ -82,6 +82,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Multimodal",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://www.swebench.com/multimodal.html",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2410.03859",
       "sources": [

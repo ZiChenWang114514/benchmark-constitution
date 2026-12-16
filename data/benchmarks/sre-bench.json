@@ -96,6 +96,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2608.11469",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/srebench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://daplab.cs.columbia.edu/benchmarks/sre-bench/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://sre-bench.lol/evaluate",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.11469",
       "sources": [

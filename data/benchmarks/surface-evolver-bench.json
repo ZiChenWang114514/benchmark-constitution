@@ -110,6 +110,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/yhenon/surface-evolver-llm-eval/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/yhenon/surface-evolver-llm-eval/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://yhenon.github.io/surface-evolver-llm-eval/",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

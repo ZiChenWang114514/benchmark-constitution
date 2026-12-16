@@ -144,6 +144,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.07166",
+          "accessed": "2026-11-12"
+        },
+        {
+          "url": "https://multistepswe.com/",
+          "accessed": "2026-11-12"
+        },
+        {
+          "url": "https://github.com/Klavis-AI/Multi-step-SWE",
+          "accessed": "2026-11-12"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.07166",
       "sources": [

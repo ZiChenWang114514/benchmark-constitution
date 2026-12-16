@@ -129,6 +129,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/MasterAI-EAM/ai-scientists-last-exam",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AISLE-science/ai-scientists-last-exam",
+          "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://aisle.science/",
+          "accessed": "2026-11-10"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf",
       "sources": [

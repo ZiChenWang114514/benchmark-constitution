@@ -131,6 +131,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/YuyangSunshine/bioprobench/blob/main/LICENSE.MD",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BioProBench/BioProBench",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/YuyangSunshine/bioprobench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/YuyangSunshine/bioprobench",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2505.07889",
       "sources": [

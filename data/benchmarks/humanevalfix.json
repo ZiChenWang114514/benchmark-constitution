@@ -79,6 +79,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/bigcode-project/octopack/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/bigcode-project/octopack",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.07124",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2308.07124",
       "sources": [

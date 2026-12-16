@@ -24,7 +24,7 @@ Sources: [1](https://inferencebench.ai/) [2](https://arxiv.org/abs/2607.20468) [
 
 Sources: [1](https://inferencebench.ai/) [2](https://arxiv.org/abs/2607.20468) [3](https://github.com/aisa-group/InferenceBench) (accessed 2026-12-11)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://inferencebench.ai/) [2](https://arxiv.org/abs/2607.20468) [3](https://github.com/aisa-group/InferenceBench) (accessed 2026-12-11)
 

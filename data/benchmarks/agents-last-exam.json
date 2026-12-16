@@ -92,6 +92,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/rdi-berkeley/agents-last-exam",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/rdi-berkeley/agents-last-exam/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.05405",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2606.05405",
       "sources": [

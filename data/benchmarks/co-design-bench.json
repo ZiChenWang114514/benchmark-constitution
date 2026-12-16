@@ -108,6 +108,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.35138",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/Wiselnn570/Co-Design-Bench",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wiselnn/Co-Design-Bench",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://codesignbench.github.io/",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.35138",
       "sources": [

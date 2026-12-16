@@ -165,6 +165,22 @@ export function badgeClass(status: string): string {
   return status === '待核实' || status === 'Unverified' ? 'badge-pending' : 'badge-muted';
 }
 
+const OPENNESS_CLASS: Record<string, string> = {
+  完全公开: 'badge-open-full',
+  申请后可获取: 'badge-open-request',
+  部分公开: 'badge-open-partial',
+  不公开: 'badge-muted',
+  'Fully open': 'badge-open-full',
+  'Open on request': 'badge-open-request',
+  'Partly open': 'badge-open-partial',
+  'Not public': 'badge-muted',
+};
+
+/** Badge class for a dossier's openness grade, in either page language. */
+export function opennessClass(level: string): string {
+  return OPENNESS_CLASS[level] ?? 'badge-pending';
+}
+
 export function publicText(value: string): string {
   return value.replaceAll('Benchmark Atlas', 'Benchmark Constitution');
 }

@@ -93,6 +93,27 @@
       "status": "待核实",
       "note": "代码许可已核实；数据集许可仍待核实，本字段为部分完成，不计为授权全部核清。"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/WildEval/ZeroEval/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/WildEval/ZebraLogic/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/spaces/allenai/ZebraLogic",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2502.01100",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2502.01100",
       "sources": [

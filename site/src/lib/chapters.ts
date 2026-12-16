@@ -19,6 +19,7 @@ export const CHAPTERS: ChapterSpec[] = [
       'section',
       'subfields',
       'license',
+      'openness',
       'paper_url',
       'code_url',
       'dataset_url',

@@ -5,14 +5,18 @@ import { visualCopy } from '../i18n/visual';
 import { sectionLabel } from '../lib/sections';
 import { loadRegistry } from '../lib/boards';
 import { categoryHref, categoryLabel } from '../lib/categories';
-import { loadIndex } from '../lib/data';
-import { dateStamp, page, sectionStyle } from '../lib/format';
+import { loadIndex, loadRecords } from '../lib/data';
+import { dateStamp, opennessClass, page, sectionStyle } from '../lib/format';
 
 const locale = currentLocale();
 const ui = visualCopy(locale);
 
 const registry = loadRegistry();
 const known = new Set(loadIndex().benchmarks.map((item) => item.id));
+const opennessById = new Map(loadRecords().flatMap((record) => {
+  const value = record.file.basic_info.openness?.value;
+  return typeof value === 'string' ? [[record.index.id, value] as const] : [];
+}));
 const listed = (registry?.items ?? []).filter((item) => item.llm_scope === 'llm');
 const payload = listed.map((item) => ({
   id: item.id,
@@ -31,7 +35,11 @@ const payload = listed.map((item) => ({
   citations: item.metrics?.citations ?? null,
   stars: item.metrics?.gh_stars ?? null,
   archive: known.has(item.id) ? page(`benchmarks/${item.id}`) : '',
+  openness: opennessById.get(item.id) ?? '',
+  openness_class: opennessById.has(item.id) ? opennessClass(opennessById.get(item.id) ?? '') : '',
 }));
+const opennessLevels = [...new Set(payload.map((item) => item.openness).filter(Boolean))]
+  .sort((a, b) => payload.filter((item) => item.openness === b).length - payload.filter((item) => item.openness === a).length);
 const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'zh'));
 ---
 <Base title={t(locale, 'registry.title')} description={t(locale, 'registry.description')} active="registry">
@@ -56,6 +64,12 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
               {domains.map((domain) => <option value={domain}>{domain}</option>)}
             </select>
           </label>
+          <label class="sel" for="reg-open">{t(locale, 'field.openness')}
+            <select id="reg-open">
+              <option value="">{t(locale, 'registry.all_openness')}</option>
+              {opennessLevels.map((level) => <option value={level}>{level}</option>)}
+            </select>
+          </label>
           <label class="sel" for="reg-sort">{t(locale, 'registry.sort')}
             <select id="reg-sort">
               <option value="name">{t(locale, 'registry.sort_name')}</option>
@@ -67,13 +81,14 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
         </div>
         <p id="reg-count" class="result-count"></p>
         <div class="board-scroll" role="region" tabindex="0" aria-label={t(locale, 'table.scroll_label')}>
-          <table class="board" id="reg-table" data-null-tip={ui.nullTip} data-paper={t(locale, 'registry.paper')} data-code={t(locale, 'registry.code')} data-dataset={t(locale, 'registry.dataset')} data-home={t(locale, 'registry.home')} data-name={t(locale, 'registry.col.name')} data-domain={t(locale, 'registry.col.domain')} data-category={t(locale, 'registry.col.category')} data-released={t(locale, 'registry.col.released')} data-citations={t(locale, 'registry.col.citations')} data-stars={t(locale, 'registry.col.stars')} data-links={t(locale, 'registry.col.links')} data-count-unit={t(locale, 'visual.rows')}>
+          <table class="board" id="reg-table" data-null-tip={ui.nullTip} data-paper={t(locale, 'registry.paper')} data-code={t(locale, 'registry.code')} data-dataset={t(locale, 'registry.dataset')} data-home={t(locale, 'registry.home')} data-name={t(locale, 'registry.col.name')} data-domain={t(locale, 'registry.col.domain')} data-category={t(locale, 'registry.col.category')} data-released={t(locale, 'registry.col.released')} data-citations={t(locale, 'registry.col.citations')} data-stars={t(locale, 'registry.col.stars')} data-links={t(locale, 'registry.col.links')} data-openness={t(locale, 'field.openness')} data-count-unit={t(locale, 'visual.rows')}>
             <caption class="sr-only">{t(locale, 'registry.title')}</caption>
             <thead>
               <tr>
                 <th class="name-col" scope="col">{t(locale, 'registry.col.name')}</th>
                 <th scope="col">{t(locale, 'registry.col.domain')}</th>
                 <th scope="col">{t(locale, 'registry.col.category')}</th>
+                <th scope="col">{t(locale, 'field.openness')}</th>
                 <th scope="col">{t(locale, 'registry.col.released')}</th>
                 <th scope="col">{t(locale, 'registry.col.citations')}</th>
                 <th scope="col">{t(locale, 'registry.col.stars')}</th>
@@ -93,12 +108,13 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
           type Row = {
             id: string; name: string; aliases?: string[]; domain: string; domain_style?: string; category: string; category_href: string; description_zh: string;
             release_date: string; paper_url: string; github_url: string; hf_dataset: string;
-            homepage: string; citations: number | null; stars: number | null; archive: string;
+            homepage: string; citations: number | null; stars: number | null; archive: string; openness: string; openness_class: string;
           };
           const data = JSON.parse(document.querySelector('#reg-data')?.textContent || '[]') as Row[];
           const q = document.querySelector<HTMLInputElement>('#reg-q');
           const domain = document.querySelector<HTMLSelectElement>('#reg-domain');
           const sort = document.querySelector<HTMLSelectElement>('#reg-sort');
+          const openness = document.querySelector<HTMLSelectElement>('#reg-open');
           const body = document.querySelector('#reg-body');
           const count = document.querySelector('#reg-count');
           const pageLabel = document.querySelector('#reg-page');
@@ -114,6 +130,7 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
             const selected = domain?.value || '';
             const rows = data.filter((item) => {
               if (selected && item.domain !== selected) return false;
+              if (openness?.value && item.openness !== openness.value) return false;
               if (!query) return true;
               const blob = [item.name, item.id, item.category, item.description_zh, ...(item.aliases || [])].join(' ').toLowerCase();
               return blob.includes(query);
@@ -166,11 +183,13 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
                 const labelDomain = table?.getAttribute('data-domain') || '';
                 const labelCategory = table?.getAttribute('data-category') || '';
                 const labelReleased = table?.getAttribute('data-released') || '';
+                const labelOpenness = table?.getAttribute('data-openness') || '';
+                const open = item.openness ? `<span class="badge ${esc(item.openness_class)}">${esc(item.openness)}</span>` : dash;
                 const labelCitations = table?.getAttribute('data-citations') || '';
                 const labelStars = table?.getAttribute('data-stars') || '';
                 const labelLinks = table?.getAttribute('data-links') || '';
                 const category = item.category_href ? `<a href="${safeHref(item.category_href)}">${esc(item.category)}</a>` : (esc(item.category) || dash);
-                return `<tr><td class="name-cell" data-label="${esc(labelName)}">${name}</td><td data-label="${esc(labelDomain)}">${item.domain ? `<span class="domain-tag" style="${esc(item.domain_style || '')}">${esc(item.domain)}</span>` : dash}</td><td data-label="${esc(labelCategory)}">${category}</td><td data-label="${esc(labelReleased)}">${esc(item.release_date || '') || dash}</td><td class="num" data-label="${esc(labelCitations)}">${item.citations ?? dash}</td><td class="num" data-label="${esc(labelStars)}">${item.stars ?? dash}</td><td data-label="${esc(labelLinks)}">${entry}</td></tr>`;
+                return `<tr><td class="name-cell" data-label="${esc(labelName)}">${name}</td><td data-label="${esc(labelDomain)}">${item.domain ? `<span class="domain-tag" style="${esc(item.domain_style || '')}">${esc(item.domain)}</span>` : dash}</td><td data-label="${esc(labelCategory)}">${category}</td><td data-label="${esc(labelOpenness)}">${open}</td><td data-label="${esc(labelReleased)}">${esc(item.release_date || '') || dash}</td><td class="num" data-label="${esc(labelCitations)}">${item.citations ?? dash}</td><td class="num" data-label="${esc(labelStars)}">${item.stars ?? dash}</td><td data-label="${esc(labelLinks)}">${entry}</td></tr>`;
               }).join('');
             }
             if (count) count.textContent = `${rows.length} ${document.querySelector('#reg-table')?.getAttribute('data-count-unit') || ''}`.trim();
@@ -182,6 +201,7 @@ const domains = [...new Set(payload.map((item) => item.domain).filter(Boolean))]
           q?.addEventListener('input', () => { if (isComposing) return; page = 0; draw(); });
           domain?.addEventListener('change', () => { page = 0; draw(); });
           sort?.addEventListener('change', () => { page = 0; draw(); });
+          openness?.addEventListener('change', () => { page = 0; draw(); });
           prev?.addEventListener('click', () => { page = Math.max(0, page - 1); draw(); });
           next?.addEventListener('click', () => { page += 1; draw(); });
           draw();

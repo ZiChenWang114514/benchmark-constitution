@@ -13,6 +13,7 @@ import { isInCollection, scopeById } from '../../lib/scope';
 import { loadNews, loadRecords, newsForBenchmark, trendingFor, type BenchmarkFile } from '../../lib/data';
 import {
   badgeClass,
+  opennessClass,
   isField,
   labelFor,
   orderedEntries,
@@ -78,6 +79,8 @@ function external(field: Field | undefined): string | null {
   return typeof field?.value === 'string' ? safeUrl(field.value) : null;
 }
 const versionStatus = statusOf(file.basic_info.version);
+const openness = file.basic_info.openness;
+const opennessText = openness ? textValue(openness) : '';
 const links = [
   [t(locale, 'detail.paper_link'), external(file.basic_info.paper_url)],
   [t(locale, 'detail.code'), external(file.basic_info.code_url)],
@@ -221,6 +224,12 @@ const timeline = [
             <dt>{t(locale, 'detail.version')}</dt>
             <dd>{versionStatus ? <span class:list={['badge', badgeClass(versionStatus)]}>{versionStatus}</span> : (textValue(file.basic_info.version) || t(locale, 'status.unverified'))}</dd>
           </div>
+          {openness && (
+            <div>
+              <dt>{t(locale, 'field.openness')}</dt>
+              <dd><span class:list={['badge', opennessClass(String(openness.value))]}>{opennessText}</span></dd>
+            </div>
+          )}
           {record.index.last_checked && (
             <div>
               <dt>{t(locale, 'field.checked_at')}</dt>

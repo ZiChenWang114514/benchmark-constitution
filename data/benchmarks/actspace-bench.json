@@ -208,6 +208,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.31215",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.31215",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://xiwei-web.github.io/actspace-bench/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/Xiwei-web/ActSpace",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.31215",
       "sources": [

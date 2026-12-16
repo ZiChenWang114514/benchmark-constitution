@@ -209,6 +209,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.23779",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.23779",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/AI-sandbox/TabBioMed",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TabBioMed/TabBioMed",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.23779",
       "sources": [

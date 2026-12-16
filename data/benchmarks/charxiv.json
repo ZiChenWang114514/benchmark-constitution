@@ -98,6 +98,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/princeton-nlp/CharXiv/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/princeton-nlp/CharXiv/raw/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://charxiv.github.io/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2406.18521",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2406.18521",
       "sources": [

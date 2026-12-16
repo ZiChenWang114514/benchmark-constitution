@@ -105,6 +105,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/bytedance/FullStackBench/blob/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/bytedance/FullStackBench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench/raw/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ByteDance/FullStackBench",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2412.00535",
       "sources": [

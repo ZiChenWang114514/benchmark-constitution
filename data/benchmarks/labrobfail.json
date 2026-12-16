@@ -140,6 +140,24 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.23704",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/Su-ISE-2001/LabRobFail",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2607.23704",
+          "accessed": "2026-11-10"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2607.23704",
       "sources": [

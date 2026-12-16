@@ -83,6 +83,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2?tab=full",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2509.16941",
       "sources": [

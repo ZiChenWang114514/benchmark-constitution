@@ -87,6 +87,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/xlang-ai/OSWorld",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/xlang-ai/OSWorld/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2404.07972",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2404.07972",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2404.07972",
       "sources": [

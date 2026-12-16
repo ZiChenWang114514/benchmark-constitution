@@ -144,6 +144,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.12640",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.12640",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/hanktang-research/TrialDesignBench",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.12640",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.12640",
       "sources": [

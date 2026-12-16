@@ -81,6 +81,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/Rowan/hellaswag/raw/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://rowanzellers.com/hellaswag/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/1905.07830",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/rowanz/hellaswag",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1905.07830",
       "sources": [

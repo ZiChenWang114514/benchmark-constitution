@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.12640) [2](https://arxiv.org/pdf/2611.12640) [3](https://github.com/hanktang-research/TrialDesignBench) (accessed 2026-11-16)
 

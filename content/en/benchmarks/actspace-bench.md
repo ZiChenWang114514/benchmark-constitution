@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 
-**Section**：多模态
+**Section**：Multimodal
 
 Sources: [1](https://arxiv.org/abs/2611.31215) [2](https://arxiv.org/pdf/2611.31215) [3](https://xiwei-web.github.io/actspace-bench/) [4](https://github.com/Xiwei-web/ActSpace) [5](https://huggingface.co/datasets/Belmont111/ActSpace-Bench) (accessed 2026-11-25)
 

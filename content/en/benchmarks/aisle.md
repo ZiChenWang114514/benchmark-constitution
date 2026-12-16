@@ -24,7 +24,7 @@ Sources: [1](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/p
 
 Sources: [1](https://ai123.com/newshub/17728) [2](https://feng.ifeng.com/c/8xupEkUBbFb) [3](https://mittrchina.com/news/detail/17220) [4](https://aisle.science/) (accessed 2026-11-10)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://aisle.science/) [2](https://github.com/MasterAI-EAM/ai-scientists-last-exam/blob/main/paper/AI_Scientists_Last_Exam.pdf) [3](https://github.com/MasterAI-EAM/ai-scientists-last-exam) (accessed 2026-11-10)
 

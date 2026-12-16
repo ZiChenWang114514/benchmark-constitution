@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.11563) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11563) [2](https://arxiv.org/pdf/2611.11563) [3](https://github.com/Flood-Lab/HydroTuring) [4](https://flood-lab.github.io/HydroTuring/) (accessed 2026-11-16)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.11563) [2](https://arxiv.org/pdf/2611.11563) [3](https://github.com/Flood-Lab/HydroTuring) [4](https://flood-lab.github.io/HydroTuring/) (accessed 2026-11-16)
 

@@ -81,6 +81,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/suzgunmirac/BIG-Bench-Hard",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2210.09261",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/suzgunmirac/BIG-Bench-Hard/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2210.09261",
       "sources": [

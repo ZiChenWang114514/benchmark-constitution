@@ -118,6 +118,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/pubmedqa/pubmedqa/master/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://aclanthology.org/D19-1259.pdf",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/qiaojin/PubMedQA/raw/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://aclanthology.org/D19-1259/",
       "sources": [

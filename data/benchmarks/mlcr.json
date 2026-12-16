@@ -104,6 +104,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/Wisedocs-AI/medical-long-context-reasoning",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Wisedocs/mlcr-dataset",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://www.wisedocs.ai/blogs/medical-long-context-reasoning",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

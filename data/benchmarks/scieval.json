@@ -118,6 +118,27 @@
       "status": "未公开",
       "note": "官方代码仓库根目录没有 LICENSE 文件，README 与 Hugging Face 数据集卡均未声明许可证。"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/OpenDFM/SciEval",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenDFM/SciEval",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.13149",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2308.13149",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2308.13149",
       "sources": [

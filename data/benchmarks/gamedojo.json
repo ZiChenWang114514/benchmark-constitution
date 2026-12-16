@@ -240,6 +240,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30771",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30771",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://gamedojo-benchmark.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/THUSI-Lab/GameDojo",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.30771",
       "sources": [

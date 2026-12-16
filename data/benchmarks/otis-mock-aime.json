@@ -126,6 +126,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EpochAI/otis-mock-aime-24-25/blob/main/README.md",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/otis-mock-aime-2024-2025",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://web.evanchen.cc/mockaime.html",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

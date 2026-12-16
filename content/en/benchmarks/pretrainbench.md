@@ -24,7 +24,7 @@ Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://pretrainbench.org/) [2](https://pretrainbench.org/blog/can-agents-automate-pretraining/) [3](https://github.com/PreTrainBench/PreTrainBench) (accessed 2026-12-11)
 

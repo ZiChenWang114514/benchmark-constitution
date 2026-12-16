@@ -208,7 +208,7 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.09.20.752967v1) [2](h
 
 ## Contact
 
-**Public email**：kai.liu@anew-labs.com; contact@anew-labs.com
+**Public email**：kai.liu@anew-labs.com；contact@anew-labs.com
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.09.20.752967v1) [2](https://anewbt.com/) [3](https://www.biorxiv.org/content/10.64898/2026.09.20.752967v1.full.pdf) (accessed 2026-11-10)
 
@@ -248,4 +248,4 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.09.20.752967v1) [2](h
 
 ## Changelog
 
-2026-11-10: Initial filing.
+2026-11-10: Latest review.

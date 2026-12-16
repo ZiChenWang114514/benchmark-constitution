@@ -115,6 +115,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2310.06770",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/princeton-nlp/SWE-bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2310.06770",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2310.06770",
       "sources": [

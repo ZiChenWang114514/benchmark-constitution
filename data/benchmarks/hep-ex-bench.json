@@ -207,6 +207,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28194",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28194",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://hep-ex-bench.github.io/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/hep-ex-bench/hep-ex-bench",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.28194",
       "sources": [

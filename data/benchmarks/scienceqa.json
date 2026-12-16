@@ -110,6 +110,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/lupantech/ScienceQA",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/lupantech/ScienceQA/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2209.09513",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/derek-thomas/ScienceQA/raw/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2209.09513",
       "sources": [

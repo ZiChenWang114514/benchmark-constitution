@@ -103,6 +103,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/harbor-framework/terminal-bench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/releases",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2601.11868",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2601.11868",
       "sources": [

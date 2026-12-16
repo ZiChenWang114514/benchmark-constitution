@@ -82,6 +82,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/web-arena-x/webarena",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://webarena.dev/og/",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2307.13854",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2307.13854",
       "sources": [

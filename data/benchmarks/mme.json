@@ -91,6 +91,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2306.13394",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://mme-benchmark.github.io/home_page.html",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/darkyarding/MME",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2306.13394",
       "sources": [

@@ -124,6 +124,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/lamalab-org/chembench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/jablonkagroup/ChemBench/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lamalab-org/chembench/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/lamalab-org/chembench/blob/main/eval-card.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2404.01475",
       "sources": [

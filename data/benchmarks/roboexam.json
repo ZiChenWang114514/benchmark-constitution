@@ -143,6 +143,28 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.15228v1",
+          "accessed": "2026-12-15"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.15228",
       "sources": [

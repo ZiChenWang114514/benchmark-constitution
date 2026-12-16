@@ -112,6 +112,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.30422",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.30422v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets?search=HWRE-Bench",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.30422",
       "sources": [

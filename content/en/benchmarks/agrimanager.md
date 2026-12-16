@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.28844) [2](https://arxiv.org/pdf/2611.28844) [3](https://agrimanager-framework.github.io/) [4](https://github.com/AgriManager-Framework/AgriManager) [5](https://huggingface.co/datasets/AgriManager-Framework/agrimanager-test-suite) (accessed 2026-11-25)
 

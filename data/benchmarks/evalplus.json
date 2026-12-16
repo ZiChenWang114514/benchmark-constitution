@@ -84,6 +84,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/evalplus/humanevalplus",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://evalplus.github.io/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/evalplus/evalplus/blob/master/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2305.01210",
       "sources": [

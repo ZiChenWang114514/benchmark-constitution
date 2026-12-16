@@ -102,6 +102,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/MME-Benchmarks/Video-MME/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://video-mme.github.io/home_page.html",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2405.21075",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lmms-lab/Video-MME",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2405.21075",
       "sources": [

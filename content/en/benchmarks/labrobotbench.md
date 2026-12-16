@@ -24,7 +24,7 @@ Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://arxiv.org/s
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://gamowlabs.com/lab-robot-bench-v0-1) [2](https://gamowlabs.com/benchmarks) (accessed 2026-11-10)
 

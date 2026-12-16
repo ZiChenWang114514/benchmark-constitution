@@ -115,6 +115,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/lupantech/MathVista/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Math/MathVista/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/lupantech/MathVista/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://mathvista.github.io/",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2310.02255",
       "sources": [

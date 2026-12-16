@@ -85,6 +85,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/LICENSE.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/openai/frontier-evals/tree/main/project/paperbench",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/openai/frontier-evals",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/frontier-evals/main/project/paperbench/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2504.01848",
       "sources": [

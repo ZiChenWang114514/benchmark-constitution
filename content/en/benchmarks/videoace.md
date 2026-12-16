@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 
-**Section**：多模态
+**Section**：Multimodal
 
 Sources: [1](https://arxiv.org/abs/2611.24184) [2](https://arxiv.org/pdf/2611.24184) (accessed 2026-11-22)
 

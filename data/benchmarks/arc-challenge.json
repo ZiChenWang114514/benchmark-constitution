@@ -88,6 +88,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/allenai/ai2_arc",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/allenai/arc-solvers/master/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "http://data.allenai.org/arc",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/1803.05457",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1803.05457",
       "sources": [

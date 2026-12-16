@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2612.13254) [2](https://arxiv.org/pdf/2612.13
 
 Sources: [1](https://arxiv.org/abs/2612.13254) [2](https://arxiv.org/pdf/2612.13254) [3](https://openenvision.github.io/Spec2Repo) (accessed 2026-12-11)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://arxiv.org/abs/2612.13254) [2](https://arxiv.org/pdf/2612.13254) [3](https://openenvision.github.io/Spec2Repo) (accessed 2026-12-11)
 

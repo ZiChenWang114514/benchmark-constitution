@@ -103,6 +103,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/Handshake-AI-Research/ATLAS-Finance",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/handshake-ai-research/ATLAS-Finance",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.22085",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.22085",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.22085",
       "sources": [

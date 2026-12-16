@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://arxiv.org/abs/2611.20218) [2](https://arxiv.org/pdf/2611.20218) [3](https://tokenwave-ai.github.io/swe-cowork-page) [4](https://github.com/TokenWave-AI/swe-cowork-bench) [5](https://huggingface.co/datasets/Tokenwave-AI/swe-cowork) (accessed 2026-11-19)
 

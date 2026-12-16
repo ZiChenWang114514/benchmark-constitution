@@ -99,6 +99,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://www.vals.ai/benchmarks/robo_bench",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://api.github.com/repos/vals-ai/robo-bench-public",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

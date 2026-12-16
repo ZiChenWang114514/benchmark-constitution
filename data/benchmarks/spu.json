@@ -209,6 +209,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.15049",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.15049.pdf",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://spu.unipat.ai/",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/SPU",
+          "accessed": "2026-11-14"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.15049",
       "sources": [

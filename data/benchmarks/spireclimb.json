@@ -84,6 +84,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://epoch.ai/benchmarks/spireclimb",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/epoch-research",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://epoch.ai/benchmarks/use-this-data",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "官方报告页网址为 https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel，页面类型标为 Report。页面未给出 arXiv 编号、DOI 或 PDF 链接。",
       "sources": [

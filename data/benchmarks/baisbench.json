@@ -106,6 +106,28 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2505.08341",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2505.08341",
       "sources": [

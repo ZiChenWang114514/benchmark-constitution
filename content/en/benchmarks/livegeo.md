@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.17267) [2](https://arxiv.org/pdf/2611.17267.pdf) [3](https://livegeoworld.github.io/) [4](https://github.com/LiveGeoWorld/GeoWorld) (accessed 2026-11-14)
 

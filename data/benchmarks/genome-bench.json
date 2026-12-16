@@ -93,6 +93,27 @@
       "status": "未公开",
       "note": "官方代码仓库根目录没有 LICENSE 文件，README 与 Hugging Face 数据集卡均未声明许可证。"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/mingyin0312/RL4GenomeBench",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Mingyin0312/Genome-Bench",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://arxiv.org/abs/2505.19501",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mingyin0312/RL4GenomeBench/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2505.19501",
       "sources": [

@@ -103,6 +103,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://biocoder-benchmark.github.io/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lilbillbiscuit/biocoder_public",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/gersteinlab/BioCoder",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/abs/2308.16458",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2308.16458",
       "sources": [

@@ -143,6 +143,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/tapeo-ai/robot-daily-exam",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/robot-daily-exam/robot-daily-exam",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.15352",
       "sources": [

@@ -100,6 +100,24 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+          "accessed": "2026-11-07"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "未公开",
       "sources": [

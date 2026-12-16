@@ -114,6 +114,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/AstroMLab/Astrobench_MCQ_v1_Public",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/html/2407.11194v2",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/AstroMLab",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/AstroMLab/Agents_for_Astronomy",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2407.11194",
       "sources": [

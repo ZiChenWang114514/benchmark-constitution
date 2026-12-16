@@ -144,6 +144,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.16861",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.16861",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://lab.einsia.ai/visual-cipher-bench",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/Einsia/Visual-Cipher-Bench",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.16861",
       "sources": [

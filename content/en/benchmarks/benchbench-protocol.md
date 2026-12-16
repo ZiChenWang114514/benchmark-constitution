@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blo
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2608.23898) [2](https://www.benchling.com/blog/can-llms-work-in-the-wet-lab) [3](https://arxiv.org/pdf/2608.23898) (accessed 2026-11-10)
 

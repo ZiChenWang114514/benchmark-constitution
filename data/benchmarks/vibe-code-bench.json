@@ -90,6 +90,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2603.04601v3",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vals-ai/VibeCodeBench-Openhands-Scaffold/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.vals.ai/benchmarks/vibe-code",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/vals-ai/vibe-code-bench-paper-artifacts",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2603.04601",
       "sources": [

@@ -83,6 +83,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/allenai/winogrande/master/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "http://winogrande.allenai.org",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/1907.10641",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1907.10641",
       "sources": [

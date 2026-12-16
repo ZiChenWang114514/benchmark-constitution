@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2611.21541) [2](https://arxiv.org/pdf/2611.21541) [3](https://github.com/Btwestyo/sciresearch-eval) [4](https://btwestyo.github.io/sciresearch-eval/) (accessed 2026-11-25)
 

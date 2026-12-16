@@ -207,6 +207,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.20218",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.20218",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://tokenwave-ai.github.io/swe-cowork-page",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://github.com/TokenWave-AI/swe-cowork-bench",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.20218",
       "sources": [

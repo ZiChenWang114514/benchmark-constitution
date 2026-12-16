@@ -207,6 +207,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.17766",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.17766",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://surgehq.ai/benchmarks/gdp-xlsx",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://github.com/surge-ai/gdp-xlsx",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.17766",
       "sources": [

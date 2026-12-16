@@ -78,6 +78,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/hsiehjackson/RULER/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2404.06654",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/hsiehjackson/RULER",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/NVIDIA/RULER/tree/rulerv2-ns",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2404.06654",
       "sources": [

@@ -88,6 +88,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/siegelz/core-bench/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/siegelz/core-bench/raw/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/siegelz/core-bench",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/siegelz/core-bench/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2409.11363",
       "sources": [

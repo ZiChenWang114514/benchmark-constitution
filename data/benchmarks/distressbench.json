@@ -88,6 +88,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/DistressBench",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.12758",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/distressbench",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.12758",
       "sources": [

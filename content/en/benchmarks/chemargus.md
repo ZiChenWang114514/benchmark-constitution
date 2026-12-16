@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/lea
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2610.20012) [2](https://www.cosmosmind.ai/leaderboard/chemargus) [3](https://github.com/CosmosMind-ai/ChemArgus) (accessed 2026-11-11)
 

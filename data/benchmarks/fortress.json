@@ -89,6 +89,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/fortress_public",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2506.14922",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/fortress",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/papers/fortress",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2506.14922",
       "sources": [

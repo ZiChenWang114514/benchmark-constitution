@@ -84,6 +84,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/LiveCodeBench/LiveCodeBench/blob/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/livecodebench/code_generation_lite",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://livecodebench.github.io/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/LiveCodeBench/LiveCodeBench",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2403.07974",
       "sources": [

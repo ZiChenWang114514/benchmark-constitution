@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 
-**Section**：地球与天文
+**Section**：Earth and astronomy
 
 Sources: [1](https://arxiv.org/abs/2611.27858) [2](https://arxiv.org/pdf/2611.27858) (accessed 2026-11-25)
 

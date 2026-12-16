@@ -144,6 +144,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.18880",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://github.com/yuhu990424/RAVEN-Bench",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://huggingface.co/datasets/TerraSenseAnalytics/RAVEN-Bench",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.18880",
       "sources": [

@@ -144,6 +144,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.04087",
+          "accessed": "2026-11-11"
+        },
+        {
+          "url": "https://www.unipat.ai/blog/ScienceVision",
+          "accessed": "2026-11-11"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/ScienceVision",
+          "accessed": "2026-11-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.04087",
       "sources": [

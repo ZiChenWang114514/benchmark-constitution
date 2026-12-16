@@ -208,6 +208,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.28610",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BlockRunAI/agent-money-bench",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.28610",
       "sources": [

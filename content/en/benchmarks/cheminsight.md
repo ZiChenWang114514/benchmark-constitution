@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2611.11794) [2](https://arxiv.org/pdf/2611.11794) (accessed 2026-11-12)
 

@@ -97,6 +97,27 @@
       "status": "未公开",
       "note": "官方代码仓库根目录没有 LICENSE 文件，README 与 Hugging Face 数据集卡均未声明许可证。"
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/einae-nd/ChemDIRT",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Einae/ChemDIRT",
+          "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/einae-nd/ChemDIRT/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.21504",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2608.21504",
       "sources": [

@@ -83,6 +83,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/HSS",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.08966",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://labs.scale.com/leaderboard/hss",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.08966",
       "sources": [

@@ -24,7 +24,7 @@ Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](h
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://www.biorxiv.org/content/10.64898/2026.10.31.762999v1) [2](https://www.sdu-idea.cn/GPBench/) [3](https://github.com/xwzhang2118/GPBench) (accessed 2026-11-11)
 

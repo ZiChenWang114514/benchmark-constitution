@@ -144,6 +144,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.12509",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.12509",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/WendyYW/UniHam",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/WendyYW/UniHam/main/README.md",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.12509",
       "sources": [

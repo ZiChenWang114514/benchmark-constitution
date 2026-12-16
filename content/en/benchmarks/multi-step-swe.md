@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 
-**Section**：代码
+**Section**：Code
 
 Sources: [1](https://arxiv.org/abs/2611.07166) [2](https://multistepswe.com/) [3](https://github.com/Klavis-AI/Multi-step-SWE) (accessed 2026-11-12)
 

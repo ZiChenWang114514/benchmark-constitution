@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 
-**Section**：综合科学
+**Section**：General science
 
 Sources: [1](https://arxiv.org/abs/2609.30971) [2](https://github.com/SciHorizon-elab/SciHorizon-elab) [3](https://arxiv.org/pdf/2609.30971) (accessed 2026-11-10)
 

@@ -88,6 +88,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.39374",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.39374v1",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/deepmind/hfe-public",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "arXiv 论文页 https://arxiv.org/abs/2611.39374 ，DOI 为 10.48550/arXiv.2611.39374 。",
       "sources": [

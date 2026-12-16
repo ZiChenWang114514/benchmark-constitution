@@ -107,6 +107,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/IUTVanguard/PhysicsEval/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2508.00079",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2508.00079",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://github.com/areebuzair/PhysicsEval",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2508.00079",
       "sources": [

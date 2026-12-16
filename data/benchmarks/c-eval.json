@@ -87,6 +87,28 @@
         }
       ]
     },
+    "openness": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://github.com/hkust-nlp/ceval",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2305.08322",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/hkust-nlp/ceval/blob/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ceval/ceval-exam/blob/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ],
+      "status": "待核实"
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2305.08322",
       "sources": [

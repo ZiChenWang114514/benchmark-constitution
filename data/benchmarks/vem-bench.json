@@ -143,6 +143,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/fenglingbai/vEM-Bench",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JinyueGuo1998/vEM-Bench",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.12808",
       "sources": [

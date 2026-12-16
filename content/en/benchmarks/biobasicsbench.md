@@ -24,7 +24,7 @@ Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-sci
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/) (accessed 2026-11-08)
 

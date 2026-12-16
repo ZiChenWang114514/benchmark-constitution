@@ -177,6 +177,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "不公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.17152",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.17152.pdf",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/AeroZoo",
+          "accessed": "2026-11-14"
+        },
+        {
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "accessed": "2026-11-14"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.17152",
       "sources": [

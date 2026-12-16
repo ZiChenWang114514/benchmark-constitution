@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datase
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.20779) [2](https://huggingface.co/datasets/2122ZHU/EEGProbe) (accessed 2026-11-19)
 

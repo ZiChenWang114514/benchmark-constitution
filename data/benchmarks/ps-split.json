@@ -176,6 +176,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.24672",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://github.com/PS-SPLIT/PSSPLIT",
+          "accessed": "2026-11-22"
+        },
+        {
+          "url": "https://www.kaggle.com/datasets/pssplits/ps-splits",
+          "accessed": "2026-11-22"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.24672",
       "sources": [

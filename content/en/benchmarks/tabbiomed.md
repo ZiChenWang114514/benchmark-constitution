@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.23779) [2](https://arxiv.org/pdf/2611.23779) [3](https://github.com/AI-sandbox/TabBioMed) [4](https://huggingface.co/datasets/TabBioMed/TabBioMed) [5](https://huggingface.co/spaces/TabBioMed/leaderboard) (accessed 2026-11-22)
 

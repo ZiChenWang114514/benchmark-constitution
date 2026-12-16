@@ -86,6 +86,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.04894",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://github.com/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/antins-labs/VisSearch-Bench-v1",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.04894",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.04894",
       "sources": [

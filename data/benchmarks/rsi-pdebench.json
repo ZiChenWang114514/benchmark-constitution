@@ -176,6 +176,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.14949",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.14949",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/jeremylu916/RSI-PDE",
+          "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JeremyLu1017/PDE-RSI",
+          "accessed": "2026-11-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.14949",
       "sources": [

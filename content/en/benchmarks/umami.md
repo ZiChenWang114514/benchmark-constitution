@@ -16,7 +16,7 @@ Sources: [1](https://arxiv.org/abs/2611.31068) [2](https://arxiv.org/pdf/2611.31
 
 Sources: [1](https://arxiv.org/abs/2611.31068) [2](https://arxiv.org/pdf/2611.31068) [3](https://umami-benchmark.github.io/) (accessed 2026-11-25)
 
-**Paper version**：arXiv:2611.31068v1 (2026-11-23)
+**Paper version**：arXiv:2611.31068v1（2026-11-23）
 
 Sources: [1](https://arxiv.org/abs/2611.31068) [2](https://arxiv.org/pdf/2611.31068) [3](https://umami-benchmark.github.io/) (accessed 2026-11-25)
 

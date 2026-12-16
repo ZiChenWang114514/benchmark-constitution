@@ -89,6 +89,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/allenai/allennlp-models/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ucinlp/drop/blob/main/README.md",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://registry.opendata.aws/allenai-drop/",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/allenai/allennlp-reading-comprehension/master/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/1903.00161",
       "sources": [

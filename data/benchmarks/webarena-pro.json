@@ -207,6 +207,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.17955",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.17955",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://webarena-pro.github.io",
+          "accessed": "2026-11-19"
+        },
+        {
+          "url": "https://github.com/McGill-NLP/webarena-pro",
+          "accessed": "2026-11-19"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.17955",
       "sources": [

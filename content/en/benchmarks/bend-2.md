@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelea
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.03806) [2](https://github.com/machinelearninglifescience/BEND2) [3](https://huggingface.co/datasets/yhsure/BEND2) (accessed 2026-11-10)
 

@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 
-**Section**：化学
+**Section**：Chemistry
 
 Sources: [1](https://arxiv.org/abs/2611.29467) [2](https://arxiv.org/pdf/2611.29467) [3](https://schwallergroup.github.io/beyond-accuracy/) [4](https://github.com/schwallergroup/beyond-accuracy-bench) [5](https://huggingface.co/datasets/xq8wvm/HypothesisDrivenExperimentPlanningBench) (accessed 2026-11-25)
 

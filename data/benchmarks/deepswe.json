@@ -80,6 +80,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe/blob/main/LICENSE",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://huggingface.co/datasets/datacurve/deep-swe",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe/blob/main/README.md",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2607.07946",
       "sources": [

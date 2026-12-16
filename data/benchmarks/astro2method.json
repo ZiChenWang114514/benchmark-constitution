@@ -100,6 +100,23 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/Xingzhongfan/Astro2Method",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.30282",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://arxiv.org/html/2610.30282v1",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2610.30282",
       "sources": [

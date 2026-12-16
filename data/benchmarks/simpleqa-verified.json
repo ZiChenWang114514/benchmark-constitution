@@ -83,6 +83,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified/raw/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.07968",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://huggingface.co/datasets/google/simpleqa-verified",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2509.07968",
       "sources": [

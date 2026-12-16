@@ -111,6 +111,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.13502",
       "sources": [

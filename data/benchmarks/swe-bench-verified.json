@@ -95,6 +95,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://github.com/SWE-bench/SWE-bench/blob/main/LICENSE",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SWE-bench/SWE-bench_Verified",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://www.swebench.com/",
+          "accessed": "2026-12-15"
+        },
+        {
+          "url": "https://openai.com/index/introducing-swe-bench-verified/",
+          "accessed": "2026-12-15"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2310.06770",
       "sources": [

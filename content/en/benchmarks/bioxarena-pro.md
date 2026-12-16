@@ -24,7 +24,7 @@ Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 
-**Section**：生物与医学
+**Section**：Biology and medicine
 
 Sources: [1](https://arxiv.org/abs/2611.13994) [2](https://arxiv.org/pdf/2611.13994) [3](https://github.com/mbzuai-ai4bio/BioXArena-Pro) [4](https://huggingface.co/datasets/mbzuai-ai4bio/BioXArena-Pro-Public) (accessed 2026-11-16)
 

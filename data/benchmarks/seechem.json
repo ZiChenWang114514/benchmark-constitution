@@ -143,6 +143,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "申请后可获取",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.14655",
       "sources": [

@@ -98,6 +98,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34852",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/ZJU-REAL/DRBenchPro",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/zhuiluozhiji/DRBenchPro",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://zjureal.com/DRBenchPro/",
+          "accessed": "2026-12-16"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.34852",
       "sources": [

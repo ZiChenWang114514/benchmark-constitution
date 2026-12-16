@@ -98,6 +98,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/open-compass/MMBench/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://mmbench.opencompass.org.cn/",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://arxiv.org/abs/2307.06281",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/open-compass/MMBench/main/README.md",
+          "accessed": "2026-11-08"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2307.06281",
       "sources": [

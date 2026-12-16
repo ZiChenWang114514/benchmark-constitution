@@ -86,6 +86,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/README.md",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Andrew-S-Rosen/QMOF/main/LICENSE",
+          "accessed": "2026-11-08"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41524-022-00796-6",
+          "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/html/2609.19487v1",
+          "accessed": "2026-11-07"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://doi.org/10.1016/j.matt.2021.02.015",
       "sources": [

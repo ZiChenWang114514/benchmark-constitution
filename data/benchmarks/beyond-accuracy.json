@@ -207,6 +207,27 @@
         }
       ]
     },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.29467",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2611.29467",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://schwallergroup.github.io/beyond-accuracy/",
+          "accessed": "2026-11-25"
+        },
+        {
+          "url": "https://github.com/schwallergroup/beyond-accuracy-bench",
+          "accessed": "2026-11-25"
+        }
+      ]
+    },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.29467",
       "sources": [
