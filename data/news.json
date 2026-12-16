@@ -1,5 +1,33 @@
 [
   {
+    "id": "deepseek-v4-1-flash-1214-release",
+    "observed_date": "2026-12-16",
+    "event_date": "2026-12-14",
+    "title": "DeepSeek 发布 V4.1-Flash-1214：文档标 2026 年 12 月 14 日，Terminal-Bench Science 0.1 自报 46.5。",
+    "body": "中英文文档的侧栏和面包屑都写 Release 2026/12/14。Hugging Face 仓库 createdAt 是 2026-12-12T15:40:56Z，lastModified 是 2026-12-14T15:00:11Z；首发日按文档标注，不用仓库创建时间提前。模型卡表使用 Claude Code harness：Terminal-Bench 4.1 为 61.1，Terminal-Bench Science 0.1 为 46.5，SWE-sweep 为 13.1，OSWorld V2.1 官方离线子集（82 题、无互联网）为 83.3，THU-ResearchMath（清华私有、65 道研究级数学题）为 65.7。发布页图表点名 DeepSWE v1.1，正文没有给出逐点分数。内部评测图上 Internal-RSI-Infra-Bench 的 pass@1 为 48.1%，Internal-Ascend-Kernel-Bench 为 65.3%，相对 1017 的几何加速比为 3.57 倍。定价页写 deepseek-flash 现由该版本提供，上下文 100 万 token，最大输出 38.4 万，高峰价每百万 token 缓存命中 0.006 美元、未命中 0.3 美元、输出 1.2 美元，非高峰减半。同页经济版写明与标准版权重相同，不另计 checkpoint。",
+    "sources": [
+      {
+        "url": "https://api-docs.deepseek.com/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-14",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "gpt-6-3-astra-release",
     "observed_date": "2026-12-13",
     "event_date": "2026-12-11",

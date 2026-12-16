@@ -7763,5 +7763,77 @@
     "location": "section 4.2.2, after Sneaky Sandbox Escape",
     "accessed": "2026-12-13",
     "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "location": "model card benchmark table; Claude Code harness; score 61.1",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench Science 0.1",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "location": "model card benchmark table; Claude Code harness; score 46.5",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "swe-sweep",
+    "raw_name": "SWE-sweep",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "location": "model card benchmark table; Claude Code harness; score 13.1",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "osworld",
+    "raw_name": "OSWorld V2.1",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "location": "model card benchmark table; official offline subset, 82 tasks without internet; score 83.3",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "thu-researchmath",
+    "raw_name": "THU-ResearchMath",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "location": "model card benchmark table; private Tsinghua set of 65 research-level mathematics problems; score 65.7",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "deepswe",
+    "raw_name": "DeepSWE v1.1",
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "location": "performance–wall-clock figure (v4.1_261214_perf_time_en.png); named, point values not printed in the page text",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "internal-rsi-infra-bench",
+    "raw_name": "Internal-RSI-Infra-Bench",
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "location": "internal benchmark chart (v4.1_261214_rsi_bench_en.png); pass@1 48.1%",
+    "accessed": "2026-12-16",
+    "counted": true
+  },
+  {
+    "model": "deepseek-v4-1-flash-1214",
+    "benchmark_id": "internal-ascend-kernel-bench",
+    "raw_name": "Internal-Ascend-Kernel-Bench",
+    "url": "https://api-docs.deepseek.com/news/news261214/",
+    "location": "internal benchmark chart (v4.1_261214_rsi_bench_en.png); pass@1 65.3%; geomean speedup 3.57x versus 1017",
+    "accessed": "2026-12-16",
+    "counted": true
   }
 ]

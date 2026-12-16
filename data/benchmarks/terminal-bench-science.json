@@ -705,12 +705,24 @@
       {
         "date": "2026-12-15",
         "change": "按官方发布页补全 7 个字段"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "名录补上 GitHub。DeepSeek-V4.1-Flash-1214 模型卡自报 Terminal-Bench Science 0.1 为 46.5，使用 Claude Code harness。这不是官网 0.1 新闻页的分数，不并入榜单快照。"
       }
     ],
     "sources": [
       {
         "url": "https://terminal-bench-science.ai/",
         "accessed": "2026-11-08"
+      },
+      {
+        "url": "https://github.com/harbor-framework/terminal-bench-science",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
       }
     ]
   }

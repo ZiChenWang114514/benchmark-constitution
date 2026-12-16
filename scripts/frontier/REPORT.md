@@ -1,5 +1,21 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-16 更新
+
+快照日期：2026-12-16。排名对照日是 2026-12-13。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进一家：DeepSeek-V4.1-Flash-1214（2026-12-14）。移出窗口的是 GPT-6.1 Sol。中英文文档的侧栏和面包屑都写 Release 2026/12/14。Hugging Face 仓库 createdAt 是 2026-12-12T15:40:56Z，lastModified 是 2026-12-14T15:00:11Z。首发日按文档标注，不用仓库创建时间提前。定价页写 `deepseek-flash` 现由该版本提供，上下文 100 万 token，最大输出 38.4 万；高峰价每百万 token 缓存命中 0.006 美元、未命中 0.3 美元、输出 1.2 美元，非高峰减半。同页经济版写明与标准版权重相同，不另占窗口名额。
+
+模型卡表计入 Terminal-Bench 4.1（61.1）、Terminal-Bench Science 0.1（46.5）、SWE-sweep（13.1）、OSWorld V2.1 官方离线子集 82 题（83.3）、THU-ResearchMath（65.7，清华私有、65 道研究级数学题）。编码智能体分数写明使用 Claude Code harness。发布页帕累托图点名 DeepSWE v1.1 和 Terminal-Bench 4.1，正文没有逐点数字，DeepSWE 只记具名提及。内部评测图计入 Internal-RSI-Infra-Bench（pass@1 48.1%）和 Internal-Ascend-Kernel-Bench（pass@1 65.3%，相对 1017 几何加速比 3.57 倍）。模型卡下方的 Hugging Face Evaluation results 小组件不计入。
+
+前 10（2026-12-16）：Terminal-Bench 17、AutomationBench-AA 15、Agents’ Last Exam 14、Terminal-Bench-Science 14、DeepSWE 11、HealthBench 11、Humanity’s Last Exam 11、OSWorld 11、ProgramBench 10、Harvey's Legal Agent Benchmark 9。
+
+对照 2026-12-13：Terminal-Bench 仍是 17，名次仍是 1。AutomationBench-AA 从 16 降到 15，名次仍是 2。Agents’ Last Exam 从 15 降到 14，名次仍是 3。Terminal-Bench-Science 仍是 14，名次仍是 4。DeepSWE 仍是 11，名次从 6 到 5。HealthBench 从 12 降到 11，名次从 5 到 6。Humanity’s Last Exam 和 OSWorld 仍是 11，名次仍是 7 和 8。ProgramBench 仍是 10，名次从 10 到 9。Harvey's Legal Agent Benchmark 从 10 降到 9，名次从 9 到 10。
+
+名录补上 DeepSWE 的论文、GitHub 和 Hugging Face 数据集，以及 Terminal-Bench-Science 的 GitHub。THU-ResearchMath、Internal-RSI-Infra-Bench、Internal-Ascend-Kernel-Bench 写入名录，标 `llm_scope=llm`；三者都没有公开数据集，不单建档案页。
+
+未当作新的窗口模型写入的缺口：OpenAI 产品新闻在 GPT-6.3 Astra（2026-12-11）之后是 2026-12-14 的 Skydive，正文写它使用已有的 GPT-6.1 Terra，不是新 checkpoint。Anthropic 新闻室最新模型文仍是 2026-11-09 的 Claude Fable 5.2 与 Mythos 5.2；2026-12-15 的条目是安全与政策更新，2026-12-14 的 Auto 路由在 Haiku 5.5、Sonnet 5.5、Opus 5.5 之间选择。xAI 新闻列表的模型仍停在 2026-09-21 的 Grok 4.7。Z.ai 的 GLM-5.4 文仍署 2026-11-23。Qwen 的 qwen4-35b-a3b 页现在显示 2026/12/15，但正文是 0 词，没有新的评测表，不覆盖此前已核实的 2026-12-04。Gemini Decision 2（2026-12-15）是返回概率分数的决策模型，Lyria 4 是音乐模型，都不进入生成式前沿窗口。Mistral Crash Dynamics 的新闻署 2026-12-03，是车辆碰撞物理模型，不是这次窗口里的新 LLM。火山方舟 202612 公告把 doubao-seed-2-2-turbo-261215 和 coze-2-2-turbo-261215 标为新发布，模型 ID 含 261215，页面更新时间写 2026-12-16 00:22:37，但没有单独的首发日期句子，Seed 团队站点没有读到带评测表的 2.2 发布文，因此没有写入。MiniMax 文档把 MiniMax-M4-Highspeed 写成与 M4 相同表现、输出约快 2–3 倍，模型发布说明页仍只列 2026-12-03 的 M4，没有单独的首发日期，不写入。这些都不是否定未来发布，只是本次没有可写入窗口的首发页和评测。
+
 ## 2026-12-15 收录范围
 
 同一份 2026-12-13 快照按主名录重算：`llm_scope` 为 `non_llm` 的条目不再计入排名。移出的是 RoboDojo（原第 176 名）。前 10 的名次、提及次数和模型首发日没有变。窗口仍是 2026-12-13 的 20 个模型。

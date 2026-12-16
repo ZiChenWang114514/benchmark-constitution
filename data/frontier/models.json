@@ -2385,5 +2385,104 @@
         "accessed": "2026-12-13"
       }
     ]
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "organization": "DeepSeek",
+    "release_date": "2026-12-14",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://api-docs.deepseek.com/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方首发日以中英文文档侧栏和面包屑的 Release 2026/12/14 为准。Hugging Face 仓库 createdAt 为 2026-12-12T15:40:56Z，lastModified 为 2026-12-14T15:00:11Z；仓库创建时间不提前首发日。它延续 V4.1-Flash 与 1017 checkpoint，评测分数相对 1017 有变化，不是同智力加速 SKU。定价页的经济版写明与标准版权重相同，不另占窗口名额。模型卡社区 Evaluation results 小组件不计入；计分来自模型卡正文表和发布页图表。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "2026/12/14",
+        "url": "https://api-docs.deepseek.com/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "api_model_id",
+        "value": "deepseek-flash, now served by DeepSeek-V4.1-Flash-1214; legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted and billed at the Flash price",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "context_window",
+        "value": "1M",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "max_output",
+        "value": "384K",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "vision",
+        "value": "supported",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "parameters",
+        "value": "763B; Hugging Face safetensors total 763,205,315,794. Activated parameter count is not stated on the model card.",
+        "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "license",
+        "value": "MIT",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "training_hardware",
+        "value": "jointly trained on NVIDIA GPUs and Ascend 950DT",
+        "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "peak: cache hit $0.006 / cache miss $0.3 / output $1.2; off-peak is half of peak. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays.",
+        "url": "https://api-docs.deepseek.com/quick_start/pricing",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "huggingface_repo_created_at",
+        "value": "2026-12-12T15:40:56Z; lastModified 2026-12-14T15:00:11Z. Not used as the release date.",
+        "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      },
+      {
+        "key": "coding_agent_harness",
+        "value": "Coding-agent benchmarks on the model card are evaluated with the Claude Code harness.",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "accessed": "2026-12-16"
+      }
+    ]
   }
 ]

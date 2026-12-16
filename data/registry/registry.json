@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-16",
-  "count": 1842,
+  "count": 1845,
   "items": [
     {
       "id": "3-bench",
@@ -192828,11 +192828,11 @@
       "description_zh": "原创、长程真实软件工程任务的完成能力。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2607.07946",
+      "arxiv_id": "2607.07946",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/datacurve-ai/deep-swe",
+      "hf_dataset": "https://huggingface.co/datasets/datacurve/deep-swe",
       "homepage": "https://deepswe.datacurve.ai/",
       "leaderboard_url": null,
       "task_format": null,
@@ -192842,6 +192842,18 @@
         {
           "url": "https://deepswe.datacurve.ai/",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2607.07946",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/datacurve-ai/deep-swe",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/datacurve/deep-swe",
+          "accessed": "2026-12-16"
         },
         {
           "url": "https://www.kimi.com/blog/kimi-k3-1-pro",
@@ -720793,7 +720805,7 @@
       "paper_url": null,
       "arxiv_id": null,
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/harbor-framework/terminal-bench-science",
       "hf_dataset": null,
       "homepage": "https://terminal-bench-science.ai/",
       "leaderboard_url": null,
@@ -720804,6 +720816,10 @@
         {
           "url": "https://terminal-bench-science.ai/",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-16"
         },
         {
           "url": "file:data/index.json (Benchmark Constitution 现有条目)",
@@ -796528,6 +796544,144 @@
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "物理仿真与工程智能体",
       "provenance": "官方页面/论文检索或其他"
+    },
+    {
+      "id": "thu-researchmath",
+      "name": "THU-ResearchMath",
+      "aliases": ["THU-ResearchMath"],
+      "domain": "数学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "竞赛与前沿数学",
+      "provenance": "模型官方报告",
+      "description_zh": "清华大学的私有研究级数学题集。DeepSeek 模型卡写明共 65 题，没有独立公开主页或数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": "65",
+      "license": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 官方模型卡",
+      "verification_status": "named_in_model_card; private_set_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "internal-rsi-infra-bench",
+      "name": "Internal-RSI-Infra-Bench",
+      "aliases": ["Internal-RSI-Infra-Bench"],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "软件工程与编码智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "DeepSeek 自建的内部评测，覆盖分布式并行与通信、强化学习基础设施、Agent harness 开发、容错存储，以及大规模集群的故障与性能排查。没有公开数据集。",
+      "organization": "DeepSeek",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://api-docs.deepseek.com/news/news261214/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
+      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "internal-ascend-kernel-bench",
+      "name": "Internal-Ascend-Kernel-Bench",
+      "aliases": ["Internal-Ascend-Kernel-Bench"],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "软件工程与编码智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "DeepSeek 自建的内部评测，衡量在昇腾 950DT 上编写复杂算子的能力。没有公开数据集。",
+      "organization": "DeepSeek",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://api-docs.deepseek.com/news/news261214/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
+      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
     }
   ]
 }

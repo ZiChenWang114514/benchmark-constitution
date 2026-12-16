@@ -202,7 +202,7 @@
 {"id": "swe-bench-pro", "name": "SWE-Bench Pro", "domain": "代码", "aliases": ["SWE-Bench Pro", "SWE-Bench Pro V2", "SWE-bench Pro"]}
 {"id": "swe-marathon", "name": "SWE-Marathon", "domain": "代码", "aliases": ["SWE-Marathon", "SWE-Marathon v1.1", "SWE Marathon"]}
 {"id": "tallyqa", "name": "TallyQA", "domain": "多模态", "aliases": ["TallyQA"]}
-{"id": "terminal-bench", "name": "Terminal-Bench", "domain": "代码", "aliases": ["Terminal-Bench", "Terminal Bench", "TerminalBench", "Terminal-bench", "Terminal-Bench 4.0", "Terminal-Bench v2.1", "Terminal-Bench 4.0 (AA)", "Terminal-bench 4.0", "Terminal-Bench 2.1", "Terminal Bench 4.0", "TerminalBench4.0-AA", "Terminal Bench v2.1", "Terminal Bench v4.0"]}
+{"id": "terminal-bench", "name": "Terminal-Bench", "domain": "代码", "aliases": ["Terminal-Bench", "Terminal Bench", "TerminalBench", "Terminal-bench", "Terminal-Bench 4.0", "Terminal-Bench v2.1", "Terminal-Bench 4.0 (AA)", "Terminal-bench 4.0", "Terminal-Bench 2.1", "Terminal Bench 4.0", "TerminalBench4.0-AA", "Terminal Bench v2.1", "Terminal Bench v4.0", "Terminal-Bench 4.1", "Terminal Bench 4.1"]}
 {"id": "terminal-bench-science", "name": "Terminal-Bench-Science", "domain": "综合科学", "aliases": ["Terminal-Bench-Science", "Terminal-Bench Science", "Terminal-Bench-Science 0.1 (AA)", "Terminal-Bench Science 0.1", "Terminal-Bench-Science 0.1"]}
 {"id": "toolathlon", "name": "Toolathlon", "domain": "Agent", "aliases": ["Toolathlon", "Toolathlon Verified"]}
 {"id": "troubleshootingbench", "name": "TroubleshootingBench", "domain": "生物与医学", "aliases": ["TroubleshootingBench"]}
@@ -329,3 +329,6 @@
 {"id": "cot-control", "name": "CoT-Control", "domain": "安全", "aliases": ["CoT-Control"]}
 {"id": "hard-math", "name": "Hard-Math", "domain": "数学", "aliases": ["Hard-Math"]}
 {"id": "math-side-tasking", "name": "Math Side-tasking Monitor Evasion", "domain": "安全", "aliases": ["Math Side-tasking Monitor Evasion"]}
+{"id": "thu-researchmath", "name": "THU-ResearchMath", "domain": "数学", "aliases": ["THU-ResearchMath"]}
+{"id": "internal-rsi-infra-bench", "name": "Internal-RSI-Infra-Bench", "domain": "代码", "aliases": ["Internal-RSI-Infra-Bench"]}
+{"id": "internal-ascend-kernel-bench", "name": "Internal-Ascend-Kernel-Bench", "domain": "代码", "aliases": ["Internal-Ascend-Kernel-Bench"]}

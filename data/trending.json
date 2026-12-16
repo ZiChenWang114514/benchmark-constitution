@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-16",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-13",
+    "through": "2026-12-16",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-13 这一版把窗口收到当日，并补上 GPT-6.3 Astra 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-16 这一版把窗口收到当日，并补上 DeepSeek-V4.1-Flash-1214 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -63,6 +63,12 @@
           "what": "GPT-6.3 Astra 发布文的比较表报告 Terminal-Bench-Science 0.1 为 78.9%。",
           "date": "2026-12-11",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "what": "DeepSeek-V4.1-Flash-1214 模型卡报告 Terminal-Bench Science 0.1 为 46.5，使用 Claude Code harness。",
+          "date": "2026-12-14",
+          "organization": "DeepSeek"
         }
       ]
     },
@@ -104,6 +110,12 @@
           "what": "Muse Ember 1.1 的评测表报告 OSWorld 2.1。",
           "date": "2026-12-08",
           "organization": "Meta"
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "what": "DeepSeek-V4.1-Flash-1214 模型卡报告 OSWorld V2.1 官方离线子集（82 题）为 83.3。",
+          "date": "2026-12-14",
+          "organization": "DeepSeek"
         }
       ]
     },
@@ -931,6 +943,12 @@
           "what": "Amazon Ergo 产品页把 DeepSWE 列为发布时的公开编码评测之一。",
           "date": "2026-12-01",
           "organization": "Amazon"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "what": "DeepSeek-V4.1-Flash-1214 发布页的帕累托图点名 DeepSWE v1.1，正文没有给出单一分数。",
+          "date": "2026-12-14",
+          "organization": "DeepSeek"
         }
       ]
     },

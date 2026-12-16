@@ -744,12 +744,32 @@
       {
         "date": "2026-12-15",
         "change": "按官方发布页补全 5 个字段"
+      },
+      {
+        "date": "2026-12-16",
+        "change": "名录补上档案里已有的论文、GitHub 和 Hugging Face 数据集链接。DeepSeek-V4.1-Flash-1214 发布页的帕累托图点名 DeepSWE v1.1，正文没有给出单一分数。"
       }
     ],
     "sources": [
       {
         "url": "https://deepswe.datacurve.ai/",
         "accessed": "2026-11-07"
+      },
+      {
+        "url": "https://github.com/datacurve-ai/deep-swe",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://arxiv.org/abs/2607.07946",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://huggingface.co/datasets/datacurve/deep-swe",
+        "accessed": "2026-12-16"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/news/news261214/",
+        "accessed": "2026-12-16"
       }
     ]
   }
