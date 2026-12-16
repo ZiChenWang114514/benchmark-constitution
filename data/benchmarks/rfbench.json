@@ -113,18 +113,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.23410",
-          "accessed": "2026-11-22"
+          "url": "https://huggingface.co/datasets/Jerry1030/RFBench",
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://arxiv.org/pdf/2611.23410",
-          "accessed": "2026-11-22"
+          "url": "https://github.com/jerry66s6/RFBench",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "论文列出的 GitHub 仓库和 Hugging Face 数据集现已可以打开，数据集含七项任务的标准答案文件，仓库含评测代码。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.23410",

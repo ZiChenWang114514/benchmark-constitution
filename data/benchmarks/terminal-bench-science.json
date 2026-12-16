@@ -101,22 +101,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://github.com/harbor-framework/terminal-bench-science/blob/main/LICENSE",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/harbor-framework/terminal-bench-science",
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://terminal-bench-science.ai/announcement",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
-          "accessed": "2026-11-07"
+          "url": "https://hub.harborframework.com/datasets/terminal-bench-science/terminal-bench-science/latest?tab=tasks",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "0.1.0 版的全部任务连同测试在 GitHub 仓库和 Harbor 任务库公开，没有另设隐藏集的说明。"
     },
     "paper_url": {
       "value": "未公开",

@@ -113,18 +113,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23347",
-          "accessed": "2026-11-22"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23347",
-          "accessed": "2026-11-22"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "基准由八个公开手术数据集整理而成，但论文和 arXiv 页面都没有给出整理后的片段、划分或代码的发布地址。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.23347",

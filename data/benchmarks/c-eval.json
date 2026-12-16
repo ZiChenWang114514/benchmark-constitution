@@ -88,26 +88,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://github.com/hkust-nlp/ceval",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://arxiv.org/abs/2305.08322",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://github.com/hkust-nlp/ceval/blob/main/README.md",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ceval/ceval-exam/blob/main/README.md",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/ceval/ceval-exam",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "Hugging Face 上的测试集文件已带 answer 列，开发、验证、测试三部分的题目和答案都能下载。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2305.08322",

@@ -112,22 +112,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.30061",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.30061",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/html/2611.30061",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "底层的 THINGS-EEG2 数据是公开的，但这个基准自己的划分和评测代码没有发布地址。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.30061",

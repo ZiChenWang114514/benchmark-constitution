@@ -113,22 +113,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2611.20779",
-          "accessed": "2026-11-19"
-        },
-        {
           "url": "https://huggingface.co/datasets/2122ZHU/EEGProbe",
-          "accessed": "2026-11-19"
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://arxiv.org/html/2611.20779v1",
-          "accessed": "2026-12-15"
+          "url": "https://arxiv.org/abs/2611.20779",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "Hugging Face 数据集页面已建，但只有 README，没有题目文件；论文称正式发表后公开。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.20779",

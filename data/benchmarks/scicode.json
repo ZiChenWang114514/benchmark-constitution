@@ -123,26 +123,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://github.com/scicode-bench/SciCode/blob/main/LICENSE",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/SciCode1/SciCode",
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://huggingface.co/datasets/SciCode1/SciCode/raw/main/README.md",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/abs/2407.13168",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2407.13168",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/scicode-bench/SciCode",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "开发集和测试集的题目都在 Hugging Face 上，测试集每个子步骤附测试用例，评测代码在 GitHub。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2407.13168",

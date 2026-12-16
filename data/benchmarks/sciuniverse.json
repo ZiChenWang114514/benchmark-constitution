@@ -88,18 +88,14 @@
       "status": "未公开"
     },
     "openness": {
-      "value": "待核实",
+      "value": "部分公开",
       "sources": [
         {
           "url": "https://c5r.net/sciuniverse/",
-          "accessed": "2026-12-15"
-        },
-        {
-          "url": "https://c5r.net/sciuniverse/suites/optimize-one-reaction/",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "官网公开了每道任务的说明、评分方式和示例运行，任务环境和数据没有下载入口，评测需要联系官方。"
     },
     "paper_url": {
       "value": "未公开",

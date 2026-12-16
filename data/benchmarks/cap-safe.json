@@ -144,26 +144,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13899",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13899",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-16"
         },
         {
           "url": "https://github.com/SIDCLab/CaP-Safe",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/html/2612.13899v1",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "论文列出的 GitHub 仓库目前打不开（404），没有其他发布地址。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.13899",

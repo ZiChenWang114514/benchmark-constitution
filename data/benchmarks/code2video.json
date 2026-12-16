@@ -104,22 +104,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md",
-          "accessed": "2026-12-15"
-        },
-        {
-          "url": "https://artificialanalysis.ai/evaluations/code2video-aa",
-          "accessed": "2026-12-15"
-        },
-        {
           "url": "https://www.heygen.com/research/introducing-code2video-benchmark",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "HeyGen 官方称在 Kaggle 发布完整基准，包括全部参考作品、设计说明和评判接口。Artificial Analysis 页面另标为私有数据集，这里以官方说法为准。"
     },
     "paper_url": {
       "value": "https://www.heygen.com/research/introducing-code2video-benchmark",

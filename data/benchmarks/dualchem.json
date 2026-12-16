@@ -92,18 +92,15 @@
       "sources": [
         {
           "url": "https://scale.com/blog/dualchem-evaluating-ai-models-dual-use-chemistry-risks",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://huggingface.co/datasets/DualChem-author/dualchem/blob/main/README.md",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://cdn.sanity.io/files/50zba0eo/production/740e74ec297aa119d37b87d4706540e322551ba0.pdf",
-          "accessed": "2026-11-07"
+          "url": "https://labs.scale.com/papers/dualchem",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "status": "待核实",
+      "note": "论文写明发布了这个基准，但论文、Scale 博客和 Hugging Face 上都找不到下载或申请入口，论文给出的项目页现在打不开。"
     },
     "paper_url": {
       "value": "https://cdn.sanity.io/files/50zba0eo/production/740e74ec297aa119d37b87d4706540e322551ba0.pdf",

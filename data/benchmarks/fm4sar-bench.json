@@ -112,18 +112,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.27158",
-          "accessed": "2026-11-25"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.27158",
-          "accessed": "2026-11-25"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "论文称评级工具将来作为公开网站发布，但目前没有给出地址，也没有数据或代码下载。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.27158",

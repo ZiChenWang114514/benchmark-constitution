@@ -144,26 +144,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2612.13165",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13165",
-          "accessed": "2026-12-11"
+          "accessed": "2026-12-16"
         },
         {
           "url": "https://github.com/hilab-git/MICS-Bench",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/html/2612.13165v2",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "论文写明代码“将在”所列 GitHub 地址发布，该仓库目前打不开（404）。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.13165",

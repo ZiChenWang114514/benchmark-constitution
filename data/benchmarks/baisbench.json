@@ -107,26 +107,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/LICENSE",
-          "accessed": "2026-11-07"
-        },
-        {
           "url": "https://huggingface.co/datasets/EperLuo/BaisBench",
-          "accessed": "2026-11-07"
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://arxiv.org/abs/2505.08341",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/EperLuo/BAISBench/main/README.md",
-          "accessed": "2026-11-07"
+          "url": "https://github.com/EperLuo/BAISBench",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "Hugging Face 上公开了两项任务的 CSV 和全部 h5ad 数据，任务二附参考答案，评测笔记本在 GitHub。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2505.08341",

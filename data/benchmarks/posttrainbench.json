@@ -85,22 +85,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://raw.githubusercontent.com/aisa-group/PostTrainBench/main/LICENSE",
-          "accessed": "2026-11-08"
+          "url": "https://github.com/aisa-group/PostTrainBench",
+          "accessed": "2026-12-16"
         },
         {
-          "url": "https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories/raw/main/README.md",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://posttrainbench.com/blog/posttrainbench-1-2/",
-          "accessed": "2026-11-08"
+          "url": "https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "评测框架代码公开，下游评测用的都是公开基准，运行轨迹也已发布。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2603.08640",

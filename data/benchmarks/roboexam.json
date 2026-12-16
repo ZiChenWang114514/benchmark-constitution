@@ -144,26 +144,18 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "完全公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2612.15228",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.15228",
-          "accessed": "2026-12-11"
+          "url": "https://huggingface.co/datasets/roboquiz/roboquiz",
+          "accessed": "2026-12-16"
         },
         {
           "url": "https://github.com/roboquiz/roboquiz",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/html/2612.15228v1",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "评测数据和场景布局在 Hugging Face 上公开，仓库提供下载和评测脚本，没有保留隐藏集的说明。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2612.15228",

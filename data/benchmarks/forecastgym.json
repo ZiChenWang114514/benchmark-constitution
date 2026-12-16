@@ -112,22 +112,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
           "url": "https://arxiv.org/abs/2611.23045",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2611.23045",
-          "accessed": "2026-11-19"
-        },
-        {
-          "url": "https://arxiv.org/html/2611.23045v1",
-          "accessed": "2026-12-15"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "论文没有给出数据或代码的发布地址，按名称在 GitHub 也没有找到。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2611.23045",

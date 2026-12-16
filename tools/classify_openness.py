@@ -5,7 +5,7 @@
 
 `run` sends the access fields of every dossier (license, code, dataset, public/hidden split,
 official scripts) to a model in batches, with no tools, and saves one answer file per batch.
-`apply` writes the grade into basic_info.openness. The grade cites the sources of the fields
+`apply` writes the grade into basic_info.openness, only where none is recorded yet or it is still pending. The grade cites the sources of the fields
 it was read from, so the evidence stays in those fields and is not copied.
 """
 import argparse, json, os, re, subprocess, sys
@@ -88,6 +88,10 @@ def apply(args) -> None:
       bad.append(f"{p.stem}: {level!r}")
       continue
     d = dossier(p.stem)
+    kept = d["basic_info"].get("openness")
+    if kept and (kept.get("note") or kept.get("status") != "待核实"):
+      counts[kept["value"]] = counts.get(kept["value"], 0) + 1
+      continue  # already graded, or checked by hand with a note: never overwrite
     sources, seen = [], set()
     for sec, key in FIELDS:
       for src in d[sec][key].get("sources", []):

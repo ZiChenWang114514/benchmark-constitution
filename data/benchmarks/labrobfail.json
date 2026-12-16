@@ -141,22 +141,14 @@
       ]
     },
     "openness": {
-      "value": "待核实",
+      "value": "部分公开",
       "sources": [
         {
-          "url": "https://arxiv.org/abs/2607.23704",
-          "accessed": "2026-12-15"
-        },
-        {
           "url": "https://github.com/Su-ISE-2001/LabRobFail",
-          "accessed": "2026-12-15"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2607.23704",
-          "accessed": "2026-11-10"
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "GitHub 仓库公开了仿真环境、异常注入和数据生成代码，没有发布现成的评测数据集，需要用 Isaac Sim 自行生成。"
     },
     "paper_url": {
       "value": "https://arxiv.org/abs/2607.23704",

@@ -100,18 +100,14 @@
       "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
     },
     "openness": {
-      "value": "待核实",
+      "value": "不公开",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-08"
-        },
-        {
-          "url": "https://openai.com/index/gpt-6-astra/",
-          "accessed": "2026-11-08"
+          "url": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
+          "accessed": "2026-12-16"
         }
       ],
-      "status": "待核实"
+      "note": "OpenAI 的官方表格把它标为内部评测（Internal），没有发布题目或数据。"
     },
     "paper_url": {
       "value": "https://deploymentsafety.openai.com/gpt-rosalind-6/medicinal-chemistry",
