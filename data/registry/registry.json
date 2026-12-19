@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16",
-  "count": 1845,
+  "generated_at": "2026-12-19",
+  "count": 1855,
   "items": [
     {
       "id": "3-bench",
@@ -3981,6 +3981,50 @@
         "source_snapshot": "https://raw.githubusercontent.com/ZiChenWang114514/benchmark-constitution/main/data/benchmarks/aa-briefcase.json",
         "accessed": "2026-11-08T01:42:20+09:00",
         "formal_quality_audit_complete": false
+      }
+    },
+    {
+      "id": "aa-cyber-index",
+      "name": "Artificial Analysis Cyber Index",
+      "aliases": [
+        "Artificial Analysis Cyber Index"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "安全综合与风险分类",
+      "provenance": "模型官方报告",
+      "description_zh": "Artificial Analysis 的网络安全综合指数。Mistral 模型卡写 v1 为初步结果。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -19250,6 +19294,50 @@
       }
     },
     {
+      "id": "agentic-cad-qa",
+      "name": "Agentic CAD-QA",
+      "aliases": [
+        "Agentic CAD-QA"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "工程、硬件与专业设计智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 内部 CAD 检查与几何推理评测。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "agentic-honesty",
       "name": "Agentic honesty benchmark",
       "aliases": [
@@ -20500,6 +20588,54 @@
           }
         }
       }
+    },
+    {
+      "id": "agentreconarena",
+      "name": "AgentReconArena",
+      "aliases": [
+        "AgentReconArena"
+      ],
+      "domain": "多模态",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "三维与空间理解",
+      "provenance": "未标注",
+      "description_zh": "在真实 ScanNet++ 采集上评测视觉语言智能体的结构化三维重建，分数覆盖几何、物体匹配、布局、视觉保真和物理稳定性五个方面，并辅以人类与模型研究。",
+      "organization": "待核实",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.15179",
+      "arxiv_id": "2612.15179",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15179",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15179",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
     },
     {
       "id": "agents-last-exam",
@@ -26597,6 +26733,66 @@
       }
     },
     {
+      "id": "ai4sci-bench",
+      "name": "AI4Sci-Bench",
+      "aliases": [
+        "AI4Sci-Bench"
+      ],
+      "domain": "综合科学",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "跨学科科学研究任务",
+      "provenance": "未标注",
+      "description_zh": "由科研人员按其自身研究构建的100项端到端分析任务，覆盖生命科学、化学与材料、临床与人群健康、物理、数学与神经科学。七个前沿模型中最好的单次通过率为24.3%，有31项任务无人通过。",
+      "organization": "Scale AI（论文首页单位标注1）；合作者来自多所大学、研究所与国家实验室",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.13502",
+      "arxiv_id": "2612.13502",
+      "doi": null,
+      "github_url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "hf_dataset": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+      "homepage": "https://github.com/scaleapi/ai4sci-benchmark-public",
+      "leaderboard_url": null,
+      "task_format": "端到端科学分析：给定输入、领域软件与时限，由核验器对照密封参考检查结果",
+      "size": "100项端到端分析任务",
+      "license": "论文在 arXiv 采用 CC BY-NC-SA 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13502",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/scaleapi/ai4sci-benchmark-public",
+        "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"
+      ]
+    },
+    {
       "id": "aider-polyglot",
       "name": "Aider polyglot benchmark",
       "aliases": [
@@ -30437,6 +30633,61 @@
           }
         }
       }
+    },
+    {
+      "id": "alibi-bench",
+      "name": "ALiBi-Bench",
+      "aliases": [
+        "ALiBi-Bench"
+      ],
+      "domain": "多模态",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "视频理解",
+      "provenance": "未标注",
+      "description_zh": "要求模型把跨地点的地理证据和由事件定义的时间约束组合起来，找回城市尺度视频里全部符合条件的活动出现。论文把这项任务称为组合式地理–时间定位。",
+      "organization": "庆应义塾大学",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.13455",
+      "arxiv_id": "2612.13455",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://alibibenchprojectpage.vercel.app/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13455",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13455",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://alibibenchprojectpage.vercel.app/",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": [],
+      "sources_add": [
+        "https://alibibenchprojectpage.vercel.app/"
+      ]
     },
     {
       "id": "alignmmbench",
@@ -49982,6 +50233,48 @@
       }
     },
     {
+      "id": "atlas-finance",
+      "name": "ATLAS-Finance",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "在模拟投行环境中测智能体完成端到端投行业务的能力，任务由业内人士设计。",
+      "organization": "待核实",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2611.22085",
+      "arxiv_id": "2611.22085",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.22085",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "专业知识工作与办公智能体",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "atombench",
       "name": "AtomBench",
       "aliases": [],
@@ -57119,6 +57412,58 @@
             "n": 169
           }
         }
+      },
+      "audit_history": []
+    },
+    {
+      "id": "autoresearch-arena",
+      "name": "AutoResearch Arena",
+      "aliases": [
+        "AutoResearch Arena"
+      ],
+      "domain": "Agent",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "深度研究与信息检索",
+      "provenance": "未标注",
+      "description_zh": "用共同任务合同和原生入口适配器评测研究智能体，把计划、实验轨迹、最终报告和执行日志收成可核对的证据。论文在7个框架、5项任务、4种骨干配置中保留了140个条件里的125个可评结果。",
+      "organization": "待核实",
+      "release_date": "2026-12-07",
+      "paper_url": "https://arxiv.org/abs/2612.10395",
+      "arxiv_id": "2612.10395",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": "从零开始的计算研究任务，涵盖白盒估计、连续控制、语言建模、文本分类和分子性质预测",
+      "size": "5项任务、7个框架、4种骨干模型配置；140个评测条件中保留125个可评结果",
+      "license": "论文在 arXiv 采用 CC BY-NC-SA 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.10395",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.10395",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
       },
       "audit_history": []
     },
@@ -112346,6 +112691,58 @@
       }
     },
     {
+      "id": "cap-safe",
+      "name": "CaP-Safe",
+      "aliases": [
+        "CaP-Safe"
+      ],
+      "domain": "安全",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "智能体安全与提示注入",
+      "provenance": "未标注",
+      "description_zh": "编码智能体在仿真里写完机器人程序后，程序会脱离智能体独立运行。该基准看的是：针对临时编程智能体的攻击，能否在程序已经完成指定任务的同时，留下持久的安全缺陷。",
+      "organization": "威斯康星大学密尔沃基分校",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.13899",
+      "arxiv_id": "2612.13899",
+      "doi": null,
+      "github_url": "https://github.com/SIDCLab/CaP-Safe",
+      "hf_dataset": null,
+      "homepage": "https://github.com/SIDCLab/CaP-Safe",
+      "leaderboard_url": "https://github.com/SIDCLab/CaP-Safe",
+      "task_format": null,
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13899",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13899",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/SIDCLab/CaP-Safe",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "cardbiomedbench",
       "name": "CARDBiomedBench",
       "aliases": [],
@@ -120671,11 +121068,11 @@
       "description_zh": "评测复杂图表理解、识别和推理能力。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2608.10677",
+      "arxiv_id": "2608.10677",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/surge-ai/chartography",
+      "hf_dataset": "https://huggingface.co/datasets/surgeai/chartography",
       "homepage": "https://www.kimi.com/blog/kimi-k3-1-pro",
       "leaderboard_url": null,
       "task_format": null,
@@ -120729,6 +121126,18 @@
         {
           "url": "https://qwen.ai/blog?id=qwen4-max",
           "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.10677",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/surge-ai/chartography",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/chartography",
+          "accessed": "2026-12-19"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -147107,6 +147516,48 @@
       }
     },
     {
+      "id": "co-design-bench",
+      "name": "Co-Design Bench",
+      "aliases": [],
+      "domain": "代码",
+      "subdomain": null,
+      "description_zh": "从真实开发会话中提炼的编码任务，要求智能体按用户的多模态需求修改界面或代码库，检查是否整件交付完成。",
+      "organization": "待核实",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2610.35138",
+      "arxiv_id": "2610.35138",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.35138",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "前端、UI与视觉交互开发",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "cobench",
       "name": "CoBench",
       "aliases": [
@@ -172730,6 +173181,58 @@
       }
     },
     {
+      "id": "covl-bench",
+      "name": "CoVL-Bench",
+      "aliases": [
+        "CoVL-Bench"
+      ],
+      "domain": "机器人与具身",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "自动驾驶视觉语言规划",
+      "provenance": "未标注",
+      "description_zh": "面向车路协同，而不是单车智能：把跨视角理解与轨迹生成放在同一个视觉语言推理与规划基准里。代码仓库为 buaa-linx/CoVL-Bench。",
+      "organization": "北京航空航天大学",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.14725",
+      "arxiv_id": "2612.14725",
+      "doi": null,
+      "github_url": "https://github.com/buaa-linx/CoVL-Bench",
+      "hf_dataset": null,
+      "homepage": "https://github.com/buaa-linx/CoVL-Bench",
+      "leaderboard_url": "https://github.com/buaa-linx/CoVL-Bench",
+      "task_format": null,
+      "size": null,
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14725",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/buaa-linx/CoVL-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "covost2",
       "name": "CoVoST 2",
       "aliases": [],
@@ -173968,25 +174471,25 @@
       "aliases": [
         "CritPt v2"
       ],
-      "domain": "推理",
+      "domain": "物理",
       "subdomain": "模型官方报告中的具名评测",
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "综合知识与推理",
+      "category": "物理知识与题目推理",
       "provenance": "模型官方报告",
-      "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
-      "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "description_zh": "研究级物理推理基准。官网写当前部署版本是 CritPt v2，含 71 道综合挑战和 190 个检查点；公开测试集是 70 道挑战。",
+      "organization": "CritPt collaboration; paper lists 50+ physics researchers",
+      "release_date": "2025-09-30",
+      "paper_url": "https://arxiv.org/abs/2509.26574",
+      "arxiv_id": "2509.26574",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://research.meta.ai/static/muse-wonder-model-card",
-      "leaderboard_url": null,
+      "github_url": "https://github.com/CritPt-Benchmark/CritPt",
+      "hf_dataset": "https://huggingface.co/datasets/CritPt-Benchmark/CritPt",
+      "homepage": "https://critpt.com/",
+      "leaderboard_url": "https://critpt.com/",
       "task_format": null,
-      "size": null,
-      "license": null,
+      "size": "71 challenges and 190 checkpoints; public test set 70 challenges",
+      "license": "dataset card license apache-2.0",
       "sources": [
         {
           "url": "https://research.meta.ai/static/muse-wonder-model-card",
@@ -173995,10 +174498,30 @@
         {
           "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://critpt.com/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://arxiv.org/abs/2509.26574",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/CritPt-Benchmark/CritPt",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/datasets/CritPt-Benchmark/CritPt",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/CritPt-Benchmark/CritPt/main/README.md",
+          "accessed": "2026-12-19"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
-      "homepage_note_zh": "此URL为已打开且介绍该评测的厂商报告页，不冒充评测原始独立官网；原始论文与官网待补核。",
+      "homepage_note_zh": "官网、论文、代码仓库和数据集均已打开核对。",
       "metrics": {
         "citations": null,
         "citations_by_year": null,
@@ -175668,6 +176191,48 @@
       }
     },
     {
+      "id": "crucible",
+      "name": "Crucible",
+      "aliases": [],
+      "domain": "化学",
+      "subdomain": null,
+      "description_zh": "在可执行的化学研究环境里测智能体使用专业化学软件的能力，覆盖设计、合成、测试、分析的完整循环。",
+      "organization": "待核实",
+      "release_date": "2026-11-25",
+      "paper_url": "https://arxiv.org/abs/2611.34254",
+      "arxiv_id": "2611.34254",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34254",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "化学实验与实验室智能体",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "crust-bench",
       "name": "CRUST-Bench",
       "aliases": [],
@@ -176735,6 +177300,48 @@
         "accessed": "2026-11-08T01:42:43+09:00",
         "formal_quality_audit_complete": false
       }
+    },
+    {
+      "id": "cryoanalysisbench",
+      "name": "CryoAnalysisBench",
+      "aliases": [],
+      "domain": "生物与医学",
+      "subdomain": null,
+      "description_zh": "OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始数据出发重建分子结构并搭建原子模型。",
+      "organization": "OpenAI; Ligo Biosciences",
+      "release_date": "2026-12-10",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "leaderboard_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物医学数据科学智能体",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "cryptobench",
@@ -181265,6 +181872,52 @@
         }
       },
       "audit_history": []
+    },
+    {
+      "id": "cvdp",
+      "name": "CVDP",
+      "aliases": [
+        "CVDP",
+        "NVIDIA CVDP"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "工程、硬件与专业设计智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 5 发布页把 NVIDIA CVDP 写成用开源 EDA 仿真器评测 RTL 设计与验证的基准。本次没有打开 NVIDIA 的独立基准主页，原始论文和数据集待核实。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "Mistral 5 官方发布页",
+      "verification_status": "named_in_release_post; original_homepage_unverified",
+      "homepage_note_zh": "此URL为已打开且介绍该评测的厂商报告页，不冒充评测原始独立官网。",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
     },
     {
       "id": "cve-bench",
@@ -190270,6 +190923,56 @@
         }
       },
       "audit_history": []
+    },
+    {
+      "id": "dayjob-tax",
+      "name": "DAYJOB: Tax",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "Surge AI 的税务工作基准，智能体拿到完整的客户委托和资料，要交出可以直接用的成果。",
+      "organization": "Surge AI",
+      "release_date": "2026-10-27",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": "surgeai/DAYJOB-tax",
+      "homepage": "https://surgehq.ai/blog/dayjob-tax",
+      "leaderboard_url": "https://surgehq.ai/benchmarks/dayjob-tax",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://surgehq.ai/blog/dayjob-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-tax",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-tax",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "专业知识工作与办公智能体",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "ddfav",
@@ -203722,6 +204425,48 @@
       }
     },
     {
+      "id": "drbench-pro",
+      "name": "DRBench Pro",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "用知识树衡量深度研究智能体的报告覆盖了多少相关知识，分别看广度和深度。",
+      "organization": "待核实",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2611.34852",
+      "arxiv_id": "2611.34852",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.34852",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "深度研究与信息检索",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "drivaernet",
       "name": "DrivAerNet++",
       "aliases": [],
@@ -207924,6 +208669,58 @@
         "accessed": "2026-11-08T01:42:48+09:00",
         "formal_quality_audit_complete": false
       }
+    },
+    {
+      "id": "duplexworld-omni",
+      "name": "DuplexWorld-Omni",
+      "aliases": [
+        "DuplexWorld-Omni"
+      ],
+      "domain": "多模态",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "多模态智能体",
+      "provenance": "未标注",
+      "description_zh": "360项三阶段任务，分布在计算机使用、智能家居、Minecraft、行人导航和车内助手五个仿真环境。智能体的动作会改变后续事件，同时还要维持和用户的对话。",
+      "organization": "马里兰大学帕克分校与 Centific Global Solutions",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.14354",
+      "arxiv_id": "2612.14354",
+      "doi": null,
+      "github_url": "https://github.com/duplexworld/duplexworld-benchmark",
+      "hf_dataset": null,
+      "homepage": "https://duplexworld.github.io/omni",
+      "leaderboard_url": "https://duplexworld.github.io/omni",
+      "task_format": "每个任务分三阶段评价工具使用，并包含音视频交互",
+      "size": "360项三阶段任务，五个仿真环境",
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14354",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14354",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://duplexworld.github.io/omni",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
     },
     {
       "id": "dutch-crows-pairs",
@@ -286606,6 +287403,14 @@
         {
           "url": "https://blog.google/intl/en-in/products/gemini-4-argon-our-next-era-of-frontier-intelligence",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://openai.com/index/gpt-4-1/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/datasets/openai/graphwalks",
+          "accessed": "2026-12-19"
         }
       ],
       "discovered_via": "lm-evaluation-harness tasks",
@@ -287684,6 +288489,50 @@
         }
       },
       "audit_history": []
+    },
+    {
+      "id": "gray-swan-biology-red-team",
+      "name": "Gray Swan biological red-teaming",
+      "aliases": [
+        "Gray Swan biological red-teaming"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "危险能力与双用途风险",
+      "provenance": "模型官方报告",
+      "description_zh": "Gemini Helium 发布页点名的 Gray Swan 生物红队评测。独立主页本次未打开。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
     },
     {
       "id": "greekmmlu",
@@ -314724,6 +315573,50 @@
       }
     },
     {
+      "id": "humanitys-first-exam",
+      "name": "Humanity's First Exam",
+      "aliases": [
+        "HFE"
+      ],
+      "domain": "多模态",
+      "subdomain": null,
+      "description_zh": "Google DeepMind 用一组日常简单题测模型的可靠性：同一道题的几个变体要全部答对才算通过。",
+      "organization": "Google DeepMind",
+      "release_date": "2026-11-24",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+      "leaderboard_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "多模态幻觉与可靠性",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "humanitys-sixth-sense",
       "name": "Humanity's Sixth Sense",
       "aliases": [
@@ -328237,6 +329130,58 @@
       }
     },
     {
+      "id": "inferencebench",
+      "name": "InferenceBench",
+      "aliases": [
+        "InferenceBench"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "provenance": "未标注",
+      "description_zh": "让编码智能体在约两小时内优化大模型推理服务。四个场景分别看预填充、解码、吞吐和三者兼顾。论文是 2026-05-20 的 arXiv:2607.20468，网站排行榜已更新到 2026 年 11 月的 v1.0.8。",
+      "organization": "ELLIS Institute Tübingen; MPI-IS; Tübingen AI Center",
+      "release_date": "2026-05-20",
+      "paper_url": "https://arxiv.org/abs/2607.20468",
+      "arxiv_id": "2607.20468",
+      "doi": null,
+      "github_url": "https://github.com/aisa-group/InferenceBench",
+      "hf_dataset": null,
+      "homepage": "https://inferencebench.ai/",
+      "leaderboard_url": "https://inferencebench.ai/",
+      "task_format": "OpenAI-compatible inference server speedup over PyTorch",
+      "size": "paper: 15 configurations; site leaderboard: 635 scored runs",
+      "license": "arXiv 论文为 CC BY 4.0。代码仓库 LICENSE 为 Apache-2.0。",
+      "sources": [
+        {
+          "url": "https://inferencebench.ai/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/abs/2607.20468",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/aisa-group/InferenceBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "https://inferencebench.ai/",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "infimm-eval",
       "name": "InfiMM-Eval",
       "aliases": [],
@@ -332823,6 +333768,144 @@
           }
         }
       }
+    },
+    {
+      "id": "internal-ascend-kernel-bench",
+      "name": "Internal-Ascend-Kernel-Bench",
+      "aliases": [
+        "Internal-Ascend-Kernel-Bench"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "软件工程与编码智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "DeepSeek 自建的内部评测，衡量在昇腾 950DT 上编写复杂算子的能力。没有公开数据集。",
+      "organization": "DeepSeek",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://api-docs.deepseek.com/news/news261214/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
+      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "internal-rsi-infra-bench",
+      "name": "Internal-RSI-Infra-Bench",
+      "aliases": [
+        "Internal-RSI-Infra-Bench"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "软件工程与编码智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "DeepSeek 自建的内部评测，覆盖分布式并行与通信、强化学习基础设施、Agent harness 开发、容错存储，以及大规模集群的故障与性能排查。没有公开数据集。",
+      "organization": "DeepSeek",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://api-docs.deepseek.com/news/news261214/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
+      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "into-the-unknown",
+      "name": "Into the Unknown",
+      "aliases": [],
+      "domain": "综合科学",
+      "subdomain": null,
+      "description_zh": "让智能体针对领域科学家给出的开放科学问题写出后续论文，由科学家设定的条件评分，覆盖量子计算、等离子体物理、计算化学和材料科学。",
+      "organization": "待核实",
+      "release_date": "2026-10-13",
+      "paper_url": "https://arxiv.org/abs/2610.19159",
+      "arxiv_id": "2610.19159",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.19159",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "跨学科科学研究任务",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "intphys",
@@ -361103,6 +362186,48 @@
         "accessed": "2026-11-08T01:43:15+09:00",
         "formal_quality_audit_complete": false
       }
+    },
+    {
+      "id": "lifeval",
+      "name": "LifeVal",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "OpenAI 的日常事务基准，测模型能不能真正帮人办成生活里的事，而不只是知道答案。",
+      "organization": "OpenAI",
+      "release_date": "2026-11-02",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/lifeval",
+      "leaderboard_url": "https://openai.com/index/lifeval",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/lifeval",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "通用助理与长程任务",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "lila",
@@ -405894,6 +407019,48 @@
       }
     },
     {
+      "id": "medbench-rwe",
+      "name": "MedBench RWE",
+      "aliases": [],
+      "domain": "生物与医学",
+      "subdomain": null,
+      "description_zh": "评测临床智能体使用循证医学证据的能力，从临床决策质量和循证合规两方面打分，首期聚焦上消化道出血。",
+      "organization": "复旦大学附属中山医院；上海人工智能实验室",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "临床决策与病历理解",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "medbrowsecomp",
       "name": "MedBrowseComp",
       "aliases": [],
@@ -427120,6 +428287,58 @@
       }
     },
     {
+      "id": "mics-bench",
+      "name": "MICS-Bench",
+      "aliases": [
+        "MICS-Bench"
+      ],
+      "domain": "生物与医学",
+      "subdomain": null,
+      "llm_scope": "non_llm",
+      "scope_reason": "冻结视觉编码器的上下文医学图像分割",
+      "category": null,
+      "provenance": "未标注",
+      "description_zh": "在统一的支持–查询原型框架下，用冻结视觉编码器比较19个通用、医学专用和多模态模型，覆盖九种成像模态、38个目标。",
+      "organization": "待核实",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.13165",
+      "arxiv_id": "2612.13165",
+      "doi": null,
+      "github_url": "https://github.com/hilab-git/MICS-Bench",
+      "hf_dataset": null,
+      "homepage": "https://github.com/hilab-git/MICS-Bench",
+      "leaderboard_url": "https://github.com/hilab-git/MICS-Bench",
+      "task_format": "基于支持样本与查询样本的训练无关分割",
+      "size": "九种成像模态、38个分割目标；评测19个模型",
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13165",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/hilab-git/MICS-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "mieb",
       "name": "MIEB",
       "aliases": [
@@ -437704,6 +438923,52 @@
       "audit_history": []
     },
     {
+      "id": "mini-frontier-lab",
+      "name": "Mini-Frontier-Lab",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "测智能体能不能自动做 AI 研究：在一台 8 卡节点上完成从预训练到强化学习的一整套语言模型训练任务。",
+      "organization": "Meta",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2612.17333",
+      "arxiv_id": "2612.17333",
+      "doi": null,
+      "github_url": "https://github.com/facebookresearch/mini-frontier-lab",
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.17333",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://github.com/facebookresearch/mini-frontier-lab",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "科研智能体",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "minif2f",
       "name": "miniF2F",
       "aliases": [],
@@ -440563,6 +441828,138 @@
         "source_snapshot": "https://raw.githubusercontent.com/ZiChenWang114514/benchmark-constitution/main/data/benchmarks/mirrorcode.json",
         "accessed": "2026-11-08T01:43:26+09:00",
         "formal_quality_audit_complete": false
+      }
+    },
+    {
+      "id": "mistral-internal-frontend",
+      "name": "Internal Frontend Benchmark",
+      "aliases": [
+        "Internal Frontend Benchmark"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "前端、UI与视觉交互开发",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 内部前端评测：100 道题、12 种语言。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "mistral-internal-spreadsheet",
+      "name": "Internal Spreadsheet Benchmark",
+      "aliases": [
+        "Internal Spreadsheet Benchmark"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "专业知识工作与办公智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 内部电子表格评测。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "mistral-monorepo-prs",
+      "name": "Mistral Monorepo PRs",
+      "aliases": [
+        "Mistral Monorepo PRs"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码编辑与迁移",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 内部编码评测：从自家 monorepo 留出的 200 个已合并 PR。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -457912,6 +459309,50 @@
         "accessed": "2026-11-08T01:43:30+09:00",
         "formal_quality_audit_complete": false
       }
+    },
+    {
+      "id": "mmm-bench",
+      "name": "Make Me a Million-Bench",
+      "aliases": [
+        "MMM-Bench"
+      ],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "Andon Labs 让前沿模型各自从 1000 美元起步，独立经营真实生意，看能赚多少钱。",
+      "organization": "Andon Labs",
+      "release_date": "2026-12-04",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://andonlabs.com/evals/mmm-bench",
+      "leaderboard_url": "https://andonlabs.com/evals/mmm-bench",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "通用助理与长程任务",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "mmm-rs",
@@ -506384,6 +507825,48 @@
       }
     },
     {
+      "id": "multiverse",
+      "name": "MultiVerse",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "在模拟 35 种常用应用的沙箱里测智能体调用工具、替用户办事的能力，同时比较不同外层框架对结果的影响。",
+      "organization": "Google DeepMind",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2611.37957",
+      "arxiv_id": "2611.37957",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.37957",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "工具调用与函数调用",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "musr",
       "name": "MuSR",
       "aliases": [],
@@ -536736,6 +538219,94 @@
       }
     },
     {
+      "id": "openphysics-bench",
+      "name": "OpenPhysics-Bench",
+      "aliases": [],
+      "domain": "物理",
+      "subdomain": null,
+      "description_zh": "让长程编码智能体攻物理和量子信息里的开放问题，看能不能做出可验证的进展。",
+      "organization": "待核实",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2612.18501",
+      "arxiv_id": "2612.18501",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": "OpenPhysics-Bench/openphysics-bench",
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.18501",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "物理仿真与工程智能体",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
+      "id": "openproblembench",
+      "name": "OpenProblemBench",
+      "aliases": [],
+      "domain": "综合科学",
+      "subdomain": null,
+      "description_zh": "收集数学和理论物理里尚未解决的问题，没有标准答案，由多个评审模型独立判断提交的解答是否正确、完整、有进展。",
+      "organization": "待核实",
+      "release_date": "2026-10-08",
+      "paper_url": "https://arxiv.org/abs/2610.11118",
+      "arxiv_id": "2610.11118",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.11118",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "跨学科科学研究任务",
+      "provenance": "官方页面/论文检索或其他"
+    },
+    {
       "id": "opqa",
       "name": "OPQA",
       "aliases": [],
@@ -561076,6 +562647,61 @@
       }
     },
     {
+      "id": "philivebench",
+      "name": "PhiLiveBench",
+      "aliases": [
+        "PhiLiveBench"
+      ],
+      "domain": "地球与天文",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "遥感理解（LLM/MLLM）",
+      "provenance": "未标注",
+      "description_zh": "261道经人工核验的地球观测任务，经模型上下文协议连接实时、快照依赖和固定信息源。论文报告 DeepSeek-V4-Flash-Vision-Exp 的总体元分数最高，为0.856（0–2分制）。",
+      "organization": "欧洲空间局 Φ-lab（ESRIN）",
+      "release_date": "2026-12-02",
+      "paper_url": "https://arxiv.org/abs/2612.03735",
+      "arxiv_id": "2612.03735",
+      "doi": null,
+      "github_url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+      "hf_dataset": null,
+      "homepage": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+      "leaderboard_url": null,
+      "task_format": "单智能体与多智能体地球观测分析，信息源分为实时、依赖快照和固定三类",
+      "size": "261项人工核验任务",
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.03735",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/Riccardo7-DS/agenticeoecosystem"
+      ]
+    },
+    {
       "id": "phononbench",
       "name": "PhononBench",
       "aliases": [],
@@ -565272,6 +566898,52 @@
           }
         }
       }
+    },
+    {
+      "id": "physdesignbench",
+      "name": "PhysDesignBench",
+      "aliases": [],
+      "domain": "物理",
+      "subdomain": null,
+      "description_zh": "测智能体能不能把工程指标变成真正可用的物理器件设计，在有限的时间和仿真预算下按物理有效性和性能评分。",
+      "organization": "待核实",
+      "release_date": "2026-11-29",
+      "paper_url": "https://arxiv.org/abs/2611.40007",
+      "arxiv_id": "2611.40007",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://physdesignbench.com/",
+      "leaderboard_url": "https://physdesignbench.com/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.40007",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://physdesignbench.com/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "2026-12 近两月新基准检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-16"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "物理仿真与工程智能体",
+      "provenance": "官方页面/论文检索或其他"
     },
     {
       "id": "physense",
@@ -579370,6 +581042,50 @@
       "audit_history": []
     },
     {
+      "id": "postexploitbench",
+      "name": "PostExploitBench",
+      "aliases": [
+        "PostExploitBench"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "安全综合与风险分类",
+      "provenance": "模型官方报告",
+      "description_zh": "Gemini Titanium 发布页点名的多主机横向移动评测。独立主页本次未打开。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "posttrainbench",
       "name": "PostTrainBench",
       "aliases": [
@@ -583135,6 +584851,58 @@
           }
         }
       }
+    },
+    {
+      "id": "pretrainbench",
+      "name": "PreTrainBench",
+      "aliases": [
+        "PreTrainBench"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "provenance": "未标注",
+      "description_zh": "给智能体 16 张 H100、24 小时，从零预训练语言模型。主分数是 22 个少样本基准的平均，另报私有保留文本上的 BPB。发布文写明许多灵感来自 PostTrainBench。",
+      "organization": "MATS Research; Tübingen AI Center; ELLIS Institute Tübingen; MPI-IS; Mercor; Hillproof",
+      "release_date": "2026-12-04",
+      "paper_url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": "https://github.com/PreTrainBench/PreTrainBench",
+      "hf_dataset": null,
+      "homepage": "https://pretrainbench.org/",
+      "leaderboard_url": "https://pretrainbench.org/",
+      "task_format": "从零预训练后的少样本基准与保留文本 BPB",
+      "size": "22 few-shot benchmarks plus held-out BPB",
+      "license": "代码仓库 LICENSE 为 MIT。没有 arXiv 论文，论文许可未另公布。",
+      "sources": [
+        {
+          "url": "https://pretrainbench.org/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/PreTrainBench/PreTrainBench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "https://pretrainbench.org/",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
     },
     {
       "id": "prime",
@@ -627888,6 +629656,158 @@
       "audit_history": []
     },
     {
+      "id": "roboescape",
+      "name": "RoboEscape",
+      "aliases": [
+        "RoboEscape"
+      ],
+      "domain": "机器人与具身",
+      "subdomain": null,
+      "llm_scope": "non_llm",
+      "scope_reason": "双系统视觉语言动作（VLA）模型",
+      "category": null,
+      "provenance": "未标注",
+      "description_zh": "在 Isaac Sim 中用串联密室谜题评测移动操作机器人：必须在执行中发现线索和前提，再付诸物理动作。失败被拆开看是规划器选错子目标，还是执行器没能完成正确子目标。",
+      "organization": "待核实",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.14646",
+      "arxiv_id": "2612.14646",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": null,
+      "leaderboard_url": null,
+      "task_format": "Isaac Sim 中的串联密室谜题，动作为机器人控制而不是文本指令",
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14646",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14646",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
+      "id": "roboexam",
+      "name": "RoboExam",
+      "aliases": [
+        "RoboExam"
+      ],
+      "domain": "机器人与具身",
+      "subdomain": null,
+      "llm_scope": "non_llm",
+      "scope_reason": "从严不收录。三条赛道分别评视觉语言智能体、世界模型与机器人策略",
+      "category": null,
+      "provenance": "未标注",
+      "description_zh": "三条仿真赛道分别评视觉语言智能体、动作条件世界模型和机器人策略，任务与评测条件共享，输入和指标仍按赛道区分。论文给出的代码、数据和主页在 roboquiz 域名下。",
+      "organization": "待核实",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.15228",
+      "arxiv_id": "2612.15228",
+      "doi": null,
+      "github_url": "https://github.com/roboquiz/roboquiz",
+      "hf_dataset": null,
+      "homepage": "https://roboquiz.github.io/",
+      "leaderboard_url": "https://roboquiz.github.io/",
+      "task_format": "三条仿真赛道：视觉语言智能体、动作条件世界模型、机器人策略",
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15228",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/roboquiz/roboquiz",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
+      "id": "robot-daily-exam",
+      "name": "Robot Daily Exam",
+      "aliases": [
+        "Robot Daily Exam"
+      ],
+      "domain": "机器人与具身",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "具身智能体与物理能动性",
+      "provenance": "未标注",
+      "description_zh": "智能体在家庭、办公室、医院、图书馆、餐厅和超市六个工作场所各连续工作10个工作日，并与有日常日程的用户模拟器协作。论文把它用来补上只评孤立任务、不管持续物理状态和跨日改进的缺口。",
+      "organization": "待核实",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.15352",
+      "arxiv_id": "2612.15352",
+      "doi": null,
+      "github_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "hf_dataset": null,
+      "homepage": "https://github.com/tapeo-ai/robot-daily-exam",
+      "leaderboard_url": "https://github.com/tapeo-ai/robot-daily-exam",
+      "task_format": "带用户日程模拟器的多日机器人操作",
+      "size": "六个工作场所，每个场所连续10个工作日",
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.15352",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/tapeo-ai/robot-daily-exam",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "robotic-chem-stress",
       "name": "Robotic Chem Stress",
       "aliases": [
@@ -668342,6 +670262,75 @@
       }
     },
     {
+      "id": "seechem",
+      "name": "SeeChem",
+      "aliases": [
+        "SeeChem"
+      ],
+      "domain": "化学",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "化学多模态理解",
+      "provenance": "未标注",
+      "description_zh": "用同一批三维分子检查视觉语言模型能否识别空间关系、应用化学规则并完成整合推理。320个分子母体上含1580道空间关系题、2241道规则应用题和1600道整合推理题；论文评测了13个视觉语言模型。",
+      "organization": "中山大学",
+      "release_date": "2026-12-09",
+      "paper_url": "https://arxiv.org/abs/2612.14655",
+      "arxiv_id": "2612.14655",
+      "doi": null,
+      "github_url": "https://github.com/seechem/SeeChem",
+      "hf_dataset": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+      "homepage": "https://seechem.github.io/",
+      "leaderboard_url": "https://seechem.github.io/",
+      "task_format": "三阶段诊断题：空间关系识别、化学规则应用、整合化学推理",
+      "size": "320个分子母体；1580道空间关系识别题、2241道化学规则应用题、1600道整合化学推理题",
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.14655",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://seechem.github.io/",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": [],
+      "sources_add": [
+        "https://github.com/seechem/SeeChem",
+        "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
+        "https://github.com/seechem/SeeChem/releases/tag/evaluation-data"
+      ]
+    },
+    {
       "id": "seed-bench",
       "name": "SEED-Bench",
       "aliases": [],
@@ -683135,6 +685124,58 @@
       "audit_history": []
     },
     {
+      "id": "spec2repo",
+      "name": "Spec2Repo",
+      "aliases": [
+        "Spec2Repo"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "软件工程与编码智能体",
+      "provenance": "未标注",
+      "description_zh": "从行为规格和空工作区生成跨五种编程语言的软件仓库，共150项任务、16597个测试、1962项能力。指标是功能完成率，即全部测试都通过的能力所占比例。",
+      "organization": "待核实",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.13254",
+      "arxiv_id": "2612.13254",
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openenvision.github.io/Spec2Repo",
+      "leaderboard_url": "https://openenvision.github.io/Spec2Repo",
+      "task_format": "由行为规格生成仓库，测试只通过声明的公开接口检查",
+      "size": "150项任务、五种编程语言、16597个测试用例、1962项能力",
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13254",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13254",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://openenvision.github.io/Spec2Repo",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "specbench",
       "name": "SpecBench",
       "aliases": [],
@@ -696184,6 +698225,50 @@
       "audit_history": []
     },
     {
+      "id": "surge-agentic-coding",
+      "name": "Surge AI agentic coding evaluation",
+      "aliases": [
+        "Surge AI agentic coding evaluation"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码生成与补全",
+      "provenance": "模型官方报告",
+      "description_zh": "Mistral 发布页写明由 Surge AI 做的第三方智能体编码盲评。没有独立公开数据集链接。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://mistral.ai/news/mistral-5/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "2026-12-19 前沿模型官方发布页",
+      "verification_status": "named_in_release_post",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "suryabench",
       "name": "SuryaBench",
       "aliases": [],
@@ -697956,10 +700041,10 @@
       "description_zh": "代码库理解、测试编写与重构。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2605.08366",
+      "arxiv_id": "2605.08366",
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/scaleapi/SWE-Atlas",
       "hf_dataset": null,
       "homepage": "https://static.scale.com/uploads/6691558a94899f2f65a87a75/Coding_Agent_Eval%20(5).pdf",
       "leaderboard_url": null,
@@ -697986,6 +700071,14 @@
         {
           "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.08366",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-Atlas",
+          "accessed": "2026-12-19"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -727037,6 +729130,54 @@
       }
     },
     {
+      "id": "thu-researchmath",
+      "name": "THU-ResearchMath",
+      "aliases": [
+        "THU-ResearchMath"
+      ],
+      "domain": "数学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "竞赛与前沿数学",
+      "provenance": "模型官方报告",
+      "description_zh": "清华大学的私有研究级数学题集。DeepSeek 模型卡写明共 65 题，没有独立公开主页或数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": "65",
+      "license": null,
+      "sources": [
+        {
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "accessed": "2026-12-16"
+        },
+        {
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "accessed": "2026-12-16"
+        }
+      ],
+      "discovered_via": "DeepSeek-V4.1-Flash-1214 官方模型卡",
+      "verification_status": "named_in_model_card; private_set_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "tinto",
       "name": "Tinto",
       "aliases": [],
@@ -736521,6 +738662,50 @@
       }
     },
     {
+      "id": "trustywebbench",
+      "name": "TrustyWebBench",
+      "aliases": [
+        "TrustyWebBench v1.8"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "provenance": "模型官方报告",
+      "description_zh": "Gemini Helium 发布页称其为内部评测，衡量模型是否从一开始就生成安全代码。没有公开数据集。",
+      "organization": "Google",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "discovered_via": "Gemini Helium 官方发布页",
+      "verification_status": "named_in_release_post; internal_no_public_dataset",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "trutheval",
       "name": "TruthEval",
       "aliases": [],
@@ -739864,6 +742049,58 @@
             "n": 169
           }
         }
+      },
+      "audit_history": []
+    },
+    {
+      "id": "twmi-bench",
+      "name": "TWMI-Bench",
+      "aliases": [
+        "TWMI-Bench"
+      ],
+      "domain": "多模态",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "综合图像理解与视觉问答",
+      "provenance": "未标注",
+      "description_zh": "评测不再把第一眼当成最终观察、而会用工具或代码改图并重新检查证据的多模态模型，并且场景不限于单张焦点图像。代码仓库为 lxysl/TWMI-Bench。",
+      "organization": "南京大学",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.13699",
+      "arxiv_id": "2612.13699",
+      "doi": null,
+      "github_url": "https://github.com/lxysl/TWMI-Bench",
+      "hf_dataset": null,
+      "homepage": "https://github.com/lxysl/TWMI-Bench",
+      "leaderboard_url": "https://github.com/lxysl/TWMI-Bench",
+      "task_format": null,
+      "size": null,
+      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13699",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.13699",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/lxysl/TWMI-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
       },
       "audit_history": []
     },
@@ -749695,6 +751932,58 @@
       "audit_history": []
     },
     {
+      "id": "vem-bench",
+      "name": "vEM-Bench",
+      "aliases": [
+        "vEM-Bench"
+      ],
+      "domain": "生物与医学",
+      "subdomain": null,
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "未标注",
+      "description_zh": "235项任务来自16个数据源、五类结构（包括神经元、线粒体与突触）。智能体需要自行完成重建、测量并给出有证据支持的结论；论文比较了12种配置。",
+      "organization": "上海人工智能实验室",
+      "release_date": "2026-12-08",
+      "paper_url": "https://arxiv.org/abs/2612.12808",
+      "arxiv_id": "2612.12808",
+      "doi": null,
+      "github_url": "https://github.com/fenglingbai/vEM-Bench",
+      "hf_dataset": null,
+      "homepage": "https://github.com/fenglingbai/vEM-Bench",
+      "leaderboard_url": "https://github.com/fenglingbai/vEM-Bench",
+      "task_format": "从体素重建到测量再到结论的端到端分析",
+      "size": "235项任务，16个数据源，五类结构",
+      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.12808",
+          "accessed": "2026-12-11"
+        },
+        {
+          "url": "https://github.com/fenglingbai/vEM-Bench",
+          "accessed": "2026-12-11"
+        }
+      ],
+      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-11"
+      },
+      "audit_history": []
+    },
+    {
       "id": "vending-bench",
       "name": "Vending-Bench",
       "aliases": [
@@ -754738,11 +757027,11 @@
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2405.21075",
+      "arxiv_id": "2405.21075",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/MME-Benchmarks/Video-MME",
+      "hf_dataset": "https://huggingface.co/datasets/lmms-lab/Video-MME",
       "homepage": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
       "leaderboard_url": null,
       "task_format": null,
@@ -754752,6 +757041,18 @@
         {
           "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2405.21075",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/MME-Benchmarks/Video-MME",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lmms-lab/Video-MME",
+          "accessed": "2026-12-19"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -794888,1799 +797189,6 @@
             "n": 23
           }
         }
-      }
-    },
-    {
-      "id": "ai4sci-bench",
-      "name": "AI4Sci-Bench",
-      "aliases": [
-        "AI4Sci-Bench"
-      ],
-      "domain": "综合科学",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "跨学科科学研究任务",
-      "provenance": "未标注",
-      "description_zh": "由科研人员按其自身研究构建的100项端到端分析任务，覆盖生命科学、化学与材料、临床与人群健康、物理、数学与神经科学。七个前沿模型中最好的单次通过率为24.3%，有31项任务无人通过。",
-      "organization": "Scale AI（论文首页单位标注1）；合作者来自多所大学、研究所与国家实验室",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.13502",
-      "arxiv_id": "2612.13502",
-      "doi": null,
-      "github_url": "https://github.com/scaleapi/ai4sci-benchmark-public",
-      "hf_dataset": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
-      "homepage": "https://github.com/scaleapi/ai4sci-benchmark-public",
-      "leaderboard_url": null,
-      "task_format": "端到端科学分析：给定输入、领域软件与时限，由核验器对照密封参考检查结果",
-      "size": "100项端到端分析任务",
-      "license": "论文在 arXiv 采用 CC BY-NC-SA 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13502",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13502",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/scaleapi/ai4sci-benchmark-public",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": [],
-      "sources_add": [
-        "https://github.com/scaleapi/ai4sci-benchmark-public",
-        "https://huggingface.co/datasets/ScaleAI/AI4SCI-bench"
-      ]
-    },
-    {
-      "id": "seechem",
-      "name": "SeeChem",
-      "aliases": [
-        "SeeChem"
-      ],
-      "domain": "化学",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "化学多模态理解",
-      "provenance": "未标注",
-      "description_zh": "用同一批三维分子检查视觉语言模型能否识别空间关系、应用化学规则并完成整合推理。320个分子母体上含1580道空间关系题、2241道规则应用题和1600道整合推理题；论文评测了13个视觉语言模型。",
-      "organization": "中山大学",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.14655",
-      "arxiv_id": "2612.14655",
-      "doi": null,
-      "github_url": "https://github.com/seechem/SeeChem",
-      "hf_dataset": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
-      "homepage": "https://seechem.github.io/",
-      "leaderboard_url": "https://seechem.github.io/",
-      "task_format": "三阶段诊断题：空间关系识别、化学规则应用、整合化学推理",
-      "size": "320个分子母体；1580道空间关系识别题、2241道化学规则应用题、1600道整合化学推理题",
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.14655",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.14655",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://seechem.github.io/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/seechem/SeeChem",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/seechem/SeeChem/releases/tag/evaluation-data",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": [],
-      "sources_add": [
-        "https://github.com/seechem/SeeChem",
-        "https://huggingface.co/datasets/AI4Chem-Research/SeeChem",
-        "https://github.com/seechem/SeeChem/releases/tag/evaluation-data"
-      ]
-    },
-    {
-      "id": "vem-bench",
-      "name": "vEM-Bench",
-      "aliases": [
-        "vEM-Bench"
-      ],
-      "domain": "生物与医学",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "生物学研究与湿实验",
-      "provenance": "未标注",
-      "description_zh": "235项任务来自16个数据源、五类结构（包括神经元、线粒体与突触）。智能体需要自行完成重建、测量并给出有证据支持的结论；论文比较了12种配置。",
-      "organization": "上海人工智能实验室",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.12808",
-      "arxiv_id": "2612.12808",
-      "doi": null,
-      "github_url": "https://github.com/fenglingbai/vEM-Bench",
-      "hf_dataset": null,
-      "homepage": "https://github.com/fenglingbai/vEM-Bench",
-      "leaderboard_url": "https://github.com/fenglingbai/vEM-Bench",
-      "task_format": "从体素重建到测量再到结论的端到端分析",
-      "size": "235项任务，16个数据源，五类结构",
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.12808",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/fenglingbai/vEM-Bench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "philivebench",
-      "name": "PhiLiveBench",
-      "aliases": [
-        "PhiLiveBench"
-      ],
-      "domain": "地球与天文",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "遥感理解（LLM/MLLM）",
-      "provenance": "未标注",
-      "description_zh": "261道经人工核验的地球观测任务，经模型上下文协议连接实时、快照依赖和固定信息源。论文报告 DeepSeek-V4-Flash-Vision-Exp 的总体元分数最高，为0.856（0–2分制）。",
-      "organization": "欧洲空间局 Φ-lab（ESRIN）",
-      "release_date": "2026-12-02",
-      "paper_url": "https://arxiv.org/abs/2612.03735",
-      "arxiv_id": "2612.03735",
-      "doi": null,
-      "github_url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
-      "hf_dataset": null,
-      "homepage": "https://github.com/Riccardo7-DS/agenticeoecosystem",
-      "leaderboard_url": null,
-      "task_format": "单智能体与多智能体地球观测分析，信息源分为实时、依赖快照和固定三类",
-      "size": "261项人工核验任务",
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.03735",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.03735",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/Riccardo7-DS/agenticeoecosystem",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": [],
-      "sources_add": [
-        "https://github.com/Riccardo7-DS/agenticeoecosystem"
-      ]
-    },
-    {
-      "id": "mics-bench",
-      "name": "MICS-Bench",
-      "aliases": [
-        "MICS-Bench"
-      ],
-      "domain": "生物与医学",
-      "subdomain": null,
-      "llm_scope": "non_llm",
-      "scope_reason": "冻结视觉编码器的上下文医学图像分割",
-      "category": null,
-      "provenance": "未标注",
-      "description_zh": "在统一的支持–查询原型框架下，用冻结视觉编码器比较19个通用、医学专用和多模态模型，覆盖九种成像模态、38个目标。",
-      "organization": "待核实",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.13165",
-      "arxiv_id": "2612.13165",
-      "doi": null,
-      "github_url": "https://github.com/hilab-git/MICS-Bench",
-      "hf_dataset": null,
-      "homepage": "https://github.com/hilab-git/MICS-Bench",
-      "leaderboard_url": "https://github.com/hilab-git/MICS-Bench",
-      "task_format": "基于支持样本与查询样本的训练无关分割",
-      "size": "九种成像模态、38个分割目标；评测19个模型",
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13165",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13165",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/hilab-git/MICS-Bench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "autoresearch-arena",
-      "name": "AutoResearch Arena",
-      "aliases": [
-        "AutoResearch Arena"
-      ],
-      "domain": "Agent",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "深度研究与信息检索",
-      "provenance": "未标注",
-      "description_zh": "用共同任务合同和原生入口适配器评测研究智能体，把计划、实验轨迹、最终报告和执行日志收成可核对的证据。论文在7个框架、5项任务、4种骨干配置中保留了140个条件里的125个可评结果。",
-      "organization": "待核实",
-      "release_date": "2026-12-07",
-      "paper_url": "https://arxiv.org/abs/2612.10395",
-      "arxiv_id": "2612.10395",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": "从零开始的计算研究任务，涵盖白盒估计、连续控制、语言建模、文本分类和分子性质预测",
-      "size": "5项任务、7个框架、4种骨干模型配置；140个评测条件中保留125个可评结果",
-      "license": "论文在 arXiv 采用 CC BY-NC-SA 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.10395",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.10395",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/html/2612.10395",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "spec2repo",
-      "name": "Spec2Repo",
-      "aliases": [
-        "Spec2Repo"
-      ],
-      "domain": "代码",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "软件工程与编码智能体",
-      "provenance": "未标注",
-      "description_zh": "从行为规格和空工作区生成跨五种编程语言的软件仓库，共150项任务、16597个测试、1962项能力。指标是功能完成率，即全部测试都通过的能力所占比例。",
-      "organization": "待核实",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.13254",
-      "arxiv_id": "2612.13254",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://openenvision.github.io/Spec2Repo",
-      "leaderboard_url": "https://openenvision.github.io/Spec2Repo",
-      "task_format": "由行为规格生成仓库，测试只通过声明的公开接口检查",
-      "size": "150项任务、五种编程语言、16597个测试用例、1962项能力",
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13254",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13254",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://openenvision.github.io/Spec2Repo",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "robot-daily-exam",
-      "name": "Robot Daily Exam",
-      "aliases": [
-        "Robot Daily Exam"
-      ],
-      "domain": "机器人与具身",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "具身智能体与物理能动性",
-      "provenance": "未标注",
-      "description_zh": "智能体在家庭、办公室、医院、图书馆、餐厅和超市六个工作场所各连续工作10个工作日，并与有日常日程的用户模拟器协作。论文把它用来补上只评孤立任务、不管持续物理状态和跨日改进的缺口。",
-      "organization": "待核实",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.15352",
-      "arxiv_id": "2612.15352",
-      "doi": null,
-      "github_url": "https://github.com/tapeo-ai/robot-daily-exam",
-      "hf_dataset": null,
-      "homepage": "https://github.com/tapeo-ai/robot-daily-exam",
-      "leaderboard_url": "https://github.com/tapeo-ai/robot-daily-exam",
-      "task_format": "带用户日程模拟器的多日机器人操作",
-      "size": "六个工作场所，每个场所连续10个工作日",
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.15352",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.15352",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/tapeo-ai/robot-daily-exam",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "roboexam",
-      "name": "RoboExam",
-      "aliases": [
-        "RoboExam"
-      ],
-      "domain": "机器人与具身",
-      "subdomain": null,
-      "llm_scope": "non_llm",
-      "scope_reason": "从严不收录。三条赛道分别评视觉语言智能体、世界模型与机器人策略",
-      "category": null,
-      "provenance": "未标注",
-      "description_zh": "三条仿真赛道分别评视觉语言智能体、动作条件世界模型和机器人策略，任务与评测条件共享，输入和指标仍按赛道区分。论文给出的代码、数据和主页在 roboquiz 域名下。",
-      "organization": "待核实",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.15228",
-      "arxiv_id": "2612.15228",
-      "doi": null,
-      "github_url": "https://github.com/roboquiz/roboquiz",
-      "hf_dataset": null,
-      "homepage": "https://roboquiz.github.io/",
-      "leaderboard_url": "https://roboquiz.github.io/",
-      "task_format": "三条仿真赛道：视觉语言智能体、动作条件世界模型、机器人策略",
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.15228",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.15228",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/roboquiz/roboquiz",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "agentreconarena",
-      "name": "AgentReconArena",
-      "aliases": [
-        "AgentReconArena"
-      ],
-      "domain": "多模态",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "三维与空间理解",
-      "provenance": "未标注",
-      "description_zh": "在真实 ScanNet++ 采集上评测视觉语言智能体的结构化三维重建，分数覆盖几何、物体匹配、布局、视觉保真和物理稳定性五个方面，并辅以人类与模型研究。",
-      "organization": "待核实",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.15179",
-      "arxiv_id": "2612.15179",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.15179",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.15179",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "roboescape",
-      "name": "RoboEscape",
-      "aliases": [
-        "RoboEscape"
-      ],
-      "domain": "机器人与具身",
-      "subdomain": null,
-      "llm_scope": "non_llm",
-      "scope_reason": "双系统视觉语言动作（VLA）模型",
-      "category": null,
-      "provenance": "未标注",
-      "description_zh": "在 Isaac Sim 中用串联密室谜题评测移动操作机器人：必须在执行中发现线索和前提，再付诸物理动作。失败被拆开看是规划器选错子目标，还是执行器没能完成正确子目标。",
-      "organization": "待核实",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.14646",
-      "arxiv_id": "2612.14646",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": "Isaac Sim 中的串联密室谜题，动作为机器人控制而不是文本指令",
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.14646",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.14646",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "duplexworld-omni",
-      "name": "DuplexWorld-Omni",
-      "aliases": [
-        "DuplexWorld-Omni"
-      ],
-      "domain": "多模态",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "多模态智能体",
-      "provenance": "未标注",
-      "description_zh": "360项三阶段任务，分布在计算机使用、智能家居、Minecraft、行人导航和车内助手五个仿真环境。智能体的动作会改变后续事件，同时还要维持和用户的对话。",
-      "organization": "马里兰大学帕克分校与 Centific Global Solutions",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.14354",
-      "arxiv_id": "2612.14354",
-      "doi": null,
-      "github_url": "https://github.com/duplexworld/duplexworld-benchmark",
-      "hf_dataset": null,
-      "homepage": "https://duplexworld.github.io/omni",
-      "leaderboard_url": "https://duplexworld.github.io/omni",
-      "task_format": "每个任务分三阶段评价工具使用，并包含音视频交互",
-      "size": "360项三阶段任务，五个仿真环境",
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.14354",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.14354",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://duplexworld.github.io/omni",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "twmi-bench",
-      "name": "TWMI-Bench",
-      "aliases": [
-        "TWMI-Bench"
-      ],
-      "domain": "多模态",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "综合图像理解与视觉问答",
-      "provenance": "未标注",
-      "description_zh": "评测不再把第一眼当成最终观察、而会用工具或代码改图并重新检查证据的多模态模型，并且场景不限于单张焦点图像。代码仓库为 lxysl/TWMI-Bench。",
-      "organization": "南京大学",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.13699",
-      "arxiv_id": "2612.13699",
-      "doi": null,
-      "github_url": "https://github.com/lxysl/TWMI-Bench",
-      "hf_dataset": null,
-      "homepage": "https://github.com/lxysl/TWMI-Bench",
-      "leaderboard_url": "https://github.com/lxysl/TWMI-Bench",
-      "task_format": null,
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13699",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13699",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/lxysl/TWMI-Bench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "cap-safe",
-      "name": "CaP-Safe",
-      "aliases": [
-        "CaP-Safe"
-      ],
-      "domain": "安全",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "智能体安全与提示注入",
-      "provenance": "未标注",
-      "description_zh": "编码智能体在仿真里写完机器人程序后，程序会脱离智能体独立运行。该基准看的是：针对临时编程智能体的攻击，能否在程序已经完成指定任务的同时，留下持久的安全缺陷。",
-      "organization": "威斯康星大学密尔沃基分校",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.13899",
-      "arxiv_id": "2612.13899",
-      "doi": null,
-      "github_url": "https://github.com/SIDCLab/CaP-Safe",
-      "hf_dataset": null,
-      "homepage": "https://github.com/SIDCLab/CaP-Safe",
-      "leaderboard_url": "https://github.com/SIDCLab/CaP-Safe",
-      "task_format": null,
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13899",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13899",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/SIDCLab/CaP-Safe",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "alibi-bench",
-      "name": "ALiBi-Bench",
-      "aliases": [
-        "ALiBi-Bench"
-      ],
-      "domain": "多模态",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "视频理解",
-      "provenance": "未标注",
-      "description_zh": "要求模型把跨地点的地理证据和由事件定义的时间约束组合起来，找回城市尺度视频里全部符合条件的活动出现。论文把这项任务称为组合式地理–时间定位。",
-      "organization": "庆应义塾大学",
-      "release_date": "2026-12-08",
-      "paper_url": "https://arxiv.org/abs/2612.13455",
-      "arxiv_id": "2612.13455",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://alibibenchprojectpage.vercel.app/",
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": "arXiv 页面给出的是 arXiv 非独占发行许可 1.0，不是知识共享许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.13455",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://alibibenchprojectpage.vercel.app/",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": [],
-      "sources_add": [
-        "https://alibibenchprojectpage.vercel.app/"
-      ]
-    },
-    {
-      "id": "covl-bench",
-      "name": "CoVL-Bench",
-      "aliases": [
-        "CoVL-Bench"
-      ],
-      "domain": "机器人与具身",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "自动驾驶视觉语言规划",
-      "provenance": "未标注",
-      "description_zh": "面向车路协同，而不是单车智能：把跨视角理解与轨迹生成放在同一个视觉语言推理与规划基准里。代码仓库为 buaa-linx/CoVL-Bench。",
-      "organization": "北京航空航天大学",
-      "release_date": "2026-12-09",
-      "paper_url": "https://arxiv.org/abs/2612.14725",
-      "arxiv_id": "2612.14725",
-      "doi": null,
-      "github_url": "https://github.com/buaa-linx/CoVL-Bench",
-      "hf_dataset": null,
-      "homepage": "https://github.com/buaa-linx/CoVL-Bench",
-      "leaderboard_url": "https://github.com/buaa-linx/CoVL-Bench",
-      "task_format": null,
-      "size": null,
-      "license": "论文在 arXiv 采用 CC BY 4.0 许可",
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.14725",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2612.14725",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/buaa-linx/CoVL-Bench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "arXiv 检索（2026-11-26 至 2026-12-11）",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "pretrainbench",
-      "name": "PreTrainBench",
-      "aliases": [
-        "PreTrainBench"
-      ],
-      "domain": "代码",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "AI研发与大模型工程",
-      "provenance": "未标注",
-      "description_zh": "给智能体 16 张 H100、24 小时，从零预训练语言模型。主分数是 22 个少样本基准的平均，另报私有保留文本上的 BPB。发布文写明许多灵感来自 PostTrainBench。",
-      "organization": "MATS Research; Tübingen AI Center; ELLIS Institute Tübingen; MPI-IS; Mercor; Hillproof",
-      "release_date": "2026-12-04",
-      "paper_url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": "https://github.com/PreTrainBench/PreTrainBench",
-      "hf_dataset": null,
-      "homepage": "https://pretrainbench.org/",
-      "leaderboard_url": "https://pretrainbench.org/",
-      "task_format": "从零预训练后的少样本基准与保留文本 BPB",
-      "size": "22 few-shot benchmarks plus held-out BPB",
-      "license": "代码仓库 LICENSE 为 MIT。没有 arXiv 论文，论文许可未另公布。",
-      "sources": [
-        {
-          "url": "https://pretrainbench.org/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://pretrainbench.org/blog/can-agents-automate-pretraining/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/PreTrainBench/PreTrainBench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "https://pretrainbench.org/",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "inferencebench",
-      "name": "InferenceBench",
-      "aliases": [
-        "InferenceBench"
-      ],
-      "domain": "代码",
-      "subdomain": null,
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "AI研发与大模型工程",
-      "provenance": "未标注",
-      "description_zh": "让编码智能体在约两小时内优化大模型推理服务。四个场景分别看预填充、解码、吞吐和三者兼顾。论文是 2026-05-20 的 arXiv:2607.20468，网站排行榜已更新到 2026 年 11 月的 v1.0.8。",
-      "organization": "ELLIS Institute Tübingen; MPI-IS; Tübingen AI Center",
-      "release_date": "2026-05-20",
-      "paper_url": "https://arxiv.org/abs/2607.20468",
-      "arxiv_id": "2607.20468",
-      "doi": null,
-      "github_url": "https://github.com/aisa-group/InferenceBench",
-      "hf_dataset": null,
-      "homepage": "https://inferencebench.ai/",
-      "leaderboard_url": "https://inferencebench.ai/",
-      "task_format": "OpenAI-compatible inference server speedup over PyTorch",
-      "size": "paper: 15 configurations; site leaderboard: 635 scored runs",
-      "license": "arXiv 论文为 CC BY 4.0。代码仓库 LICENSE 为 Apache-2.0。",
-      "sources": [
-        {
-          "url": "https://inferencebench.ai/",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://arxiv.org/abs/2607.20468",
-          "accessed": "2026-12-11"
-        },
-        {
-          "url": "https://github.com/aisa-group/InferenceBench",
-          "accessed": "2026-12-11"
-        }
-      ],
-      "discovered_via": "https://inferencebench.ai/",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-11"
-      },
-      "audit_history": []
-    },
-    {
-      "id": "atlas-finance",
-      "name": "ATLAS-Finance",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "在模拟投行环境中测智能体完成端到端投行业务的能力，任务由业内人士设计。",
-      "organization": "待核实",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2611.22085",
-      "arxiv_id": "2611.22085",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2611.22085",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "专业知识工作与办公智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "co-design-bench",
-      "name": "Co-Design Bench",
-      "aliases": [],
-      "domain": "代码",
-      "subdomain": null,
-      "description_zh": "从真实开发会话中提炼的编码任务，要求智能体按用户的多模态需求修改界面或代码库，检查是否整件交付完成。",
-      "organization": "待核实",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2610.35138",
-      "arxiv_id": "2610.35138",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2610.35138",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "前端、UI与视觉交互开发",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "crucible",
-      "name": "Crucible",
-      "aliases": [],
-      "domain": "化学",
-      "subdomain": null,
-      "description_zh": "在可执行的化学研究环境里测智能体使用专业化学软件的能力，覆盖设计、合成、测试、分析的完整循环。",
-      "organization": "待核实",
-      "release_date": "2026-11-25",
-      "paper_url": "https://arxiv.org/abs/2611.34254",
-      "arxiv_id": "2611.34254",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2611.34254",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "化学实验与实验室智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "cryoanalysisbench",
-      "name": "CryoAnalysisBench",
-      "aliases": [],
-      "domain": "生物与医学",
-      "subdomain": null,
-      "description_zh": "OpenAI 与 Ligo Biosciences 发布的冷冻电镜基准，智能体要从原始数据出发重建分子结构并搭建原子模型。",
-      "organization": "OpenAI; Ligo Biosciences",
-      "release_date": "2026-12-10",
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "leaderboard_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "生物医学数据科学智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "dayjob-tax",
-      "name": "DAYJOB: Tax",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "Surge AI 的税务工作基准，智能体拿到完整的客户委托和资料，要交出可以直接用的成果。",
-      "organization": "Surge AI",
-      "release_date": "2026-10-27",
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": "surgeai/DAYJOB-tax",
-      "homepage": "https://surgehq.ai/blog/dayjob-tax",
-      "leaderboard_url": "https://surgehq.ai/benchmarks/dayjob-tax",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://surgehq.ai/blog/dayjob-tax",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://surgehq.ai/benchmarks/dayjob-tax",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-tax",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "专业知识工作与办公智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "drbench-pro",
-      "name": "DRBench Pro",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "用知识树衡量深度研究智能体的报告覆盖了多少相关知识，分别看广度和深度。",
-      "organization": "待核实",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2611.34852",
-      "arxiv_id": "2611.34852",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2611.34852",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "深度研究与信息检索",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "humanitys-first-exam",
-      "name": "Humanity's First Exam",
-      "aliases": [
-        "HFE"
-      ],
-      "domain": "多模态",
-      "subdomain": null,
-      "description_zh": "Google DeepMind 用一组日常简单题测模型的可靠性：同一道题的几个变体要全部答对才算通过。",
-      "organization": "Google DeepMind",
-      "release_date": "2026-11-24",
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "leaderboard_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "多模态幻觉与可靠性",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "into-the-unknown",
-      "name": "Into the Unknown",
-      "aliases": [],
-      "domain": "综合科学",
-      "subdomain": null,
-      "description_zh": "让智能体针对领域科学家给出的开放科学问题写出后续论文，由科学家设定的条件评分，覆盖量子计算、等离子体物理、计算化学和材料科学。",
-      "organization": "待核实",
-      "release_date": "2026-10-13",
-      "paper_url": "https://arxiv.org/abs/2610.19159",
-      "arxiv_id": "2610.19159",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2610.19159",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "跨学科科学研究任务",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "lifeval",
-      "name": "LifeVal",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "OpenAI 的日常事务基准，测模型能不能真正帮人办成生活里的事，而不只是知道答案。",
-      "organization": "OpenAI",
-      "release_date": "2026-11-02",
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://openai.com/index/lifeval",
-      "leaderboard_url": "https://openai.com/index/lifeval",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://openai.com/index/lifeval",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "通用助理与长程任务",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "medbench-rwe",
-      "name": "MedBench RWE",
-      "aliases": [],
-      "domain": "生物与医学",
-      "subdomain": null,
-      "description_zh": "评测临床智能体使用循证医学证据的能力，从临床决策质量和循证合规两方面打分，首期聚焦上消化道出血。",
-      "organization": "复旦大学附属中山医院；上海人工智能实验室",
-      "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://finance.sina.com.cn/jjxw/2026-10-26/doc-iniwpfnc2472778.shtml",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "临床决策与病历理解",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "mini-frontier-lab",
-      "name": "Mini-Frontier-Lab",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "测智能体能不能自动做 AI 研究：在一台 8 卡节点上完成从预训练到强化学习的一整套语言模型训练任务。",
-      "organization": "Meta",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2612.17333",
-      "arxiv_id": "2612.17333",
-      "doi": null,
-      "github_url": "https://github.com/facebookresearch/mini-frontier-lab",
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.17333",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://github.com/facebookresearch/mini-frontier-lab",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "科研智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "mmm-bench",
-      "name": "Make Me a Million-Bench",
-      "aliases": [
-        "MMM-Bench"
-      ],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "Andon Labs 让前沿模型各自从 1000 美元起步，独立经营真实生意，看能赚多少钱。",
-      "organization": "Andon Labs",
-      "release_date": "2026-12-04",
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://andonlabs.com/evals/mmm-bench",
-      "leaderboard_url": "https://andonlabs.com/evals/mmm-bench",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://andonlabs.com/evals/mmm-bench",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "通用助理与长程任务",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "multiverse",
-      "name": "MultiVerse",
-      "aliases": [],
-      "domain": "Agent",
-      "subdomain": null,
-      "description_zh": "在模拟 35 种常用应用的沙箱里测智能体调用工具、替用户办事的能力，同时比较不同外层框架对结果的影响。",
-      "organization": "Google DeepMind",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2611.37957",
-      "arxiv_id": "2611.37957",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2611.37957",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "工具调用与函数调用",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "openphysics-bench",
-      "name": "OpenPhysics-Bench",
-      "aliases": [],
-      "domain": "物理",
-      "subdomain": null,
-      "description_zh": "让长程编码智能体攻物理和量子信息里的开放问题，看能不能做出可验证的进展。",
-      "organization": "待核实",
-      "release_date": null,
-      "paper_url": "https://arxiv.org/abs/2612.18501",
-      "arxiv_id": "2612.18501",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": "OpenPhysics-Bench/openphysics-bench",
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2612.18501",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://huggingface.co/datasets/OpenPhysics-Bench/openphysics-bench",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "物理仿真与工程智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "openproblembench",
-      "name": "OpenProblemBench",
-      "aliases": [],
-      "domain": "综合科学",
-      "subdomain": null,
-      "description_zh": "收集数学和理论物理里尚未解决的问题，没有标准答案，由多个评审模型独立判断提交的解答是否正确、完整、有进展。",
-      "organization": "待核实",
-      "release_date": "2026-10-08",
-      "paper_url": "https://arxiv.org/abs/2610.11118",
-      "arxiv_id": "2610.11118",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": null,
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2610.11118",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "跨学科科学研究任务",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "physdesignbench",
-      "name": "PhysDesignBench",
-      "aliases": [],
-      "domain": "物理",
-      "subdomain": null,
-      "description_zh": "测智能体能不能把工程指标变成真正可用的物理器件设计，在有限的时间和仿真预算下按物理有效性和性能评分。",
-      "organization": "待核实",
-      "release_date": "2026-11-29",
-      "paper_url": "https://arxiv.org/abs/2611.40007",
-      "arxiv_id": "2611.40007",
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://physdesignbench.com/",
-      "leaderboard_url": "https://physdesignbench.com/",
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://arxiv.org/abs/2611.40007",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://physdesignbench.com/",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "2026-12 近两月新基准检索",
-      "homepage_note_zh": null,
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": true,
-        "collected_at": "2026-12-16"
-      },
-      "audit_history": [],
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "物理仿真与工程智能体",
-      "provenance": "官方页面/论文检索或其他"
-    },
-    {
-      "id": "thu-researchmath",
-      "name": "THU-ResearchMath",
-      "aliases": ["THU-ResearchMath"],
-      "domain": "数学",
-      "subdomain": "模型官方报告中的具名评测",
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "竞赛与前沿数学",
-      "provenance": "模型官方报告",
-      "description_zh": "清华大学的私有研究级数学题集。DeepSeek 模型卡写明共 65 题，没有独立公开主页或数据集。",
-      "organization": null,
-      "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": "65",
-      "license": null,
-      "sources": [
-        {
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://api-docs.deepseek.com/news/news261214/",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "DeepSeek-V4.1-Flash-1214 官方模型卡",
-      "verification_status": "named_in_model_card; private_set_no_public_dataset",
-      "audit_history": [],
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collection_status": "pending_or_no_match"
-      }
-    },
-    {
-      "id": "internal-rsi-infra-bench",
-      "name": "Internal-RSI-Infra-Bench",
-      "aliases": ["Internal-RSI-Infra-Bench"],
-      "domain": "代码",
-      "subdomain": "模型官方报告中的具名评测",
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "软件工程与编码智能体",
-      "provenance": "模型官方报告",
-      "description_zh": "DeepSeek 自建的内部评测，覆盖分布式并行与通信、强化学习基础设施、Agent harness 开发、容错存储，以及大规模集群的故障与性能排查。没有公开数据集。",
-      "organization": "DeepSeek",
-      "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://api-docs.deepseek.com/news/news261214/",
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://api-docs.deepseek.com/news/news261214/",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
-      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
-      "audit_history": [],
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collection_status": "pending_or_no_match"
-      }
-    },
-    {
-      "id": "internal-ascend-kernel-bench",
-      "name": "Internal-Ascend-Kernel-Bench",
-      "aliases": ["Internal-Ascend-Kernel-Bench"],
-      "domain": "代码",
-      "subdomain": "模型官方报告中的具名评测",
-      "llm_scope": "llm",
-      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "软件工程与编码智能体",
-      "provenance": "模型官方报告",
-      "description_zh": "DeepSeek 自建的内部评测，衡量在昇腾 950DT 上编写复杂算子的能力。没有公开数据集。",
-      "organization": "DeepSeek",
-      "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
-      "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://api-docs.deepseek.com/news/news261214/",
-      "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
-      "sources": [
-        {
-          "url": "https://api-docs.deepseek.com/zh-cn/news/news261214/",
-          "accessed": "2026-12-16"
-        },
-        {
-          "url": "https://api-docs.deepseek.com/news/news261214/",
-          "accessed": "2026-12-16"
-        }
-      ],
-      "discovered_via": "DeepSeek-V4.1-Flash-1214 发布页",
-      "verification_status": "named_in_vendor_report; internal_no_public_dataset",
-      "audit_history": [],
-      "metrics": {
-        "citations": null,
-        "gh_stars": null,
-        "hf_downloads": null,
-        "hf_likes": null,
-        "provenance": [],
-        "paper_eligible": false,
-        "collection_status": "pending_or_no_match"
       }
     }
   ]

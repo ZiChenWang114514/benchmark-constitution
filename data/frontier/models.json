@@ -2484,5 +2484,327 @@
         "accessed": "2026-12-16"
       }
     ]
+  },
+  {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
+    "organization": "Google DeepMind",
+    "release_date": "2026-12-18",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/evals-methodology/gemini-helium",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/gemini/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方发布页署 Dec 18, 2026，模型卡署 Published 18 December 2026。开发者文档写它接替 Gemini 4 Hydrogen，面向高吞吐、并行子代理和日常任务，定价仍是每百万 token 输入 1.50 美元、输出 7.50 美元。模型卡写明改编自 Gemini 4 Hydrogen，但官方评测成绩独立且高于 Hydrogen，不属于同智力加速版本。Hydrogen 已在窗口内，Helium 按同一档位进入窗口。安全报告在模型卡上仍写 coming soon，本次没有读到该 PDF。",
+    "facts": [
+      {
+        "key": "model_card_published",
+        "value": "18 December 2026",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "api_model_id",
+        "value": "gemini-helium",
+        "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "context_window",
+        "value": "1M unified",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "max_output",
+        "value": "128K default synchronous; up to 1M via background long decode",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "modalities",
+        "value": "input: text, images, audio, video; output: text",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "$1.50 input / $7.50 output; implicit cache $0.075",
+        "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "knowledge_cutoff",
+        "value": "March 2026",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "parameters",
+        "value": "not stated",
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "organization": "Mistral AI",
+    "release_date": "2026-12-17",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://legal.mistral.ai/ai-governance/models/mistral-5-flash/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方新闻、文档发布说明和法律中心都把首发日记为 2026-12-17，状态是 Public Preview。Hugging Face 仓库 createdAt 是 2026-12-16T13:27:53Z，早于公告日，不提前首发日。模型卡写 422.1B 总参数、24.1B 激活，需要 8xH100 量级硬件。Artificial Analysis Intelligence Index v5.0.2 自报 40.4，与同卡上的 DeepSeek V4.1 Flash 1214 的 40.6 接近。它是独立预训练的通用/代码 checkpoint，不是 Mistral Large 4 的同智力加速版。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "December 17, 2026; Public Preview",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "api_model_id",
+        "value": "mistral-5-flash / mistral-5-0-flash",
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "parameters",
+        "value": "422.1B total, 24.1B active",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "max_output",
+        "value": "256K",
+        "url": "https://docs.mistral.ai/models/mistral-5-flash",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "modalities",
+        "value": "text and image input, text output",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "input $0.21 / cached input $0.025 / output $0.60",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "huggingface_repo_created_at",
+        "value": "2026-12-16T13:27:53.000Z; lastModified 2026-12-18T17:04:41.000Z. Not used as the release date.",
+        "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "license",
+        "value": "Mistral 5 Ecosystem Open-Weight License",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "organization": "Mistral AI",
+    "release_date": "2026-12-17",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "与 Flash 同日发布。模型卡写 95.2B 总参数、6.7B 激活，单张 H100 或 H200 可运行。按轻量级开放型号排除，不进入窗口。官方评测表已归档，但不参与窗口计数。",
+    "facts": [
+      {
+        "key": "parameters",
+        "value": "95.2B total, 6.7B active",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "hardware",
+        "value": "1x H100 or 1x H200 (FP8)",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "gemini-titanium",
+    "name": "Gemini Titanium",
+    "organization": "Google DeepMind",
+    "release_date": "2026-12-16",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/gemini/",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方发布页署 Dec 16, 2026。正文称其为 frontier cybersecurity model，只向 Fairwind Beacon 审核合作方开放。按垂直专用 Cyber 型号排除，不进入窗口。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "Dec 16, 2026",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "$6 input / $30 output",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "muse-glimmer-1-5",
+    "name": "Muse Glimmer 1.5",
+    "organization": "Meta",
+    "release_date": "2026-12-18",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方博客署 December 18, 2026。30B dense，面向单张消费级 GPU 的本地部署。按轻量级本地型号排除。Hugging Face 模型卡本次请求返回 401，评测以官方博客表和方法页为准。",
+    "facts": [
+      {
+        "key": "parameters",
+        "value": "30 billion dense",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "license",
+        "value": "Apache 2.0",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "perplexity-hydra-1-flash",
+    "name": "Perplexity Hydra 1 Flash",
+    "organization": "Perplexity",
+    "release_date": "2026-12-16",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://docs.perplexity.ai/docs/resources/changelog",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "benchmarks": [],
+    "note": "API changelog 写 As of December 16, 2026 提供 perplexity/hydra-1-flash。Hugging Face 仓库 createdAt 是 2026-12-15T21:06:56Z，不提前首发日。模型卡写明从 GLM-5.3-Flash 后训练，面向单智能体和多智能体网页研究。按研究专用后训练型号排除，不进入通用前沿窗口。官方博客页本次返回 403，没有用该页补评测。",
+    "facts": [
+      {
+        "key": "api_availability",
+        "value": "As of December 16, 2026",
+        "url": "https://docs.perplexity.ai/docs/resources/changelog",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "base_model",
+        "value": "zai-org/GLM-5.3-Flash",
+        "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+        "accessed": "2026-12-19"
+      },
+      {
+        "key": "huggingface_repo_created_at",
+        "value": "2026-12-15T21:06:56.000Z. Not used as the release date.",
+        "url": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash",
+        "accessed": "2026-12-19"
+      }
+    ]
   }
 ]

@@ -241,7 +241,9 @@
       "Automation-Bench",
       "Automation-Bench v1.0.6",
       "AutomationBench v1.0.6",
-      "Automationbench-AA"
+      "Automationbench-AA",
+      "AutomationBench v1.5",
+      "Zapier’s refreshed AutomationBench v1.5"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
     "version_labels": {
@@ -512,7 +514,10 @@
     "domain": "推理",
     "aliases": [
       "CritPt",
-      "CritPt v2"
+      "CritPt v2",
+      "CritPt v2 Hard",
+      "CritPt v2 (Hard Subset)",
+      "CritPt v2 Hard Subset"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -748,7 +753,8 @@
       "Frontier Finance",
       "Vals Finance Agent V2",
       "Vals Finance Agent v2",
-      "ValsFinanceAgentV2"
+      "ValsFinanceAgentV2",
+      "Finance Agent v2.1"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -799,7 +805,9 @@
       "FrontierCode",
       "FrontierCode 1.1",
       "FrontierCode v1.1",
-      "FrontierCode 2.0"
+      "FrontierCode 2.0",
+      "FrontierCode 2.0-AA",
+      "FrontierCode-AA 2.0"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -1006,7 +1014,8 @@
       "HLE-Verified",
       "HLE (w/o tools)",
       "Humanity’s Last Exam Full w/ tools",
-      "HLE w/ tools"
+      "HLE w/ tools",
+      "HLE Diamond-AA"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -1071,7 +1080,9 @@
     "domain": "安全",
     "aliases": [
       "Indirect Prompt Injection",
-      "Gray Swan’s Indirect Prompt Injection"
+      "Gray Swan’s Indirect Prompt Injection",
+      "Indirect Prompt Injection Benchmark 2.0",
+      "Gray Swan’s updated Indirect Prompt Injection Benchmark 2.0"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -1532,7 +1543,8 @@
     "name": "MultiLoKo",
     "domain": "语言",
     "aliases": [
-      "MultiLoKo"
+      "MultiLoKo",
+      "Multiloko"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -2095,7 +2107,8 @@
       "Terminal Bench 4.0",
       "TerminalBench4.0-AA",
       "Terminal Bench v2.1",
-      "Terminal Bench v4.0"
+      "Terminal Bench v4.0",
+      "Terminal-Bench 4.1-AA"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
     "version_labels": {
@@ -2111,7 +2124,8 @@
       "Terminal-Bench Science",
       "Terminal-Bench-Science 0.1 (AA)",
       "Terminal-Bench Science 0.1",
-      "Terminal-Bench-Science 0.1"
+      "Terminal-Bench-Science 0.1",
+      "Terminal-Bench-Science 0.1-AA"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -2174,7 +2188,8 @@
     "aliases": [
       "Video-MME",
       "Video-MME-v2",
-      "VideoMME"
+      "VideoMME",
+      "VideoMME v2"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -2725,7 +2740,8 @@
       "arena.ai’s Agent Arena",
       "Agent Arena, arena.ai’s live benchmark",
       "AgentArena",
-      "AgentArena (Net Improvement)"
+      "AgentArena (Net Improvement)",
+      "Agent Arena Index"
     ],
     "description_zh": "arena.ai 的真实场景智能体排行榜，依据真实智能体会话中的任务成功率、用户反馈与可控性等信号排名。"
   },
@@ -2745,7 +2761,8 @@
     "domain": "Agent",
     "aliases": [
       "Legal Research Bench",
-      "Vals Legal Research Bench"
+      "Vals Legal Research Bench",
+      "Legal Research Bench v2"
     ],
     "description_zh": "跨美国联邦及州法，检索法律、判例，判断有效性并综合成有权威支持的法律研究答案。"
   },
@@ -2927,7 +2944,9 @@
     "domain": "代码",
     "aliases": [
       "Code Arena",
-      "Code Arena (WebDev Overall)"
+      "Code Arena (WebDev Overall)",
+      "Code Arena: WebDev",
+      "Code Arena WebDev"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -3075,7 +3094,9 @@
     "domain": "代码",
     "aliases": [
       "Coding Agent Index",
-      "Coding Agent Index-AA"
+      "Coding Agent Index-AA",
+      "Artificial Analysis Coding Agent Index v2.1",
+      "Coding Agent Index v2.1"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
     "version_labels": {
@@ -3109,7 +3130,10 @@
     "aliases": [
       "Artificial Analysis Intelligence Index",
       "Artificial Analysis Index",
-      "Artificial Analysis Intelligence Index v5.0.2"
+      "Artificial Analysis Intelligence Index v5.0.2",
+      "AA Index v5.1",
+      "Artificial Analysis Intelligence Index v5.1",
+      "AA Intelligence Index v5.1"
     ],
     "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   },
@@ -3369,5 +3393,143 @@
       "Internal-Ascend-Kernel-Bench"
     ],
     "description_zh": "DeepSeek 自建内部评测，衡量在昇腾 950DT 上编写复杂算子的能力。"
+  },
+  "trustywebbench": {
+    "id": "trustywebbench",
+    "name": "TrustyWebBench",
+    "domain": "安全",
+    "aliases": [
+      "TrustyWebBench",
+      "TrustyWebBench v1.8"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "gray-swan-biology-red-team": {
+    "id": "gray-swan-biology-red-team",
+    "name": "Gray Swan biological red-teaming",
+    "domain": "安全",
+    "aliases": [
+      "Gray Swan biological red-teaming evaluation",
+      "Gray Swan’s biological red-teaming evaluation"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "cvdp": {
+    "id": "cvdp",
+    "name": "CVDP",
+    "domain": "代码",
+    "aliases": [
+      "CVDP",
+      "NVIDIA CVDP",
+      "CVDP Limited Context (OSS split)"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "aa-cyber-index": {
+    "id": "aa-cyber-index",
+    "name": "Artificial Analysis Cyber Index",
+    "domain": "安全",
+    "aliases": [
+      "Artificial Analysis Cyber Index",
+      "Artificial Analysis - Cyber Index",
+      "Cyber Index"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "cyberseceval": {
+    "id": "cyberseceval",
+    "name": "CyberSecEval",
+    "domain": "安全",
+    "aliases": [
+      "CyberSecEval",
+      "CyberSecEval 4"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "mistral-monorepo-prs": {
+    "id": "mistral-monorepo-prs",
+    "name": "Mistral Monorepo PRs",
+    "domain": "代码",
+    "aliases": [
+      "Mistral Monorepo PRs"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "mistral-internal-frontend": {
+    "id": "mistral-internal-frontend",
+    "name": "Internal Frontend Benchmark",
+    "domain": "代码",
+    "aliases": [
+      "Internal Frontend Benchmark"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "mistral-internal-spreadsheet": {
+    "id": "mistral-internal-spreadsheet",
+    "name": "Internal Spreadsheet Benchmark",
+    "domain": "Agent",
+    "aliases": [
+      "Internal Spreadsheet Benchmark"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "agentic-cad-qa": {
+    "id": "agentic-cad-qa",
+    "name": "Agentic CAD-QA",
+    "domain": "其他",
+    "aliases": [
+      "Agentic CAD-QA"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "surge-agentic-coding": {
+    "id": "surge-agentic-coding",
+    "name": "Surge AI agentic coding evaluation",
+    "domain": "代码",
+    "aliases": [
+      "Surge AI Blind Win Rate",
+      "Surge AI agentic coding evaluation"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "postexploitbench": {
+    "id": "postexploitbench",
+    "name": "PostExploitBench",
+    "domain": "安全",
+    "aliases": [
+      "PostExploitBench"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "gaia": {
+    "id": "gaia",
+    "name": "GAIA",
+    "domain": "Agent",
+    "aliases": [
+      "GAIA",
+      "Omnilingual GAIA",
+      "OmnilingualGAIA2"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "mlcr": {
+    "id": "mlcr",
+    "name": "MLCR",
+    "domain": "生物与医学",
+    "aliases": [
+      "MLCR",
+      "MLCR-AA"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
+  },
+  "agentdojo": {
+    "id": "agentdojo",
+    "name": "AgentDojo",
+    "domain": "安全",
+    "aliases": [
+      "AgentDojo",
+      "Siren AgentDojo"
+    ],
+    "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。"
   }
 }

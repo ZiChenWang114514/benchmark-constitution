@@ -1,5 +1,25 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-19 更新
+
+快照日期：2026-12-19。排名对照日是 2026-12-16。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进两家：Gemini Helium（2026-12-18）和 Mistral 5 Flash（2026-12-17）。移出窗口的是 Muse Wonder Full 和 Gemini 4 Argon。Helium 的发布页署 Dec 18, 2026，模型卡署 Published 18 December 2026。它接替已在窗口内的 Gemini 4 Hydrogen，官方成绩高于 Hydrogen，不是同智力加速版本。Mistral 5 Flash 的新闻、文档和法律中心都写 2026-12-17、Public Preview。Hugging Face 仓库 createdAt 是 2026-12-16T13:27:53Z，首发日按公告，不用仓库创建时间提前。模型卡写 422.1B 总参数、24.1B 激活，Intelligence Index v5.0.2 为 40.4。
+
+Helium 模型卡表计入 AA Index v5.1（55）、SWE-sweep、Terminal-Bench 4.1（60.0%）、Agents’ Last Exam v1.1（74.3%）、AutomationBench v1.5（52.0%）、MKA（53.8%）、Video-MME-v2（64.6%）、GraphWalks（86.8%）、Terminal-Bench Science（61.0%，方法页写 0.1）、HLE-Diamond（64.7%）。发布页另计入 AA-Briefcase、Code Arena: WebDev、Agent Arena Index，以及内部的 TrustyWebBench v1.8。安全报告 PDF 本次没有读到。
+
+Mistral 5 Flash 模型卡计入 Intelligence Index v5.0.2 及其分项，包括 CritPt v2 Hard（53.5）、Terminal-Bench-Science 0.1（22.9）和 HLE-Diamond（32.7），以及 Coding Agent Index 和 Cyber Index 分项。发布页图表点名 FrontierCode 2.0、CVDP、CyberSecEval 4 和内部评测，抓取正文没有逐点分数，只记具名提及。模型卡下方的 Hugging Face Evaluation results 小组件不计入。
+
+前 10（2026-12-19）：Terminal-Bench 17、AutomationBench-AA 15、Terminal-Bench-Science 15、Agents’ Last Exam 13、Humanity’s Last Exam 12、DeepSWE 9、HealthBench 9、OSWorld 9、ProgramBench 9、FrontierCode 8。
+
+对照 2026-12-16：Terminal-Bench 仍是 17，名次仍是 1。AutomationBench-AA 仍是 15，名次仍是 2。Terminal-Bench-Science 从 14 升到 15，名次从 4 到 3。Agents’ Last Exam 从 14 降到 13，名次从 3 到 4。Humanity’s Last Exam 从 11 升到 12，名次从 7 到 5。DeepSWE 从 11 降到 9，名次从 5 到 6。HealthBench 从 11 降到 9，名次从 6 到 7。OSWorld 从 11 降到 9，名次仍是 8。ProgramBench 从 10 降到 9，名次仍是 9。FrontierCode 从 7 升到 8，名次从 15 到 10。Harvey's Legal Agent Benchmark 从 9 降到 7，名次从 10 到 12。CritPt 为 2，名次 57。
+
+CritPt v2 档案原本已有论文、GitHub 和数据集链接；本次重读官网榜单，前三分数未变。名录里的 CritPt 条目补上同样的链接。名录同时补上 SWE Atlas、Video-MME、Chartography 的论文或代码链接，以及 GraphWalks 的数据集页。CVDP 只在 Mistral 发布页被点名，NVIDIA 原始主页本次没有打开，不单建档案。内部评测没有公开数据集，不单建档案页。
+
+未进入窗口、但已审核的发布：Mistral 5 Nano（2026-12-17，6.7B 激活，单卡）按轻量型号排除。Muse Glimmer 1.5（2026-12-18，30B，本地单卡）按轻量型号排除。Gemini Titanium（2026-12-16）是网络安全专用模型，按垂直 Cyber 排除。Perplexity Hydra 1 Flash 的 API changelog 写 2026-12-16 可用，模型卡写从 GLM-5.3-Flash 后训练、面向网页研究，按研究专用型号排除；官方博客本次返回 403。
+
+未当作新的窗口模型写入的缺口：OpenAI 产品新闻最新模型条目仍是 2026-12-11 的 GPT-6.3 Astra；2026-12-18 的 GPT-Live-1.2 是实时语音视频会话，不是新的通用 checkpoint。Anthropic 新闻室最新模型文仍是 2026-11-09 的 Claude Fable 5.2 与 Mythos 5.2；2026-12-17 的条目是 Claude Conjectures，不是新模型。xAI / SpaceXSI 新闻列表的模型仍停在 2026-09-21 的 Grok 4.7。DeepSeek 更新日志最新模型条目仍是 2026-12-14 的 V4.1-Flash-1214。Z.ai 发布说明最新模型仍是 2026-08-26 的 GLM-5.3-Flash，GLM-5.4 博文仍署 2026-11-23。MiniMax 模型发布说明仍只列 2026-12-03 的 M4。Kimi 博客最新模型仍是 2026-10-24 的 Kimi K3.1 Pro。Seed 团队站点最新条目是 2026-12-14 的 Seed3D 3.0，没有 Seed 2.2 的评测发布文。火山方舟公告仍把 doubao-seed-2-2-turbo-261215 标为新发布，页面更新时间写 2026.12.18 21:15:56，但仍然没有单独的首发日期句子，也没有评测表，因此没有写入。Amazon 机器学习博客 2026-12-18 的条目是 GLM 5.4 上架 Bedrock，不是新的 Amazon 模型。这些都不是否定未来发布，只是本次没有可写入窗口的首发页和评测。
+
 ## 2026-12-16 更新
 
 快照日期：2026-12-16。排名对照日是 2026-12-13。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**

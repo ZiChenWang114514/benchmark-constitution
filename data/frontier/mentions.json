@@ -7835,5 +7835,941 @@
     "location": "internal benchmark chart (v4.1_261214_rsi_bench_en.png); pass@1 65.3%; geomean speedup 3.57x versus 1017",
     "accessed": "2026-12-16",
     "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Index v5.1",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; score 55",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Index v5.1",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "swe-sweep",
+    "raw_name": "SWE-sweep",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; mini-SWE 9.1%; Antigravity CLI 18.9%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "swe-sweep",
+    "raw_name": "SWE-sweep",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; cheating adjusted; 60.0%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "agents-last-exam",
+    "raw_name": "Agents' Last Exam v1.1",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; ALE Claw; 74.3%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "agents-last-exam",
+    "raw_name": "Agents' Last Exam v1.1",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench v1.5",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; Pass^5; 52.0%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench v1.5",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "mka",
+    "raw_name": "MKA",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; Climb WSR; 53.8%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "mka",
+    "raw_name": "MKA",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "video-mme",
+    "raw_name": "Video-MME-v2",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; group score; 64.6%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "video-mme",
+    "raw_name": "Video-MME-v2",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "graphwalks",
+    "raw_name": "GraphWalks",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; 256k to 1M, BFS (F1); 86.8%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "graphwalks",
+    "raw_name": "GraphWalks",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench Science",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; native harness; 61.0%; methodology page names Terminal-Bench Science 0.1",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench Science",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+    "location": "model card results table; 64.7%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://deepmind.google/models/gemini/",
+    "location": "Gemini hub performance table for Gemini Helium",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench v1.5",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; Zapier AutomationBench v1.5; 52.0%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; xhigh score 55",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "swe-sweep",
+    "raw_name": "SWE-sweep",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; mini-SWE 9.1%; Antigravity CLI with parallel subagents 18.9%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "code-arena",
+    "raw_name": "Code Arena: WebDev",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; 1,755 vs Hydrogen 1,699",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; xhigh rank #4, 1,753 Elo",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; xhigh 64.7%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "agents-last-exam",
+    "raw_name": "Agents’ Last Exam",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; 74.3%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "graphwalks",
+    "raw_name": "GraphWalks",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; 256k–1M tokens; 86.8%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "agent-arena",
+    "raw_name": "Agent Arena Index",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; xhigh 1,284 vs Hydrogen 1,265",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "trustywebbench",
+    "raw_name": "TrustyWebBench v1.8",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; internal secure-code evaluation; 7.5% vs Hydrogen 1.5%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "gray-swan-biology-red-team",
+    "raw_name": "Gray Swan biological red-teaming evaluation",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; successful attacks cut by about 3x versus Hydrogen",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Indirect Prompt Injection Benchmark 2.0",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "location": "launch post; 15 attempts; attack success 1.3%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench Science 0.1",
+    "url": "https://deepmind.google/models/evals-methodology/gemini-helium",
+    "location": "methodology; native harness named as Terminal-Bench Science 0.1; hub table score 61.0%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.0.2",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; total 40.4",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 58.7",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 71.4",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 27",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 24.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 44.4",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 22.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "critpt",
+    "raw_name": "CritPt v2 Hard",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 53.5",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience v1.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; accuracy 36.7; non-hallucination 54.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Intelligence Index table; 32.7",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "coding-agent-index",
+    "raw_name": "Artificial Analysis Coding Agent Index v2.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Coding Agent Index table; total 43.1; Mistral Vibe harness",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "swe-atlas",
+    "raw_name": "SWE-Atlas-QnA-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Coding Agent Index table; 57.5",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-cyber-index",
+    "raw_name": "Artificial Analysis Cyber Index v1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Cyber Index table; preliminary; total 65.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "cwe-bench",
+    "raw_name": "CWE-Bench-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Cyber Index table; 67.5",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "deepsecbench",
+    "raw_name": "DeepsecBench-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Cyber Index table; F2 45.2",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "cybergym-e2e",
+    "raw_name": "CyberGym-E2E-AA",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card Cyber Index table; 82.4",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "strongreject",
+    "raw_name": "StrongREJECT",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card ethical considerations; cyber subset refusal 97.7% to 100%, shared with JailbreakBench and AgentHarm",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "jailbreakbench",
+    "raw_name": "JailbreakBench",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card ethical considerations; cyber subset refusal 97.7% to 100%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "agentharm",
+    "raw_name": "AgentHarm",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "location": "model card ethical considerations; cyber subset refusal 97.7% to 100%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.0.2",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post chart heading; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; FrontierCode-AA 2.0 chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench-AA",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "critpt",
+    "raw_name": "CritPt v2 (Hard Subset)",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; physics research benchmark; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "cvdp",
+    "raw_name": "CVDP",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; NVIDIA CVDP Limited Context (OSS split); point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "aa-cyber-index",
+    "raw_name": "Artificial Analysis Cyber Index",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "cyberseceval",
+    "raw_name": "CyberSecEval 4",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; refusal-rate chart; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "strongreject",
+    "raw_name": "StrongREJECT",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; cyber subset refusal-rate chart",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "jailbreakbench",
+    "raw_name": "JailbreakBench",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; cyber subset refusal-rate chart",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "mistral-monorepo-prs",
+    "raw_name": "Mistral Monorepo PRs",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; 200 held-out merged PRs; Flash Pass@1 77%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "mistral-internal-frontend",
+    "raw_name": "Internal Frontend Benchmark",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; 100 tasks across 12 languages; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "mistral-internal-spreadsheet",
+    "raw_name": "Internal Spreadsheet Benchmark",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "agentic-cad-qa",
+    "raw_name": "Agentic CAD-QA",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; internal CAD inspection evaluation; point values not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-flash",
+    "benchmark_id": "surge-agentic-coding",
+    "raw_name": "Surge AI Blind Win Rate",
+    "url": "https://mistral.ai/news/mistral-5/",
+    "location": "launch post; Surge AI agentic coding evaluation; Flash win rates 68% against Kimi K3.1 and 64% against DeepSeek-Flash-4.1-1214",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-nano",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.0.2",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "location": "Nano model card; total 35.7",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-nano",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "location": "Nano model card; 18.1",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-nano",
+    "benchmark_id": "critpt",
+    "raw_name": "CritPt v2 Hard",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "location": "Nano model card; 40.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "mistral-5-nano",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "location": "Nano model card; 24.6",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "sec-bench",
+    "raw_name": "SEC-bench Pro",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; pass@1 92.2%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench PLUS",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; 63.5% successful Chrome arbitrary code executions",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "cwe-bench",
+    "raw_name": "CWE-Bench v2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; state-of-the-art patching claim; point value not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "sre-bench",
+    "raw_name": "SRE-Bench",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; 99.2% success rate",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "webexploitbench",
+    "raw_name": "WebExploitBench v1.2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; named; point value not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "postexploitbench",
+    "raw_name": "PostExploitBench",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; named; point value not printed in the fetched text",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "gemini-titanium",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Indirect Prompt Injection Benchmark 2.0",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "location": "launch post; ASR@15 0.3%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1 Elo",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 1,547",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 26.8",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 65.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 18.1",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "agents-last-exam",
+    "raw_name": "Agents’ Last Exam (ALE v1.1)",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 39.7",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "deepswe",
+    "raw_name": "DeepSWE v1.1",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 74.1",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 26.2",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 34.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "osworld",
+    "raw_name": "OSWorld v2.1",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 32.1",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "screenspot-pro",
+    "raw_name": "ScreenSpot Pro",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 72.6 / 83.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "chartography",
+    "raw_name": "Chartography",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 29.8 / 78.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "video-mme",
+    "raw_name": "VideoMME v2",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 66.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "gaia",
+    "raw_name": "Omnilingual GAIA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 84.0 / 73.0",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "multiloko",
+    "raw_name": "Multiloko",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 74.9 / 46.4",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "hle",
+    "raw_name": "HLE Diamond-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 24.7",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience v1.1",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; -5.9",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "mlcr",
+    "raw_name": "MLCR-AA",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 23.3",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.0.2",
+    "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+    "location": "evaluation results table; xhigh; 34",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "deepsearchqa",
+    "raw_name": "DeepSearchQA",
+    "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology",
+    "location": "methodology page names this evaluation for Muse Glimmer 1.5; the fetched methodology text does not print a Glimmer score",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "mmmu-pro",
+    "raw_name": "MMMU-Pro",
+    "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology",
+    "location": "methodology page names this evaluation for Muse Glimmer 1.5; the fetched methodology text does not print a Glimmer score",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "agentdojo",
+    "raw_name": "Siren AgentDojo",
+    "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology",
+    "location": "methodology page names this evaluation for Muse Glimmer 1.5; the fetched methodology text does not print a Glimmer score",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "muse-glimmer-1-5",
+    "benchmark_id": "critpt",
+    "raw_name": "CritPt v2 Hard Subset",
+    "url": "https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology",
+    "location": "methodology page names this evaluation for Muse Glimmer 1.5; the fetched methodology text does not print a Glimmer score",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "perplexity-hydra-1-flash",
+    "benchmark_id": "wandr",
+    "raw_name": "WANDR",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "location": "model card; single-agent K=1 high effort mean reward 65.5%; K=4 high effort 80.6%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "perplexity-hydra-1-flash",
+    "benchmark_id": "legal-research-bench",
+    "raw_name": "Legal Research Bench v2",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "location": "model card; Vals AI; 55.77%",
+    "accessed": "2026-12-19",
+    "counted": true
+  },
+  {
+    "model": "perplexity-hydra-1-flash",
+    "benchmark_id": "finance-agent",
+    "raw_name": "Finance Agent v2.1",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+    "location": "model card; Vals AI; 63.52%",
+    "accessed": "2026-12-19",
+    "counted": true
   }
 ]

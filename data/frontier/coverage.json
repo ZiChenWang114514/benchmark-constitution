@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-19",
   "status": "provisional_lower_bound",
   "latest20_verified_globally": false,
   "models": 20,
-  "benchmark_families": 201,
-  "mentions": 797,
-  "counted_mentions": 793,
+  "benchmark_families": 199,
+  "mentions": 901,
+  "counted_mentions": 897,
   "excluded_mentions": 4,
   "source_failures": [
     {
@@ -140,6 +140,20 @@
       "request_error": null,
       "webfetch_readable": false,
       "note_zh": "此路径未取得可用正文；不以此页推断评测"
+    },
+    {
+      "url": "https://www.perplexity.ai/hub/blog/hydra-1-flash",
+      "http_status": 403,
+      "request_error": null,
+      "webfetch_readable": false,
+      "note_zh": "官方博客本次返回 403；Hydra 的日期和评测改用 API changelog 与 Hugging Face 模型卡。"
+    },
+    {
+      "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+      "http_status": 404,
+      "request_error": null,
+      "webfetch_readable": false,
+      "note_zh": "模型卡写安全报告即将发布；该 PDF 路径返回 404。"
     }
   ],
   "limitations_zh": [
@@ -150,7 +164,8 @@
     "registry原始论文/仓库/独立官网多数待补核，homepage为已读厂商报告信息页并显式标注。",
     "未部署每日定时任务；update_heat.py为可复跑的人工审核输入更新器。",
     "2026-12-11：窗口加入 GLM-5.4（2026-11-23）、Amazon Ergo-1.0（2026-12-01）和 MiniMax M4（2026-12-04）。Qwen4-35B-A3B 与 Muse Ember 1.1 已审核并排除在窗口外。GLM-5.4 旗舰没有公开评分表，计分提及为 0。",
-    "2026-12-16：窗口加入 DeepSeek-V4.1-Flash-1214（文档标注 2026-12-14），移出 GPT-6.1 Sol。帕累托图上的逐点分数没有印在正文里，不记成精确成绩。内部评测和 THU-ResearchMath 没有公开数据集。"
+    "2026-12-16：窗口加入 DeepSeek-V4.1-Flash-1214（文档标注 2026-12-14），移出 GPT-6.1 Sol。帕累托图上的逐点分数没有印在正文里，不记成精确成绩。内部评测和 THU-ResearchMath 没有公开数据集。",
+    "2026-12-19：窗口加入 Gemini Helium（2026-12-18）和 Mistral 5 Flash（2026-12-17），移出 Muse Wonder Full 和 Gemini 4 Argon。Mistral 5 Nano、Muse Glimmer 1.5、Gemini Titanium 和 Perplexity Hydra 1 Flash 已审核并排除在窗口外。Gemini Helium 安全报告 PDF 本次未读到。Mistral 发布页图表的逐点分数没有印在抓取正文里，只记具名提及。"
   ],
   "mentions_note_zh": "仓库里原先没有 mentions.json。2026-11-19 窗口内的计分提及是从已发布的 heat.json 版本标签恢复的，位置写的是快照而不是原始页码。2026-11-19 之后的新提及来自本次打开的官方页面。恢复行不代表当时的逐页坐标仍然保存在仓库中。"
 }

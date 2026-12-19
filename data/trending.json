@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-19",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-16",
+    "through": "2026-12-19",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-16 这一版把窗口收到当日，并补上 DeepSeek-V4.1-Flash-1214 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-19 这一版把窗口收到当日，并补上 Gemini Helium 与 Mistral 5 Flash 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -69,6 +69,18 @@
           "what": "DeepSeek-V4.1-Flash-1214 模型卡报告 Terminal-Bench Science 0.1 为 46.5，使用 Claude Code harness。",
           "date": "2026-12-14",
           "organization": "DeepSeek"
+        },
+        {
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "what": "Gemini Helium 模型卡报告 Terminal-Bench Science 为 61.0%，方法页写明是 Terminal-Bench Science 0.1。",
+          "date": "2026-12-18",
+          "organization": "Google DeepMind"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "what": "Mistral 5 Flash 模型卡报告 Terminal-Bench-Science 0.1 为 22.9。",
+          "date": "2026-12-17",
+          "organization": "Mistral AI"
         }
       ]
     },
@@ -151,6 +163,12 @@
           "what": "评审表列CritPt v2，结论Not enough info。",
           "date": "2026-10-30",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "what": "Mistral 5 Flash 模型卡报告 CritPt v2 Hard 为 53.5。",
+          "date": "2026-12-17",
+          "organization": "Mistral AI"
         }
       ]
     },

@@ -1,5 +1,61 @@
 [
   {
+    "id": "gemini-helium-release",
+    "observed_date": "2026-12-19",
+    "event_date": "2026-12-18",
+    "title": "谷歌发布 Gemini Helium：2026 年 12 月 18 日上线，接替 Gemini 4 Hydrogen。",
+    "body": "官方发布页署 2026 年 12 月 18 日，模型卡署 18 December 2026。开发者文档写模型 ID 为 gemini-helium，定价每百万 token 输入 1.50 美元、输出 7.50 美元，上下文 100 万 token。模型卡表报告 AA Index v5.1 为 55，Terminal-Bench 4.1 为 60.0%，Terminal-Bench Science 为 61.0%，HLE-Diamond 为 64.7%。方法页把科学项写成 Terminal-Bench Science 0.1。发布页还点名 AutomationBench v1.5 为 52.0%、Agents’ Last Exam 为 74.3%、GraphWalks 为 86.8%。安全报告在模型卡上仍写即将发布，本次没有读到。",
+    "sources": [
+      {
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://deepmind.google/models/evals-methodology/gemini-helium",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-18",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "mistral-5-flash-release",
+    "observed_date": "2026-12-19",
+    "event_date": "2026-12-17",
+    "title": "Mistral 发布 Mistral 5 Flash 预览：2026 年 12 月 17 日，模型卡报告 CritPt v2 Hard 为 53.5。",
+    "body": "官方新闻和法律中心都写 2026 年 12 月 17 日，状态是 Public Preview。Hugging Face 仓库创建时间是 2026-12-16T13:27:53Z，首发日按公告，不用仓库创建时间提前。模型卡写 422.1B 总参数、24.1B 激活。Intelligence Index v5.0.2 表报告总分 40.4，CritPt v2 Hard 为 53.5，Terminal-Bench-Science 0.1 为 22.9，HLE-Diamond 为 32.7。同日的 Mistral 5 Nano 是 95.2B 总参数、6.7B 激活的轻量型号，不进入前沿热度窗口。",
+    "sources": [
+      {
+        "url": "https://mistral.ai/news/mistral-5/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://legal.mistral.ai/ai-governance/models/mistral-5-flash/",
+        "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "accessed": "2026-12-19"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-17",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "deepseek-v4-1-flash-1214-release",
     "observed_date": "2026-12-16",
     "event_date": "2026-12-14",

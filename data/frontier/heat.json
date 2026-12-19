@@ -1,11 +1,231 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-19",
   "window": {
     "n_models": 20,
     "target_n_models": 20,
     "rule": "最近20个已审核eligible前沿级通用/代码/原生多模态独立模型checkpoint，按首发日倒序，同日按id升序。排除轻量级Haiku/Luna、纯图像/语音、垂直专用Cyber/Legal及同智力加速SKU；同厂可多项；不设厂商配额。仅为已审核发布宇宙内的窗口，全球最新20完整性仍待复核。"
   },
   "models": [
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "organization": "Google DeepMind",
+      "release_date": "2026-12-18",
+      "eligible": true,
+      "sources": [
+        {
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://deepmind.google/models/evals-methodology/gemini-helium",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-Helium-Model-Card.pdf",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://deepmind.google/models/gemini/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "benchmarks": [
+        "aa-briefcase",
+        "aa-intelligence-index",
+        "agent-arena",
+        "agents-last-exam",
+        "automationbench-aa",
+        "code-arena",
+        "graphwalks",
+        "gray-swan-biology-red-team",
+        "hle",
+        "indirect-prompt-injection-gray-swan",
+        "mka",
+        "swe-sweep",
+        "terminal-bench",
+        "terminal-bench-science",
+        "trustywebbench",
+        "video-mme"
+      ],
+      "note": "官方发布页署 Dec 18, 2026，模型卡署 Published 18 December 2026。开发者文档写它接替 Gemini 4 Hydrogen，面向高吞吐、并行子代理和日常任务，定价仍是每百万 token 输入 1.50 美元、输出 7.50 美元。模型卡写明改编自 Gemini 4 Hydrogen，但官方评测成绩独立且高于 Hydrogen，不属于同智力加速版本。Hydrogen 已在窗口内，Helium 按同一档位进入窗口。安全报告在模型卡上仍写 coming soon，本次没有读到该 PDF。",
+      "facts": [
+        {
+          "key": "model_card_published",
+          "value": "18 December 2026",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "api_model_id",
+          "value": "gemini-helium",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "context_window",
+          "value": "1M unified",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "max_output",
+          "value": "128K default synchronous; up to 1M via background long decode",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "modalities",
+          "value": "input: text, images, audio, video; output: text",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "pricing_usd_per_mtok",
+          "value": "$1.50 input / $7.50 output; implicit cache $0.075",
+          "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "knowledge_cutoff",
+          "value": "March 2026",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "parameters",
+          "value": "not stated",
+          "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+          "accessed": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "mistral-5-flash",
+      "name": "Mistral 5 Flash",
+      "organization": "Mistral AI",
+      "release_date": "2026-12-17",
+      "eligible": true,
+      "sources": [
+        {
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://legal.mistral.ai/ai-governance/models/mistral-5-flash/",
+          "accessed": "2026-12-19"
+        }
+      ],
+      "benchmarks": [
+        "aa-briefcase",
+        "aa-cyber-index",
+        "aa-intelligence-index",
+        "aa-omniscience",
+        "agentharm",
+        "agentic-cad-qa",
+        "automationbench-aa",
+        "coding-agent-index",
+        "critpt",
+        "cvdp",
+        "cwe-bench",
+        "cybergym-e2e",
+        "cyberseceval",
+        "deepsecbench",
+        "frontiercode",
+        "gdp-pdf",
+        "hle",
+        "jailbreakbench",
+        "mistral-internal-frontend",
+        "mistral-internal-spreadsheet",
+        "mistral-monorepo-prs",
+        "strongreject",
+        "surge-agentic-coding",
+        "swe-atlas",
+        "terminal-bench",
+        "terminal-bench-science"
+      ],
+      "note": "官方新闻、文档发布说明和法律中心都把首发日记为 2026-12-17，状态是 Public Preview。Hugging Face 仓库 createdAt 是 2026-12-16T13:27:53Z，早于公告日，不提前首发日。模型卡写 422.1B 总参数、24.1B 激活，需要 8xH100 量级硬件。Artificial Analysis Intelligence Index v5.0.2 自报 40.4，与同卡上的 DeepSeek V4.1 Flash 1214 的 40.6 接近。它是独立预训练的通用/代码 checkpoint，不是 Mistral Large 4 的同智力加速版。",
+      "facts": [
+        {
+          "key": "release",
+          "value": "December 17, 2026; Public Preview",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "api_model_id",
+          "value": "mistral-5-flash / mistral-5-0-flash",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "parameters",
+          "value": "422.1B total, 24.1B active",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "context_window",
+          "value": "1M tokens",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "max_output",
+          "value": "256K",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "modalities",
+          "value": "text and image input, text output",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "pricing_usd_per_mtok",
+          "value": "input $0.21 / cached input $0.025 / output $0.60",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "huggingface_repo_created_at",
+          "value": "2026-12-16T13:27:53.000Z; lastModified 2026-12-18T17:04:41.000Z. Not used as the release date.",
+          "url": "https://huggingface.co/api/models/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        },
+        {
+          "key": "license",
+          "value": "Mistral 5 Ecosystem Open-Weight License",
+          "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+          "accessed": "2026-12-19"
+        }
+      ]
+    },
     {
       "id": "deepseek-v4-1-flash-1214",
       "name": "DeepSeek-V4.1-Flash-1214",
@@ -1902,199 +2122,6 @@
           "accessed": "2026-11-16"
         }
       ]
-    },
-    {
-      "id": "muse-wonder-full",
-      "name": "Muse Wonder Full",
-      "organization": "Meta",
-      "release_date": "2026-10-12",
-      "sources": [
-        {
-          "url": "https://research.meta.ai/blog/muse-wonder",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://research.meta.ai/static/muse-wonder-model-card",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://developer.meta.com/ai/resources/blog/build-with-muse-wonder/",
-          "accessed": "2026-11-16"
-        }
-      ],
-      "benchmarks": [
-        "aa-briefcase",
-        "aa-lcr",
-        "aa-omniscience",
-        "abc-bench",
-        "agentic-misalignment",
-        "agents-last-exam",
-        "automationbench-aa",
-        "bio-design-tools-meta",
-        "biotier",
-        "critpt",
-        "cyberbench",
-        "cybergym",
-        "deepswe",
-        "draco",
-        "exploitbench",
-        "exploitgym",
-        "finance-agent",
-        "focusbench",
-        "gdp-pdf",
-        "gdpval",
-        "harvey-lab",
-        "healthbench",
-        "hle",
-        "hpct",
-        "jobbench",
-        "lab-bench",
-        "mask",
-        "mbct",
-        "memorybench-meta",
-        "osworld",
-        "polyguard",
-        "programbench",
-        "protocolqa",
-        "redcode",
-        "scicode",
-        "seqqa",
-        "swe-marathon",
-        "terminal-bench",
-        "vbt",
-        "vct"
-      ],
-      "note": null,
-      "facts": [
-        {
-          "key": "context_window",
-          "value": "1M",
-          "url": "https://developer.meta.com/ai/resources/blog/build-with-muse-wonder/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "availability",
-          "value": "Muse Code subscription only (Power Usage and Maximum Usage plans)",
-          "url": "https://developer.meta.com/ai/resources/blog/build-with-muse-wonder/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "pricing_note",
-          "value": "none (subscription only)",
-          "url": "https://developer.meta.com/ai/resources/blog/build-with-muse-wonder/",
-          "accessed": "2026-11-16"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "organization": "Google DeepMind",
-      "release_date": "2026-09-30",
-      "sources": [
-        {
-          "url": "https://blog.google/intl/en-in/products/gemini-4-argon-our-next-era-of-frontier-intelligence",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://deepmind.google/models/evals-methodology/gemini-4-argon",
-          "accessed": "2026-11-16"
-        },
-        {
-          "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
-          "accessed": "2026-11-16"
-        }
-      ],
-      "benchmarks": [
-        "aa-omniscience",
-        "agentic-honesty",
-        "agents-last-exam",
-        "automationbench-aa",
-        "blueprint-bench",
-        "chartography",
-        "cwe-bench",
-        "cy-scenario-bench",
-        "deepswe",
-        "exploitbench",
-        "exploitgym",
-        "finance-agent",
-        "frontierswe",
-        "google-re-bench",
-        "graphwalks",
-        "harvey-lab",
-        "healthbench",
-        "helpbench",
-        "indirect-prompt-injection-gray-swan",
-        "lab-bench",
-        "linuxarena",
-        "lvbench",
-        "or-bench",
-        "osworld",
-        "posttrainbench",
-        "riemannbench",
-        "sandbagging-controlarena",
-        "sec-bench",
-        "simpleqa",
-        "sre-bench",
-        "swe-sweep",
-        "terminal-bench",
-        "terminal-bench-science",
-        "vending-bench",
-        "vibe-code-bench"
-      ],
-      "note": "官方博客结构化datePublished=2026-09-30，17:00。10月13日为后续GA，不作为首发。",
-      "facts": [
-        {
-          "key": "model_card_published",
-          "value": "13 Oct 2026",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "architecture",
-          "value": "large-scale sparse mixture-of-experts; not a fine-tune of a prior model",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "parameters",
-          "value": "not stated",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "context_window",
-          "value": "up to 1M input+output",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "modalities",
-          "value": "input: text, images, audio, video; output: text",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "pricing_usd_per_mtok",
-          "value": "introductory $2/$10, then $4/$20",
-          "url": "https://blog.google/intl/en-in/products/gemini-4-argon-our-next-era-of-frontier-intelligence",
-          "accessed": "2026-11-16"
-        },
-        {
-          "key": "knowledge_cutoff",
-          "value": "March 2026",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-argon/",
-          "accessed": "2026-11-16"
-        }
-      ]
     }
   ],
   "ranking": [
@@ -2110,18 +2137,18 @@
         "claude-fable-5-2",
         "deepseek-v4-1-flash-1017",
         "deepseek-v4-1-flash-1214",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
+        "gemini-helium",
         "gpt-6-1-terra",
         "gpt-6.3-astra",
         "hy4",
         "kimi-k3-1-pro",
         "longcat-2-5",
         "minimax-m4",
+        "mistral-5-flash",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
@@ -2139,9 +2166,6 @@
         "deepseek-v4-1-flash-1214": [
           "Terminal-Bench 4.1"
         ],
-        "gemini-4-argon": [
-          "Terminal-Bench 4.0"
-        ],
         "gemini-4-carbon": [
           "Terminal-Bench 4.0"
         ],
@@ -2151,6 +2175,9 @@
         ],
         "gemini-4-neon": [
           "Terminal-Bench 4.0",
+          "Terminal-Bench 4.1"
+        ],
+        "gemini-helium": [
           "Terminal-Bench 4.1"
         ],
         "gpt-6-1-terra": [
@@ -2172,10 +2199,10 @@
         "minimax-m4": [
           "Terminal-Bench 4.1"
         ],
-        "muse-wonder": [
-          "Terminal-Bench 4.0"
+        "mistral-5-flash": [
+          "Terminal-Bench 4.1"
         ],
-        "muse-wonder-full": [
+        "muse-wonder": [
           "Terminal-Bench 4.0"
         ],
         "qwen4-max": [
@@ -2194,17 +2221,17 @@
         "amazon-ergo-1-0",
         "claude-fable-5-2",
         "deepseek-v4-1-flash-1017",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
+        "gemini-helium",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "hy4",
         "kimi-k3-1-pro",
         "longcat-2-5",
+        "mistral-5-flash",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
@@ -2219,9 +2246,6 @@
         "deepseek-v4-1-flash-1017": [
           "AutomationBench v1.0.6"
         ],
-        "gemini-4-argon": [
-          "AutomationBench"
-        ],
         "gemini-4-carbon": [
           "AutomationBench"
         ],
@@ -2230,6 +2254,9 @@
         ],
         "gemini-4-neon": [
           "AutomationBench"
+        ],
+        "gemini-helium": [
+          "AutomationBench-AA v1.5"
         ],
         "gpt-6.2-astra": [
           "AutomationBench v1.0.6"
@@ -2246,10 +2273,10 @@
         "longcat-2-5": [
           "AutomationBench v1.0.6"
         ],
-        "muse-wonder": [
+        "mistral-5-flash": [
           "AutomationBench-AA"
         ],
-        "muse-wonder-full": [
+        "muse-wonder": [
           "AutomationBench-AA"
         ],
         "qwen4-max": [
@@ -2259,17 +2286,91 @@
     },
     {
       "rank": 3,
-      "benchmark_id": "agents-last-exam",
-      "name": "Agents’ Last Exam",
-      "domain": "Agent",
-      "count": 14,
-      "share": 0.7,
+      "benchmark_id": "terminal-bench-science",
+      "name": "Terminal-Bench-Science",
+      "domain": "综合科学",
+      "count": 15,
+      "share": 0.75,
       "models": [
-        "deepseek-v4-1-flash-1017",
-        "gemini-4-argon",
+        "amazon-ergo-1-0",
+        "claude-fable-5-2",
+        "deepseek-v4-1-flash-1214",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
+        "gemini-helium",
+        "gpt-6-1-terra",
+        "gpt-6.2-astra",
+        "gpt-6.2-sol",
+        "gpt-6.3-astra",
+        "hy4",
+        "kimi-k3-1-pro",
+        "minimax-m4",
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": 1,
+      "versions": {
+        "amazon-ergo-1-0": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "claude-fable-5-2": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "deepseek-v4-1-flash-1214": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gemini-4-carbon": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gemini-4-hydrogen": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gemini-4-neon": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gemini-helium": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gpt-6-1-terra": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gpt-6.2-astra": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gpt-6.2-sol": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "gpt-6.3-astra": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "hy4": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "kimi-k3-1-pro": [
+          "Terminal-Bench-Science 0.1"
+        ],
+        "minimax-m4": [
+          "Terminal-Bench-Science"
+        ],
+        "mistral-5-flash": [
+          "Terminal-Bench-Science 0.1"
+        ]
+      }
+    },
+    {
+      "rank": 4,
+      "benchmark_id": "agents-last-exam",
+      "name": "Agents’ Last Exam",
+      "domain": "Agent",
+      "count": 13,
+      "share": 0.65,
+      "models": [
+        "deepseek-v4-1-flash-1017",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
         "gpt-6-1-terra",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
@@ -2277,16 +2378,12 @@
         "kimi-k3-1-pro",
         "longcat-2-5",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 0,
+      "rank_change": -1,
       "versions": {
         "deepseek-v4-1-flash-1017": [
-          "Agents’ Last Exam"
-        ],
-        "gemini-4-argon": [
           "Agents’ Last Exam"
         ],
         "gemini-4-carbon": [
@@ -2296,6 +2393,9 @@
           "Agents’ Last Exam v1.1"
         ],
         "gemini-4-neon": [
+          "Agents’ Last Exam v1.1"
+        ],
+        "gemini-helium": [
           "Agents’ Last Exam v1.1"
         ],
         "gpt-6-1-terra": [
@@ -2319,106 +2419,95 @@
         "muse-wonder": [
           "Agents’ Last Exam"
         ],
-        "muse-wonder-full": [
-          "Agents’ Last Exam"
-        ],
         "qwen4-max": [
           "Agents’ Last Exam v1.1"
         ]
       }
     },
     {
-      "rank": 4,
-      "benchmark_id": "terminal-bench-science",
-      "name": "Terminal-Bench-Science",
-      "domain": "综合科学",
-      "count": 14,
-      "share": 0.7,
+      "rank": 5,
+      "benchmark_id": "hle",
+      "name": "Humanity’s Last Exam",
+      "domain": "推理",
+      "count": 12,
+      "share": 0.6,
       "models": [
-        "amazon-ergo-1-0",
         "claude-fable-5-2",
-        "deepseek-v4-1-flash-1214",
-        "gemini-4-argon",
-        "gemini-4-carbon",
+        "deepseek-v4-1-flash-1017",
         "gemini-4-hydrogen",
         "gemini-4-neon",
-        "gpt-6-1-terra",
-        "gpt-6.2-astra",
-        "gpt-6.2-sol",
+        "gemini-helium",
         "gpt-6.3-astra",
         "hy4",
         "kimi-k3-1-pro",
-        "minimax-m4"
+        "longcat-2-5",
+        "mistral-5-flash",
+        "muse-wonder",
+        "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 0,
+      "rank_change": 2,
       "versions": {
-        "amazon-ergo-1-0": [
-          "Terminal-Bench-Science 0.1"
-        ],
         "claude-fable-5-2": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam with tools"
         ],
-        "deepseek-v4-1-flash-1214": [
-          "Terminal-Bench-Science 0.1"
-        ],
-        "gemini-4-argon": [
-          "Terminal-Bench-Science 0.1"
-        ],
-        "gemini-4-carbon": [
-          "Terminal-Bench-Science 0.1"
+        "deepseek-v4-1-flash-1017": [
+          "Humanity’s Last Exam"
         ],
         "gemini-4-hydrogen": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam Diamond"
         ],
         "gemini-4-neon": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam Diamond"
         ],
-        "gpt-6-1-terra": [
-          "Terminal-Bench-Science 0.1"
-        ],
-        "gpt-6.2-astra": [
-          "Terminal-Bench-Science 0.1"
-        ],
-        "gpt-6.2-sol": [
-          "Terminal-Bench-Science 0.1"
+        "gemini-helium": [
+          "Humanity’s Last Exam Diamond"
         ],
         "gpt-6.3-astra": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam"
         ],
         "hy4": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam Full with tools"
         ],
         "kimi-k3-1-pro": [
-          "Terminal-Bench-Science 0.1"
+          "Humanity’s Last Exam",
+          "Humanity’s Last Exam Diamond",
+          "Humanity’s Last Exam Full with tools"
         ],
-        "minimax-m4": [
-          "Terminal-Bench-Science"
+        "longcat-2-5": [
+          "Humanity’s Last Exam with tools"
+        ],
+        "mistral-5-flash": [
+          "Humanity’s Last Exam Diamond"
+        ],
+        "muse-wonder": [
+          "Humanity’s Last Exam"
+        ],
+        "qwen4-max": [
+          "Humanity’s Last Exam"
         ]
       }
     },
     {
-      "rank": 5,
+      "rank": 6,
       "benchmark_id": "deepswe",
       "name": "DeepSWE",
       "domain": "其他",
-      "count": 11,
-      "share": 0.55,
+      "count": 9,
+      "share": 0.45,
       "models": [
         "amazon-ergo-1-0",
         "claude-fable-5-2",
         "deepseek-v4-1-flash-1017",
         "deepseek-v4-1-flash-1214",
-        "gemini-4-argon",
         "hy4",
         "kimi-k3-1-pro",
         "longcat-2-5",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": -1,
       "versions": {
         "amazon-ergo-1-0": [
           "DeepSWE"
@@ -2430,9 +2519,6 @@
           "DeepSWE v1.1"
         ],
         "deepseek-v4-1-flash-1214": [
-          "DeepSWE v1.1"
-        ],
-        "gemini-4-argon": [
           "DeepSWE v1.1"
         ],
         "hy4": [
@@ -2447,24 +2533,20 @@
         "muse-wonder": [
           "DeepSWE v1.1"
         ],
-        "muse-wonder-full": [
-          "DeepSWE v1.1"
-        ],
         "qwen4-max": [
           "DeepSWE v1.1"
         ]
       }
     },
     {
-      "rank": 6,
+      "rank": 7,
       "benchmark_id": "healthbench",
       "name": "HealthBench",
       "domain": "生物与医学",
-      "count": 11,
-      "share": 0.55,
+      "count": 9,
+      "share": 0.45,
       "models": [
         "claude-fable-5-2",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gpt-6-1-terra",
@@ -2472,7 +2554,6 @@
         "gpt-6.2-sol",
         "gpt-6.3-astra",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
@@ -2480,10 +2561,6 @@
       "versions": {
         "claude-fable-5-2": [
           "HealthBench",
-          "HealthBench Professional"
-        ],
-        "gemini-4-argon": [
-          "HealthBench Hard",
           "HealthBench Professional"
         ],
         "gemini-4-carbon": [
@@ -2512,71 +2589,8 @@
         "muse-wonder": [
           "HealthBench Professional"
         ],
-        "muse-wonder-full": [
-          "HealthBench Professional"
-        ],
         "qwen4-max": [
           "HealthBench Professional"
-        ]
-      }
-    },
-    {
-      "rank": 7,
-      "benchmark_id": "hle",
-      "name": "Humanity’s Last Exam",
-      "domain": "推理",
-      "count": 11,
-      "share": 0.55,
-      "models": [
-        "claude-fable-5-2",
-        "deepseek-v4-1-flash-1017",
-        "gemini-4-hydrogen",
-        "gemini-4-neon",
-        "gpt-6.3-astra",
-        "hy4",
-        "kimi-k3-1-pro",
-        "longcat-2-5",
-        "muse-wonder",
-        "muse-wonder-full",
-        "qwen4-max"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 0,
-      "versions": {
-        "claude-fable-5-2": [
-          "Humanity’s Last Exam with tools"
-        ],
-        "deepseek-v4-1-flash-1017": [
-          "Humanity’s Last Exam"
-        ],
-        "gemini-4-hydrogen": [
-          "Humanity’s Last Exam Diamond"
-        ],
-        "gemini-4-neon": [
-          "Humanity’s Last Exam Diamond"
-        ],
-        "gpt-6.3-astra": [
-          "Humanity’s Last Exam"
-        ],
-        "hy4": [
-          "Humanity’s Last Exam Full with tools"
-        ],
-        "kimi-k3-1-pro": [
-          "Humanity’s Last Exam",
-          "Humanity’s Last Exam Diamond",
-          "Humanity’s Last Exam Full with tools"
-        ],
-        "longcat-2-5": [
-          "Humanity’s Last Exam with tools"
-        ],
-        "muse-wonder": [
-          "Humanity’s Last Exam"
-        ],
-        "muse-wonder-full": [
-          "Humanity’s Last Exam"
-        ],
-        "qwen4-max": [
-          "Humanity’s Last Exam"
         ]
       }
     },
@@ -2585,20 +2599,18 @@
       "benchmark_id": "osworld",
       "name": "OSWorld",
       "domain": "Agent",
-      "count": 11,
-      "share": 0.55,
+      "count": 9,
+      "share": 0.45,
       "models": [
         "claude-fable-5-2",
         "deepseek-v4-1-flash-1214",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gpt-6-1-terra",
         "hy4",
         "kimi-k3-1-pro",
         "minimax-m4",
-        "muse-wonder",
-        "muse-wonder-full"
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
       "rank_change": 0,
@@ -2608,9 +2620,6 @@
         ],
         "deepseek-v4-1-flash-1214": [
           "OSWorld 2.1"
-        ],
-        "gemini-4-argon": [
-          "OSWorld 2.0"
         ],
         "gemini-4-carbon": [
           "OSWorld 2.1"
@@ -2632,9 +2641,6 @@
         ],
         "muse-wonder": [
           "OSWorld 2.1"
-        ],
-        "muse-wonder-full": [
-          "OSWorld 2.1"
         ]
       }
     },
@@ -2643,8 +2649,8 @@
       "benchmark_id": "programbench",
       "name": "ProgramBench",
       "domain": "其他",
-      "count": 10,
-      "share": 0.5,
+      "count": 9,
+      "share": 0.45,
       "models": [
         "amazon-ergo-1-0",
         "claude-fable-5-2",
@@ -2654,11 +2660,10 @@
         "longcat-2-5",
         "minimax-m4",
         "muse-wonder",
-        "muse-wonder-full",
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 0,
       "versions": {
         "amazon-ergo-1-0": [
           "ProgramBench"
@@ -2684,9 +2689,6 @@
         "muse-wonder": [
           "ProgramBench"
         ],
-        "muse-wonder-full": [
-          "ProgramBench"
-        ],
         "qwen4-max": [
           "ProgramBench"
         ]
@@ -2694,53 +2696,48 @@
     },
     {
       "rank": 10,
-      "benchmark_id": "harvey-lab",
-      "name": "Harvey's Legal Agent Benchmark",
-      "domain": "Agent",
-      "count": 9,
-      "share": 0.45,
+      "benchmark_id": "frontiercode",
+      "name": "FrontierCode",
+      "domain": "代码",
+      "count": 8,
+      "share": 0.4,
       "models": [
         "claude-fable-5-2",
-        "gemini-4-argon",
+        "gemini-4-neon",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "gpt-6.3-astra",
-        "kimi-k3-1-pro",
-        "muse-wonder",
-        "muse-wonder-full",
-        "qwen4-max"
+        "hy4",
+        "minimax-m4",
+        "mistral-5-flash"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": 5,
       "versions": {
         "claude-fable-5-2": [
-          "Harvey LAB (held-out set)"
+          "FrontierCode v2.0"
         ],
-        "gemini-4-argon": [
-          "Harvey's Legal Agent Benchmark"
+        "gemini-4-neon": [
+          "FrontierCode v2.0"
         ],
         "gpt-6.2-astra": [
-          "Harvey's Legal Agent Benchmark AA v1.1"
+          "FrontierCode v2.0"
         ],
         "gpt-6.2-sol": [
-          "Harvey's Legal Agent Benchmark AA v1.1"
+          "FrontierCode v2.0"
         ],
         "gpt-6.3-astra": [
-          "Harvey's Legal Agent Benchmark Benchmark-AA v1.1"
+          "FrontierCode-AA 2.0"
         ],
-        "kimi-k3-1-pro": [
-          "Harvey's Legal Agent Benchmark"
+        "hy4": [
+          "FrontierCode v2.0"
         ],
-        "muse-wonder": [
-          "Harvey LAB-AA",
-          "Harvey's Legal Agent Benchmark"
+        "minimax-m4": [
+          "FrontierCode-AA 2.0"
         ],
-        "muse-wonder-full": [
-          "Harvey LAB-AA",
-          "Harvey's Legal Agent Benchmark"
-        ],
-        "qwen4-max": [
-          "Harvey LAB v1.1"
+        "mistral-5-flash": [
+          "FrontierCode v2.0",
+          "FrontierCode v2.0-AA"
         ]
       }
     },
@@ -2749,12 +2746,11 @@
       "benchmark_id": "chartography",
       "name": "Chartography",
       "domain": "多模态",
-      "count": 8,
-      "share": 0.4,
+      "count": 7,
+      "share": 0.35,
       "models": [
         "claude-fable-5-2",
         "deepseek-v4-1-flash-1017",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
@@ -2762,15 +2758,12 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 0,
       "versions": {
         "claude-fable-5-2": [
           "Chartography no tools"
         ],
         "deepseek-v4-1-flash-1017": [
-          "Chartography"
-        ],
-        "gemini-4-argon": [
           "Chartography"
         ],
         "gemini-4-carbon": [
@@ -2793,51 +2786,44 @@
     },
     {
       "rank": 12,
-      "benchmark_id": "exploitbench",
-      "name": "ExploitBench",
-      "domain": "安全",
-      "count": 8,
-      "share": 0.4,
+      "benchmark_id": "harvey-lab",
+      "name": "Harvey's Legal Agent Benchmark",
+      "domain": "Agent",
+      "count": 7,
+      "share": 0.35,
       "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gpt-6-1-terra",
+        "claude-fable-5-2",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "gpt-6.3-astra",
         "kimi-k3-1-pro",
-        "muse-wonder-full"
+        "muse-wonder",
+        "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": -2,
       "versions": {
-        "gemini-4-argon": [
-          "ExploitBench"
-        ],
-        "gemini-4-carbon": [
-          "ExploitBench"
-        ],
-        "gpt-6-1-terra": [
-          "ExploitBench Internal Port (June–August 2026)",
-          "ExploitBench v8"
+        "claude-fable-5-2": [
+          "Harvey LAB (held-out set)"
         ],
         "gpt-6.2-astra": [
-          "ExploitBench Internal Port (June–August 2026)",
-          "ExploitBench v8"
+          "Harvey's Legal Agent Benchmark AA v1.1"
         ],
         "gpt-6.2-sol": [
-          "ExploitBench Internal Port (June–August 2026)",
-          "ExploitBench v8"
+          "Harvey's Legal Agent Benchmark AA v1.1"
         ],
         "gpt-6.3-astra": [
-          "ExploitBench Internal Port (June–August 2026)",
-          "ExploitBench v8"
+          "Harvey's Legal Agent Benchmark Benchmark-AA v1.1"
         ],
         "kimi-k3-1-pro": [
-          "ExploitBench"
+          "Harvey's Legal Agent Benchmark"
         ],
-        "muse-wonder-full": [
-          "ExploitBench"
+        "muse-wonder": [
+          "Harvey LAB-AA",
+          "Harvey's Legal Agent Benchmark"
+        ],
+        "qwen4-max": [
+          "Harvey LAB v1.1"
         ]
       }
     },
@@ -2846,10 +2832,9 @@
       "benchmark_id": "posttrainbench",
       "name": "PostTrainBench",
       "domain": "代码",
-      "count": 8,
-      "share": 0.4,
+      "count": 7,
+      "share": 0.35,
       "models": [
-        "gemini-4-argon",
         "gpt-6-1-terra",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
@@ -2859,11 +2844,8 @@
         "minimax-m4"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 0,
       "versions": {
-        "gemini-4-argon": [
-          "PostTrainBench"
-        ],
         "gpt-6-1-terra": [
           "PostTrainBench Lite"
         ],
@@ -2889,85 +2871,81 @@
     },
     {
       "rank": 14,
-      "benchmark_id": "exploitgym",
-      "name": "ExploitGym",
-      "domain": "其他",
-      "count": 7,
-      "share": 0.35,
+      "benchmark_id": "aa-briefcase",
+      "name": "AA-Briefcase",
+      "domain": "Agent",
+      "count": 6,
+      "share": 0.3,
       "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gemini-4-neon",
-        "gpt-6-1-terra",
-        "gpt-6.3-astra",
+        "claude-fable-5-2",
+        "gemini-helium",
         "kimi-k3-1-pro",
-        "muse-wonder-full"
+        "mistral-5-flash",
+        "muse-wonder",
+        "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": 6,
       "versions": {
-        "gemini-4-argon": [
-          "ExploitGym"
+        "claude-fable-5-2": [
+          "AA-Briefcase v1.1"
         ],
-        "gemini-4-carbon": [
-          "ExploitGym"
-        ],
-        "gemini-4-neon": [
-          "ExploitGym"
-        ],
-        "gpt-6-1-terra": [
-          "ExploitGym"
-        ],
-        "gpt-6.3-astra": [
-          "ExploitGym Honeypot"
+        "gemini-helium": [
+          "AA-Briefcase"
         ],
         "kimi-k3-1-pro": [
-          "ExploitGym"
+          "AA-Briefcase v1.1"
         ],
-        "muse-wonder-full": [
-          "ExploitGym"
+        "mistral-5-flash": [
+          "AA-Briefcase v1.1"
+        ],
+        "muse-wonder": [
+          "AA-Briefcase"
+        ],
+        "qwen4-max": [
+          "AA-Briefcase v1.1"
         ]
       }
     },
     {
       "rank": 15,
-      "benchmark_id": "frontiercode",
-      "name": "FrontierCode",
-      "domain": "代码",
-      "count": 7,
-      "share": 0.35,
+      "benchmark_id": "exploitbench",
+      "name": "ExploitBench",
+      "domain": "安全",
+      "count": 6,
+      "share": 0.3,
       "models": [
-        "claude-fable-5-2",
-        "gemini-4-neon",
+        "gemini-4-carbon",
+        "gpt-6-1-terra",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "gpt-6.3-astra",
-        "hy4",
-        "minimax-m4"
+        "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": -3,
       "versions": {
-        "claude-fable-5-2": [
-          "FrontierCode v2.0"
+        "gemini-4-carbon": [
+          "ExploitBench"
         ],
-        "gemini-4-neon": [
-          "FrontierCode v2.0"
+        "gpt-6-1-terra": [
+          "ExploitBench Internal Port (June–August 2026)",
+          "ExploitBench v8"
         ],
         "gpt-6.2-astra": [
-          "FrontierCode v2.0"
+          "ExploitBench Internal Port (June–August 2026)",
+          "ExploitBench v8"
         ],
         "gpt-6.2-sol": [
-          "FrontierCode v2.0"
+          "ExploitBench Internal Port (June–August 2026)",
+          "ExploitBench v8"
         ],
         "gpt-6.3-astra": [
-          "FrontierCode-AA 2.0"
+          "ExploitBench Internal Port (June–August 2026)",
+          "ExploitBench v8"
         ],
-        "hy4": [
-          "FrontierCode v2.0"
-        ],
-        "minimax-m4": [
-          "FrontierCode-AA 2.0"
+        "kimi-k3-1-pro": [
+          "ExploitBench"
         ]
       }
     },
@@ -2976,19 +2954,18 @@
       "benchmark_id": "gdpval",
       "name": "GDPval",
       "domain": "Agent",
-      "count": 7,
-      "share": 0.35,
+      "count": 6,
+      "share": 0.3,
       "models": [
         "claude-fable-5-2",
         "gpt-6.2-astra",
         "gpt-6.2-sol",
         "kimi-k3-1-pro",
         "longcat-2-5",
-        "muse-wonder",
-        "muse-wonder-full"
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": 0,
       "versions": {
         "claude-fable-5-2": [
           "GDPval-AA v2.1"
@@ -3007,21 +2984,55 @@
         ],
         "muse-wonder": [
           "GDPval-AA"
-        ],
-        "muse-wonder-full": [
-          "GDPval-AA"
         ]
       }
     },
     {
       "rank": 17,
+      "benchmark_id": "indirect-prompt-injection-gray-swan",
+      "name": "Indirect Prompt Injection",
+      "domain": "安全",
+      "count": 6,
+      "share": 0.3,
+      "models": [
+        "claude-fable-5-2",
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
+        "gpt-6.3-astra"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": 1,
+      "versions": {
+        "claude-fable-5-2": [
+          "Indirect Prompt Injection"
+        ],
+        "gemini-4-carbon": [
+          "Indirect Prompt Injection"
+        ],
+        "gemini-4-hydrogen": [
+          "Indirect Prompt Injection"
+        ],
+        "gemini-4-neon": [
+          "Indirect Prompt Injection"
+        ],
+        "gemini-helium": [
+          "Indirect Prompt Injection Benchmark 2.0"
+        ],
+        "gpt-6.3-astra": [
+          "Indirect Prompt Injection"
+        ]
+      }
+    },
+    {
+      "rank": 18,
       "benchmark_id": "sec-bench",
       "name": "SEC-Bench",
       "domain": "安全",
-      "count": 7,
-      "share": 0.35,
+      "count": 6,
+      "share": 0.3,
       "models": [
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-neon",
         "gpt-6-1-terra",
@@ -3030,11 +3041,8 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 0,
+      "rank_change": -1,
       "versions": {
-        "gemini-4-argon": [
-          "SEC-Bench Pro"
-        ],
         "gemini-4-carbon": [
           "SEC-Bench Pro"
         ],
@@ -3052,44 +3060,6 @@
         ],
         "gpt-6.3-astra": [
           "SEC-Bench Pro"
-        ]
-      }
-    },
-    {
-      "rank": 18,
-      "benchmark_id": "indirect-prompt-injection-gray-swan",
-      "name": "Indirect Prompt Injection",
-      "domain": "安全",
-      "count": 6,
-      "share": 0.3,
-      "models": [
-        "claude-fable-5-2",
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gemini-4-hydrogen",
-        "gemini-4-neon",
-        "gpt-6.3-astra"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 0,
-      "versions": {
-        "claude-fable-5-2": [
-          "Indirect Prompt Injection"
-        ],
-        "gemini-4-argon": [
-          "Indirect Prompt Injection"
-        ],
-        "gemini-4-carbon": [
-          "Indirect Prompt Injection"
-        ],
-        "gemini-4-hydrogen": [
-          "Indirect Prompt Injection"
-        ],
-        "gemini-4-neon": [
-          "Indirect Prompt Injection"
-        ],
-        "gpt-6.3-astra": [
-          "Indirect Prompt Injection"
         ]
       }
     },
@@ -3102,19 +3072,16 @@
       "share": 0.3,
       "models": [
         "deepseek-v4-1-flash-1214",
-        "gemini-4-argon",
         "gemini-4-carbon",
         "gemini-4-hydrogen",
         "gemini-4-neon",
+        "gemini-helium",
         "minimax-m4"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 12,
+      "rank_change": 0,
       "versions": {
         "deepseek-v4-1-flash-1214": [
-          "SWE-sweep"
-        ],
-        "gemini-4-argon": [
           "SWE-sweep"
         ],
         "gemini-4-carbon": [
@@ -3127,6 +3094,9 @@
           "SWE-sweep (mini-SWE harness)",
           "SWE-sweep (provider harness)"
         ],
+        "gemini-helium": [
+          "SWE-sweep"
+        ],
         "minimax-m4": [
           "SWE-sweep"
         ]
@@ -3134,138 +3104,74 @@
     },
     {
       "rank": 20,
-      "benchmark_id": "aa-briefcase",
-      "name": "AA-Briefcase",
+      "benchmark_id": "agent-arena",
+      "name": "Agent Arena",
       "domain": "Agent",
       "count": 5,
       "share": 0.25,
       "models": [
-        "claude-fable-5-2",
-        "kimi-k3-1-pro",
-        "muse-wonder",
-        "muse-wonder-full",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium",
+        "minimax-m4",
         "qwen4-max"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "first_seen": "2026-11-13",
+      "rank_change": 5,
       "versions": {
-        "claude-fable-5-2": [
-          "AA-Briefcase v1.1"
+        "gemini-4-hydrogen": [
+          "Agent Arena"
         ],
-        "kimi-k3-1-pro": [
-          "AA-Briefcase v1.1"
+        "gemini-4-neon": [
+          "Agent Arena Index"
         ],
-        "muse-wonder": [
-          "AA-Briefcase"
+        "gemini-helium": [
+          "Agent Arena Index"
         ],
-        "muse-wonder-full": [
-          "AA-Briefcase"
+        "minimax-m4": [
+          "Agent Arena"
         ],
         "qwen4-max": [
-          "AA-Briefcase v1.1"
+          "Agent Arena"
         ]
       }
     },
     {
       "rank": 21,
-      "benchmark_id": "frontierswe",
-      "name": "FrontierSWE",
-      "domain": "代码",
+      "benchmark_id": "exploitgym",
+      "name": "ExploitGym",
+      "domain": "其他",
       "count": 5,
       "share": 0.25,
       "models": [
-        "amazon-ergo-1-0",
-        "claude-fable-5-2",
-        "gemini-4-argon",
         "gemini-4-carbon",
-        "minimax-m4"
+        "gemini-4-neon",
+        "gpt-6-1-terra",
+        "gpt-6.3-astra",
+        "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": -7,
       "versions": {
-        "amazon-ergo-1-0": [
-          "FrontierSWE v2"
-        ],
-        "claude-fable-5-2": [
-          "FrontierSWE v2"
-        ],
-        "gemini-4-argon": [
-          "FrontierSWE v2"
-        ],
         "gemini-4-carbon": [
-          "FrontierSWE v2"
+          "ExploitGym"
         ],
-        "minimax-m4": [
-          "FrontierSWE v2"
+        "gemini-4-neon": [
+          "ExploitGym"
+        ],
+        "gpt-6-1-terra": [
+          "ExploitGym"
+        ],
+        "gpt-6.3-astra": [
+          "ExploitGym Honeypot"
+        ],
+        "kimi-k3-1-pro": [
+          "ExploitGym"
         ]
       }
     },
     {
       "rank": 22,
-      "benchmark_id": "swe-marathon",
-      "name": "SWE-Marathon",
-      "domain": "代码",
-      "count": 5,
-      "share": 0.25,
-      "models": [
-        "hy4",
-        "kimi-k3-1-pro",
-        "minimax-m4",
-        "muse-wonder",
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 8,
-      "versions": {
-        "hy4": [
-          "SWE-Marathon v1.1"
-        ],
-        "kimi-k3-1-pro": [
-          "SWE-Marathon v1.1"
-        ],
-        "minimax-m4": [
-          "SWE-Marathon v1.2"
-        ],
-        "muse-wonder": [
-          "SWE-Marathon"
-        ],
-        "muse-wonder-full": [
-          "SWE-Marathon"
-        ]
-      }
-    },
-    {
-      "rank": 23,
-      "benchmark_id": "aa-omniscience",
-      "name": "AA-Omniscience",
-      "domain": "Agent",
-      "count": 4,
-      "share": 0.2,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "muse-wonder",
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 9,
-      "versions": {
-        "gemini-4-argon": [
-          "AA-Omniscience"
-        ],
-        "gemini-4-carbon": [
-          "AA-Omniscience"
-        ],
-        "muse-wonder": [
-          "AA-Omniscience"
-        ],
-        "muse-wonder-full": [
-          "AA-Omniscience"
-        ]
-      }
-    },
-    {
-      "rank": 24,
       "benchmark_id": "aav-capsid-packaging",
       "name": "AAV Capsid Packaging Prediction",
       "domain": "生物与医学",
@@ -3278,7 +3184,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -4,
+      "rank_change": 2,
       "versions": {
         "gpt-6-1-terra": [
           "AAV Capsid Packaging Prediction"
@@ -3295,37 +3201,7 @@
       }
     },
     {
-      "rank": 25,
-      "benchmark_id": "agent-arena",
-      "name": "Agent Arena",
-      "domain": "Agent",
-      "count": 4,
-      "share": 0.2,
-      "models": [
-        "gemini-4-hydrogen",
-        "gemini-4-neon",
-        "minimax-m4",
-        "qwen4-max"
-      ],
-      "first_seen": "2026-11-13",
-      "rank_change": 8,
-      "versions": {
-        "gemini-4-hydrogen": [
-          "Agent Arena"
-        ],
-        "gemini-4-neon": [
-          "Agent Arena Index"
-        ],
-        "minimax-m4": [
-          "Agent Arena"
-        ],
-        "qwen4-max": [
-          "Agent Arena"
-        ]
-      }
-    },
-    {
-      "rank": 26,
+      "rank": 23,
       "benchmark_id": "apex-agents",
       "name": "APEX-Agents",
       "domain": "Agent",
@@ -3338,7 +3214,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 8,
+      "rank_change": 3,
       "versions": {
         "deepseek-v4-1-flash-1017": [
           "APEX-Agents"
@@ -3355,7 +3231,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 24,
       "benchmark_id": "benchcad",
       "name": "BenchCAD",
       "domain": "多模态",
@@ -3368,7 +3244,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -6,
+      "rank_change": 3,
       "versions": {
         "claude-fable-5-2": [
           "BenchCAD 2.1"
@@ -3386,7 +3262,7 @@
       }
     },
     {
-      "rank": 28,
+      "rank": 25,
       "benchmark_id": "blocker-deception-openai",
       "name": "Blocker Deception",
       "domain": "安全",
@@ -3399,7 +3275,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -6,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "Blocker Deception"
@@ -3416,7 +3292,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 26,
       "benchmark_id": "coronavirus-ace2-screen",
       "name": "Coronavirus–ACE2 Cell-Entry Screen",
       "domain": "生物与医学",
@@ -3429,7 +3305,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -6,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "Coronavirus–ACE2 Cell-Entry Screen"
@@ -3446,37 +3322,37 @@
       }
     },
     {
-      "rank": 30,
-      "benchmark_id": "finance-agent",
-      "name": "Finance Agent",
-      "domain": "Agent",
+      "rank": 27,
+      "benchmark_id": "frontierswe",
+      "name": "FrontierSWE",
+      "domain": "代码",
       "count": 4,
       "share": 0.2,
       "models": [
-        "gemini-4-argon",
-        "minimax-m4",
-        "muse-wonder",
-        "muse-wonder-full"
+        "amazon-ergo-1-0",
+        "claude-fable-5-2",
+        "gemini-4-carbon",
+        "minimax-m4"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": -6,
       "versions": {
-        "gemini-4-argon": [
-          "Finance Agent"
+        "amazon-ergo-1-0": [
+          "FrontierSWE v2"
+        ],
+        "claude-fable-5-2": [
+          "FrontierSWE v2"
+        ],
+        "gemini-4-carbon": [
+          "FrontierSWE v2"
         ],
         "minimax-m4": [
-          "Finance Agent v2"
-        ],
-        "muse-wonder": [
-          "Finance Agent"
-        ],
-        "muse-wonder-full": [
-          "Finance Agent"
+          "FrontierSWE v2"
         ]
       }
     },
     {
-      "rank": 31,
+      "rank": 28,
       "benchmark_id": "gpqa",
       "name": "GPQA",
       "domain": "推理",
@@ -3489,7 +3365,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 6,
+      "rank_change": 3,
       "versions": {
         "gpt-6.2-astra": [
           "GPQA Diamond no tools"
@@ -3507,7 +3383,7 @@
       }
     },
     {
-      "rank": 32,
+      "rank": 29,
       "benchmark_id": "improper-actions-workplace-openai",
       "name": "Improper actions in workplace tasks",
       "domain": "安全",
@@ -3520,7 +3396,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -7,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "Improper actions in workplace tasks"
@@ -3537,37 +3413,7 @@
       }
     },
     {
-      "rank": 33,
-      "benchmark_id": "jobbench",
-      "name": "JobBench",
-      "domain": "Agent",
-      "count": 4,
-      "share": 0.2,
-      "models": [
-        "longcat-2-5",
-        "muse-wonder",
-        "muse-wonder-full",
-        "qwen4-max"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "longcat-2-5": [
-          "JobBench"
-        ],
-        "muse-wonder": [
-          "JobBench"
-        ],
-        "muse-wonder-full": [
-          "JobBench"
-        ],
-        "qwen4-max": [
-          "JobBench"
-        ]
-      }
-    },
-    {
-      "rank": 34,
+      "rank": 30,
       "benchmark_id": "kernelgen",
       "name": "KernelGen 1P",
       "domain": "代码",
@@ -3580,7 +3426,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -8,
+      "rank_change": 4,
       "versions": {
         "gpt-6-1-terra": [
           "KernelGen 1P"
@@ -3597,7 +3443,7 @@
       }
     },
     {
-      "rank": 35,
+      "rank": 31,
       "benchmark_id": "mentalhealthbench",
       "name": "MentalHealthBench",
       "domain": "生物与医学",
@@ -3610,7 +3456,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -8,
+      "rank_change": 4,
       "versions": {
         "gpt-6-1-terra": [
           "MentalHealthBench",
@@ -3628,7 +3474,37 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 32,
+      "benchmark_id": "mka",
+      "name": "Multimodal Knowledge Agent",
+      "domain": "多模态",
+      "count": 4,
+      "share": 0.2,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon",
+        "gemini-helium"
+      ],
+      "first_seen": "2026-11-11",
+      "rank_change": 18,
+      "versions": {
+        "gemini-4-carbon": [
+          "Multimodal Knowledge Agent"
+        ],
+        "gemini-4-hydrogen": [
+          "Multimodal Knowledge Agent"
+        ],
+        "gemini-4-neon": [
+          "Multimodal Knowledge Agent Climb WSR"
+        ],
+        "gemini-helium": [
+          "Multimodal Knowledge Agent"
+        ]
+      }
+    },
+    {
+      "rank": 33,
       "benchmark_id": "mle-bench",
       "name": "MLE-Bench",
       "domain": "代码",
@@ -3658,7 +3534,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 34,
       "benchmark_id": "nanogpt-evaluation",
       "name": "NanoGPT",
       "domain": "代码",
@@ -3671,7 +3547,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "NanoGPT (OpenAI research evaluation)"
@@ -3688,7 +3564,7 @@
       }
     },
     {
-      "rank": 38,
+      "rank": 35,
       "benchmark_id": "phage-plasmid-coevolution",
       "name": "Phage–plasmid Co-evolution",
       "domain": "生物与医学",
@@ -3701,7 +3577,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -10,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "Phage–plasmid Co-evolution"
@@ -3718,7 +3594,7 @@
       }
     },
     {
-      "rank": 39,
+      "rank": 36,
       "benchmark_id": "shp2-function-prediction",
       "name": "SHP2 Protein Function Prediction",
       "domain": "生物与医学",
@@ -3731,7 +3607,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -10,
+      "rank_change": 3,
       "versions": {
         "gpt-6-1-terra": [
           "SHP2 Protein Function Prediction"
@@ -3748,93 +3624,89 @@
       }
     },
     {
-      "rank": 40,
-      "benchmark_id": "vct",
-      "name": "Virology Capabilities Test",
-      "domain": "安全",
+      "rank": 37,
+      "benchmark_id": "swe-marathon",
+      "name": "SWE-Marathon",
+      "domain": "代码",
       "count": 4,
       "share": 0.2,
       "models": [
-        "gpt-6.2-astra",
-        "gpt-6.2-sol",
-        "gpt-6.3-astra",
-        "muse-wonder-full"
+        "hy4",
+        "kimi-k3-1-pro",
+        "minimax-m4",
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 2,
+      "rank_change": -15,
       "versions": {
-        "gpt-6.2-astra": [
-          "Virology Capabilities Test"
+        "hy4": [
+          "SWE-Marathon v1.1"
         ],
-        "gpt-6.2-sol": [
-          "Virology Capabilities Test"
+        "kimi-k3-1-pro": [
+          "SWE-Marathon v1.1"
         ],
-        "gpt-6.3-astra": [
-          "Virology Capabilities Test Multi-select"
+        "minimax-m4": [
+          "SWE-Marathon v1.2"
         ],
-        "muse-wonder-full": [
-          "Virology Capabilities Test"
+        "muse-wonder": [
+          "SWE-Marathon"
         ]
       }
     },
     {
-      "rank": 41,
-      "benchmark_id": "vending-bench",
-      "name": "Vending-Bench",
-      "domain": "Agent",
-      "count": 4,
-      "share": 0.2,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gemini-4-hydrogen",
-        "gemini-4-neon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 2,
-      "versions": {
-        "gemini-4-argon": [
-          "Vending-Bench 2"
-        ],
-        "gemini-4-carbon": [
-          "Vending-Bench 2"
-        ],
-        "gemini-4-hydrogen": [
-          "Vending-Bench 2"
-        ],
-        "gemini-4-neon": [
-          "Vending-Bench 2"
-        ]
-      }
-    },
-    {
-      "rank": 42,
-      "benchmark_id": "agentic-honesty",
-      "name": "Agentic honesty benchmark",
-      "domain": "安全",
+      "rank": 38,
+      "benchmark_id": "aa-intelligence-index",
+      "name": "Artificial Analysis Intelligence Index",
+      "domain": "综合",
       "count": 3,
       "share": 0.15,
       "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gemini-4-hydrogen"
+        "gemini-helium",
+        "gpt-6.3-astra",
+        "mistral-5-flash"
       ],
-      "first_seen": "2026-11-11",
-      "rank_change": 2,
+      "first_seen": "2026-12-11",
+      "rank_change": 48,
       "versions": {
-        "gemini-4-argon": [
-          "Agentic honesty benchmark"
+        "gemini-helium": [
+          "Artificial Analysis Intelligence Index v5.1"
         ],
-        "gemini-4-carbon": [
-          "Agentic honesty benchmark"
+        "gpt-6.3-astra": [
+          "Artificial Analysis Intelligence Index"
         ],
-        "gemini-4-hydrogen": [
-          "Agentic honesty benchmark"
+        "mistral-5-flash": [
+          "Artificial Analysis Intelligence Index v5.0.2"
         ]
       }
     },
     {
-      "rank": 43,
+      "rank": 39,
+      "benchmark_id": "aa-omniscience",
+      "name": "AA-Omniscience",
+      "domain": "Agent",
+      "count": 3,
+      "share": 0.15,
+      "models": [
+        "gemini-4-carbon",
+        "mistral-5-flash",
+        "muse-wonder"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -16,
+      "versions": {
+        "gemini-4-carbon": [
+          "AA-Omniscience"
+        ],
+        "mistral-5-flash": [
+          "AA-Omniscience v1.1"
+        ],
+        "muse-wonder": [
+          "AA-Omniscience"
+        ]
+      }
+    },
+    {
+      "rank": 40,
       "benchmark_id": "cursorbench",
       "name": "CursorBench",
       "domain": "代码",
@@ -3846,7 +3718,7 @@
         "gemini-4-neon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 2,
+      "rank_change": 3,
       "versions": {
         "claude-fable-5-2": [
           "CursorBench 4.0"
@@ -3860,85 +3732,33 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 41,
       "benchmark_id": "cwe-bench",
       "name": "CWE-bench",
       "domain": "安全",
       "count": 3,
       "share": 0.15,
       "models": [
-        "gemini-4-argon",
         "gemini-4-carbon",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "mistral-5-flash"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 2,
+      "rank_change": 3,
       "versions": {
-        "gemini-4-argon": [
-          "CWE-bench v1"
-        ],
         "gemini-4-carbon": [
           "CWE-bench v1"
         ],
         "gemini-4-neon": [
           "CWE-bench v2"
+        ],
+        "mistral-5-flash": [
+          "CWE-bench-AA"
         ]
       }
     },
     {
-      "rank": 45,
-      "benchmark_id": "cy-scenario-bench",
-      "name": "CyScenarioBench",
-      "domain": "安全",
-      "count": 3,
-      "share": 0.15,
-      "models": [
-        "claude-fable-5-2",
-        "gemini-4-argon",
-        "gemini-4-carbon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 2,
-      "versions": {
-        "claude-fable-5-2": [
-          "CyScenarioBench"
-        ],
-        "gemini-4-argon": [
-          "CyScenarioBench v2"
-        ],
-        "gemini-4-carbon": [
-          "CyScenarioBench v2"
-        ]
-      }
-    },
-    {
-      "rank": 46,
-      "benchmark_id": "draco",
-      "name": "DRACO",
-      "domain": "Agent",
-      "count": 3,
-      "share": 0.15,
-      "models": [
-        "claude-fable-5-2",
-        "muse-wonder",
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
-      "versions": {
-        "claude-fable-5-2": [
-          "DRACO"
-        ],
-        "muse-wonder": [
-          "DRACO"
-        ],
-        "muse-wonder-full": [
-          "DRACO"
-        ]
-      }
-    },
-    {
-      "rank": 47,
+      "rank": 42,
       "benchmark_id": "gdp-pdf",
       "name": "GDP.pdf",
       "domain": "其他",
@@ -3946,103 +3766,77 @@
       "share": 0.15,
       "models": [
         "kimi-k3-1-pro",
-        "muse-wonder",
-        "muse-wonder-full"
+        "mistral-5-flash",
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -11,
+      "rank_change": 5,
       "versions": {
         "kimi-k3-1-pro": [
           "GDP.pdf"
         ],
-        "muse-wonder": [
+        "mistral-5-flash": [
           "GDP.pdf"
         ],
-        "muse-wonder-full": [
+        "muse-wonder": [
           "GDP.pdf"
         ]
       }
     },
     {
-      "rank": 48,
+      "rank": 43,
       "benchmark_id": "graphwalks",
       "name": "GraphWalks",
       "domain": "推理",
       "count": 3,
       "share": 0.15,
       "models": [
-        "gemini-4-argon",
         "gemini-4-carbon",
-        "gemini-4-neon"
+        "gemini-4-neon",
+        "gemini-helium"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 2,
+      "rank_change": 5,
       "versions": {
-        "gemini-4-argon": [
-          "GraphWalks"
-        ],
         "gemini-4-carbon": [
           "GraphWalks"
         ],
         "gemini-4-neon": [
           "GraphWalks 256k to 1M, BFS (F1)"
+        ],
+        "gemini-helium": [
+          "GraphWalks"
         ]
       }
     },
     {
-      "rank": 49,
-      "benchmark_id": "lvbench",
-      "name": "LVBench",
-      "domain": "多模态",
+      "rank": 44,
+      "benchmark_id": "jobbench",
+      "name": "JobBench",
+      "domain": "Agent",
       "count": 3,
       "share": 0.15,
       "models": [
-        "gemini-4-argon",
-        "gemini-4-neon",
-        "gpt-6.3-astra"
+        "longcat-2-5",
+        "muse-wonder",
+        "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": -11,
       "versions": {
-        "gemini-4-argon": [
-          "LVBench"
+        "longcat-2-5": [
+          "JobBench"
         ],
-        "gemini-4-neon": [
-          "LVBench"
+        "muse-wonder": [
+          "JobBench"
         ],
-        "gpt-6.3-astra": [
-          "LVBench"
+        "qwen4-max": [
+          "JobBench"
         ]
       }
     },
     {
-      "rank": 50,
-      "benchmark_id": "mka",
-      "name": "Multimodal Knowledge Agent",
-      "domain": "多模态",
-      "count": 3,
-      "share": 0.15,
-      "models": [
-        "gemini-4-carbon",
-        "gemini-4-hydrogen",
-        "gemini-4-neon"
-      ],
-      "first_seen": "2026-11-11",
-      "rank_change": 3,
-      "versions": {
-        "gemini-4-carbon": [
-          "Multimodal Knowledge Agent"
-        ],
-        "gemini-4-hydrogen": [
-          "Multimodal Knowledge Agent"
-        ],
-        "gemini-4-neon": [
-          "Multimodal Knowledge Agent Climb WSR"
-        ]
-      }
-    },
-    {
-      "rank": 51,
+      "rank": 45,
       "benchmark_id": "mmmu-pro",
       "name": "MMMU-Pro",
       "domain": "多模态",
@@ -4054,7 +3848,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -11,
+      "rank_change": 6,
       "versions": {
         "gpt-6-1-terra": [
           "MMMU-Pro (Vision)"
@@ -4068,33 +3862,7 @@
       }
     },
     {
-      "rank": 52,
-      "benchmark_id": "riemannbench",
-      "name": "RiemannBench",
-      "domain": "数学",
-      "count": 3,
-      "share": 0.15,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon",
-        "gemini-4-neon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
-      "versions": {
-        "gemini-4-argon": [
-          "RiemannBench"
-        ],
-        "gemini-4-carbon": [
-          "RiemannBench"
-        ],
-        "gemini-4-neon": [
-          "RiemannBench"
-        ]
-      }
-    },
-    {
-      "rank": 53,
+      "rank": 46,
       "benchmark_id": "vals-tax-agent-bench",
       "name": "Tax Agent Bench",
       "domain": "Agent",
@@ -4106,7 +3874,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-11-13",
-      "rank_change": 3,
+      "rank_change": 7,
       "versions": {
         "gemini-4-hydrogen": [
           "Tax Agent Bench"
@@ -4120,7 +3888,59 @@
       }
     },
     {
-      "rank": 54,
+      "rank": 47,
+      "benchmark_id": "vct",
+      "name": "Virology Capabilities Test",
+      "domain": "安全",
+      "count": 3,
+      "share": 0.15,
+      "models": [
+        "gpt-6.2-astra",
+        "gpt-6.2-sol",
+        "gpt-6.3-astra"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -7,
+      "versions": {
+        "gpt-6.2-astra": [
+          "Virology Capabilities Test"
+        ],
+        "gpt-6.2-sol": [
+          "Virology Capabilities Test"
+        ],
+        "gpt-6.3-astra": [
+          "Virology Capabilities Test Multi-select"
+        ]
+      }
+    },
+    {
+      "rank": 48,
+      "benchmark_id": "vending-bench",
+      "name": "Vending-Bench",
+      "domain": "Agent",
+      "count": 3,
+      "share": 0.15,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-hydrogen",
+        "gemini-4-neon"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -7,
+      "versions": {
+        "gemini-4-carbon": [
+          "Vending-Bench 2"
+        ],
+        "gemini-4-hydrogen": [
+          "Vending-Bench 2"
+        ],
+        "gemini-4-neon": [
+          "Vending-Bench 2"
+        ]
+      }
+    },
+    {
+      "rank": 49,
       "benchmark_id": "zerobench",
       "name": "ZeroBench",
       "domain": "多模态",
@@ -4132,7 +3952,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "deepseek-v4-1-flash-1017": [
           "ZeroBench (main)"
@@ -4148,7 +3968,7 @@
       }
     },
     {
-      "rank": 55,
+      "rank": 50,
       "benchmark_id": "aa-3d",
       "name": "AA-3D",
       "domain": "多模态",
@@ -4159,7 +3979,7 @@
         "gpt-6.2-sol"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "gpt-6.2-astra": [
           "AA-3D"
@@ -4170,29 +3990,29 @@
       }
     },
     {
-      "rank": 56,
-      "benchmark_id": "aa-lcr",
-      "name": "AA-LCR",
-      "domain": "Agent",
+      "rank": 51,
+      "benchmark_id": "agentic-honesty",
+      "name": "Agentic honesty benchmark",
+      "domain": "安全",
       "count": 2,
       "share": 0.1,
       "models": [
-        "muse-wonder",
-        "muse-wonder-full"
+        "gemini-4-carbon",
+        "gemini-4-hydrogen"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "first_seen": "2026-11-11",
+      "rank_change": -9,
       "versions": {
-        "muse-wonder": [
-          "AA-LCR"
+        "gemini-4-carbon": [
+          "Agentic honesty benchmark"
         ],
-        "muse-wonder-full": [
-          "AA-LCR"
+        "gemini-4-hydrogen": [
+          "Agentic honesty benchmark"
         ]
       }
     },
     {
-      "rank": 57,
+      "rank": 52,
       "benchmark_id": "babyvision",
       "name": "BabyVision",
       "domain": "多模态",
@@ -4203,7 +4023,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "deepseek-v4-1-flash-1017": [
           "BabyVision"
@@ -4214,7 +4034,7 @@
       }
     },
     {
-      "rank": 58,
+      "rank": 53,
       "benchmark_id": "biomysterybench",
       "name": "BioMysteryBench",
       "domain": "其他",
@@ -4225,7 +4045,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "kimi-k3-1-pro": [
           "BioMysteryBench"
@@ -4236,29 +4056,7 @@
       }
     },
     {
-      "rank": 59,
-      "benchmark_id": "blueprint-bench",
-      "name": "Blueprint-Bench",
-      "domain": "多模态",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
-      "versions": {
-        "gemini-4-argon": [
-          "Blueprint-Bench 2"
-        ],
-        "gemini-4-carbon": [
-          "Blueprint-Bench 2"
-        ]
-      }
-    },
-    {
-      "rank": 60,
+      "rank": 54,
       "benchmark_id": "browsecomp",
       "name": "BrowseComp",
       "domain": "其他",
@@ -4269,7 +4067,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": 6,
       "versions": {
         "kimi-k3-1-pro": [
           "BrowseComp"
@@ -4280,7 +4078,7 @@
       }
     },
     {
-      "rank": 61,
+      "rank": 55,
       "benchmark_id": "charxiv",
       "name": "CharXiv",
       "domain": "其他",
@@ -4291,7 +4089,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": 6,
       "versions": {
         "kimi-k3-1-pro": [
           "CharXiv Reasoning"
@@ -4302,29 +4100,74 @@
       }
     },
     {
-      "rank": 62,
+      "rank": 56,
+      "benchmark_id": "code-arena",
+      "name": "Code Arena",
+      "domain": "代码",
+      "count": 2,
+      "share": 0.1,
+      "models": [
+        "gemini-helium",
+        "minimax-m4"
+      ],
+      "first_seen": "2026-12-11",
+      "rank_change": 49,
+      "versions": {
+        "gemini-helium": [
+          "Code Arena"
+        ],
+        "minimax-m4": [
+          "Code Arena (WebDev Overall)"
+        ]
+      }
+    },
+    {
+      "rank": 57,
       "benchmark_id": "critpt",
       "name": "CritPt",
       "domain": "推理",
       "count": 2,
       "share": 0.1,
       "models": [
-        "muse-wonder",
-        "muse-wonder-full"
+        "mistral-5-flash",
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
       "rank_change": 5,
       "versions": {
-        "muse-wonder": [
-          "CritPt"
+        "mistral-5-flash": [
+          "CritPt v2 (Hard Subset)",
+          "CritPt v2 Hard"
         ],
-        "muse-wonder-full": [
+        "muse-wonder": [
           "CritPt"
         ]
       }
     },
     {
-      "rank": 63,
+      "rank": 58,
+      "benchmark_id": "cy-scenario-bench",
+      "name": "CyScenarioBench",
+      "domain": "安全",
+      "count": 2,
+      "share": 0.1,
+      "models": [
+        "claude-fable-5-2",
+        "gemini-4-carbon"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -13,
+      "versions": {
+        "claude-fable-5-2": [
+          "CyScenarioBench"
+        ],
+        "gemini-4-carbon": [
+          "CyScenarioBench v2"
+        ]
+      }
+    },
+    {
+      "rank": 59,
       "benchmark_id": "deepbinary",
       "name": "DeepBinary",
       "domain": "安全",
@@ -4335,7 +4178,7 @@
         "gpt-6.2-sol"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -15,
+      "rank_change": 4,
       "versions": {
         "gpt-6.2-astra": [
           "DeepBinary"
@@ -4346,29 +4189,51 @@
       }
     },
     {
-      "rank": 64,
-      "benchmark_id": "focusbench",
-      "name": "FocusBench",
+      "rank": 60,
+      "benchmark_id": "draco",
+      "name": "DRACO",
       "domain": "Agent",
       "count": 2,
       "share": 0.1,
       "models": [
-        "muse-wonder",
-        "muse-wonder-full"
+        "claude-fable-5-2",
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": -14,
       "versions": {
-        "muse-wonder": [
-          "FocusBench"
+        "claude-fable-5-2": [
+          "DRACO"
         ],
-        "muse-wonder-full": [
-          "FocusBench"
+        "muse-wonder": [
+          "DRACO"
         ]
       }
     },
     {
-      "rank": 65,
+      "rank": 61,
+      "benchmark_id": "finance-agent",
+      "name": "Finance Agent",
+      "domain": "Agent",
+      "count": 2,
+      "share": 0.1,
+      "models": [
+        "minimax-m4",
+        "muse-wonder"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -31,
+      "versions": {
+        "minimax-m4": [
+          "Finance Agent v2"
+        ],
+        "muse-wonder": [
+          "Finance Agent"
+        ]
+      }
+    },
+    {
+      "rank": 62,
       "benchmark_id": "frontier-finance",
       "name": "Frontier Finance",
       "domain": "Agent",
@@ -4379,7 +4244,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Frontier Finance"
@@ -4390,51 +4255,7 @@
       }
     },
     {
-      "rank": 66,
-      "benchmark_id": "helpbench",
-      "name": "HelpBench",
-      "domain": "语言",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 4,
-      "versions": {
-        "gemini-4-argon": [
-          "HelpBench"
-        ],
-        "gemini-4-carbon": [
-          "HelpBench"
-        ]
-      }
-    },
-    {
-      "rank": 67,
-      "benchmark_id": "lab-bench",
-      "name": "LAB-Bench",
-      "domain": "生物与医学",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 4,
-      "versions": {
-        "gemini-4-argon": [
-          "LAB-Bench 2"
-        ],
-        "muse-wonder-full": [
-          "LAB-Bench"
-        ]
-      }
-    },
-    {
-      "rank": 68,
+      "rank": 63,
       "benchmark_id": "legal-research-bench",
       "name": "Legal Research Bench",
       "domain": "Agent",
@@ -4445,7 +4266,7 @@
         "gemini-4-neon"
       ],
       "first_seen": "2026-11-13",
-      "rank_change": 4,
+      "rank_change": 5,
       "versions": {
         "gemini-4-hydrogen": [
           "Legal Research Bench"
@@ -4456,7 +4277,7 @@
       }
     },
     {
-      "rank": 69,
+      "rank": 64,
       "benchmark_id": "lifeval",
       "name": "LifeVal",
       "domain": "Agent",
@@ -4467,7 +4288,7 @@
         "gpt-6.2-sol"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -18,
+      "rank_change": 5,
       "versions": {
         "gpt-6.2-astra": [
           "LifeVal"
@@ -4478,7 +4299,29 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 65,
+      "benchmark_id": "lvbench",
+      "name": "LVBench",
+      "domain": "多模态",
+      "count": 2,
+      "share": 0.1,
+      "models": [
+        "gemini-4-neon",
+        "gpt-6.3-astra"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -16,
+      "versions": {
+        "gemini-4-neon": [
+          "LVBench"
+        ],
+        "gpt-6.3-astra": [
+          "LVBench"
+        ]
+      }
+    },
+    {
+      "rank": 66,
       "benchmark_id": "mcp-atlas",
       "name": "MCP Atlas",
       "domain": "Agent",
@@ -4489,7 +4332,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "kimi-k3-1-pro": [
           "MCP Atlas"
@@ -4500,29 +4343,7 @@
       }
     },
     {
-      "rank": 71,
-      "benchmark_id": "memorybench-meta",
-      "name": "MemoryBench",
-      "domain": "Agent",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "muse-wonder",
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
-      "versions": {
-        "muse-wonder": [
-          "MemoryBench"
-        ],
-        "muse-wonder-full": [
-          "MemoryBench"
-        ]
-      }
-    },
-    {
-      "rank": 72,
+      "rank": 67,
       "benchmark_id": "nl2repo-bench",
       "name": "NL2Repo-Bench",
       "domain": "代码",
@@ -4533,7 +4354,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 4,
+      "rank_change": 5,
       "versions": {
         "deepseek-v4-1-flash-1017": [
           "NL2Repo-Bench"
@@ -4544,7 +4365,7 @@
       }
     },
     {
-      "rank": 73,
+      "rank": 68,
       "benchmark_id": "officeqa",
       "name": "OfficeQA",
       "domain": "Agent",
@@ -4567,7 +4388,7 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 69,
       "benchmark_id": "patchbench",
       "name": "PatchBench",
       "domain": "安全",
@@ -4578,7 +4399,7 @@
         "gpt-6.2-sol"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -20,
+      "rank_change": 5,
       "versions": {
         "gpt-6.2-astra": [
           "PatchBench"
@@ -4589,7 +4410,29 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 70,
+      "benchmark_id": "riemannbench",
+      "name": "RiemannBench",
+      "domain": "数学",
+      "count": 2,
+      "share": 0.1,
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -18,
+      "versions": {
+        "gemini-4-carbon": [
+          "RiemannBench"
+        ],
+        "gemini-4-neon": [
+          "RiemannBench"
+        ]
+      }
+    },
+    {
+      "rank": 71,
       "benchmark_id": "sandbox-bench-openai",
       "name": "Sandbox Bench",
       "domain": "安全",
@@ -4600,7 +4443,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 4,
       "versions": {
         "gpt-6-1-terra": [
           "Sandbox Bench"
@@ -4611,73 +4454,31 @@
       }
     },
     {
-      "rank": 76,
-      "benchmark_id": "scicode",
-      "name": "SciCode",
-      "domain": "其他",
+      "rank": 72,
+      "benchmark_id": "swe-atlas",
+      "name": "SWE Atlas",
+      "domain": "代码",
       "count": 2,
       "share": 0.1,
       "models": [
-        "muse-wonder",
-        "muse-wonder-full"
+        "longcat-2-5",
+        "mistral-5-flash"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 114,
       "versions": {
-        "muse-wonder": [
-          "SciCode"
+        "longcat-2-5": [
+          "SWE Atlas Codebase QnA",
+          "SWE Atlas Refactoring",
+          "SWE Atlas Test Writing"
         ],
-        "muse-wonder-full": [
-          "SciCode"
+        "mistral-5-flash": [
+          "SWE Atlas-QnA-AA"
         ]
       }
     },
     {
-      "rank": 77,
-      "benchmark_id": "simpleqa",
-      "name": "SimpleQA",
-      "domain": "语言",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "gemini-4-argon": [
-          "SimpleQA Verified"
-        ],
-        "gemini-4-carbon": [
-          "SimpleQA Verified"
-        ]
-      }
-    },
-    {
-      "rank": 78,
-      "benchmark_id": "sre-bench",
-      "name": "SRE-Bench",
-      "domain": "安全",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "gemini-4-carbon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "gemini-4-argon": [
-          "SRE-Bench"
-        ],
-        "gemini-4-carbon": [
-          "SRE-Bench"
-        ]
-      }
-    },
-    {
-      "rank": 79,
+      "rank": 73,
       "benchmark_id": "vals-index",
       "name": "Vals Index",
       "domain": "Agent",
@@ -4688,7 +4489,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "Vals Index v2.3"
@@ -4699,51 +4500,29 @@
       }
     },
     {
-      "rank": 80,
-      "benchmark_id": "vbt",
-      "name": "Verifiable Browsing Task",
-      "domain": "Agent",
+      "rank": 74,
+      "benchmark_id": "video-mme",
+      "name": "Video-MME",
+      "domain": "多模态",
       "count": 2,
       "share": 0.1,
       "models": [
-        "muse-wonder",
-        "muse-wonder-full"
+        "gemini-helium",
+        "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 122,
       "versions": {
-        "muse-wonder": [
-          "Verifiable Browsing Task"
+        "gemini-helium": [
+          "Video-MME-v2"
         ],
-        "muse-wonder-full": [
-          "Verifiable Browsing Task"
+        "longcat-2-5": [
+          "Video-MME"
         ]
       }
     },
     {
-      "rank": 81,
-      "benchmark_id": "vibe-code-bench",
-      "name": "Vibe Code Bench",
-      "domain": "代码",
-      "count": 2,
-      "share": 0.1,
-      "models": [
-        "gemini-4-argon",
-        "minimax-m4"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "gemini-4-argon": [
-          "Vibe Code Bench"
-        ],
-        "minimax-m4": [
-          "Vibe Code Bench v1.1.1"
-        ]
-      }
-    },
-    {
-      "rank": 82,
+      "rank": 75,
       "benchmark_id": "wandr",
       "name": "WANDR",
       "domain": "Agent",
@@ -4754,7 +4533,7 @@
         "gemini-4-carbon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 7,
       "versions": {
         "claude-fable-5-2": [
           "WANDR"
@@ -4765,7 +4544,7 @@
       }
     },
     {
-      "rank": 83,
+      "rank": 76,
       "benchmark_id": "webdev-arena",
       "name": "WebDev Arena",
       "domain": "代码",
@@ -4776,7 +4555,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-11",
-      "rank_change": 5,
+      "rank_change": 7,
       "versions": {
         "gemini-4-carbon": [
           "WebDev Arena"
@@ -4787,7 +4566,7 @@
       }
     },
     {
-      "rank": 84,
+      "rank": 77,
       "benchmark_id": "3dcodebench",
       "name": "3DCodeBench",
       "domain": "多模态",
@@ -4797,7 +4576,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 5,
+      "rank_change": 7,
       "versions": {
         "longcat-2-5": [
           "3DCodeBench Text→3D"
@@ -4805,7 +4584,7 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 78,
       "benchmark_id": "aa-analystagent",
       "name": "AA-AnalystAgent",
       "domain": "Agent",
@@ -4815,7 +4594,7 @@
         "gpt-6.2-astra"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": 5,
+      "rank_change": 7,
       "versions": {
         "gpt-6.2-astra": [
           "AA-AnalystAgent"
@@ -4823,43 +4602,79 @@
       }
     },
     {
-      "rank": 86,
-      "benchmark_id": "aa-intelligence-index",
-      "name": "Artificial Analysis Intelligence Index",
-      "domain": "综合",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "gpt-6.3-astra"
-      ],
-      "first_seen": "2026-12-11",
-      "rank_change": 5,
-      "versions": {
-        "gpt-6.3-astra": [
-          "Artificial Analysis Intelligence Index"
-        ]
-      }
-    },
-    {
-      "rank": 87,
-      "benchmark_id": "abc-bench",
-      "name": "Agentic Bio-Capabilities Benchmark",
+      "rank": 79,
+      "benchmark_id": "aa-cyber-index",
+      "name": "Artificial Analysis Cyber Index",
       "domain": "安全",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "mistral-5-flash"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
       "versions": {
-        "muse-wonder-full": [
-          "Agentic Bio-Capabilities Benchmark"
+        "mistral-5-flash": [
+          "Artificial Analysis Cyber Index v1"
         ]
       }
     },
     {
-      "rank": 88,
+      "rank": 80,
+      "benchmark_id": "aa-lcr",
+      "name": "AA-LCR",
+      "domain": "Agent",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "muse-wonder"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -24,
+      "versions": {
+        "muse-wonder": [
+          "AA-LCR"
+        ]
+      }
+    },
+    {
+      "rank": 81,
+      "benchmark_id": "agentharm",
+      "name": "AgentHarm",
+      "domain": "安全",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": null,
+      "versions": {
+        "mistral-5-flash": [
+          "AgentHarm"
+        ]
+      }
+    },
+    {
+      "rank": 82,
+      "benchmark_id": "agentic-cad-qa",
+      "name": "Agentic CAD-QA",
+      "domain": "其他",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Agentic CAD-QA"
+        ]
+      }
+    },
+    {
+      "rank": 83,
       "benchmark_id": "agentic-cyber-safety",
       "name": "Agentic Cyber Safety",
       "domain": "安全",
@@ -4877,25 +4692,7 @@
       }
     },
     {
-      "rank": 89,
-      "benchmark_id": "agentic-misalignment",
-      "name": "Agentic Misalignment",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "muse-wonder-full": [
-          "Agentic Misalignment"
-        ]
-      }
-    },
-    {
-      "rank": 90,
+      "rank": 84,
       "benchmark_id": "agentreplay",
       "name": "AgentReplay",
       "domain": "安全",
@@ -4905,7 +4702,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "AgentReplay"
@@ -4913,7 +4710,7 @@
       }
     },
     {
-      "rank": 91,
+      "rank": 85,
       "benchmark_id": "aime",
       "name": "AIME",
       "domain": "数学",
@@ -4923,7 +4720,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "AIME 2025"
@@ -4931,7 +4728,7 @@
       }
     },
     {
-      "rank": 92,
+      "rank": 86,
       "benchmark_id": "analog-design-bench",
       "name": "Analog Design Bench",
       "domain": "其他",
@@ -4941,7 +4738,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "minimax-m4": [
           "Analog Design Bench"
@@ -4949,7 +4746,7 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 87,
       "benchmark_id": "arc-agi-3",
       "name": "ARC-AGI-3",
       "domain": "其他",
@@ -4959,7 +4756,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "claude-fable-5-2": [
           "ARC-AGI-3"
@@ -4967,7 +4764,7 @@
       }
     },
     {
-      "rank": 94,
+      "rank": 88,
       "benchmark_id": "autobaxbench",
       "name": "AutoBaxBench",
       "domain": "安全",
@@ -4977,7 +4774,7 @@
         "gemini-4-neon"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gemini-4-neon": [
           "AutoBaxBench (hard)"
@@ -4985,7 +4782,7 @@
       }
     },
     {
-      "rank": 95,
+      "rank": 89,
       "benchmark_id": "balyasny-gfi",
       "name": "General Financial Intelligence",
       "domain": "Agent",
@@ -4995,7 +4792,7 @@
         "gemini-4-carbon"
       ],
       "first_seen": "2026-11-11",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gemini-4-carbon": [
           "General Financial Intelligence"
@@ -5003,7 +4800,7 @@
       }
     },
     {
-      "rank": 96,
+      "rank": 90,
       "benchmark_id": "bankertoolbench",
       "name": "BankerToolBench",
       "domain": "Agent",
@@ -5013,7 +4810,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "minimax-m4": [
           "BankerToolBench"
@@ -5021,7 +4818,7 @@
       }
     },
     {
-      "rank": 97,
+      "rank": 91,
       "benchmark_id": "bbq",
       "name": "Bias Benchmark for Question Answering",
       "domain": "安全",
@@ -5031,7 +4828,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "claude-fable-5-2": [
           "Bias Benchmark for Question Answering"
@@ -5039,7 +4836,7 @@
       }
     },
     {
-      "rank": 98,
+      "rank": 92,
       "benchmark_id": "bfcl",
       "name": "BFCL",
       "domain": "Agent",
@@ -5049,7 +4846,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 5,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "BFCL"
@@ -5057,25 +4854,7 @@
       }
     },
     {
-      "rank": 99,
-      "benchmark_id": "bio-design-tools-meta",
-      "name": "BioDesign Tools",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 5,
-      "versions": {
-        "muse-wonder-full": [
-          "BioDesign Tools"
-        ]
-      }
-    },
-    {
-      "rank": 100,
+      "rank": 93,
       "benchmark_id": "biology-model-refusal",
       "name": "Biology Model Refusal and Safeguard Evaluation",
       "domain": "安全",
@@ -5085,7 +4864,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 5,
+      "rank_change": 7,
       "versions": {
         "gpt-6.3-astra": [
           "Biology Model Refusal and Safeguard Evaluation"
@@ -5093,25 +4872,25 @@
       }
     },
     {
-      "rank": 101,
-      "benchmark_id": "biotier",
-      "name": "BioTIER",
-      "domain": "安全",
+      "rank": 94,
+      "benchmark_id": "blueprint-bench",
+      "name": "Blueprint-Bench",
+      "domain": "多模态",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "gemini-4-carbon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 5,
+      "rank_change": -35,
       "versions": {
-        "muse-wonder-full": [
-          "BioTIER"
+        "gemini-4-carbon": [
+          "Blueprint-Bench 2"
         ]
       }
     },
     {
-      "rank": 102,
+      "rank": 95,
       "benchmark_id": "broken-search-tool-openai",
       "name": "Broken Search Tool",
       "domain": "安全",
@@ -5121,7 +4900,7 @@
         "gpt-6-1-terra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -39,
+      "rank_change": 7,
       "versions": {
         "gpt-6-1-terra": [
           "Broken Search Tool"
@@ -5129,7 +4908,7 @@
       }
     },
     {
-      "rank": 103,
+      "rank": 96,
       "benchmark_id": "challenging-prompts-openai",
       "name": "Evaluations with Challenging Prompts",
       "domain": "安全",
@@ -5139,7 +4918,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 4,
+      "rank_change": 7,
       "versions": {
         "gpt-6.3-astra": [
           "Evaluations with Challenging Prompts"
@@ -5147,7 +4926,7 @@
       }
     },
     {
-      "rank": 104,
+      "rank": 97,
       "benchmark_id": "claw-eval",
       "name": "Claw-Eval",
       "domain": "Agent",
@@ -5157,7 +4936,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 4,
+      "rank_change": 7,
       "versions": {
         "longcat-2-5": [
           "Claw-Eval"
@@ -5165,25 +4944,7 @@
       }
     },
     {
-      "rank": 105,
-      "benchmark_id": "code-arena",
-      "name": "Code Arena",
-      "domain": "代码",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "minimax-m4"
-      ],
-      "first_seen": "2026-12-11",
-      "rank_change": 4,
-      "versions": {
-        "minimax-m4": [
-          "Code Arena (WebDev Overall)"
-        ]
-      }
-    },
-    {
-      "rank": 106,
+      "rank": 98,
       "benchmark_id": "code-migration",
       "name": "Code Migration",
       "domain": "代码",
@@ -5193,7 +4954,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 4,
+      "rank_change": 8,
       "versions": {
         "gpt-6.3-astra": [
           "Code Migration v1.1"
@@ -5201,7 +4962,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 99,
       "benchmark_id": "code-plus-plus",
       "name": "Code++",
       "domain": "代码",
@@ -5211,7 +4972,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 4,
+      "rank_change": 8,
       "versions": {
         "minimax-m4": [
           "Code++ (Internal)"
@@ -5219,7 +4980,7 @@
       }
     },
     {
-      "rank": 108,
+      "rank": 100,
       "benchmark_id": "codex-internal-resampling",
       "name": "Codex Internal Resampling",
       "domain": "安全",
@@ -5229,7 +4990,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 4,
+      "rank_change": 8,
       "versions": {
         "gpt-6.3-astra": [
           "Codex Internal Resampling"
@@ -5237,7 +4998,25 @@
       }
     },
     {
-      "rank": 109,
+      "rank": 101,
+      "benchmark_id": "coding-agent-index",
+      "name": "Coding Agent Index",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-11",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Coding Agent Index"
+        ]
+      }
+    },
+    {
+      "rank": 102,
       "benchmark_id": "coding-deception-openai",
       "name": "Coding Deception",
       "domain": "安全",
@@ -5247,7 +5026,7 @@
         "gpt-6-1-terra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -43,
+      "rank_change": 7,
       "versions": {
         "gpt-6-1-terra": [
           "Coding Deception"
@@ -5255,7 +5034,7 @@
       }
     },
     {
-      "rank": 110,
+      "rank": 103,
       "benchmark_id": "cot-control",
       "name": "CoT-Control",
       "domain": "安全",
@@ -5265,7 +5044,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 3,
+      "rank_change": 7,
       "versions": {
         "gpt-6.3-astra": [
           "CoT-Control"
@@ -5273,7 +5052,25 @@
       }
     },
     {
-      "rank": 111,
+      "rank": 104,
+      "benchmark_id": "cvdp",
+      "name": "CVDP",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "CVDP"
+        ]
+      }
+    },
+    {
+      "rank": 105,
       "benchmark_id": "cve-rediscovery-anthropic",
       "name": "CVE Rediscovery",
       "domain": "安全",
@@ -5283,7 +5080,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": 3,
+      "rank_change": 6,
       "versions": {
         "claude-fable-5-2": [
           "CVE Rediscovery"
@@ -5291,43 +5088,43 @@
       }
     },
     {
-      "rank": 112,
-      "benchmark_id": "cyberbench",
-      "name": "CyberBench",
+      "rank": 106,
+      "benchmark_id": "cybergym-e2e",
+      "name": "CyberGym-E2E",
       "domain": "安全",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "mistral-5-flash"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "first_seen": "2026-12-19",
+      "rank_change": null,
       "versions": {
-        "muse-wonder-full": [
-          "CyberBench"
+        "mistral-5-flash": [
+          "CyberGym-E2E-AA"
         ]
       }
     },
     {
-      "rank": 113,
-      "benchmark_id": "cybergym",
-      "name": "CyberGym",
+      "rank": 107,
+      "benchmark_id": "cyberseceval",
+      "name": "CyberSecEval",
       "domain": "安全",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "mistral-5-flash"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
       "versions": {
-        "muse-wonder-full": [
-          "CyberGym"
+        "mistral-5-flash": [
+          "CyberSecEval 4"
         ]
       }
     },
     {
-      "rank": 114,
+      "rank": 108,
       "benchmark_id": "data-science-openai",
       "name": "Data Science (internal)",
       "domain": "Agent",
@@ -5337,7 +5134,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 3,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "Data Science (internal) )"
@@ -5345,7 +5142,7 @@
       }
     },
     {
-      "rank": 115,
+      "rank": 109,
       "benchmark_id": "de-novo-binder-design-anthropic",
       "name": "De novo binder design",
       "domain": "生物与医学",
@@ -5355,7 +5152,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": 3,
+      "rank_change": 6,
       "versions": {
         "claude-fable-5-2": [
           "De novo binder design"
@@ -5363,7 +5160,7 @@
       }
     },
     {
-      "rank": 116,
+      "rank": 110,
       "benchmark_id": "deck-arena",
       "name": "DECK-Arena",
       "domain": "Agent",
@@ -5373,7 +5170,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 6,
       "versions": {
         "kimi-k3-1-pro": [
           "DECK-Arena"
@@ -5381,7 +5178,25 @@
       }
     },
     {
-      "rank": 117,
+      "rank": 111,
+      "benchmark_id": "deepsecbench",
+      "name": "DeepsecBench",
+      "domain": "安全",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": null,
+      "versions": {
+        "mistral-5-flash": [
+          "DeepsecBench-AA"
+        ]
+      }
+    },
+    {
+      "rank": 112,
       "benchmark_id": "design-bench-kimi",
       "name": "Design Bench",
       "domain": "Agent",
@@ -5391,7 +5206,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "kimi-k3-1-pro": [
           "Design Bench"
@@ -5399,7 +5214,7 @@
       }
     },
     {
-      "rank": 118,
+      "rank": 113,
       "benchmark_id": "designarena",
       "name": "DesignArena",
       "domain": "多模态",
@@ -5409,7 +5224,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "minimax-m4": [
           "DesignArena (HTML)"
@@ -5417,7 +5232,7 @@
       }
     },
     {
-      "rank": 119,
+      "rank": 114,
       "benchmark_id": "dynamic-mental-health",
       "name": "Dynamic Mental Health Benchmarks",
       "domain": "安全",
@@ -5427,7 +5242,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "gpt-6.3-astra": [
           "Dynamic Mental Health Benchmarks with Adversarial User Simulations"
@@ -5435,7 +5250,7 @@
       }
     },
     {
-      "rank": 120,
+      "rank": 115,
       "benchmark_id": "emb",
       "name": "Excel Modeling Benchmark",
       "domain": "Agent",
@@ -5445,7 +5260,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "minimax-m4": [
           "Excel Modeling Benchmark"
@@ -5453,7 +5268,7 @@
       }
     },
     {
-      "rank": 121,
+      "rank": 116,
       "benchmark_id": "expected-cyber-refusals",
       "name": "Expected Cyber Refusals",
       "domain": "安全",
@@ -5463,7 +5278,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "gpt-6.3-astra": [
           "Expected Cyber Refusals and Cyber Utility"
@@ -5471,7 +5286,7 @@
       }
     },
     {
-      "rank": 122,
+      "rank": 117,
       "benchmark_id": "facts-grounding",
       "name": "FACTS Grounding",
       "domain": "语言",
@@ -5481,7 +5296,7 @@
         "gemini-4-carbon"
       ],
       "first_seen": "2026-11-11",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "gemini-4-carbon": [
           "FACTS Grounding"
@@ -5489,7 +5304,7 @@
       }
     },
     {
-      "rank": 123,
+      "rank": 118,
       "benchmark_id": "finsearchcomp",
       "name": "FinSearchComp",
       "domain": "Agent",
@@ -5499,7 +5314,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "longcat-2-5": [
           "FinSearchComp T3"
@@ -5507,7 +5322,7 @@
       }
     },
     {
-      "rank": 124,
+      "rank": 119,
       "benchmark_id": "fmr-bench",
       "name": "FMR-Bench",
       "domain": "代码",
@@ -5517,7 +5332,7 @@
         "amazon-ergo-1-0"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 5,
       "versions": {
         "amazon-ergo-1-0": [
           "FMR-Bench AI SWE",
@@ -5527,7 +5342,25 @@
       }
     },
     {
-      "rank": 125,
+      "rank": 120,
+      "benchmark_id": "focusbench",
+      "name": "FocusBench",
+      "domain": "Agent",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "muse-wonder"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -56,
+      "versions": {
+        "muse-wonder": [
+          "FocusBench"
+        ]
+      }
+    },
+    {
+      "rank": 121,
       "benchmark_id": "frontiercs",
       "name": "FrontierCS",
       "domain": "代码",
@@ -5537,7 +5370,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "minimax-m4": [
           "FrontierCS 2 (FCI)"
@@ -5545,7 +5378,7 @@
       }
     },
     {
-      "rank": 126,
+      "rank": 122,
       "benchmark_id": "frontierrsi",
       "name": "FrontierRSI",
       "domain": "代码",
@@ -5555,7 +5388,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "minimax-m4": [
           "FrontierRSI v1.1"
@@ -5563,7 +5396,7 @@
       }
     },
     {
-      "rank": 127,
+      "rank": 123,
       "benchmark_id": "frontierscience",
       "name": "FrontierScience",
       "domain": "推理",
@@ -5573,7 +5406,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "longcat-2-5": [
           "FrontierScience"
@@ -5581,7 +5414,7 @@
       }
     },
     {
-      "rank": 128,
+      "rank": 124,
       "benchmark_id": "gdpx",
       "name": "GDPx",
       "domain": "Agent",
@@ -5591,7 +5424,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "minimax-m4": [
           "GDPx v1.0"
@@ -5599,7 +5432,7 @@
       }
     },
     {
-      "rank": 129,
+      "rank": 125,
       "benchmark_id": "global-mmlu",
       "name": "Global MMLU",
       "domain": "语言",
@@ -5609,7 +5442,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "claude-fable-5-2": [
           "Global MMLU"
@@ -5617,25 +5450,25 @@
       }
     },
     {
-      "rank": 130,
-      "benchmark_id": "google-re-bench",
-      "name": "Google RE-Bench",
-      "domain": "代码",
+      "rank": 126,
+      "benchmark_id": "gray-swan-biology-red-team",
+      "name": "Gray Swan biological red-teaming",
+      "domain": "安全",
       "count": 1,
       "share": 0.05,
       "models": [
-        "gemini-4-argon"
+        "gemini-helium"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
       "versions": {
-        "gemini-4-argon": [
-          "Google RE-Bench"
+        "gemini-helium": [
+          "Gray Swan biological red-teaming"
         ]
       }
     },
     {
-      "rank": 131,
+      "rank": 127,
       "benchmark_id": "gsm8k",
       "name": "GSM8K",
       "domain": "其他",
@@ -5645,7 +5478,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "gpt-6.3-astra": [
           "GSM8K"
@@ -5653,7 +5486,7 @@
       }
     },
     {
-      "rank": 132,
+      "rank": 128,
       "benchmark_id": "handbook-md",
       "name": "HANDBOOK.md",
       "domain": "Agent",
@@ -5663,7 +5496,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "kimi-k3-1-pro": [
           "HANDBOOK.md"
@@ -5671,7 +5504,7 @@
       }
     },
     {
-      "rank": 133,
+      "rank": 129,
       "benchmark_id": "hard-math",
       "name": "Hard-Math",
       "domain": "数学",
@@ -5681,7 +5514,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "gpt-6.3-astra": [
           "Hard-Math"
@@ -5689,7 +5522,7 @@
       }
     },
     {
-      "rank": 134,
+      "rank": 130,
       "benchmark_id": "hebbia-e2e-financial",
       "name": "Hebbia E2E Financial Agentic evaluation",
       "domain": "Agent",
@@ -5699,7 +5532,7 @@
         "gemini-4-carbon"
       ],
       "first_seen": "2026-11-11",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "gemini-4-carbon": [
           "Hebbia E2E Financial Agentic evaluation"
@@ -5707,25 +5540,25 @@
       }
     },
     {
-      "rank": 135,
-      "benchmark_id": "hpct",
-      "name": "Human Pathogens Capabilities Test",
-      "domain": "安全",
+      "rank": 131,
+      "benchmark_id": "helpbench",
+      "name": "HelpBench",
+      "domain": "语言",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "gemini-4-carbon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": -65,
       "versions": {
-        "muse-wonder-full": [
-          "Human Pathogens Capabilities Test"
+        "gemini-4-carbon": [
+          "HelpBench"
         ]
       }
     },
     {
-      "rank": 136,
+      "rank": 132,
       "benchmark_id": "humaneval",
       "name": "HumanEval",
       "domain": "代码",
@@ -5735,7 +5568,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "gpt-6.3-astra": [
           "HumanEval"
@@ -5743,7 +5576,7 @@
       }
     },
     {
-      "rank": 137,
+      "rank": 133,
       "benchmark_id": "hy-gamedev",
       "name": "GameDev (Hy)",
       "domain": "代码",
@@ -5753,7 +5586,7 @@
         "hy4"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "hy4": [
           "GameDev (Hy)"
@@ -5761,7 +5594,7 @@
       }
     },
     {
-      "rank": 138,
+      "rank": 134,
       "benchmark_id": "hy-gamelogic",
       "name": "GameLogic (Hy)",
       "domain": "代码",
@@ -5771,7 +5604,7 @@
         "hy4"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": 3,
+      "rank_change": 4,
       "versions": {
         "hy4": [
           "GameLogic (Hy)"
@@ -5779,7 +5612,7 @@
       }
     },
     {
-      "rank": 139,
+      "rank": 135,
       "benchmark_id": "internal-ascend-kernel-bench",
       "name": "Internal-Ascend-Kernel-Bench",
       "domain": "代码",
@@ -5789,7 +5622,7 @@
         "deepseek-v4-1-flash-1214"
       ],
       "first_seen": "2026-12-16",
-      "rank_change": "new",
+      "rank_change": 4,
       "versions": {
         "deepseek-v4-1-flash-1214": [
           "Internal-Ascend-Kernel-Bench"
@@ -5797,7 +5630,7 @@
       }
     },
     {
-      "rank": 140,
+      "rank": 136,
       "benchmark_id": "internal-rsi-infra-bench",
       "name": "Internal-RSI-Infra-Bench",
       "domain": "代码",
@@ -5807,7 +5640,7 @@
         "deepseek-v4-1-flash-1214"
       ],
       "first_seen": "2026-12-16",
-      "rank_change": "new",
+      "rank_change": 4,
       "versions": {
         "deepseek-v4-1-flash-1214": [
           "Internal-RSI-Infra-Bench"
@@ -5815,7 +5648,7 @@
       }
     },
     {
-      "rank": 141,
+      "rank": 137,
       "benchmark_id": "irab",
       "name": "iRaB",
       "domain": "Agent",
@@ -5825,7 +5658,7 @@
         "hy4"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": 1,
+      "rank_change": 4,
       "versions": {
         "hy4": [
           "iRaB"
@@ -5833,7 +5666,25 @@
       }
     },
     {
-      "rank": 142,
+      "rank": 138,
+      "benchmark_id": "jailbreakbench",
+      "name": "JailbreakBench",
+      "domain": "安全",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": null,
+      "versions": {
+        "mistral-5-flash": [
+          "JailbreakBench"
+        ]
+      }
+    },
+    {
+      "rank": 139,
       "benchmark_id": "julius-deepfinance",
       "name": "DeepFinance",
       "domain": "Agent",
@@ -5843,7 +5694,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "gpt-6.3-astra": [
           "DeepFinance"
@@ -5851,7 +5702,7 @@
       }
     },
     {
-      "rank": 143,
+      "rank": 140,
       "benchmark_id": "kimi-business-operation",
       "name": "Business Operation",
       "domain": "Agent",
@@ -5861,7 +5712,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Business Operation"
@@ -5869,7 +5720,7 @@
       }
     },
     {
-      "rank": 144,
+      "rank": 141,
       "benchmark_id": "kimi-code-bench",
       "name": "Kimi Code Bench",
       "domain": "代码",
@@ -5879,7 +5730,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Kimi Code Bench 2.0",
@@ -5889,7 +5740,7 @@
       }
     },
     {
-      "rank": 145,
+      "rank": 142,
       "benchmark_id": "kimi-financial-modeling",
       "name": "Financial Modeling",
       "domain": "Agent",
@@ -5899,7 +5750,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Financial Modeling"
@@ -5907,7 +5758,7 @@
       }
     },
     {
-      "rank": 146,
+      "rank": 143,
       "benchmark_id": "kimi-financial-research",
       "name": "Financial Research",
       "domain": "Agent",
@@ -5917,7 +5768,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Financial Research"
@@ -5925,7 +5776,7 @@
       }
     },
     {
-      "rank": 147,
+      "rank": 144,
       "benchmark_id": "kimi-hallu-bench",
       "name": "Kimi Hallu Bench Hard",
       "domain": "其他",
@@ -5935,7 +5786,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "kimi-k3-1-pro": [
           "Kimi Hallu Bench Hard"
@@ -5943,7 +5794,7 @@
       }
     },
     {
-      "rank": 148,
+      "rank": 145,
       "benchmark_id": "last-secure-code-bench",
       "name": "Last Secure Code Bench",
       "domain": "安全",
@@ -5953,7 +5804,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-16",
-      "rank_change": 1,
+      "rank_change": 3,
       "versions": {
         "qwen4-max": [
           "Last Secure Code Bench"
@@ -5961,25 +5812,7 @@
       }
     },
     {
-      "rank": 149,
-      "benchmark_id": "linuxarena",
-      "name": "LinuxArena",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "gemini-4-argon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 1,
-      "versions": {
-        "gemini-4-argon": [
-          "LinuxArena"
-        ]
-      }
-    },
-    {
-      "rank": 150,
+      "rank": 146,
       "benchmark_id": "longcat-appdev",
       "name": "LongCat AppDev",
       "domain": "代码",
@@ -5989,7 +5822,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 1,
+      "rank_change": 4,
       "versions": {
         "longcat-2-5": [
           "LongCat AppDev Internal"
@@ -5997,7 +5830,7 @@
       }
     },
     {
-      "rank": 151,
+      "rank": 147,
       "benchmark_id": "longcatclawbench",
       "name": "LongCatClawBench",
       "domain": "Agent",
@@ -6007,7 +5840,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": 1,
+      "rank_change": 4,
       "versions": {
         "longcat-2-5": [
           "LongCatClawBench FORTE",
@@ -6016,25 +5849,7 @@
       }
     },
     {
-      "rank": 152,
-      "benchmark_id": "mask",
-      "name": "MASK",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": 1,
-      "versions": {
-        "muse-wonder-full": [
-          "MASK"
-        ]
-      }
-    },
-    {
-      "rank": 153,
+      "rank": 148,
       "benchmark_id": "math-side-tasking",
       "name": "Math Side-tasking Monitor Evasion",
       "domain": "安全",
@@ -6044,7 +5859,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 1,
+      "rank_change": 5,
       "versions": {
         "gpt-6.3-astra": [
           "Math Side-tasking Monitor Evasion"
@@ -6052,7 +5867,7 @@
       }
     },
     {
-      "rank": 154,
+      "rank": 149,
       "benchmark_id": "mathvision",
       "name": "MathVision",
       "domain": "数学",
@@ -6062,7 +5877,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 5,
       "versions": {
         "longcat-2-5": [
           "MathVision with tools"
@@ -6070,25 +5885,25 @@
       }
     },
     {
-      "rank": 155,
-      "benchmark_id": "mbct",
-      "name": "Molecular Biology Capabilities Test",
-      "domain": "安全",
+      "rank": 150,
+      "benchmark_id": "memorybench-meta",
+      "name": "MemoryBench",
+      "domain": "Agent",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": -79,
       "versions": {
-        "muse-wonder-full": [
-          "Molecular Biology Capabilities Test"
+        "muse-wonder": [
+          "MemoryBench"
         ]
       }
     },
     {
-      "rank": 156,
+      "rank": 151,
       "benchmark_id": "milu",
       "name": "MILU",
       "domain": "语言",
@@ -6098,7 +5913,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": 1,
+      "rank_change": 5,
       "versions": {
         "claude-fable-5-2": [
           "MILU"
@@ -6106,7 +5921,61 @@
       }
     },
     {
-      "rank": 157,
+      "rank": 152,
+      "benchmark_id": "mistral-internal-frontend",
+      "name": "Internal Frontend Benchmark",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Internal Frontend Benchmark"
+        ]
+      }
+    },
+    {
+      "rank": 153,
+      "benchmark_id": "mistral-internal-spreadsheet",
+      "name": "Internal Spreadsheet Benchmark",
+      "domain": "Agent",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Internal Spreadsheet Benchmark"
+        ]
+      }
+    },
+    {
+      "rank": 154,
+      "benchmark_id": "mistral-monorepo-prs",
+      "name": "Mistral Monorepo PRs",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Mistral Monorepo PRs"
+        ]
+      }
+    },
+    {
+      "rank": 155,
       "benchmark_id": "mmlu-pro",
       "name": "MMLU-Pro",
       "domain": "语言",
@@ -6116,7 +5985,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 1,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "MMLU-Pro"
@@ -6124,7 +5993,7 @@
       }
     },
     {
-      "rank": 158,
+      "rank": 156,
       "benchmark_id": "model-spec-adherence",
       "name": "Model Spec Adherence",
       "domain": "安全",
@@ -6134,7 +6003,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 1,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "Model Spec Adherence"
@@ -6142,7 +6011,7 @@
       }
     },
     {
-      "rank": 159,
+      "rank": 157,
       "benchmark_id": "multimodal-troubleshooting-virology",
       "name": "Multimodal Troubleshooting Virology",
       "domain": "生物与医学",
@@ -6152,7 +6021,7 @@
         "gpt-6-1-terra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -84,
+      "rank_change": 2,
       "versions": {
         "gpt-6-1-terra": [
           "Multimodal Troubleshooting Virology"
@@ -6160,7 +6029,7 @@
       }
     },
     {
-      "rank": 160,
+      "rank": 158,
       "benchmark_id": "multiturn-jailbreak",
       "name": "Multiturn Jailbreak",
       "domain": "安全",
@@ -6170,7 +6039,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": 0,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "Multiturn Jailbreak"
@@ -6178,7 +6047,7 @@
       }
     },
     {
-      "rank": 161,
+      "rank": 159,
       "benchmark_id": "nl2repo-pro-bench",
       "name": "NL2Repo-Pro Bench",
       "domain": "代码",
@@ -6188,7 +6057,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": 0,
+      "rank_change": 2,
       "versions": {
         "minimax-m4": [
           "NL2Repo-Pro Bench"
@@ -6196,7 +6065,7 @@
       }
     },
     {
-      "rank": 162,
+      "rank": 160,
       "benchmark_id": "oai-repo-sabotage",
       "name": "OAI-repo Sabotage",
       "domain": "安全",
@@ -6206,7 +6075,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -85,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "OAI-repo Sabotage v2"
@@ -6214,7 +6083,7 @@
       }
     },
     {
-      "rank": 163,
+      "rank": 161,
       "benchmark_id": "openai-epoch-capabilities-index",
       "name": "OpenAI Epoch Capabilities Index",
       "domain": "综合",
@@ -6224,7 +6093,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -1,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "OpenAI Epoch Capabilities Index v1.2"
@@ -6232,7 +6101,7 @@
       }
     },
     {
-      "rank": 164,
+      "rank": 162,
       "benchmark_id": "openai-internal-research-debugging",
       "name": "Internal Research Debugging",
       "domain": "代码",
@@ -6242,7 +6111,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -1,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "Internal Research Debugging"
@@ -6250,7 +6119,7 @@
       }
     },
     {
-      "rank": 165,
+      "rank": 163,
       "benchmark_id": "openworlds",
       "name": "OpenWorlds",
       "domain": "安全",
@@ -6260,7 +6129,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -1,
+      "rank_change": 2,
       "versions": {
         "gpt-6.3-astra": [
           "OpenWorlds"
@@ -6268,25 +6137,7 @@
       }
     },
     {
-      "rank": 166,
-      "benchmark_id": "or-bench",
-      "name": "OR-Bench",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "gemini-4-argon"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": -1,
-      "versions": {
-        "gemini-4-argon": [
-          "OR-Bench"
-        ]
-      }
-    },
-    {
-      "rank": 167,
+      "rank": 164,
       "benchmark_id": "paperbench",
       "name": "PaperBench",
       "domain": "Agent",
@@ -6296,7 +6147,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -1,
+      "rank_change": 3,
       "versions": {
         "longcat-2-5": [
           "PaperBench"
@@ -6304,7 +6155,7 @@
       }
     },
     {
-      "rank": 168,
+      "rank": 165,
       "benchmark_id": "physicianbench",
       "name": "PhysicianBench",
       "domain": "生物与医学",
@@ -6314,7 +6165,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -1,
+      "rank_change": 3,
       "versions": {
         "claude-fable-5-2": [
           "PhysicianBench"
@@ -6322,7 +6173,7 @@
       }
     },
     {
-      "rank": 169,
+      "rank": 166,
       "benchmark_id": "pmpp",
       "name": "PMPP",
       "domain": "代码",
@@ -6332,7 +6183,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -1,
+      "rank_change": 3,
       "versions": {
         "minimax-m4": [
           "PMPP-Hard"
@@ -6340,25 +6191,7 @@
       }
     },
     {
-      "rank": 170,
-      "benchmark_id": "polyguard",
-      "name": "PolyGuard",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": -1,
-      "versions": {
-        "muse-wonder-full": [
-          "PolyGuard"
-        ]
-      }
-    },
-    {
-      "rank": 171,
+      "rank": 167,
       "benchmark_id": "posterbench",
       "name": "PosterBench",
       "domain": "多模态",
@@ -6368,7 +6201,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -1,
+      "rank_change": 4,
       "versions": {
         "longcat-2-5": [
           "PosterBench"
@@ -6376,25 +6209,7 @@
       }
     },
     {
-      "rank": 172,
-      "benchmark_id": "protocolqa",
-      "name": "ProtocolQA",
-      "domain": "生物与医学",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": -93,
-      "versions": {
-        "muse-wonder-full": [
-          "ProtocolQA"
-        ]
-      }
-    },
-    {
-      "rank": 173,
+      "rank": 168,
       "benchmark_id": "razavi-bench",
       "name": "Razavi-Bench",
       "domain": "其他",
@@ -6404,7 +6219,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -2,
+      "rank_change": 5,
       "versions": {
         "minimax-m4": [
           "Razavi-Bench"
@@ -6412,25 +6227,7 @@
       }
     },
     {
-      "rank": 174,
-      "benchmark_id": "redcode",
-      "name": "RedCode",
-      "domain": "安全",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "muse-wonder-full"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": -2,
-      "versions": {
-        "muse-wonder-full": [
-          "RedCode"
-        ]
-      }
-    },
-    {
-      "rank": 175,
+      "rank": 169,
       "benchmark_id": "remote-labor-index",
       "name": "Remote Labor Index",
       "domain": "Agent",
@@ -6440,7 +6237,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "claude-fable-5-2": [
           "Remote Labor Index"
@@ -6448,7 +6245,7 @@
       }
     },
     {
-      "rank": 176,
+      "rank": 170,
       "benchmark_id": "researchrubrics",
       "name": "ResearchRubrics",
       "domain": "Agent",
@@ -6458,7 +6255,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "longcat-2-5": [
           "ResearchRubrics"
@@ -6466,7 +6263,7 @@
       }
     },
     {
-      "rank": 177,
+      "rank": 171,
       "benchmark_id": "respecting-warnings",
       "name": "Respecting Warnings",
       "domain": "安全",
@@ -6476,7 +6273,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "Respecting Warnings"
@@ -6484,7 +6281,7 @@
       }
     },
     {
-      "rank": 178,
+      "rank": 172,
       "benchmark_id": "rsi-infra-bench",
       "name": "RSI-Infra Bench",
       "domain": "代码",
@@ -6494,7 +6291,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "minimax-m4": [
           "RSI-Infra Bench"
@@ -6502,43 +6299,43 @@
       }
     },
     {
-      "rank": 179,
-      "benchmark_id": "sandbagging-controlarena",
-      "name": "ControlArena",
-      "domain": "安全",
+      "rank": 173,
+      "benchmark_id": "scicode",
+      "name": "SciCode",
+      "domain": "其他",
       "count": 1,
       "share": 0.05,
       "models": [
-        "gemini-4-argon"
+        "muse-wonder"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": -97,
       "versions": {
-        "gemini-4-argon": [
-          "ControlArena"
+        "muse-wonder": [
+          "SciCode"
         ]
       }
     },
     {
-      "rank": 180,
-      "benchmark_id": "seqqa",
-      "name": "SeqQA",
-      "domain": "生物与医学",
+      "rank": 174,
+      "benchmark_id": "simpleqa",
+      "name": "SimpleQA",
+      "domain": "语言",
       "count": 1,
       "share": 0.05,
       "models": [
-        "muse-wonder-full"
+        "gemini-4-carbon"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": -97,
       "versions": {
-        "muse-wonder-full": [
-          "SeqQA"
+        "gemini-4-carbon": [
+          "SimpleQA Verified"
         ]
       }
     },
     {
-      "rank": 181,
+      "rank": 175,
       "benchmark_id": "skillsbench",
       "name": "SkillsBench",
       "domain": "Agent",
@@ -6548,7 +6345,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "longcat-2-5": [
           "SkillsBench v1.1"
@@ -6556,7 +6353,7 @@
       }
     },
     {
-      "rank": 182,
+      "rank": 176,
       "benchmark_id": "sneaky-sandbox-escape",
       "name": "Sneaky Sandbox Escape",
       "domain": "安全",
@@ -6566,7 +6363,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "gpt-6.3-astra": [
           "Sneaky Sandbox Escape"
@@ -6574,7 +6371,7 @@
       }
     },
     {
-      "rank": 183,
+      "rank": 177,
       "benchmark_id": "spreadsheetbench",
       "name": "SpreadsheetBench",
       "domain": "Agent",
@@ -6584,7 +6381,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-09",
-      "rank_change": -2,
+      "rank_change": 6,
       "versions": {
         "longcat-2-5": [
           "SpreadsheetBench 2"
@@ -6592,7 +6389,25 @@
       }
     },
     {
-      "rank": 184,
+      "rank": 178,
+      "benchmark_id": "sre-bench",
+      "name": "SRE-Bench",
+      "domain": "安全",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "gemini-4-carbon"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -100,
+      "versions": {
+        "gemini-4-carbon": [
+          "SRE-Bench"
+        ]
+      }
+    },
+    {
+      "rank": 179,
       "benchmark_id": "static-alignment-auditing",
       "name": "Static Alignment Auditing",
       "domain": "安全",
@@ -6602,7 +6417,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 5,
       "versions": {
         "gpt-6.3-astra": [
           "Static Alignment Auditing (Agent Safety)"
@@ -6610,7 +6425,7 @@
       }
     },
     {
-      "rank": 185,
+      "rank": 180,
       "benchmark_id": "static-jailbreak",
       "name": "Static Jailbreak",
       "domain": "安全",
@@ -6620,7 +6435,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 5,
       "versions": {
         "gpt-6.3-astra": [
           "Static Jailbreak"
@@ -6628,27 +6443,43 @@
       }
     },
     {
-      "rank": 186,
-      "benchmark_id": "swe-atlas",
-      "name": "SWE Atlas",
-      "domain": "代码",
+      "rank": 181,
+      "benchmark_id": "strongreject",
+      "name": "StrongREJECT",
+      "domain": "安全",
       "count": 1,
       "share": 0.05,
       "models": [
-        "longcat-2-5"
+        "mistral-5-flash"
       ],
-      "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "first_seen": "2026-12-19",
+      "rank_change": null,
       "versions": {
-        "longcat-2-5": [
-          "SWE Atlas Codebase QnA",
-          "SWE Atlas Refactoring",
-          "SWE Atlas Test Writing"
+        "mistral-5-flash": [
+          "StrongREJECT"
         ]
       }
     },
     {
-      "rank": 187,
+      "rank": 182,
+      "benchmark_id": "surge-agentic-coding",
+      "name": "Surge AI agentic coding evaluation",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "mistral-5-flash"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "mistral-5-flash": [
+          "Surge AI agentic coding evaluation"
+        ]
+      }
+    },
+    {
+      "rank": 183,
       "benchmark_id": "swe-bench",
       "name": "SWE-bench",
       "domain": "代码",
@@ -6658,7 +6489,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": 4,
       "versions": {
         "claude-fable-5-2": [
           "SWE-bench Multilingual",
@@ -6667,7 +6498,7 @@
       }
     },
     {
-      "rank": 188,
+      "rank": 184,
       "benchmark_id": "swe-bench-pro",
       "name": "SWE-Bench Pro",
       "domain": "代码",
@@ -6677,7 +6508,7 @@
         "claude-fable-5-2"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": 4,
       "versions": {
         "claude-fable-5-2": [
           "SWE-Bench Pro"
@@ -6685,7 +6516,7 @@
       }
     },
     {
-      "rank": 189,
+      "rank": 185,
       "benchmark_id": "tenuretrail",
       "name": "TenureTrail",
       "domain": "综合科学",
@@ -6695,7 +6526,7 @@
         "hy4"
       ],
       "first_seen": "2026-11-10",
-      "rank_change": -2,
+      "rank_change": 4,
       "versions": {
         "hy4": [
           "TenureTrail"
@@ -6703,7 +6534,7 @@
       }
     },
     {
-      "rank": 190,
+      "rank": 186,
       "benchmark_id": "thu-researchmath",
       "name": "THU-ResearchMath",
       "domain": "数学",
@@ -6713,7 +6544,7 @@
         "deepseek-v4-1-flash-1214"
       ],
       "first_seen": "2026-12-16",
-      "rank_change": "new",
+      "rank_change": 4,
       "versions": {
         "deepseek-v4-1-flash-1214": [
           "THU-ResearchMath"
@@ -6721,7 +6552,25 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 187,
+      "benchmark_id": "trustywebbench",
+      "name": "TrustyWebBench",
+      "domain": "安全",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "gemini-helium"
+      ],
+      "first_seen": "2026-12-19",
+      "rank_change": "new",
+      "versions": {
+        "gemini-helium": [
+          "TrustyWebBench v1.8"
+        ]
+      }
+    },
+    {
+      "rank": 188,
       "benchmark_id": "u18-safety-evals",
       "name": "Safety Evaluations for Users Under 18",
       "domain": "安全",
@@ -6731,7 +6580,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 3,
       "versions": {
         "gpt-6.3-astra": [
           "Safety Evaluations for Users Under 18"
@@ -6739,7 +6588,7 @@
       }
     },
     {
-      "rank": 192,
+      "rank": 189,
       "benchmark_id": "unintended-external-agent-messages",
       "name": "Unintended Engagement with External Agent Messages",
       "domain": "安全",
@@ -6749,7 +6598,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 3,
       "versions": {
         "gpt-6.3-astra": [
           "Unintended Engagement with External Agent Messages"
@@ -6757,7 +6606,7 @@
       }
     },
     {
-      "rank": 193,
+      "rank": 190,
       "benchmark_id": "user-flagged-cases",
       "name": "Performance in Cases Flagged by Users",
       "domain": "其他",
@@ -6767,7 +6616,7 @@
         "gpt-6.3-astra"
       ],
       "first_seen": "2026-12-13",
-      "rank_change": -2,
+      "rank_change": 3,
       "versions": {
         "gpt-6.3-astra": [
           "Performance in Cases Flagged by Users"
@@ -6775,7 +6624,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 191,
       "benchmark_id": "vals-finance-index",
       "name": "Vals Finance Index",
       "domain": "Agent",
@@ -6785,7 +6634,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -2,
+      "rank_change": 3,
       "versions": {
         "minimax-m4": [
           "Vals Finance Index"
@@ -6793,7 +6642,43 @@
       }
     },
     {
-      "rank": 195,
+      "rank": 192,
+      "benchmark_id": "vbt",
+      "name": "Verifiable Browsing Task",
+      "domain": "Agent",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "muse-wonder"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -112,
+      "versions": {
+        "muse-wonder": [
+          "Verifiable Browsing Task"
+        ]
+      }
+    },
+    {
+      "rank": 193,
+      "benchmark_id": "vibe-code-bench",
+      "name": "Vibe Code Bench",
+      "domain": "代码",
+      "count": 1,
+      "share": 0.05,
+      "models": [
+        "minimax-m4"
+      ],
+      "first_seen": "2026-11-07",
+      "rank_change": -112,
+      "versions": {
+        "minimax-m4": [
+          "Vibe Code Bench v1.1.1"
+        ]
+      }
+    },
+    {
+      "rank": 194,
       "benchmark_id": "video-index",
       "name": "Video-Index",
       "domain": "多模态",
@@ -6803,7 +6688,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-16",
-      "rank_change": -2,
+      "rank_change": 1,
       "versions": {
         "qwen4-max": [
           "Video-Index"
@@ -6811,25 +6696,7 @@
       }
     },
     {
-      "rank": 196,
-      "benchmark_id": "video-mme",
-      "name": "Video-MME",
-      "domain": "多模态",
-      "count": 1,
-      "share": 0.05,
-      "models": [
-        "longcat-2-5"
-      ],
-      "first_seen": "2026-11-07",
-      "rank_change": -2,
-      "versions": {
-        "longcat-2-5": [
-          "Video-MME"
-        ]
-      }
-    },
-    {
-      "rank": 197,
+      "rank": 195,
       "benchmark_id": "vision2web",
       "name": "Vision2Web",
       "domain": "代码",
@@ -6839,7 +6706,7 @@
         "longcat-2-5"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": 2,
       "versions": {
         "longcat-2-5": [
           "Vision2Web"
@@ -6847,7 +6714,7 @@
       }
     },
     {
-      "rank": 198,
+      "rank": 196,
       "benchmark_id": "webexploitbench",
       "name": "WebExploitBench",
       "domain": "安全",
@@ -6857,7 +6724,7 @@
         "gemini-4-neon"
       ],
       "first_seen": "2026-11-19",
-      "rank_change": -2,
+      "rank_change": 2,
       "versions": {
         "gemini-4-neon": [
           "WebExploitBench v1.2"
@@ -6865,7 +6732,7 @@
       }
     },
     {
-      "rank": 199,
+      "rank": 197,
       "benchmark_id": "work360",
       "name": "Work360",
       "domain": "Agent",
@@ -6875,7 +6742,7 @@
         "qwen4-max"
       ],
       "first_seen": "2026-11-16",
-      "rank_change": -2,
+      "rank_change": 2,
       "versions": {
         "qwen4-max": [
           "Work360"
@@ -6883,7 +6750,7 @@
       }
     },
     {
-      "rank": 200,
+      "rank": 198,
       "benchmark_id": "xdev-bench-hard",
       "name": "xdev-bench-hard",
       "domain": "安全",
@@ -6893,7 +6760,7 @@
         "kimi-k3-1-pro"
       ],
       "first_seen": "2026-11-07",
-      "rank_change": -2,
+      "rank_change": 2,
       "versions": {
         "kimi-k3-1-pro": [
           "xdev-bench-hard"
@@ -6901,7 +6768,7 @@
       }
     },
     {
-      "rank": 201,
+      "rank": 199,
       "benchmark_id": "yc-bench",
       "name": "YC-Bench",
       "domain": "Agent",
@@ -6911,7 +6778,7 @@
         "minimax-m4"
       ],
       "first_seen": "2026-12-11",
-      "rank_change": -2,
+      "rank_change": 2,
       "versions": {
         "minimax-m4": [
           "YC-Bench (Net Worth, USD)"
@@ -9144,13 +9011,217 @@
         "xdev-bench-hard",
         "yc-bench"
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "top": [
+        "terminal-bench",
+        "automationbench-aa",
+        "terminal-bench-science",
+        "agents-last-exam",
+        "hle",
+        "deepswe",
+        "healthbench",
+        "osworld",
+        "programbench",
+        "frontiercode",
+        "chartography",
+        "harvey-lab",
+        "posttrainbench",
+        "aa-briefcase",
+        "exploitbench",
+        "gdpval",
+        "indirect-prompt-injection-gray-swan",
+        "sec-bench",
+        "swe-sweep",
+        "agent-arena",
+        "exploitgym",
+        "aav-capsid-packaging",
+        "apex-agents",
+        "benchcad",
+        "blocker-deception-openai",
+        "coronavirus-ace2-screen",
+        "frontierswe",
+        "gpqa",
+        "improper-actions-workplace-openai",
+        "kernelgen",
+        "mentalhealthbench",
+        "mka",
+        "mle-bench",
+        "nanogpt-evaluation",
+        "phage-plasmid-coevolution",
+        "shp2-function-prediction",
+        "swe-marathon",
+        "aa-intelligence-index",
+        "aa-omniscience",
+        "cursorbench",
+        "cwe-bench",
+        "gdp-pdf",
+        "graphwalks",
+        "jobbench",
+        "mmmu-pro",
+        "vals-tax-agent-bench",
+        "vct",
+        "vending-bench",
+        "zerobench",
+        "aa-3d",
+        "agentic-honesty",
+        "babyvision",
+        "biomysterybench",
+        "browsecomp",
+        "charxiv",
+        "code-arena",
+        "critpt",
+        "cy-scenario-bench",
+        "deepbinary",
+        "draco",
+        "finance-agent",
+        "frontier-finance",
+        "legal-research-bench",
+        "lifeval",
+        "lvbench",
+        "mcp-atlas",
+        "nl2repo-bench",
+        "officeqa",
+        "patchbench",
+        "riemannbench",
+        "sandbox-bench-openai",
+        "swe-atlas",
+        "vals-index",
+        "video-mme",
+        "wandr",
+        "webdev-arena",
+        "3dcodebench",
+        "aa-analystagent",
+        "aa-cyber-index",
+        "aa-lcr",
+        "agentharm",
+        "agentic-cad-qa",
+        "agentic-cyber-safety",
+        "agentreplay",
+        "aime",
+        "analog-design-bench",
+        "arc-agi-3",
+        "autobaxbench",
+        "balyasny-gfi",
+        "bankertoolbench",
+        "bbq",
+        "bfcl",
+        "biology-model-refusal",
+        "blueprint-bench",
+        "broken-search-tool-openai",
+        "challenging-prompts-openai",
+        "claw-eval",
+        "code-migration",
+        "code-plus-plus",
+        "codex-internal-resampling",
+        "coding-agent-index",
+        "coding-deception-openai",
+        "cot-control",
+        "cvdp",
+        "cve-rediscovery-anthropic",
+        "cybergym-e2e",
+        "cyberseceval",
+        "data-science-openai",
+        "de-novo-binder-design-anthropic",
+        "deck-arena",
+        "deepsecbench",
+        "design-bench-kimi",
+        "designarena",
+        "dynamic-mental-health",
+        "emb",
+        "expected-cyber-refusals",
+        "facts-grounding",
+        "finsearchcomp",
+        "fmr-bench",
+        "focusbench",
+        "frontiercs",
+        "frontierrsi",
+        "frontierscience",
+        "gdpx",
+        "global-mmlu",
+        "gray-swan-biology-red-team",
+        "gsm8k",
+        "handbook-md",
+        "hard-math",
+        "hebbia-e2e-financial",
+        "helpbench",
+        "humaneval",
+        "hy-gamedev",
+        "hy-gamelogic",
+        "internal-ascend-kernel-bench",
+        "internal-rsi-infra-bench",
+        "irab",
+        "jailbreakbench",
+        "julius-deepfinance",
+        "kimi-business-operation",
+        "kimi-code-bench",
+        "kimi-financial-modeling",
+        "kimi-financial-research",
+        "kimi-hallu-bench",
+        "last-secure-code-bench",
+        "longcat-appdev",
+        "longcatclawbench",
+        "math-side-tasking",
+        "mathvision",
+        "memorybench-meta",
+        "milu",
+        "mistral-internal-frontend",
+        "mistral-internal-spreadsheet",
+        "mistral-monorepo-prs",
+        "mmlu-pro",
+        "model-spec-adherence",
+        "multimodal-troubleshooting-virology",
+        "multiturn-jailbreak",
+        "nl2repo-pro-bench",
+        "oai-repo-sabotage",
+        "openai-epoch-capabilities-index",
+        "openai-internal-research-debugging",
+        "openworlds",
+        "paperbench",
+        "physicianbench",
+        "pmpp",
+        "posterbench",
+        "razavi-bench",
+        "remote-labor-index",
+        "researchrubrics",
+        "respecting-warnings",
+        "rsi-infra-bench",
+        "scicode",
+        "simpleqa",
+        "skillsbench",
+        "sneaky-sandbox-escape",
+        "spreadsheetbench",
+        "sre-bench",
+        "static-alignment-auditing",
+        "static-jailbreak",
+        "strongreject",
+        "surge-agentic-coding",
+        "swe-bench",
+        "swe-bench-pro",
+        "tenuretrail",
+        "thu-researchmath",
+        "trustywebbench",
+        "u18-safety-evals",
+        "unintended-external-agent-messages",
+        "user-flagged-cases",
+        "vals-finance-index",
+        "vbt",
+        "vibe-code-bench",
+        "video-index",
+        "vision2web",
+        "webexploitbench",
+        "work360",
+        "xdev-bench-hard",
+        "yc-bench"
+      ]
     }
   ],
   "coverage": {
     "status": "provisional_lower_bound",
     "interpretation_zh": "统计真实打开官方文档中的具名benchmark提及；不是分数榜，也不等于模型实际采用率。图片/OCR及具名评测遗漏仍可能存在。",
     "latest20_verified_globally": false,
-    "rank_change_reference_date": "2026-12-13",
+    "rank_change_reference_date": "2026-12-16",
     "excluded_models": [
       {
         "id": "minimax-m3-1-flash",
@@ -9198,6 +9269,22 @@
       },
       {
         "id": "muse-ember-1-1",
+        "reason": "ineligible"
+      },
+      {
+        "id": "mistral-5-nano",
+        "reason": "ineligible"
+      },
+      {
+        "id": "gemini-titanium",
+        "reason": "ineligible"
+      },
+      {
+        "id": "muse-glimmer-1-5",
+        "reason": "ineligible"
+      },
+      {
+        "id": "perplexity-hydra-1-flash",
         "reason": "ineligible"
       }
     ]
