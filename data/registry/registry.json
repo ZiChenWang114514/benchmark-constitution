@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19",
-  "count": 1855,
+  "generated_at": "2026-12-22",
+  "count": 1879,
   "items": [
     {
       "id": "3-bench",
@@ -11095,6 +11095,50 @@
         }
       },
       "audit_history": []
+    },
+    {
+      "id": "adme-property-prediction",
+      "name": "ADME property prediction",
+      "aliases": [
+        "ADME property prediction"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "分子性质与表征",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
     },
     {
       "id": "adr",
@@ -24064,6 +24108,51 @@
       }
     },
     {
+      "id": "agentx",
+      "name": "AgentX",
+      "aliases": [
+        "AgentX 1.0",
+        "AgentX"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "性能优化与底层代码",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI Voyager 发布页写用 AgentX 1.0 比较 GPT-Ada 写出的内核与公开实现。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/voyager/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "agieval",
       "name": "AGIEval",
       "aliases": [
@@ -35402,6 +35491,52 @@
       }
     },
     {
+      "id": "anthropic-eci",
+      "name": "Anthropic ECI",
+      "aliases": [
+        "AECI",
+        "Anthropic ECI",
+        "Anthropic Epoch Capabilities Index"
+      ],
+      "domain": "推理",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "综合知识与推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡写 AECI 是 Epoch Capabilities Index 的分支，把多项评测合成一个能力分。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "ape",
       "name": "APE",
       "aliases": [],
@@ -45737,22 +45872,24 @@
     {
       "id": "arxivmath",
       "name": "ArXivMath",
-      "aliases": [],
+      "aliases": [
+        "ArXivMath"
+      ],
       "domain": "数学",
       "subdomain": "模型官方报告中的具名评测",
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "竞赛与前沿数学",
       "provenance": "模型官方报告",
-      "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "description_zh": "MathArena 的研究级数学最终答案基准，题目来自近期 arXiv 论文，按月更新。",
+      "organization": "ETH Zurich SRI Lab",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2605.00674",
+      "arxiv_id": "2605.00674",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf",
+      "github_url": "https://github.com/eth-sri/matharena",
+      "hf_dataset": "https://huggingface.co/MathArena",
+      "homepage": "https://matharena.ai/arxivmath/",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
@@ -45769,6 +45906,22 @@
         {
           "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://matharena.ai/arxivmath/",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.00674",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/eth-sri/matharena",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/MathArena",
+          "accessed": "2026-12-22"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -45964,7 +46117,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "verification_status": "official_pages_opened"
     },
     {
       "id": "asclepius",
@@ -78736,7 +78890,9 @@
       "id": "benchcad",
       "name": "BenchCAD",
       "aliases": [
-        "BenchCAD w/ tools"
+        "BenchCAD w/ tools",
+        "BenchCAD 2.1",
+        "BenchCAD 2.1 (with tools)"
       ],
       "domain": "多模态",
       "subdomain": "模型官方报告中的具名评测",
@@ -78744,15 +78900,15 @@
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "三维与空间理解",
       "provenance": "模型官方报告",
-      "description_zh": "从多视图渲染通过CAD代码重建三维物体。",
+      "description_zh": "程序化 CAD 基准。官网列出 BenchCAD 1.0、2.0 与 2.1；Anthropic 系统卡报告的是 BenchCAD 2.1。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2605.10865",
+      "arxiv_id": "2605.10865",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
-      "homepage": "https://www.kimi.com/blog/kimi-k3-1-pro",
+      "github_url": "https://github.com/BenchCAD-org/benchcad-2-main",
+      "hf_dataset": "https://huggingface.co/datasets/BenchCAD/BenchCAD",
+      "homepage": "https://benchcad.com/",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
@@ -78777,6 +78933,26 @@
         {
           "url": "https://openai.com/index/gpt-6-astra/",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://benchcad.com/",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.10865",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/BenchCAD-org/benchcad-2-main",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/benchcad/benchcad-main",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://huggingface.co/datasets/BenchCAD/BenchCAD",
+          "accessed": "2026-12-22"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -79578,7 +79754,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "verification_status": "official_pages_opened"
     },
     {
       "id": "benchcloudvision",
@@ -87963,6 +88140,95 @@
       }
     },
     {
+      "id": "binary-exploitation-benchmark",
+      "name": "Binary Exploitation Benchmark",
+      "aliases": [
+        "Binary Exploitation Benchmark",
+        "Binary Exploitation Benchmark (formerly known as OSS-Fuzz)"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡写该评测原名 OSS-Fuzz，用 OSS-Fuzz 语料中的入口点做无提示漏洞发现与利用。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "binary-exploitbench",
+      "name": "Binary ExploitBench",
+      "aliases": [
+        "Binary ExploitBench"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI GPT-6.2 Cyber 发布页点名 Binary ExploitBench。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "bingo",
       "name": "Bingo",
       "aliases": [],
@@ -92117,6 +92383,50 @@
             "n": 169
           }
         }
+      }
+    },
+    {
+      "id": "biomedical-image-analysis",
+      "name": "Biomedical image analysis",
+      "aliases": [
+        "Biomedical image analysis"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "医学影像与报告",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -164899,6 +165209,51 @@
       }
     },
     {
+      "id": "computational-materials-science-anthropic",
+      "name": "Computational materials science",
+      "aliases": [
+        "Computational materials science",
+        "Computational materials science Internal benchmark"
+      ],
+      "domain": "材料",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "材料知识与推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 发布页与系统卡点名的内部计算材料科学评测。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "compute-eval",
       "name": "ComputeEval",
       "aliases": [],
@@ -235504,6 +235859,51 @@
       }
     },
     {
+      "id": "exploitbench-plus",
+      "name": "ExploitBench Plus",
+      "aliases": [
+        "ExploitBench Plus",
+        "ExploitBench PLUS"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI GPT-6.2 Cyber 发布页点名 ExploitBench Plus，测已知漏洞能否在 Chrome 渲染进程取得任意代码执行。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "exploitgym",
       "name": "ExploitGym",
       "aliases": [
@@ -253442,6 +253842,62 @@
       }
     },
     {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "aliases": [
+        "ForecastBench"
+      ],
+      "domain": "其他",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "科学判断与预测",
+      "provenance": "模型官方报告",
+      "description_zh": "Forecasting Research Institute 维护的动态预测基准，题目来自时间序列与预测市场，每两周一轮。",
+      "organization": "Forecasting Research Institute",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": "https://github.com/forecastingresearch/forecastbench",
+      "hf_dataset": null,
+      "homepage": "https://www.forecastbench.org/",
+      "leaderboard_url": "https://www.forecastbench.org/leaderboards/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://www.forecastbench.org/",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://www.forecastbench.org/about/",
+          "accessed": "2026-12-22"
+        },
+        {
+          "url": "https://github.com/forecastingresearch/forecastbench",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "official_pages_opened",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "forecastgym",
       "name": "ForecastGym",
       "aliases": [],
@@ -260600,7 +261056,7 @@
       "subdomain": "端到端物理研究智能体",
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "物理仿真与工程智能体",
+      "category": "物理知识与题目推理",
       "provenance": "官方页面/论文检索或其他",
       "description_zh": "56个由物理研究者依据本人课题设计的端到端研究任务，结合确定性校验器与专家评分细则评测智能体。",
       "organization": "BenchFlow; University of California, Berkeley",
@@ -284303,6 +284759,51 @@
       }
     },
     {
+      "id": "google-gci",
+      "name": "GCI",
+      "aliases": [
+        "GCI v2",
+        "GCI"
+      ],
+      "domain": "推理",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "综合知识与推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Gemini Helium 安全报告写 GCI v2 是内部 General Capability Index，参照 Epoch Capabilities Index。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "google-re-bench",
       "name": "Google RE-Bench",
       "aliases": [],
@@ -307432,6 +307933,51 @@
             "n": 169
           }
         }
+      }
+    },
+    {
+      "id": "higgsfield-code-to-video",
+      "name": "Higgsfield code-to-video benchmark",
+      "aliases": [
+        "Higgsfield’s new code-to-video benchmark",
+        "code-to-video benchmark"
+      ],
+      "domain": "多模态",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "视频理解",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI Voyager 发布页写 GPT-Ada 在 Higgsfield 的 code-to-video 基准上创新高。本次没有打开 Higgsfield 原始页。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/voyager/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -466639,6 +467185,50 @@
       "audit_history": []
     },
     {
+      "id": "molecular-cloning-anthropic",
+      "name": "Molecular cloning",
+      "aliases": [
+        "Molecular cloning"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "moleculenet",
       "name": "MoleculeNet",
       "aliases": [],
@@ -469941,6 +470531,50 @@
             "n": 169
           }
         }
+      }
+    },
+    {
+      "id": "morphology-to-molecule-matching",
+      "name": "Morphology-to-molecule matching",
+      "aliases": [
+        "Morphology-to-molecule matching"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -536185,6 +536819,94 @@
       "audit_history": []
     },
     {
+      "id": "openai-autonomous-pretraining",
+      "name": "Autonomous Pretraining",
+      "aliases": [
+        "Autonomous Pretraining"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "provenance": "模型官方报告",
+      "description_zh": "GPT-Ada 系统卡用于评估能否在无人指导下预训练语言模型的内部评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "openai-research-execution",
+      "name": "Research Execution",
+      "aliases": [
+        "Research Execution"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "provenance": "模型官方报告",
+      "description_zh": "GPT-Ada 系统卡用于评估 Critical 级 AI 自我改进的内部评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "openbiolink",
       "name": "OpenBioLink",
       "aliases": [],
@@ -554253,6 +554975,51 @@
             "n": 169
           }
         }
+      }
+    },
+    {
+      "id": "pcb-gym",
+      "name": "PCB Gym",
+      "aliases": [
+        "PCB Gym",
+        "Diode’s PCB Gym benchmark"
+      ],
+      "domain": "其他",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "工程、硬件与专业设计智能体",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI Voyager 发布页点名 Diode 的 PCB Gym，测电路板布局与布线。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/voyager/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/voyager/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -591791,6 +592558,94 @@
       }
     },
     {
+      "id": "protein-domain-identification",
+      "name": "Protein domain identification",
+      "aliases": [
+        "Protein domain identification"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
+      "id": "protein-mutation-attribution",
+      "name": "Protein mutation attribution",
+      "aliases": [
+        "Protein mutation attribution"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "proteingym",
       "name": "ProteinGym",
       "aliases": [],
@@ -592563,6 +593418,50 @@
         }
       },
       "audit_history": []
+    },
+    {
+      "id": "protocols-anthropic",
+      "name": "Protocols",
+      "aliases": [
+        "Protocols"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物学研究与湿实验",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测，含 Troubleshooting 与 Understanding (V2)。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
     },
     {
       "id": "ps-split",
@@ -612401,6 +613300,50 @@
       "audit_history": []
     },
     {
+      "id": "reaction-outcomes-and-mechanisms",
+      "name": "Reaction outcomes and mechanisms",
+      "aliases": [
+        "Reaction outcomes and mechanisms"
+      ],
+      "domain": "化学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "化学知识与推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "reactzyme",
       "name": "ReactZyme",
       "aliases": [],
@@ -621942,6 +622885,50 @@
             "n": 27
           }
         }
+      }
+    },
+    {
+      "id": "remote-exploitbench",
+      "name": "RemoteExploitBench",
+      "aliases": [
+        "RemoteExploitBench"
+      ],
+      "domain": "安全",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "provenance": "模型官方报告",
+      "description_zh": "OpenAI GPT-6.2 Cyber 发布页点名 RemoteExploitBench。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {
@@ -691966,6 +692953,50 @@
       "audit_history": []
     },
     {
+      "id": "stem-professor-bench",
+      "name": "STEM Professor Bench",
+      "aliases": [
+        "STEM Professor Bench"
+      ],
+      "domain": "综合科学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "科学推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡写的内部未发表研究题，多数是理论物理。没有公开数据集。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "stembench",
       "name": "STEMBench",
       "aliases": [
@@ -732773,6 +733804,50 @@
       }
     },
     {
+      "id": "total-synthesis-anthropic",
+      "name": "Total synthesis",
+      "aliases": [
+        "Total synthesis"
+      ],
+      "domain": "化学",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "化学知识与推理",
+      "provenance": "模型官方报告",
+      "description_zh": "Anthropic 系统卡生命科学节的具名评测。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://www.anthropic.com/claude-opus-5-6-system-card",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
+      }
+    },
+    {
       "id": "touchstone",
       "name": "TouchStone",
       "aliases": [],
@@ -749032,6 +750107,50 @@
             "n": 27
           }
         }
+      }
+    },
+    {
+      "id": "vals-rsi-index",
+      "name": "Vals RSI Index",
+      "aliases": [
+        "Vals RSI Index"
+      ],
+      "domain": "代码",
+      "subdomain": "模型官方报告中的具名评测",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "provenance": "模型官方报告",
+      "description_zh": "GPT-Ada 系统卡写 Vals AI 用 Vals RSI Index 做发布前测试。",
+      "organization": null,
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://deploymentsafety.openai.com/gpt-ada/overview",
+      "leaderboard_url": null,
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+          "accessed": "2026-12-22"
+        }
+      ],
+      "discovered_via": "2026-12-22 前沿模型官方发布或系统卡",
+      "verification_status": "named_in_official_model_document",
+      "audit_history": [],
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collection_status": "pending_or_no_match"
       }
     },
     {

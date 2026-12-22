@@ -2515,10 +2515,14 @@
       {
         "url": "https://deepmind.google/models/gemini/",
         "accessed": "2026-12-19"
+      },
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+        "accessed": "2026-12-22"
       }
     ],
     "benchmarks": [],
-    "note": "官方发布页署 Dec 18, 2026，模型卡署 Published 18 December 2026。开发者文档写它接替 Gemini 4 Hydrogen，面向高吞吐、并行子代理和日常任务，定价仍是每百万 token 输入 1.50 美元、输出 7.50 美元。模型卡写明改编自 Gemini 4 Hydrogen，但官方评测成绩独立且高于 Hydrogen，不属于同智力加速版本。Hydrogen 已在窗口内，Helium 按同一档位进入窗口。安全报告在模型卡上仍写 coming soon，本次没有读到该 PDF。",
+    "note": "官方发布页署 Dec 18, 2026，模型卡署 Published 18 December 2026。开发者文档写它接替 Gemini 4 Hydrogen，面向高吞吐、并行子代理和日常任务，定价仍是每百万 token 输入 1.50 美元、输出 7.50 美元。模型卡写明改编自 Gemini 4 Hydrogen，但官方评测成绩独立且高于 Hydrogen，不属于同智力加速版本。Hydrogen 已在窗口内，Helium 按同一档位进入窗口。2026-12-22 读到安全报告 PDF，封面署 December 2026；模型卡安全节现指向该报告。",
     "facts": [
       {
         "key": "model_card_published",
@@ -2804,6 +2808,287 @@
         "value": "2026-12-15T21:06:56.000Z. Not used as the release date.",
         "url": "https://huggingface.co/api/models/perplexity-ai/hydra-1-flash",
         "accessed": "2026-12-19"
+      }
+    ]
+  },
+  {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "organization": "Anthropic",
+    "release_date": "2026-12-21",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/system-cards",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方发布页署 Published Dec 21, 2026。平台文档写 Released December 21, 2026，模型 ID 为 claude-opus-5-6。系统卡封面署 December 21, 2026。发布页写它相对 Opus 5.5 有实质提升，并因生物与密码学等防护推迟公开发布；同日文档写已经可用。Fast mode 写最高约 2.5 倍速度、价格加倍，按同智力加速 SKU 不另占窗口名额。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "Dec 21, 2026",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "api_model_id",
+        "value": "claude-opus-5-6",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "max_output",
+        "value": "128K tokens",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "$4 input / $20 output",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "knowledge_cutoff",
+        "value": "Oct 2026",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "modalities",
+        "value": "text and images → text",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "organization": "Anthropic",
+    "release_date": "2026-12-21",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/news",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "benchmarks": [],
+    "note": "与 Opus 5.6 同日发布。平台文档写 Released December 21, 2026，模型 ID 为 claude-sonnet-5-6。发布页写它是 Free 计划的新默认模型，并称 near-frontier intelligence。规则排除的是轻量 Haiku/Luna，不是 Sonnet；此前窗口曾纳入 Claude Sonnet 5.5。系统卡把它与 Opus 5.6 一并报告。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "Dec 21, 2026",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "api_model_id",
+        "value": "claude-sonnet-5-6",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "max_output",
+        "value": "128K tokens",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "$2 input / $10 output",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "knowledge_cutoff",
+        "value": "Oct 2026",
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "gpt-ada",
+    "name": "GPT-Ada",
+    "organization": "OpenAI",
+    "release_date": "2026-12-21",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://openai.com/index/voyager/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://openai.com/news/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "benchmarks": [],
+    "note": "OpenAI 新闻列表把 Introducing OpenAI Voyager 标为 Release Dec 21, 2026。系统卡附录封面与安全中心都写 Published December 21, 2026。正文称 GPT-Ada 是 Voyager 计划提供的第一个模型，邀请制预览，可通过 Codex、OpenAI API 和合作平台使用。公开 API 目录本次没有读到自助模型 ID、标价或上下文长度。系统卡附录对照 GPT-6.3 Astra 给出独立成绩，按独立前沿 checkpoint 进入窗口。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "December 21, 2026",
+        "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "access",
+        "value": "limited, invitation-only preview",
+        "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "modalities",
+        "value": "text, images, and audio in; text out",
+        "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "api_model_id",
+        "value": "not stated on the public pages read",
+        "url": "https://openai.com/index/voyager/",
+        "accessed": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "gpt-6-2-cyber",
+    "name": "GPT-6.2 Cyber",
+    "organization": "OpenAI",
+    "release_date": "2026-12-21",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方发布页署 December 21, 2026。正文称其为 strongest model for finding exploits，面向 Daybreak Red 审核客户。API changelog 同日列出 gpt-6.2-cyber。按垂直专用 Cyber 型号排除，不进入窗口。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "December 21, 2026",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "api_model_id",
+        "value": "gpt-6.2-cyber",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "longcat-2-6-flash-preview",
+    "name": "LongCat-2.6-Flash-Preview",
+    "organization": "Meituan",
+    "release_date": "2026-12-18",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://longcat.ai/platform/docs/change-log",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://longcat.ai/platform/docs/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://longcat.ai/platform/docs/api/model-params",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "benchmarks": [],
+    "note": "API 变更日志 Version: 2026-12-18 写 LongCat-2.6-Flash-Preview Now Available，并写 Flagship performance, Flash speed。文档列出 1M 上下文、256K 最大输出。没有读到独立发布博文、参数量或评测表。按 Flash 速度档预览、且缺少可核对评测，不进入窗口。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "2026-12-18",
+        "url": "https://longcat.ai/platform/docs/change-log",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "context_window",
+        "value": "1,048,576 (1M)",
+        "url": "https://longcat.ai/platform/docs/api/model-params",
+        "accessed": "2026-12-22"
+      },
+      {
+        "key": "max_output",
+        "value": "262,144 (256K)",
+        "url": "https://longcat.ai/platform/docs/api/model-params",
+        "accessed": "2026-12-22"
       }
     ]
   }

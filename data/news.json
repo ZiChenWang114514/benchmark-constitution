@@ -1,5 +1,105 @@
 [
   {
+    "id": "claude-opus-sonnet-5-6-release",
+    "observed_date": "2026-12-22",
+    "event_date": "2026-12-21",
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：2026 年 12 月 21 日，系统卡报告 Terminal-Bench-Science 0.1。",
+    "body": "官方发布页署 Dec 21, 2026。平台文档写两个模型同日发布，ID 分别为 claude-opus-5-6 与 claude-sonnet-5-6，上下文 100 万 token，最大输出 12.8 万。发布页比较表报告 Opus 5.6 的 Terminal-Bench-Science 0.1 为 79.3%，Sonnet 5.6 为 74.9%；Terminal-Bench 4.1 分别为 73.0% 与 67.9%；FrontierCode 2.0 Main 分别为 57.6% 与 52.1%。系统卡另报告 ArXivMath、STEM Professor Bench、BenchCAD 2.1 和计算材料科学内部评测。STEM Professor Bench 在发布当日的密码学分类器打开后，Opus 5.6 为 65.2%，Sonnet 5.6 为 59.8%。Fast mode 按同智力加速 SKU 不另计。",
+    "sources": [
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-21",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "gpt-ada-release",
+    "observed_date": "2026-12-22",
+    "event_date": "2026-12-21",
+    "title": "OpenAI 发布 GPT-Ada：2026 年 12 月 21 日，作为 Voyager 计划的第一个邀请制模型。",
+    "body": "OpenAI 新闻列表把 Voyager 发布标为 2026 年 12 月 21 日。系统卡附录署 Published December 21, 2026。正文称 GPT-Ada 是邀请制预览，可通过 Codex、API 和合作平台使用。公开页没有读到模型 ID、标价或上下文长度。系统卡报告 GPQA Diamond（无工具）96.97%，HealthBench Professional 长度调整分 69.3，KernelGen 1P 95.19%，PostTrainBench Lite 84.35%。Voyager 发布页报告 GDPx persistent mode 为 37.1。ForecastBench 回测写的是 candidate Voyager model，不记成 GPT-Ada 的成绩。",
+    "sources": [
+      {
+        "url": "https://openai.com/index/voyager/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://openai.com/news/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-21",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "gpt-6-2-cyber-release",
+    "observed_date": "2026-12-22",
+    "event_date": "2026-12-21",
+    "title": "OpenAI 发布 GPT-6.2 Cyber：2026 年 12 月 21 日，垂直网络安全型号，不进入前沿热度窗口。",
+    "body": "官方发布页署 December 21, 2026。正文称其为寻找漏洞利用的最强型号，面向 Daybreak Red 审核客户。开发者文档同日列出 gpt-6.2-cyber。发布页报告 ExploitBench Plus 任意代码执行 82.7%。按垂直专用 Cyber 型号排除。",
+    "sources": [
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-21",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "gemini-helium-safety-report",
+    "observed_date": "2026-12-22",
+    "event_date": "待核实",
+    "title": "Gemini Helium 安全报告可以打开：报告署 December 2026，补上 HealthBench 与网络防御评测。",
+    "body": "2026-12-19 安全报告 PDF 返回 404。2026-12-22 同一官方路径返回正文，封面署 December 2026，没有单独的日历日。报告表报告 HealthBench Hard 为 44.5，HealthBench Pro 无搜索为 77.6。网络防御节报告 SEC-bench Pro 77.2% Pass@1、CWE-bench v2 70.5% Pass@1、WebExploitBench v1.2 平均漏洞召回 48.86%。模型卡安全节现指向该报告。",
+    "sources": [
+      {
+        "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+        "accessed": "2026-12-22"
+      },
+      {
+        "url": "https://deepmind.google/models/model-cards/gemini-helium/",
+        "accessed": "2026-12-22"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-22",
+    "sort_date_basis": "observed_date"
+  },
+  {
     "id": "gemini-helium-release",
     "observed_date": "2026-12-19",
     "event_date": "2026-12-18",

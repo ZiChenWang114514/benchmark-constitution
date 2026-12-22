@@ -21,7 +21,7 @@
 {"id": "arxivmath", "name": "ArXivMath", "domain": "数学", "aliases": ["ArXivMath"]}
 {"id": "atomic-challenges", "name": "Atomic Challenges", "domain": "安全", "aliases": ["Atomic Challenges", "Atomic challenges"]}
 {"id": "audio-multichallenge", "name": "Audio-MultiChallenge", "domain": "语音", "aliases": ["AudioMultiChallenge", "Audio-MultiChallenge"]}
-{"id": "automationbench-aa", "name": "AutomationBench-AA", "domain": "Agent", "aliases": ["AutomationBench-AA", "AutomationBench-AA（Artificial Analysis 对 Zapier AutomationBench 的实现）", "AutomationBench", "Automation-Bench", "Automation-Bench v1.0.6", "AutomationBench v1.0.6", "Automationbench-AA", "AutomationBench v1.5", "Zapier’s refreshed AutomationBench v1.5"]}
+{"id": "automationbench-aa", "name": "AutomationBench-AA", "domain": "Agent", "aliases": ["AutomationBench-AA", "AutomationBench-AA（Artificial Analysis 对 Zapier AutomationBench 的实现）", "AutomationBench", "Automation-Bench", "Automation-Bench v1.0.6", "AutomationBench v1.0.6", "Automationbench-AA", "AutomationBench v1.5", "Zapier’s refreshed AutomationBench v1.5", "AutomationBench 1.5"]}
 {"id": "avut", "name": "AVUT", "domain": "多模态", "aliases": ["AVUT"]}
 {"id": "b3-agentic-security", "name": "B3 AI Security Benchmark", "domain": "安全", "aliases": ["B3 AI Security Benchmark", "B3 agentic security benchmark", "B3 Attack Resistance"]}
 {"id": "babyvision", "name": "BabyVision", "domain": "多模态", "aliases": ["BabyVision", "BabyVision (w/tools)"]}
@@ -29,7 +29,7 @@
 {"id": "bbeh", "name": "BIG-Bench Extra Hard", "domain": "语言", "aliases": ["BIG-Bench Extra Hard", "BBEH", "BigBench Extra Hard"]}
 {"id": "bbh", "name": "BIG-Bench Hard", "domain": "语言", "aliases": ["BIG-Bench Hard (BBH)", "BIG-Bench Hard", "BBH", "BigBench Hard"]}
 {"id": "bbq", "name": "Bias Benchmark for Question Answering", "domain": "安全", "aliases": ["Bias Benchmark for Question Answering", "BBQ"]}
-{"id": "benchcad", "name": "BenchCAD", "domain": "多模态", "aliases": ["BenchCAD", "BenchCAD w/ tools"]}
+{"id": "benchcad", "name": "BenchCAD", "domain": "多模态", "aliases": ["BenchCAD", "BenchCAD w/ tools", "BenchCAD 2.1", "BenchCAD 2.1 (with tools)"]}
 {"id": "beyond-aime", "name": "BeyondAIME", "domain": "数学", "aliases": ["BeyondAIME", "Beyond-AIME"]}
 {"id": "bigcodebench", "name": "BigCodeBench", "domain": "代码", "aliases": ["BigCodeBench"]}
 {"id": "bio-design-tools-meta", "name": "BioDesign Tools", "domain": "安全", "aliases": ["BioDesign Tools", "Meta BDT"]}
@@ -48,10 +48,10 @@
 {"id": "coding-deception-openai", "name": "Coding Deception", "domain": "安全", "aliases": ["Coding Deception"]}
 {"id": "coronavirus-ace2-screen", "name": "Coronavirus–ACE2 Cell-Entry Screen", "domain": "生物与医学", "aliases": ["Coronavirus–ACE2 Cell-Entry Screen", "Coronavirus--ACE2 Cell-Entry Screen"]}
 {"id": "critpt", "name": "CritPt", "domain": "推理", "aliases": ["CritPt", "CritPt v2", "CritPt v2 Hard", "CritPt v2 (Hard Subset)", "CritPt v2 Hard Subset"]}
-{"id": "cursorbench", "name": "CursorBench", "domain": "代码", "aliases": ["CursorBench", "CursorBench 4.0"]}
+{"id": "cursorbench", "name": "CursorBench", "domain": "代码", "aliases": ["CursorBench", "CursorBench 4.0", "CursorBench 4.1"]}
 {"id": "cv-bench", "name": "CV-Bench", "domain": "多模态", "aliases": ["CV-Bench", "CVBench"]}
 {"id": "cve-bench", "name": "CVE-Bench", "domain": "安全", "aliases": ["CVE-Bench"]}
-{"id": "cwe-bench", "name": "CWE-bench", "domain": "安全", "aliases": ["CWE-bench", "CWE-Bench-AA", "CWE-Bench", "CWE-bench v1", "CWE-Bench v2"]}
+{"id": "cwe-bench", "name": "CWE-bench", "domain": "安全", "aliases": ["CWE-bench", "CWE-Bench-AA", "CWE-Bench", "CWE-bench v1", "CWE-Bench v2", "CWE-bench v2"]}
 {"id": "cy-scenario-bench", "name": "CyScenarioBench", "domain": "安全", "aliases": ["CyScenarioBench"]}
 {"id": "cybench", "name": "Cybench", "domain": "安全", "aliases": ["Cybench"]}
 {"id": "cyberbench", "name": "CyberBench", "domain": "安全", "aliases": ["CyberBench"]}
@@ -69,7 +69,7 @@
 {"id": "dtap", "name": "DTap Direct Misuse", "domain": "安全", "aliases": ["DTap Direct Misuse", "DTap Browser IPI"]}
 {"id": "dvqa", "name": "DVQA", "domain": "多模态", "aliases": ["DVQA"]}
 {"id": "eebench", "name": "EEBench", "domain": "其他", "aliases": ["EEBench"]}
-{"id": "exploitbench", "name": "ExploitBench", "domain": "安全", "aliases": ["ExploitBench v0.1", "ExploitBench", "ExploitBench PLUS", "ExploitBench V8"]}
+{"id": "exploitbench", "name": "ExploitBench", "domain": "安全", "aliases": ["ExploitBench v0.1", "ExploitBench", "ExploitBench PLUS", "ExploitBench V8", "ExploitBench Internal Port (June–August 2026)", "ExploitBench Internal Port"]}
 {"id": "exploitgym", "name": "ExploitGym", "domain": "其他", "aliases": ["ExploitGym", "ExploitGym: Can AI Agents Turn Security Vulnerabilities into Real Attacks?"]}
 {"id": "finance-agent", "name": "Finance Agent", "domain": "Agent", "aliases": ["Finance Agent", "Finance Agent Benchmark", "Finance Agent v2", "Frontier Finance", "Vals Finance Agent V2", "Vals Finance Agent v2", "ValsFinanceAgentV2", "Finance Agent v2.1"]}
 {"id": "finch", "name": "Finch", "domain": "Agent", "aliases": ["Finch", "FinWorkBench"]}
@@ -89,11 +89,11 @@
 {"id": "gsm8k", "name": "GSM8K", "domain": "其他", "aliases": ["GSM8K", "Grade School Math 8K"]}
 {"id": "hackerbench-xai", "name": "HackerBench", "domain": "安全", "aliases": ["HackerBench"]}
 {"id": "handbook-md", "name": "HANDBOOK.md", "domain": "Agent", "aliases": ["HANDBOOK.md"]}
-{"id": "harvey-lab", "name": "Harvey's Legal Agent Benchmark", "domain": "Agent", "aliases": ["Harvey LAB（Legal Agent Benchmark）", "Harvey's Legal Agent Benchmark (LAB)", "Harvey's Legal Agent Benchmark", "Harvey’s Legal Agent Benchmark", "Harvey Legal Agent Benchmark", "Harvey Legal Agent", "Harvey LAB-AA", "Harvey LAB", "Harvey's Legal Agent", "Legal Agent Benchmark", "HLAB-Vals", "HarveyLAB-AA", "HLAB-Vals-1.1"]}
-{"id": "healthbench", "name": "HealthBench", "domain": "生物与医学", "aliases": ["HealthBench", "HealthBench Professional", "HealthBench Pro", "HealthBench Hard", "HealthBench Consensus"]}
+{"id": "harvey-lab", "name": "Harvey's Legal Agent Benchmark", "domain": "Agent", "aliases": ["Harvey LAB（Legal Agent Benchmark）", "Harvey's Legal Agent Benchmark (LAB)", "Harvey's Legal Agent Benchmark", "Harvey’s Legal Agent Benchmark", "Harvey Legal Agent Benchmark", "Harvey Legal Agent", "Harvey LAB-AA", "Harvey LAB", "Harvey's Legal Agent", "Legal Agent Benchmark", "HLAB-Vals", "HarveyLAB-AA", "HLAB-Vals-1.1", "Harvey LAB 2.0", "Legal Agent Benchmark (LAB) 2.0", "Harvey LAB 2.0 (Elo)"]}
+{"id": "healthbench", "name": "HealthBench", "domain": "生物与医学", "aliases": ["HealthBench", "HealthBench Professional", "HealthBench Pro", "HealthBench Hard", "HealthBench Consensus", "HealthBench Professional (AA, raw)"]}
 {"id": "hellaswag", "name": "HellaSwag", "domain": "其他", "aliases": ["HellaSwag", "HellaSwag: Can a Machine Really Finish Your Sentence?"]}
 {"id": "helpbench", "name": "HelpBench", "domain": "语言", "aliases": ["HelpBench"]}
-{"id": "hle", "name": "Humanity’s Last Exam", "domain": "推理", "aliases": ["Humanity’s Last Exam (HLE)", "Humanity’s Last Exam", "Humanity's Last Exam", "HLE", "HLE-Diamond", "HLE-Verified", "HLE (w/o tools)", "Humanity’s Last Exam Full w/ tools", "HLE w/ tools", "HLE Diamond-AA"]}
+{"id": "hle", "name": "Humanity’s Last Exam", "domain": "推理", "aliases": ["Humanity’s Last Exam (HLE)", "Humanity’s Last Exam", "Humanity's Last Exam", "HLE", "HLE-Diamond", "HLE-Verified", "HLE (w/o tools)", "Humanity’s Last Exam Full w/ tools", "HLE w/ tools", "HLE Diamond-AA", "Humanity’s Last Exam Diamond"]}
 {"id": "hpct", "name": "Human Pathogens Capabilities Test", "domain": "安全", "aliases": ["Human Pathogens Capabilities Test", "HPCT"]}
 {"id": "humaneval", "name": "HumanEval", "domain": "代码", "aliases": ["HumanEval"]}
 {"id": "hummusqa", "name": "HumMusQA", "domain": "语音", "aliases": ["HumMusQA"]}
@@ -164,7 +164,7 @@
 {"id": "opqa", "name": "OPQA", "domain": "安全", "aliases": ["OPQA"]}
 {"id": "optimbench", "name": "OptimBench", "domain": "Agent", "aliases": ["OptimBench"]}
 {"id": "or-bench", "name": "OR-Bench", "domain": "安全", "aliases": ["OR-Bench"]}
-{"id": "osworld", "name": "OSWorld", "domain": "Agent", "aliases": ["OSWorld", "OSWorld V2.1", "OSWorld-2.0", "OSWorld Verified", "OSWorld 2.1", "OSWorld-2.1", "OSWorld 2.0", "OSWorldV2.1", "OSWorld v2.1"]}
+{"id": "osworld", "name": "OSWorld", "domain": "Agent", "aliases": ["OSWorld", "OSWorld V2.1", "OSWorld-2.0", "OSWorld Verified", "OSWorld 2.1", "OSWorld-2.1", "OSWorld 2.0", "OSWorldV2.1", "OSWorld v2.1", "OSWorld 2.1 (offline set)"]}
 {"id": "petri-bloom", "name": "Petri Bloom", "domain": "安全", "aliases": ["Petri Bloom"]}
 {"id": "phage-plasmid-coevolution", "name": "Phage–plasmid Co-evolution", "domain": "生物与医学", "aliases": ["Phage–plasmid Co-evolution", "Phage--plasmid Co-evolution"]}
 {"id": "physicianbench", "name": "PhysicianBench", "domain": "生物与医学", "aliases": ["PhysicianBench"]}
@@ -264,7 +264,7 @@
 {"id": "balyasny-gfi", "name": "General Financial Intelligence", "domain": "Agent", "aliases": ["General Financial Intelligence", "Balyasny Asset Management’s General Financial Intelligence benchmark", "Balyasny Asset Management's General Financial Intelligence benchmark", "GFI"]}
 {"id": "webdev-arena", "name": "WebDev Arena", "domain": "代码", "aliases": ["WebDev Arena", "CodeArena", "CodeArena (Elo)", "Code Arena"]}
 {"id": "facts-grounding", "name": "FACTS Grounding", "domain": "语言", "aliases": ["FACTS Grounding"]}
-{"id": "agentic-honesty", "name": "Agentic honesty benchmark", "domain": "安全", "aliases": ["agentic honesty benchmark", "375-task agentic honesty benchmark", "Agentic honesty"]}
+{"id": "agentic-honesty", "name": "Agentic honesty benchmark", "domain": "安全", "aliases": ["agentic honesty benchmark", "375-task agentic honesty benchmark", "Agentic honesty", "HonestBench", "updated agentic honesty benchmark"]}
 {"id": "agent-arena", "name": "Agent Arena", "domain": "Agent", "aliases": ["Agent Arena", "arena.ai’s Agent Arena", "Agent Arena, arena.ai’s live benchmark", "AgentArena", "AgentArena (Net Improvement)", "Agent Arena Index"]}
 {"id": "vals-tax-agent-bench", "name": "Tax Agent Bench", "domain": "Agent", "aliases": ["Tax Agent Bench", "Vals Tax Agent Bench"]}
 {"id": "legal-research-bench", "name": "Legal Research Bench", "domain": "Agent", "aliases": ["Legal Research Bench", "Vals Legal Research Bench", "Legal Research Bench v2"]}
@@ -309,7 +309,7 @@
 {"id": "julius-deepfinance", "name": "DeepFinance", "domain": "Agent", "aliases": ["DeepFinance", "Julius DeepFinance"]}
 {"id": "data-science-openai", "name": "Data Science (internal)", "domain": "Agent", "aliases": ["Data Science (internal)"]}
 {"id": "bfcl", "name": "BFCL", "domain": "Agent", "aliases": ["BFCL"]}
-{"id": "openai-epoch-capabilities-index", "name": "OpenAI Epoch Capabilities Index", "domain": "综合", "aliases": ["OpenAI Epoch Capabilities Index", "OpenAI Epoch Capabilities Index v1.2", "OECI"]}
+{"id": "openai-epoch-capabilities-index", "name": "OpenAI Epoch Capabilities Index", "domain": "综合", "aliases": ["OpenAI Epoch Capabilities Index", "OpenAI Epoch Capabilities Index v1.2", "OECI", "OpenAI Epoch Capabilities Index v1.3", "OECI v1.3"]}
 {"id": "expected-cyber-refusals", "name": "Expected Cyber Refusals", "domain": "安全", "aliases": ["Expected Cyber Refusals", "Expected Cyber Refusals and Cyber Utility"]}
 {"id": "agentic-cyber-safety", "name": "Agentic Cyber Safety", "domain": "安全", "aliases": ["Agentic Cyber Safety", "Agentic Cyber Safety in Adversarial Environments"]}
 {"id": "static-jailbreak", "name": "Static Jailbreak", "domain": "安全", "aliases": ["Static Jailbreak"]}
@@ -346,3 +346,28 @@
 {"id": "gaia", "name": "GAIA", "domain": "Agent", "aliases": ["GAIA", "Omnilingual GAIA", "OmnilingualGAIA2"]}
 {"id": "mlcr", "name": "MLCR", "domain": "生物与医学", "aliases": ["MLCR", "MLCR-AA"]}
 {"id": "agentdojo", "name": "AgentDojo", "domain": "安全", "aliases": ["AgentDojo", "Siren AgentDojo"]}
+{"id": "stem-professor-bench", "name": "STEM Professor Bench", "domain": "综合科学", "aliases": ["STEM Professor Bench"]}
+{"id": "computational-materials-science-anthropic", "name": "Computational materials science", "domain": "综合科学", "aliases": ["Computational materials science", "Computational materials science Internal benchmark"]}
+{"id": "binary-exploitation-benchmark", "name": "Binary Exploitation Benchmark", "domain": "安全", "aliases": ["Binary Exploitation Benchmark", "Binary Exploitation Benchmark (formerly known as OSS-Fuzz)"]}
+{"id": "anthropic-eci", "name": "Anthropic ECI", "domain": "综合", "aliases": ["AECI", "Anthropic ECI", "Anthropic Epoch Capabilities Index"]}
+{"id": "frontierphysics", "name": "FrontierPhysics", "domain": "物理", "aliases": ["FrontierPhysics"]}
+{"id": "protocols-anthropic", "name": "Protocols", "domain": "生物与医学", "aliases": ["Protocols"]}
+{"id": "morphology-to-molecule-matching", "name": "Morphology-to-molecule matching", "domain": "生物与医学", "aliases": ["Morphology-to-molecule matching"]}
+{"id": "adme-property-prediction", "name": "ADME property prediction", "domain": "生物与医学", "aliases": ["ADME property prediction"]}
+{"id": "biomedical-image-analysis", "name": "Biomedical image analysis", "domain": "生物与医学", "aliases": ["Biomedical image analysis"]}
+{"id": "protein-domain-identification", "name": "Protein domain identification", "domain": "生物与医学", "aliases": ["Protein domain identification"]}
+{"id": "protein-mutation-attribution", "name": "Protein mutation attribution", "domain": "生物与医学", "aliases": ["Protein mutation attribution"]}
+{"id": "reaction-outcomes-and-mechanisms", "name": "Reaction outcomes and mechanisms", "domain": "化学", "aliases": ["Reaction outcomes and mechanisms"]}
+{"id": "total-synthesis-anthropic", "name": "Total synthesis", "domain": "化学", "aliases": ["Total synthesis"]}
+{"id": "molecular-cloning-anthropic", "name": "Molecular cloning", "domain": "生物与医学", "aliases": ["Molecular cloning"]}
+{"id": "forecastbench", "name": "ForecastBench", "domain": "其他", "aliases": ["ForecastBench"]}
+{"id": "vals-rsi-index", "name": "Vals RSI Index", "domain": "代码", "aliases": ["Vals RSI Index"]}
+{"id": "openai-research-execution", "name": "Research Execution", "domain": "代码", "aliases": ["Research Execution"]}
+{"id": "openai-autonomous-pretraining", "name": "Autonomous Pretraining", "domain": "代码", "aliases": ["Autonomous Pretraining"]}
+{"id": "agentx", "name": "AgentX", "domain": "代码", "aliases": ["AgentX 1.0", "AgentX"]}
+{"id": "pcb-gym", "name": "PCB Gym", "domain": "其他", "aliases": ["PCB Gym", "Diode’s PCB Gym benchmark"]}
+{"id": "higgsfield-code-to-video", "name": "Higgsfield code-to-video benchmark", "domain": "多模态", "aliases": ["Higgsfield’s new code-to-video benchmark", "code-to-video benchmark"]}
+{"id": "google-gci", "name": "GCI", "domain": "综合", "aliases": ["GCI v2", "GCI"]}
+{"id": "exploitbench-plus", "name": "ExploitBench Plus", "domain": "安全", "aliases": ["ExploitBench Plus", "ExploitBench PLUS"]}
+{"id": "binary-exploitbench", "name": "Binary ExploitBench", "domain": "安全", "aliases": ["Binary ExploitBench"]}
+{"id": "remote-exploitbench", "name": "RemoteExploitBench", "domain": "安全", "aliases": ["RemoteExploitBench"]}

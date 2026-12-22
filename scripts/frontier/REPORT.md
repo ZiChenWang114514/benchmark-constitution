@@ -1,5 +1,27 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-22 更新
+
+快照日期：2026-12-22。排名对照日是 2026-12-19。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进三家：Claude Opus 5.6、Claude Sonnet 5.6 和 GPT-Ada，官方首发日都是 2026-12-21。移出窗口的是 Muse Wonder、DeepSeek-V4.1-Flash-1017 和 Kimi K3.1 Pro。Anthropic 发布页署 Dec 21, 2026，平台文档写两个模型同日 Released，系统卡封面署 December 21, 2026。Sonnet 5.6 是 Free 计划的新默认模型，发布页称 near-frontier；规则排除的是轻量 Haiku/Luna，此前窗口也纳入过 Sonnet 5.5。Opus 5.6 的 Fast mode 按同智力加速 SKU 不另占名额。GPT-Ada 的 Voyager 发布和系统卡附录都署 2026-12-21，邀请制预览，公开页没有模型 ID、标价或上下文长度。
+
+Opus 5.6 与 Sonnet 5.6 的发布页比较表计入 FrontierCode 2.0 Main、Terminal-Bench 4.1、Terminal-Bench-Science 0.1、Harvey LAB 2.0、AA Intelligence Index v5.1、AutomationBench 1.5、HealthBench Professional、BenchCAD 2.1、CVE Rediscovery，以及内部的计算材料科学评测。RoboDojo Sim 在发布页出现，主名录标 non_llm，不计入排名。系统卡另计入 CursorBench 4.1、ArXivMath、STEM Professor Bench、ProgramBench、HLE-Diamond、OSWorld 2.1 离线集、PhysicianBench、ARC-AGI-3，以及生命科学具名评测。STEM Professor Bench 是内部题；发布页脚注写打开密码学分类器后 Opus 5.6 为 65.2、Sonnet 5.6 为 59.8。
+
+GPT-Ada 系统卡计入 GPQA Diamond、病毒学排障、AAV、SHP2、ACE2、噬菌体—质粒共演化、SEC-Bench Pro、ExploitBench、KernelGen 1P、NanoGPT、PostTrainBench Lite、MLE-Bench Revised、HealthBench Professional 和 MentalHealthBench。Voyager 发布页计入 GDPx。ForecastBench 回测写给 candidate Voyager model，不计入 GPT-Ada。
+
+Gemini Helium 安全报告本次读到，封面署 December 2026。补计 HealthBench Hard 与 HealthBench Pro、HonestBench、SEC-bench Pro、CWE-bench v2、WebExploitBench v1.2、AutoBaxBench 和 CyScenarioBench。
+
+前 10（2026-12-22）：Terminal-Bench 16、Terminal-Bench-Science 16、AutomationBench-AA 14、HealthBench 12、Humanity’s Last Exam 12、Agents’ Last Exam 10、FrontierCode 10、ExploitBench 9、OSWorld 9、PostTrainBench 9。
+
+对照 2026-12-19：Terminal-Bench 从 17 降到 16，名次仍是 1。Terminal-Bench-Science 从 15 升到 16，名次从 3 到 2。AutomationBench-AA 从 15 降到 14，名次从 2 到 3。HealthBench 从 9 升到 12，名次从 7 到 4。Humanity’s Last Exam 仍是 12，名次仍是 5。Agents’ Last Exam 从 13 降到 10，名次从 4 到 6。FrontierCode 从 8 升到 10，名次从 10 到 7。ExploitBench 进入前 10，名次 8。OSWorld 仍是 9，名次从 8 到 9。PostTrainBench 进入前 10，名次 10。DeepSWE 从 9 降到 6，名次从 6 到 20。ProgramBench 从 9 降到 8，名次从 9 到 12。
+
+名录补上 ArXivMath 的论文、GitHub 与 Hugging Face 组织页，BenchCAD 的官网、论文、GitHub 与数据集，以及 ForecastBench 的官网和 GitHub。STEM Professor Bench、计算材料科学内部评测、Vals RSI Index 等没有公开数据集，不单建档案页。
+
+未进入窗口、但已审核的发布：GPT-6.2 Cyber（2026-12-21）按垂直 Cyber 排除。LongCat-2.6-Flash-Preview 的 API 变更日志写 2026-12-18，正文写 Flagship performance, Flash speed，没有评测表，按 Flash 速度档预览排除。
+
+未当作新的窗口模型写入的缺口：OpenAI 产品新闻在 GPT-Ada 与 GPT-6.2 Cyber 之外没有另一个通用 checkpoint。xAI / SpaceXSI 新闻列表的模型仍停在 2026-09-21 的 Grok 4.7。DeepSeek 更新日志最新模型条目仍是 2026-12-14 的 V4.1-Flash-1214。Z.ai 发布说明最新模型仍是 2026-08-26 的 GLM-5.3-Flash，GLM-5.4 博文仍署 2026-11-23。MiniMax 模型发布说明仍只列 2026-12-03 的 M4。Kimi 博客最新模型仍是 2026-10-24 的 Kimi K3.1 Pro。QwenCloud 模型发布最新日期仍是 2026-12-15。Mistral 新闻最新模型条目仍是 2026-12-17 的 Mistral 5。这些都不是否定未来发布，只是本次没有可写入窗口的首发页和评测。
+
 ## 2026-12-19 更新
 
 快照日期：2026-12-19。排名对照日是 2026-12-16。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**

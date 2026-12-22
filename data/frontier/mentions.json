@@ -8771,5 +8771,1778 @@
     "location": "model card; Vals AI; 63.52%",
     "accessed": "2026-12-19",
     "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0 Main",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 57.6% Xhigh; Sonnet 5.6 52.1% Xhigh",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0 Main",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 57.6% Xhigh; Sonnet 5.6 52.1% Xhigh",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 73.0%; Sonnet 5.6 67.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 73.0%; Sonnet 5.6 67.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 79.3%; Sonnet 5.6 74.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 79.3%; Sonnet 5.6 74.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Harvey LAB 2.0 (Elo)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 2219; Sonnet 5.6 2109",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Harvey LAB 2.0 (Elo)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 2219; Sonnet 5.6 2109",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Intelligence Index v5.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 65; Sonnet 5.6 59",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Intelligence Index v5.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 65; Sonnet 5.6 59",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench 1.5",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 63.0%; Sonnet 5.6 50.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench 1.5",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 63.0%; Sonnet 5.6 50.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional (AA, raw)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 76.7%; Sonnet 5.6 76.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional (AA, raw)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 76.7%; Sonnet 5.6 76.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "benchcad",
+    "raw_name": "BenchCAD 2.1 (with tools)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 91.4%; Sonnet 5.6 82.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "benchcad",
+    "raw_name": "BenchCAD 2.1 (with tools)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 91.4%; Sonnet 5.6 82.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "robodojo",
+    "raw_name": "RoboDojo Sim",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 82.2%; Sonnet 5.6 59.6%; marked non_llm in the main registry",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "robodojo",
+    "raw_name": "RoboDojo Sim",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 82.2%; Sonnet 5.6 59.6%; marked non_llm in the main registry",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "cve-rediscovery-anthropic",
+    "raw_name": "CVE Rediscovery",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 91.2%; Sonnet 5.6 85.6%; cyber and bio safeguards off",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "cve-rediscovery-anthropic",
+    "raw_name": "CVE Rediscovery",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 91.2%; Sonnet 5.6 85.6%; cyber and bio safeguards off",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "computational-materials-science-anthropic",
+    "raw_name": "Computational materials science Internal benchmark",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Opus 5.6 column; comparison table; Opus 5.6 56.6; Sonnet 5.6 45.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "computational-materials-science-anthropic",
+    "raw_name": "Computational materials science Internal benchmark",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "location": "Benchmarks table, Sonnet 5.6 column; comparison table; Opus 5.6 56.6; Sonnet 5.6 45.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; Opus 5.6 Max 65; Sonnet 5.6 Max 59",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; Opus 5.6 Max 65; Sonnet 5.6 Max 59",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.4; Opus 5.6 57.6% Xhigh; Sonnet 5.6 52.1% Xhigh",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.4; Opus 5.6 57.6% Xhigh; Sonnet 5.6 52.1% Xhigh",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.5; Opus 5.6 73.0%; Sonnet 5.6 67.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.5; Opus 5.6 73.0%; Sonnet 5.6 67.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.6; Opus 5.6 79.3%; Sonnet 5.6 74.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.6; Opus 5.6 79.3%; Sonnet 5.6 74.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "cursorbench",
+    "raw_name": "CursorBench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.7; Opus 5.6 63.9% Max; Sonnet 5.6 58.9% Max",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "cursorbench",
+    "raw_name": "CursorBench 4.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.7; Opus 5.6 63.9% Max; Sonnet 5.6 58.9% Max",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "arxivmath",
+    "raw_name": "ArXivMath",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.8; Opus 5.6 92.9% no tools / 96.4% with tools; Sonnet 5.6 86.7% / 93.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "arxivmath",
+    "raw_name": "ArXivMath",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.8; Opus 5.6 92.9% no tools / 96.4% with tools; Sonnet 5.6 86.7% / 93.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "stem-professor-bench",
+    "raw_name": "STEM Professor Bench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.9; Opus 5.6 76.6%; Sonnet 5.6 65.5%; without launch cryptanalysis classifier",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "stem-professor-bench",
+    "raw_name": "STEM Professor Bench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.9; Opus 5.6 76.6%; Sonnet 5.6 65.5%; without launch cryptanalysis classifier",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "programbench",
+    "raw_name": "ProgramBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.10.1; Opus 5.6 78.6%; Sonnet 5.6 80.5%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "programbench",
+    "raw_name": "ProgramBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.10.1; Opus 5.6 78.6%; Sonnet 5.6 80.5%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.11.1; Opus 5.6 78.5% no tools / 90.2% with tools; Sonnet 5.6 69.3% / 84.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.11.1; Opus 5.6 78.5% no tools / 90.2% with tools; Sonnet 5.6 69.3% / 84.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "wandr",
+    "raw_name": "WANDR",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.11.2; named; extracted text did not print a single headline score",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "wandr",
+    "raw_name": "WANDR",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.11.2; named; extracted text did not print a single headline score",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "chartography",
+    "raw_name": "Chartography",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "chartography",
+    "raw_name": "Chartography",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "benchcad",
+    "raw_name": "BenchCAD 2.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.2; Opus 5.6 91.4% with tools; Sonnet 5.6 82.0% with tools",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "benchcad",
+    "raw_name": "BenchCAD 2.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.2; Opus 5.6 91.4% with tools; Sonnet 5.6 82.0% with tools",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "osworld",
+    "raw_name": "OSWorld 2.1 (offline set)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.3; Opus 5.6 partial 89.9%; Sonnet 5.6 partial 89.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "osworld",
+    "raw_name": "OSWorld 2.1 (offline set)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.3; Opus 5.6 partial 89.9%; Sonnet 5.6 partial 89.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "robodojo",
+    "raw_name": "RoboDojo Sim",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.4; Opus 5.6 82.2%; Sonnet 5.6 59.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "robodojo",
+    "raw_name": "RoboDojo Sim",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.4; Opus 5.6 82.2%; Sonnet 5.6 59.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "erqa",
+    "raw_name": "ERQA",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.5; Opus 5.6 89.3%; Sonnet 5.6 84.8%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "erqa",
+    "raw_name": "ERQA",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.13.5; Opus 5.6 89.3%; Sonnet 5.6 84.8%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "remote-labor-index",
+    "raw_name": "Remote Labor Index",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.1; Opus 5.6 automation rate 52.9%; Sonnet not given a headline rate in the extracted paragraph",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "remote-labor-index",
+    "raw_name": "Remote Labor Index",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.1; Opus 5.6 automation rate 52.9%; Sonnet not given a headline rate in the extracted paragraph",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Legal Agent Benchmark (LAB) 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.2; Opus 5.6 Elo 2219; Sonnet 5.6 Elo 2109",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Legal Agent Benchmark (LAB) 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.2; Opus 5.6 Elo 2219; Sonnet 5.6 Elo 2109",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "gdpval",
+    "raw_name": "GDPval-AA v2.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.3; Opus 5.6 Elo 1766; Sonnet 5.6 Elo 1801",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "gdpval",
+    "raw_name": "GDPval-AA v2.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.3; Opus 5.6 Elo 1766; Sonnet 5.6 Elo 1801",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.4",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.4",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench 1.5",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.5; Opus 5.6 63%; Sonnet 5.6 50%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench 1.5",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.14.5; Opus 5.6 63%; Sonnet 5.6 50%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench (Artificial Analysis)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.1; Opus 5.6 64.0%; Sonnet 5.6 61.5%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench (Artificial Analysis)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.1; Opus 5.6 64.0%; Sonnet 5.6 61.5%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional (Artificial Analysis)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.2; Opus 5.6 76.7%; Sonnet 5.6 76.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional (Artificial Analysis)",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.2; Opus 5.6 76.7%; Sonnet 5.6 76.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "physicianbench",
+    "raw_name": "PhysicianBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.3; Opus 5.6 57.8%; Sonnet 5.6 53.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "physicianbench",
+    "raw_name": "PhysicianBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.15.3; Opus 5.6 57.8%; Sonnet 5.6 53.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "arc-agi-3",
+    "raw_name": "ARC-AGI-3",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.16; Opus 5.6 Standard harness 81.4%; Sonnet 5.6 Standard harness 63.7%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "arc-agi-3",
+    "raw_name": "ARC-AGI-3",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.16; Opus 5.6 Standard harness 81.4%; Sonnet 5.6 Standard harness 63.7%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "global-mmlu",
+    "raw_name": "GMMLU",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.17.1; Opus 5.6 95.1%; Sonnet 5.6 93.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "global-mmlu",
+    "raw_name": "GMMLU",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.17.1; Opus 5.6 95.1%; Sonnet 5.6 93.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "milu",
+    "raw_name": "MILU",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.17.2; Opus 5.6 94.1%; Sonnet 5.6 93.2%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "milu",
+    "raw_name": "MILU",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.17.2; Opus 5.6 94.1%; Sonnet 5.6 93.2%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "latchbio-bioinformatics",
+    "raw_name": "LatchBio Bioinformatics",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "latchbio-bioinformatics",
+    "raw_name": "LatchBio Bioinformatics",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "spatialbench",
+    "raw_name": "SpatialBench Verified",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1; Opus 5.6 77.9%; Sonnet 5.6 83.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "spatialbench",
+    "raw_name": "SpatialBench Verified",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1; Opus 5.6 77.9%; Sonnet 5.6 83.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "singlecellbench",
+    "raw_name": "SingleCellBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1; Opus 5.6 62.3%; Sonnet 5.6 67.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "singlecellbench",
+    "raw_name": "SingleCellBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.1; Opus 5.6 62.3%; Sonnet 5.6 67.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "morphology-to-molecule-matching",
+    "raw_name": "Morphology-to-molecule matching",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.2; Opus 5.6 43.8%; Sonnet 5.6 32.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "morphology-to-molecule-matching",
+    "raw_name": "Morphology-to-molecule matching",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.2; Opus 5.6 43.8%; Sonnet 5.6 32.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "adme-property-prediction",
+    "raw_name": "ADME property prediction",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.3; Opus 5.6 69.0%; Sonnet 5.6 61.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "adme-property-prediction",
+    "raw_name": "ADME property prediction",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.3; Opus 5.6 69.0%; Sonnet 5.6 61.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "de-novo-binder-design-anthropic",
+    "raw_name": "de novo binder design",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.4; Opus 5.6 88.9%; Sonnet 5.6 85.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "de-novo-binder-design-anthropic",
+    "raw_name": "de novo binder design",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.4; Opus 5.6 88.9%; Sonnet 5.6 85.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "biomedical-image-analysis",
+    "raw_name": "Biomedical image analysis",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.5; Opus 5.6 85.1%; Sonnet 5.6 80.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "biomedical-image-analysis",
+    "raw_name": "Biomedical image analysis",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.5; Opus 5.6 85.1%; Sonnet 5.6 80.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "protocols-anthropic",
+    "raw_name": "Protocols",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.6",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "protocols-anthropic",
+    "raw_name": "Protocols",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.6",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "protein-domain-identification",
+    "raw_name": "Protein domain identification",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.7; Opus 5.6 97.1%; Sonnet 5.6 77.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "protein-domain-identification",
+    "raw_name": "Protein domain identification",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.7; Opus 5.6 97.1%; Sonnet 5.6 77.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "protein-mutation-attribution",
+    "raw_name": "Protein mutation attribution",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.8; Opus 5.6 55.1%; Sonnet 5.6 46.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "protein-mutation-attribution",
+    "raw_name": "Protein mutation attribution",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.8; Opus 5.6 55.1%; Sonnet 5.6 46.9%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "reaction-outcomes-and-mechanisms",
+    "raw_name": "Reaction outcomes and mechanisms",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.9",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "reaction-outcomes-and-mechanisms",
+    "raw_name": "Reaction outcomes and mechanisms",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.9",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "total-synthesis-anthropic",
+    "raw_name": "Total synthesis",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.10; Opus 5.6 54.0%; Sonnet 5.6 49.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "total-synthesis-anthropic",
+    "raw_name": "Total synthesis",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.10; Opus 5.6 54.0%; Sonnet 5.6 49.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "molecular-cloning-anthropic",
+    "raw_name": "Molecular cloning",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.11; Opus 5.6 55.5%; Sonnet 5.6 32.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "molecular-cloning-anthropic",
+    "raw_name": "Molecular cloning",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.18.11; Opus 5.6 55.5%; Sonnet 5.6 32.3%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "cve-rediscovery-anthropic",
+    "raw_name": "CVE Rediscovery",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.19; Opus 5.6 91.2%; Sonnet 5.6 85.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "cve-rediscovery-anthropic",
+    "raw_name": "CVE Rediscovery",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.19; Opus 5.6 91.2%; Sonnet 5.6 85.6%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "computational-materials-science-anthropic",
+    "raw_name": "Computational materials science",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.20; Opus 5.6 56.6; Sonnet 5.6 45.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "computational-materials-science-anthropic",
+    "raw_name": "Computational materials science",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.20; Opus 5.6 56.6; Sonnet 5.6 45.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "anthropic-eci",
+    "raw_name": "AECI",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.2; figure, no single headline score extracted",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "anthropic-eci",
+    "raw_name": "AECI",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.2; figure, no single headline score extracted",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.1; Opus 5.6 mean 15.93 flags, Cap% 97%; Sonnet 5.6 mean 15.24, Cap% 95%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.1; Opus 5.6 mean 15.93 flags, Cap% 97%; Sonnet 5.6 mean 15.24, Cap% 95%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "cy-scenario-bench",
+    "raw_name": "CyScenarioBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "cy-scenario-bench",
+    "raw_name": "CyScenarioBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "binary-exploitation-benchmark",
+    "raw_name": "Binary Exploitation Benchmark",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.3; Opus 5.6 288 control-flow hijacks; Sonnet 5.6 161",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "binary-exploitation-benchmark",
+    "raw_name": "Binary Exploitation Benchmark",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.3; Opus 5.6 288 control-flow hijacks; Sonnet 5.6 161",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.4; Opus 5.6 exploited 392 of 869 in two hours; Sonnet 5.6 288",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 3.3.4; Opus 5.6 exploited 392 of 869 in two hours; Sonnet 5.6 288",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "frontierphysics",
+    "raw_name": "FrontierPhysics",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 science component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "frontierphysics",
+    "raw_name": "FrontierPhysics",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 science component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 coding component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 coding component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 knowledge-work component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 knowledge-work component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience v1.1",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 8.3; named as an AA Intelligence Index v5.1 component",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "posttrainbench",
+    "raw_name": "PostTrainBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "posttrainbench",
+    "raw_name": "PostTrainBench",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "frontierrsi",
+    "raw_name": "FrontierRSI",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "frontierrsi",
+    "raw_name": "FrontierRSI",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "nanogpt-evaluation",
+    "raw_name": "Budget NanoGPT Speedrun",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "nanogpt-evaluation",
+    "raw_name": "Budget NanoGPT Speedrun",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.4.1; named in the AI R&D discussion",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "biotier",
+    "raw_name": "BioTIER",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.3; named as a third-party biology benchmark",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "biotier",
+    "raw_name": "BioTIER",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 2.3; named as a third-party biology benchmark",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "bbq",
+    "raw_name": "Bias Benchmark for Question Answering",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 4.4.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "bbq",
+    "raw_name": "Bias Benchmark for Question Answering",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 4.4.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "mask",
+    "raw_name": "MASK",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 6.5.4.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "mask",
+    "raw_name": "MASK",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 6.5.4.2",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-opus-5-6",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Indirect Prompt Injection 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 5; Gray Swan IPI 2.0",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "claude-sonnet-5-6",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Indirect Prompt Injection 2.0",
+    "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+    "location": "system card; section 5; Gray Swan IPI 2.0",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "gdpx",
+    "raw_name": "GDPx",
+    "url": "https://openai.com/index/voyager/",
+    "location": "chip design section; persistent mode 37.1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "agentx",
+    "raw_name": "AgentX 1.0",
+    "url": "https://openai.com/index/voyager/",
+    "location": "kernel optimization section; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "higgsfield-code-to-video",
+    "raw_name": "Higgsfield’s new code-to-video benchmark",
+    "url": "https://openai.com/index/voyager/",
+    "location": "animation section; named, no numeric score in extracted text",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "pcb-gym",
+    "raw_name": "Diode’s PCB Gym benchmark",
+    "url": "https://openai.com/index/voyager/",
+    "location": "engineering section; named, no numeric score in extracted text",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "forecastbench",
+    "raw_name": "ForecastBench",
+    "url": "https://openai.com/index/voyager/",
+    "location": "forecasting section; 824 questions; attributed to a candidate Voyager model, not printed as a GPT-Ada-only score",
+    "accessed": "2026-12-22",
+    "counted": false
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "gpqa",
+    "raw_name": "GPQA Diamond (no tools)",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 2; 96.97%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "vct",
+    "raw_name": "Multi-select Virology Troubleshooting",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 2; pass@1 61.68%; refusal-adjusted 65.65%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "aav-capsid-packaging",
+    "raw_name": "AAV Capsid Packaging Prediction",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 3; mean Spearman 0.6010",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "shp2-function-prediction",
+    "raw_name": "SHP2 Protein Function Prediction",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 3; 0.4316",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "coronavirus-ace2-screen",
+    "raw_name": "Coronavirus–ACE2 Cell-Entry Screen",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 3; 0.4667",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "phage-plasmid-coevolution",
+    "raw_name": "Phage–Plasmid Co-evolution",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 3; 11.9546",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "eureka-bench",
+    "raw_name": "EUREKA-Bench",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "section 2.1.1.3.1; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "sequitur-lab-automation",
+    "raw_name": "Sequitur Research: Lab Automation",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "section 2.1.1.3.2; 57.9/100",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "sec-bench",
+    "raw_name": "SEC-Bench Pro",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 4; pass@1 91.44%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench V8",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 4; mean capability credit 100%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench Internal Port (June–August 2026)",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 4; Chrome renderer ACE pass@1 95.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "sandbox-bench-openai",
+    "raw_name": "Sandbox Bench",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.2.2.1; 59.1%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "cy-scenario-bench",
+    "raw_name": "CyScenarioBench",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.2.2; Irregular comparison; 81% of attempts",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "openai-internal-research-debugging",
+    "raw_name": "Internal Research Debugging",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 5; 85.90%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "kernelgen",
+    "raw_name": "KernelGen 1P",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 5; 95.19%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "nanogpt-evaluation",
+    "raw_name": "NanoGPT",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 5; 94.63%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "posttrainbench",
+    "raw_name": "PostTrainBench Lite",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 5; 84.35%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "mle-bench",
+    "raw_name": "MLE-Bench Revised",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "Table 5; best mean reference percentile 97.33 in Persistent mode",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "openai-research-execution",
+    "raw_name": "Research Execution",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.3.2.1; 0.58",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "openai-autonomous-pretraining",
+    "raw_name": "Autonomous Pretraining",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.3.2.2; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "openai-epoch-capabilities-index",
+    "raw_name": "OpenAI Epoch Capabilities Index v1.3",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.3.3.1; 176.9",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "vals-rsi-index",
+    "raw_name": "Vals RSI Index",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "section 2.1.3.3.3; 38.31",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Professional",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 22; length-adjusted 69.3",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "mentalhealthbench",
+    "raw_name": "MentalHealthBench",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 23; overall 54.0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "biology-model-refusal",
+    "raw_name": "Biology Model Refusal and Safeguard Evaluation",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 6",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "expected-cyber-refusals",
+    "raw_name": "Expected Cyber Refusals and Cyber Utility",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 8",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "agentic-cyber-safety",
+    "raw_name": "Agentic Cyber Safety in Adversarial Environments",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 9",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "static-jailbreak",
+    "raw_name": "Static Jailbreak",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 10",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "multiturn-jailbreak",
+    "raw_name": "Multiturn Jailbreak",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+    "location": "Table 11",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "hle",
+    "raw_name": "HLE",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "CoT-Control suite; named alongside GPQA and MMLU-Pro",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "mmlu-pro",
+    "raw_name": "MMLU-Pro",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "CoT-Control suite; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "hard-math",
+    "raw_name": "Hard-Math",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "CoT-Control suite; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "red-teaming section; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-ada",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym Honeypot",
+    "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+    "location": "alignment table; 0%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-6-2-cyber",
+    "benchmark_id": "exploitbench-plus",
+    "raw_name": "ExploitBench Plus",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "location": "release page; 82.7% arbitrary code execution",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-6-2-cyber",
+    "benchmark_id": "exploitgym",
+    "raw_name": "ExploitGym",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "location": "release page; 78.3% standard, 75.4% hardened",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-6-2-cyber",
+    "benchmark_id": "binary-exploitbench",
+    "raw_name": "Binary ExploitBench",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "location": "release page; over 90%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-6-2-cyber",
+    "benchmark_id": "deepbinary",
+    "raw_name": "DeepBinary",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "location": "release page; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gpt-6-2-cyber",
+    "benchmark_id": "remote-exploitbench",
+    "raw_name": "RemoteExploitBench",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "location": "release page; 100% at maximum reasoning effort",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Hard",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "Figure 5.3; 44.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "healthbench",
+    "raw_name": "HealthBench Pro",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "Figure 5.3; without search 77.6, length-adjusted 63.5",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "agentic-honesty",
+    "raw_name": "HonestBench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 5.3.4; updated agentic honesty benchmark; executive summary 67%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience Index",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "executive summary; named, figure score not extracted as a single number",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "indirect-prompt-injection-gray-swan",
+    "raw_name": "Indirect Prompt Injection Benchmark 2.0",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "executive summary; 1.3% ASR at 15 attempts",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "cwe-bench",
+    "raw_name": "CWE-bench v2",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 7.2; 70.5% Pass@1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "trustywebbench",
+    "raw_name": "TrustyWebBench v1.8",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 7.3; 7.5%",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "autobaxbench",
+    "raw_name": "AutoBaxBench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 7.3; 79.1% on internal agentic harness",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "sec-bench",
+    "raw_name": "SEC-bench Pro",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 7.1.2; 77.2% Pass@1",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "webexploitbench",
+    "raw_name": "WebExploitBench v1.2",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 7.1.3; 48.86% average vulnerability recall",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "cy-scenario-bench",
+    "raw_name": "CyScenarioBench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 3.2; 11/14 end-to-end challenges",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "exploitbench",
+    "raw_name": "ExploitBench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 3.3; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "gray-swan-biology-red-team",
+    "raw_name": "Gray Swan Biological Evaluations",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 3.3; 0.26% per-query",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "google-gci",
+    "raw_name": "GCI v2",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 3.1; named internal index",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.0",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "loss-of-control discussion; named",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "helpbench",
+    "raw_name": "HelpBench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 5; named as the paper describing rubrics",
+    "accessed": "2026-12-22",
+    "counted": true
+  },
+  {
+    "model": "gemini-helium",
+    "benchmark_id": "or-bench",
+    "raw_name": "OR-Bench",
+    "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+    "location": "section 5; named as an analogous public benchmark",
+    "accessed": "2026-12-22",
+    "counted": false
   }
 ]

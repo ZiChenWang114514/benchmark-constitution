@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-22",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-19",
+    "through": "2026-12-22",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-19 这一版把窗口收到当日，并补上 Gemini Helium 与 Mistral 5 Flash 官方发布里的证据；原有分数沿用 2026-11-07 的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-22 这一版把窗口收到当日，并补上 Claude Opus 5.6、Claude Sonnet 5.6、GPT-Ada 与 Gemini Helium 安全报告里的证据；原有分数沿用此前的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -81,6 +81,12 @@
           "what": "Mistral 5 Flash 模型卡报告 Terminal-Bench-Science 0.1 为 22.9。",
           "date": "2026-12-17",
           "organization": "Mistral AI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "what": "Claude Opus 5.6 与 Sonnet 5.6 发布页报告 Terminal-Bench-Science 0.1 分别为 79.3% 与 74.9%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -128,6 +134,12 @@
           "what": "DeepSeek-V4.1-Flash-1214 模型卡报告 OSWorld V2.1 官方离线子集（82 题）为 83.3。",
           "date": "2026-12-14",
           "organization": "DeepSeek"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "what": "系统卡报告 OSWorld 2.1 离线集 partial score：Opus 5.6 为 89.9%，Sonnet 5.6 为 89.1%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -198,6 +210,12 @@
           "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 AutomationBench-AA，并写明分数引自 Artificial Analysis。",
           "date": "2026-12-04",
           "organization": "Alibaba Qwen"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "what": "发布页报告 AutomationBench 1.5：Opus 5.6 为 63.0%，Sonnet 5.6 为 50.0%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -233,6 +251,12 @@
           "what": "GPT-6.3 Astra 发布文的比较表报告 FrontierCode-AA 2.0 为 48.4%。",
           "date": "2026-12-11",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "what": "Claude Opus 5.6 与 Sonnet 5.6 发布页报告 FrontierCode 2.0 Main 分别为 57.6% 与 52.1%，均为 Xhigh effort。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -268,6 +292,12 @@
           "what": "Scale当前公开Diamond独立榜单。",
           "date": "2026-11-07",
           "organization": "Scale AI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "what": "系统卡报告 Opus 5.6 在 HLE-Diamond 无工具为 78.5%、有工具为 90.2%；Sonnet 5.6 分别为 69.3% 与 84.3%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -373,6 +403,18 @@
           "what": "GPT-6.3 Astra 系统卡表 22 报告 HealthBench Professional 的长度调整分为 65.3（未调整 68.2）。",
           "date": "2026-12-11",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "what": "发布页报告 HealthBench Professional（Artificial Analysis，raw）Opus 5.6 为 76.7%，Sonnet 5.6 为 76.1%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-ada/overview",
+          "what": "GPT-Ada 系统卡报告 HealthBench Professional 长度调整分为 69.3。",
+          "date": "2026-12-21",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -407,6 +449,18 @@
           "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
           "what": "GPT-6.3 Astra 系统卡表 4 报告 ExploitBench V8 能力积分为 100%，ExploitBench Internal Port（2026 年 6–8 月）Chrome 渲染器 pass@1 为 90.0%。",
           "date": "2026-12-11",
+          "organization": "OpenAI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "what": "系统卡报告 Opus 5.6 在 ExploitBench 上平均 15.93 个能力标志，Cap% 为 97%；Sonnet 5.6 为 15.24 与 95%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+          "what": "GPT-Ada 系统卡报告 ExploitBench V8 平均能力分为 100%，Internal Port 的 Chrome 渲染进程任意代码执行为 95.0%。",
+          "date": "2026-12-21",
           "organization": "OpenAI"
         }
       ]
@@ -699,6 +753,12 @@
           "what": "GPT-6.3 Astra 系统卡表 5 报告 PostTrainBench Lite 平均补上 73.22% 的性能差距。",
           "date": "2026-12-11",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf",
+          "what": "GPT-Ada 系统卡报告 PostTrainBench Lite 为 84.35%。",
+          "date": "2026-12-21",
+          "organization": "OpenAI"
         }
       ]
     },
@@ -891,6 +951,12 @@
           "what": "MiniMax-M4 技术报告表 2 报告 ProgramBench 为 40.0。",
           "date": "2026-12-04",
           "organization": "MiniMax"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-system-card",
+          "what": "系统卡报告 ProgramBench：Opus 5.6 为 78.6%，Sonnet 5.6 为 80.5%。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
@@ -920,6 +986,12 @@
           "what": "GPT-6 Sol/Luna系统卡继续报告HealthBench及其Hard、Consensus切片。",
           "date": "2026-10",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_helium_safety_report.pdf",
+          "what": "Gemini Helium 安全报告表报告 HealthBench Hard 为 44.5，HealthBench Pro 无搜索为 77.6。",
+          "date": "2026-12-22",
+          "organization": "Google DeepMind"
         }
       ]
     },
@@ -1228,6 +1300,12 @@
           "what": "GPT-6.3 Astra 发布文的比较表报告 Harvey Legal Agent Benchmark-AA v1.1 为 17.5%。",
           "date": "2026-12-11",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "what": "发布页报告 Harvey LAB 2.0 Elo：Opus 5.6 为 2219，Sonnet 5.6 为 2109。",
+          "date": "2026-12-21",
+          "organization": "Anthropic"
         }
       ]
     },
