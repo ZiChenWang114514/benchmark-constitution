@@ -3091,5 +3091,186 @@
         "accessed": "2026-12-22"
       }
     ]
+  },
+  {
+    "id": "ling-3-3-flash",
+    "name": "Ling-3.3-flash",
+    "organization": "Ant Group",
+    "release_date": "2026-12-26",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.ant-ling.com/en/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://developer.ant-ling.com/en/docs/models/ling/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "benchmarks": [],
+    "note": "蚂蚁集团新闻稿署 HANGZHOU, December 26, 2026。开发者变更日志与 Ant Ling 站点同日写 Released / 2026-12-26。Hugging Face 仓库 createdAt 为 2026-12-24T06:30:25.000Z，早于公告日，不提前首发日。模型卡写 560B 总参数、25B 激活，Artificial Analysis Intelligence Index v5.1.1 为 41。它是当前 Ling 系列的最新通用多模态 checkpoint，与已进入窗口的 Mistral 5 Flash（422.1B/24.1B，指数 40.4）同属可核对的前沿级 Flash 档，不是同智力加速 SKU。DSpark 草稿模型不另占名额。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "December 26, 2026",
+        "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "parameters",
+        "value": "560B total, 25B active",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "context_window",
+        "value": "1M tokens",
+        "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "modalities",
+        "value": "text, image, and video inputs on the model card; Ant Ling platform docs say the hosted API accepts text and images and does not support video understanding",
+        "url": "https://developer.ant-ling.com/en/docs/models/ling/",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "license",
+        "value": "MIT",
+        "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "huggingface_repo_created_at",
+        "value": "2026-12-24T06:30:25.000Z; lastModified 2026-12-29T14:01:53.000Z. Not used as the release date.",
+        "url": "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "aa_intelligence_index",
+        "value": "41 on Artificial Analysis Intelligence Index v5.1.1",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "kimi-k3-2-flash",
+    "name": "Kimi K3.2 Flash",
+    "organization": "Moonshot AI",
+    "release_date": "2026-12-22",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.kimi.com/news/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "benchmarks": [],
+    "note": "Kimi 研究博客署 2026-12-22。英文技术博文写这是第一个 Flash 模型，面向速度和成本，并写 K3.1 Pro 在更难任务上仍然更强，与其他前沿模型仍有差距。中文新闻页署 2026-12-25。2026-12-31 查阅的 API 快速开始文档已列出模型 ID kimi-k3-2-flash 和按量价格，说明一方 API 已经可用。API 上线不重置首发日。按轻量级 Flash 型号排除，不进入窗口。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "2026-12-22",
+        "url": "https://www.kimi.com/blog",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "api_model_id",
+        "value": "kimi-k3.2-flash",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "input $0.30 / cached input $0.006 / output $1.20",
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  {
+    "id": "hy4-1-flash",
+    "name": "Hy4.1 flash",
+    "organization": "Tencent",
+    "release_date": "2026-12-24",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://hy.tencent.com/model/hy-model/update-log",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://hy.tencent.ai/model/hy-model",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://hy.tencent.ai/model/open-source-model",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4.1-Flash/main/README.md",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.tencentcloud.com/announce/detail/101657",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "benchmarks": [],
+    "note": "腾讯混元更新日志和英文模型页都把 Hy4.1 flash 的更新日记为 2026-12-24。开源列表同样署 Dec 24, 2026。GitHub 仓库创建时间是 2026-12-22T07:17:17Z，不提前首发日。README 写它是迄今性价比最高的 Hy 模型，220B 总参数（含 64B Engram）、每 token 激活 12B，并继续建议复杂任务使用旗舰 Hy4。前作 Hy4 flash 已按轻量级/高性价比日常型号排除。本次仍按同一规则排除。同页写的 Hy4 静默更新只写缓解过度思考和提升 token 效率，没有新的首发 checkpoint，不另占名额。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "2026-12-24",
+        "url": "https://hy.tencent.ai/model/hy-model",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "parameters",
+        "value": "220B total including 64B Engram; 12B active per token",
+        "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4.1-Flash/main/README.md",
+        "accessed": "2026-12-31"
+      },
+      {
+        "key": "osworld",
+        "value": "OSWorld 2.1 task success 74.9%, up 6.8 points from Hy4 flash",
+        "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4.1-Flash/main/README.md",
+        "accessed": "2026-12-31"
+      }
+    ]
   }
 ]

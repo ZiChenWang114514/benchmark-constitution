@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-31",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-22",
+    "through": "2026-12-31",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-22 这一版把窗口收到当日，并补上 Claude Opus 5.6、Claude Sonnet 5.6、GPT-Ada 与 Gemini Helium 安全报告里的证据；原有分数沿用此前的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-31 这一版把窗口收到当日，并补上 Ling-3.3-flash 模型卡里的证据；原有分数沿用此前的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -87,6 +87,12 @@
           "what": "Claude Opus 5.6 与 Sonnet 5.6 发布页报告 Terminal-Bench-Science 0.1 分别为 79.3% 与 74.9%。",
           "date": "2026-12-21",
           "organization": "Anthropic"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 Terminal-Bench-Science 0.1 为 39.0。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -216,6 +222,12 @@
           "what": "发布页报告 AutomationBench 1.5：Opus 5.6 为 63.0%，Sonnet 5.6 为 50.0%。",
           "date": "2026-12-21",
           "organization": "Anthropic"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 AutomationBench-AA v1.5 为 78.7。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -257,6 +269,12 @@
           "what": "Claude Opus 5.6 与 Sonnet 5.6 发布页报告 FrontierCode 2.0 Main 分别为 57.6% 与 52.1%，均为 Xhigh effort。",
           "date": "2026-12-21",
           "organization": "Anthropic"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 FrontierCode-AA 2.0 为 23.9。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -333,6 +351,12 @@
           "what": "当前ECI列出GDPval。",
           "date": "2026-11-07",
           "organization": "Epoch AI"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 GDPval-AA v2.1 为 1708.0。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -368,6 +392,12 @@
           "what": "Terra发布文专段报告MMMU-Pro视觉推理提升。",
           "date": "2026-11-07",
           "organization": "OpenAI"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 MMMU-Pro 为 81.6。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -549,6 +579,12 @@
           "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 ChartoGraphy。",
           "date": "2026-12-04",
           "organization": "Alibaba Qwen"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 Chartography_with_tools 为 76.0。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -642,6 +678,12 @@
           "what": "Muse Ember 1.1 的评测表报告 GDP.pdf-AA 为 27.4。",
           "date": "2026-12-08",
           "organization": "Meta"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 GDP.pdf (AA v1.1) 为 38.0。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -1039,6 +1081,12 @@
           "what": "DeepSeek-V4.1-Flash-1214 发布页的帕累托图点名 DeepSWE v1.1，正文没有给出单一分数。",
           "date": "2026-12-14",
           "organization": "DeepSeek"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 DeepSWE v1.1 为 74.3。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -1790,6 +1838,12 @@
           "what": "目录卡片：Coding Academic SkillsBench Updated: 10/29/2026 Models Tested: 35 How important are skills for agents? Top Models 1 DeepSeek V4.1 Flash 2 Grok 4.5 3 Gemini 3.7 Flash View Details",
           "date": "2026-10-29",
           "organization": "Vals AI"
+        },
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 SkillsBench 为 78.2，并写明改进了部分任务的评分细则和说明。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     },
@@ -2378,6 +2432,74 @@
           "what": "Scale当前总榜将MultiChallenge单列，并展示当前前沿模型结果。",
           "date": "2026-11-07",
           "organization": "Scale AI"
+        }
+      ]
+    },
+    {
+      "slug": "docops",
+      "name": "DocOps",
+      "section": "Agent",
+      "rank": 81,
+      "heat_score": 19,
+      "heat_confidence": "B",
+      "rationale": "2026-12-26 的 Ling-3.3-flash 模型卡点名该基准。目前主要是这一次前沿发布中的采用证据。",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 DocOps 为 61.3。基准有公开论文、代码和项目页。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
+        }
+      ]
+    },
+    {
+      "slug": "blenderworld",
+      "name": "BlenderWorld",
+      "section": "多模态",
+      "rank": 82,
+      "heat_score": 18,
+      "heat_confidence": "B",
+      "rationale": "2026-12-26 的 Ling-3.3-flash 模型卡点名该基准。目前主要是这一次前沿发布中的采用证据。",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 BlenderWorld 为 67.3。基准有公开论文、代码、项目页和数据集。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
+        }
+      ]
+    },
+    {
+      "slug": "evolvingresearch",
+      "name": "EvolvingResearch",
+      "section": "Agent",
+      "rank": 83,
+      "heat_score": 17,
+      "heat_confidence": "B",
+      "rationale": "2026-12-26 的 Ling-3.3-flash 模型卡点名该基准。目前主要是这一次前沿发布中的采用证据。",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 EvolvingResearch-QUP 为 83.5。论文和代码于 2026-12-24 公开。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
+        }
+      ]
+    },
+    {
+      "slug": "medxpertqa",
+      "name": "MedXpertQA",
+      "section": "生物与医学",
+      "rank": 84,
+      "heat_score": 16,
+      "heat_confidence": "B",
+      "rationale": "2026-12-26 的 Ling-3.3-flash 模型卡点名该基准。目前主要是这一次前沿发布中的采用证据。",
+      "evidence": [
+        {
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "what": "Ling-3.3-flash 模型卡报告 MedXpertQA-MM 为 80.3。基准有公开论文、代码和数据集。",
+          "date": "2026-12-26",
+          "organization": "Ant Group"
         }
       ]
     }

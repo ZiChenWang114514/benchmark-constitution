@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-31",
   "method_version": "bci-0.3-documentary-evidence",
   "dimensions": [
     {
@@ -764555,6 +764555,159 @@
         "hf_likes": null,
         "paper_eligible": true,
         "collected_at": "2026-12-16",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "docops",
+      "name": "DocOps",
+      "domain": "Agent",
+      "release_date": "arXiv 提交日期为 2026-07-22。",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-31",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "evolvingresearch",
+      "name": "EvolvingResearch",
+      "domain": "Agent",
+      "release_date": "arXiv v1 提交日期为 2026-12-24。",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-31",
+        "nearest_benchmarks": [
+          "aisle",
+          "biobasicsbench",
+          "lab-bench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "blenderworld",
+      "name": "BlenderWorld",
+      "domain": "多模态",
+      "release_date": null,
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2026-12-31",
         "nearest_benchmarks": [
           "aisle",
           "biobasicsbench",

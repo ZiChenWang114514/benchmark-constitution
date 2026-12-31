@@ -1,5 +1,85 @@
 [
   {
+    "id": "hy4-1-flash-release",
+    "observed_date": "2026-12-31",
+    "event_date": "2026-12-24",
+    "title": "腾讯发布 Hy4.1 flash：2026 年 12 月 24 日，日常高性价比型号，不进入前沿热度窗口。",
+    "body": "腾讯混元更新日志和英文模型页都把日期写为 2026-12-24。README 写 220B 总参数、每 token 激活 12B，定位为迄今性价比最高的 Hy 模型，并报告 OSWorld 2.1 任务成功率 74.9%。前作 Hy4 flash 已按轻量级日常型号排除，本次仍按同一规则排除。同页所写 Hy4 静默更新没有新的首发 checkpoint。",
+    "sources": [
+      {
+        "url": "https://hy.tencent.com/model/hy-model/update-log",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://hy.tencent.ai/model/hy-model",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Tencent-Hunyuan/Hy4.1-Flash/main/README.md",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-24",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "kimi-k3-2-flash-release",
+    "observed_date": "2026-12-31",
+    "event_date": "2026-12-22",
+    "title": "月之暗面发布 Kimi K3.2 Flash：2026 年 12 月 22 日，轻量 Flash 型号，不进入前沿热度窗口。",
+    "body": "Kimi 研究博客署 2026-12-22。英文技术博文称这是第一个 Flash 模型，面向速度和成本，并写 K3.1 Pro 在更难任务上仍然更强。中文新闻页署 2026-12-25。2026-12-31 查阅的 API 文档已列出 kimi-k3.2-flash，一方 API 已经可用；API 上线不重置首发日。按轻量级 Flash 型号排除。",
+    "sources": [
+      {
+        "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.kimi.com/news/kimi-k3-2-flash",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-22",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "ling-3-3-flash-release",
+    "observed_date": "2026-12-31",
+    "event_date": "2026-12-26",
+    "title": "蚂蚁集团开源 Ling-3.3-flash：2026 年 12 月 26 日，模型卡报告 Terminal-Bench-Science 0.1。",
+    "body": "蚂蚁集团新闻稿署 2026 年 12 月 26 日。开发者变更日志同日写发布 Ling-3.3-flash，560B 总参数、25B 激活、100 万 token 上下文。Hugging Face 仓库创建时间是 2026-12-24，不提前首发日。模型卡报告 Artificial Analysis Intelligence Index v5.1.1 为 41，Terminal-Bench 4.1 为 61.1，Terminal-Bench-Science 0.1 为 39.0，HLE-Diamond 为 37.1，AutomationBench-AA v1.5 为 78.7。新闻稿报告 Terminal-Bench 4.1 为 61.1%，FrontierCode-AA 2.0 为 23.9%。该模型进入前沿热度窗口。",
+    "sources": [
+      {
+        "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://developer.ant-ling.com/en/docs/getting-started/changelog",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://www.ant-ling.com/en/",
+        "accessed": "2026-12-31"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-26",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "claude-opus-sonnet-5-6-release",
     "observed_date": "2026-12-22",
     "event_date": "2026-12-21",

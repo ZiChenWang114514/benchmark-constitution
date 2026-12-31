@@ -1,0 +1,1050 @@
+{
+  "id": "medxpertqa",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "MedXpertQA",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "release_date": {
+      "value": "项目页新闻写 2025-01-31 介绍该基准，2025-02-09 发布数据集。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "医学",
+        "多模态",
+        "考试问答"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "license": {
+      "value": "代码仓库标注 MIT。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2501.18362",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/TsinghuaC3I/MedXpertQA",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://medxpertqa.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "清华大学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "Yuxin Zuo、Shang Qu、Ning Ding、Bowen Zhou 等。完整名单见论文页。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "论文写明通过改写和选项打乱降低泄漏风险，并要求不要把题目用于训练。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "共 4,460 题，覆盖 17 个专科和 11 个人体系统；多模态子集 2,005 题、2,839 张图像。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "Text 与 MM 两个子集。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "文本；MM 子集含图像和结构化临床信息。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "选择题准确率。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "GitHub 仓库提供评测代码。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://medxpertqa.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "Ling-3.3-flash 模型卡报告 MedXpertQA-MM 为 80.3。该分数是厂商自报，采集于 2026-12-31。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "未完成官方榜全表核验。已记录的分数只来自本次打开的来源。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "https://github.com/TsinghuaC3I/MedXpertQA/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2501.18362",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2501.18362",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://medxpertqa.github.io/",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-31",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2501.18362",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://medxpertqa.github.io/",
+        "accessed": "2026-12-31"
+      }
+    ]
+  }
+}

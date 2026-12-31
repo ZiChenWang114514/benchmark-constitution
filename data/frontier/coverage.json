@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-31",
   "status": "provisional_lower_bound",
   "latest20_verified_globally": false,
   "models": 20,
-  "benchmark_families": 214,
-  "mentions": 1098,
-  "counted_mentions": 1092,
+  "benchmark_families": 217,
+  "mentions": 1142,
+  "counted_mentions": 1136,
   "excluded_mentions": 6,
   "source_failures": [
     {
@@ -166,7 +166,8 @@
     "2026-12-11：窗口加入 GLM-5.4（2026-11-23）、Amazon Ergo-1.0（2026-12-01）和 MiniMax M4（2026-12-04）。Qwen4-35B-A3B 与 Muse Ember 1.1 已审核并排除在窗口外。GLM-5.4 旗舰没有公开评分表，计分提及为 0。",
     "2026-12-16：窗口加入 DeepSeek-V4.1-Flash-1214（文档标注 2026-12-14），移出 GPT-6.1 Sol。帕累托图上的逐点分数没有印在正文里，不记成精确成绩。内部评测和 THU-ResearchMath 没有公开数据集。",
     "2026-12-19：窗口加入 Gemini Helium（2026-12-18）和 Mistral 5 Flash（2026-12-17），移出 Muse Wonder Full 和 Gemini 4 Argon。Mistral 5 Nano、Muse Glimmer 1.5、Gemini Titanium 和 Perplexity Hydra 1 Flash 已审核并排除在窗口外。Gemini Helium 安全报告 PDF 本次未读到。Mistral 发布页图表的逐点分数没有印在抓取正文里，只记具名提及。",
-    "2026-12-22：窗口加入 Claude Opus 5.6、Claude Sonnet 5.6 和 GPT-Ada（均为 2026-12-21），移出 Muse Wonder、DeepSeek-V4.1-Flash-1017 和 Kimi K3.1 Pro。GPT-6.2 Cyber 按垂直 Cyber 排除。LongCat-2.6-Flash-Preview（2026-12-18）按 Flash 速度档预览且无评测表排除。Gemini Helium 安全报告本次读到。GPT-Ada 公开页没有模型 ID、标价或上下文长度。Voyager 页把 ForecastBench 回测写给 candidate model，不计入 GPT-Ada。"
+    "2026-12-22：窗口加入 Claude Opus 5.6、Claude Sonnet 5.6 和 GPT-Ada（均为 2026-12-21），移出 Muse Wonder、DeepSeek-V4.1-Flash-1017 和 Kimi K3.1 Pro。GPT-6.2 Cyber 按垂直 Cyber 排除。LongCat-2.6-Flash-Preview（2026-12-18）按 Flash 速度档预览且无评测表排除。Gemini Helium 安全报告本次读到。GPT-Ada 公开页没有模型 ID、标价或上下文长度。Voyager 页把 ForecastBench 回测写给 candidate model，不计入 GPT-Ada。",
+    "2026-12-31：窗口加入 Ling-3.3-flash（2026-12-26），移出 GPT-6.1 Terra。Kimi K3.2 Flash（2026-12-22，一方 API 已可用）和 Hy4.1 flash（2026-12-24）按轻量级 Flash 型号排除。Hugging Face 仓库创建时间早于公告日，不提前首发日。"
   ],
   "mentions_note_zh": "仓库里原先没有 mentions.json。2026-11-19 窗口内的计分提及是从已发布的 heat.json 版本标签恢复的，位置写的是快照而不是原始页码。2026-11-19 之后的新提及来自本次打开的官方页面。恢复行不代表当时的逐页坐标仍然保存在仓库中。"
 }

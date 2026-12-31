@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22",
-  "count": 1879,
+  "generated_at": "2026-12-31",
+  "count": 1882,
   "items": [
     {
       "id": "3-bench",
@@ -3095,7 +3095,7 @@
       "arxiv_id": null,
       "doi": null,
       "github_url": "https://github.com/ArtificialAnalysis/Stirrup",
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/ArtificialAnalysis/AA-Briefcase-Lite",
       "homepage": "https://artificialanalysis.ai/evaluations/aa-briefcase",
       "leaderboard_url": null,
       "task_format": null,
@@ -61156,12 +61156,12 @@
       "category": "视觉推理（数学、谜题、直觉与因果）",
       "provenance": "模型官方报告",
       "description_zh": "评测基础视觉感知与推理。",
-      "organization": null,
+      "organization": "UniPat AI",
       "release_date": null,
       "paper_url": null,
       "arxiv_id": null,
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/UniPat-AI/BabyVision",
       "hf_dataset": null,
       "homepage": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
       "leaderboard_url": null,
@@ -61192,6 +61192,14 @@
         {
           "url": "https://www.minimax.io/blog/minimax-m31f",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/UniPat-AI/BabyVision",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://unipat.ai/blog/BabyVision",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -61379,7 +61387,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "baisbench",
@@ -105548,7 +105557,7 @@
       "arxiv_id": "2504.12516",
       "doi": null,
       "github_url": "https://github.com/openai/simple-evals",
-      "hf_dataset": null,
+      "hf_dataset": "https://openaipublic.blob.core.windows.net/simple-evals/browse_comp_test_set.csv",
       "homepage": "https://openai.com/index/browsecomp/",
       "leaderboard_url": null,
       "task_format": null,
@@ -105586,6 +105595,10 @@
         {
           "url": "https://openai.com/index/gpt-6-astra/",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/openai/simple-evals/blob/main/browsecomp_eval.py",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -183755,13 +183768,13 @@
       "category": "网络安全攻防",
       "provenance": "模型官方报告",
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "organization": "Collinear AI",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2610.17020",
+      "arxiv_id": "2610.17020",
       "doi": null,
       "github_url": null,
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/collinear-ai/cwe-bench",
       "homepage": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
       "leaderboard_url": null,
       "task_format": null,
@@ -183783,6 +183796,18 @@
         {
           "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_safety_report.pdf",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.17020",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://huggingface.co/datasets/collinear-ai/cwe-bench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://huggingface.co/blog/cwe-bench",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -184129,7 +184154,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "cwe-bench-java",
@@ -186934,18 +186960,18 @@
       "category": "网络安全攻防",
       "provenance": "模型官方报告",
       "description_zh": "评测真实漏洞重现与修补的端到端网络安全能力。",
-      "organization": null,
+      "organization": "UC Berkeley",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2606.04460",
+      "arxiv_id": "2606.04460",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/sunblaze-ucb/cybergym-e2e",
+      "hf_dataset": "https://huggingface.co/datasets/sunblaze-ucb/cybergym-e2e",
       "homepage": "https://mistral.ai/news/mistral-large-4",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "代码仓库标注 Apache 2.0。",
       "sources": [
         {
           "url": "https://mistral.ai/news/mistral-large-4",
@@ -186954,6 +186980,18 @@
         {
           "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.04460",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/sunblaze-ucb/cybergym-e2e",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://www.cybergym.io/cybergym-e2e/",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -187052,7 +187090,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "cybermetric",
@@ -193752,22 +193791,34 @@
       "category": "网络安全攻防",
       "provenance": "模型官方报告",
       "description_zh": "评测发现真实网络安全漏洞的能力。",
-      "organization": null,
+      "organization": "Vercel",
       "release_date": null,
       "paper_url": null,
       "arxiv_id": null,
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/vercel-labs/deepsec",
       "hf_dataset": null,
       "homepage": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "deepsec 扫描器仓库标注 Apache 2.0。基准数据本身未公开。",
       "sources": [
         {
           "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B/resolve/main/assets/technical_report.pdf",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -193866,7 +193917,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "deepswe",
@@ -203423,13 +203475,13 @@
       "category": "深度研究与信息检索",
       "provenance": "模型官方报告",
       "description_zh": "多领域复杂问题的深度研究评测。",
-      "organization": null,
+      "organization": "Perplexity",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2602.11685",
+      "arxiv_id": "2602.11685",
       "doi": null,
       "github_url": null,
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/perplexity-ai/draco",
       "homepage": "https://research.meta.ai/static/muse-wonder-model-card",
       "leaderboard_url": null,
       "task_format": null,
@@ -203447,6 +203499,14 @@
         {
           "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2602.11685",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://huggingface.co/datasets/perplexity-ai/draco",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -203808,7 +203868,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "drama",
@@ -258279,7 +258340,7 @@
       "arxiv_id": null,
       "doi": null,
       "github_url": null,
-      "hf_dataset": null,
+      "hf_dataset": "https://cognition.com/frontiercode#methodology（私有132题的官方说明与部分任务展示，不是完整公开下载）",
       "homepage": "https://cognition.com/frontiercode",
       "leaderboard_url": null,
       "task_format": null,
@@ -261065,7 +261126,7 @@
       "arxiv_id": "2611.06910",
       "doi": null,
       "github_url": null,
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/collections/benchflow/frontierphysics-task-datasets",
       "homepage": null,
       "leaderboard_url": null,
       "task_format": "开放式研究任务+论文产出",
@@ -261702,11 +261763,11 @@
       "description_zh": "衡量人类能力边缘的软件工程能力，涵盖AI研究实现、优化、科学计算及视觉推理。",
       "organization": null,
       "release_date": null,
-      "paper_url": null,
+      "paper_url": "https://www.frontierswe.com/blog/v2",
       "arxiv_id": null,
       "doi": null,
       "github_url": "https://github.com/Proximal-Labs/frontier-swe-v2",
-      "hf_dataset": null,
+      "hf_dataset": "https://github.com/Proximal-Labs/frontier-swe-v2",
       "homepage": "https://www.frontierswe.com/",
       "leaderboard_url": null,
       "task_format": null,
@@ -261740,6 +261801,10 @@
         {
           "url": "https://blog.google/intl/en-in/products/gemini-4-argon-our-next-era-of-frontier-intelligence",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://www.frontierswe.com/blog/v2",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -266647,7 +266712,7 @@
       "arxiv_id": "2607.11192",
       "doi": null,
       "github_url": "https://github.com/surge-ai/gdp-pdf",
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/surgeai/GDP.pdf",
       "homepage": "https://surgehq.ai/benchmarks/gdp-pdf",
       "leaderboard_url": null,
       "task_format": null,
@@ -297572,7 +297637,7 @@
       "arxiv_id": null,
       "doi": null,
       "github_url": "https://github.com/harveyai/harvey-labs",
-      "hf_dataset": null,
+      "hf_dataset": "https://github.com/harveyai/harvey-labs",
       "homepage": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark",
       "leaderboard_url": null,
       "task_format": null,
@@ -341429,18 +341494,18 @@
       "category": "专业知识工作与办公智能体",
       "provenance": "模型官方报告",
       "description_zh": "评测多种白领职业任务的实际工作成果。",
-      "organization": null,
+      "organization": "JobBench",
       "release_date": null,
       "paper_url": null,
       "arxiv_id": null,
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/Job-Bench/job-bench-eval",
       "hf_dataset": null,
       "homepage": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "评测仓库标注 Apache 2.0。",
       "sources": [
         {
           "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
@@ -341457,6 +341522,14 @@
         {
           "url": "https://qwen.ai/blog?id=qwen4-max",
           "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/Job-Bench/job-bench-eval",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://job-bench.github.io/",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -341780,7 +341853,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "jointavbench",
@@ -421453,12 +421527,12 @@
       "arxiv_id": "2501.18362",
       "doi": "10.48550/arxiv.2501.18362",
       "github_url": "https://github.com/TsinghuaC3I/MedXpertQA",
-      "hf_dataset": null,
-      "homepage": null,
+      "hf_dataset": "https://huggingface.co/datasets/TsinghuaC3I/MedXpertQA",
+      "homepage": "https://medxpertqa.github.io/",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "代码仓库标注 MIT。",
       "sources": [
         {
           "url": "https://api.openalex.org/works?filter=title.search%3Abenchmark+medical%2Cfrom_publication_date%3A2018-01-01&per-page=100&sort=cited_by_count%3Adesc&mailto=bot%40example.com&select=id%2Ctitle%2Cdoi%2Cpublication_date%2Cids%2Cprimary_location%2Clocations%2Ccited_by_count%2Cauthorships",
@@ -421467,10 +421541,22 @@
         {
           "url": "https://api.openalex.org/works/W4407012395",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2501.18362",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/TsinghuaC3I/MedXpertQA",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://medxpertqa.github.io/",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "OpenAlex 标题检索 (benchmark + 领域关键词)",
-      "in_repo": false,
+      "in_repo": true,
       "audit_history": [
         {
           "action": "science2_field_deltas",
@@ -515790,12 +515876,12 @@
       "category": "软件工程与编码智能体",
       "provenance": "模型官方报告",
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "organization": "ByteDance Seed; M-A-P",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2512.12730",
+      "arxiv_id": "2512.12730",
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/multimodal-art-projection/NL2RepoBench",
       "hf_dataset": null,
       "homepage": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "leaderboard_url": null,
@@ -515822,6 +515908,14 @@
         {
           "url": "https://www.alibabacloud.com/blog/qwen3-8-omni-flash-omni-senses--agentic-delivery-_603580",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2512.12730",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/multimodal-art-projection/NL2RepoBench",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -516005,7 +516099,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "nlvr2",
@@ -524716,18 +524811,18 @@
       "category": "专业知识工作与办公智能体",
       "provenance": "模型官方报告",
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "organization": "Databricks",
       "release_date": null,
-      "paper_url": null,
+      "paper_url": "https://www.databricks.com/sites/default/files/2026-03/officeqa-tech-report.pdf",
       "arxiv_id": null,
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/databricks/officeqa",
+      "hf_dataset": "https://huggingface.co/datasets/databricks/officeqa-pro-v2",
       "homepage": "https://www.kimi.com/blog/kimi-k3-1-pro",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "仓库写数据集为 CC-BY-SA 4.0，代码为 Apache 2.0。数据集需在 Hugging Face 申请访问。",
       "sources": [
         {
           "url": "https://www.kimi.com/blog/kimi-k3-1-pro",
@@ -524744,6 +524839,18 @@
         {
           "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/databricks/officeqa",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://www.databricks.com/blog/introducing-officeqa-benchmark-end-to-end-grounded-reasoning",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://huggingface.co/datasets/databricks/officeqa",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -525067,7 +525174,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "oibench",
@@ -588477,7 +588585,7 @@
       "arxiv_id": "2605.03546",
       "doi": null,
       "github_url": "https://github.com/facebookresearch/ProgramBench",
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/programbench/ProgramBench-Tests",
       "homepage": "https://programbench.com",
       "leaderboard_url": null,
       "task_format": null,
@@ -588531,6 +588639,10 @@
         {
           "url": "https://qwen.ai/blog?id=qwen4-max",
           "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://huggingface.co/datasets/programbench/ProgramBench-Tests/raw/main/README.md",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -678436,7 +678548,7 @@
       "arxiv_id": "2602.12670",
       "doi": null,
       "github_url": "https://github.com/benchflow-ai/skillsbench",
-      "hf_dataset": null,
+      "hf_dataset": "https://huggingface.co/datasets/benchflow/skillsbench",
       "homepage": "https://www.vals.ai/benchmarks/skillsbench",
       "leaderboard_url": null,
       "task_format": null,
@@ -678458,6 +678570,10 @@
         {
           "url": "https://longcat.ai/blog/longcat-2.5/",
           "accessed": "2026-11-09"
+        },
+        {
+          "url": "https://huggingface.co/datasets/benchflow/skillsbench",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -701076,7 +701192,7 @@
       "arxiv_id": "2605.08366",
       "doi": null,
       "github_url": "https://github.com/scaleapi/SWE-Atlas",
-      "hf_dataset": null,
+      "hf_dataset": "https://github.com/scaleapi/SWE-Atlas/tree/main/data",
       "homepage": "https://static.scale.com/uploads/6691558a94899f2f65a87a75/Coding_Agent_Eval%20(5).pdf",
       "leaderboard_url": null,
       "task_format": null,
@@ -701110,6 +701226,10 @@
         {
           "url": "https://github.com/scaleapi/SWE-Atlas",
           "accessed": "2026-12-19"
+        },
+        {
+          "url": "https://github.com/scaleapi/SWE-Atlas/blob/main/README.md",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -707772,18 +707892,18 @@
       "category": "软件工程与编码智能体",
       "provenance": "模型官方报告",
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "organization": "Abundant AI",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2606.07682",
+      "arxiv_id": "2606.07682",
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/abundant-ai/swe-marathon",
       "hf_dataset": null,
       "homepage": "https://www.kimi.com/blog/kimi-k3-1-pro",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "代码仓库标注 Apache 2.0。",
       "sources": [
         {
           "url": "https://www.kimi.com/blog/kimi-k3-1-pro",
@@ -707800,6 +707920,18 @@
         {
           "url": "https://research.meta.ai/static/muse-wonder-model-card",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/abundant-ai/swe-marathon",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://www.swe-marathon.org/",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.07682",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -708067,7 +708199,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "swe-mera",
@@ -720730,7 +720863,7 @@
       "arxiv_id": "2601.11868",
       "doi": null,
       "github_url": "https://github.com/harbor-framework/terminal-bench",
-      "hf_dataset": null,
+      "hf_dataset": "https://hub.harborframework.com/datasets/terminal-bench/terminal-bench/4",
       "homepage": "https://www.tbench.ai/",
       "leaderboard_url": null,
       "task_format": null,
@@ -720844,6 +720977,10 @@
         {
           "url": "https://qwen.ai/blog?id=qwen4-max",
           "accessed": "2026-11-16"
+        },
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/releases",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution existing 178 registry",
@@ -723930,7 +724067,7 @@
       "arxiv_id": null,
       "doi": null,
       "github_url": "https://github.com/harbor-framework/terminal-bench-science",
-      "hf_dataset": null,
+      "hf_dataset": "https://hub.harborframework.com/datasets/terminal-bench-science/terminal-bench-science/latest?tab=tasks",
       "homepage": "https://terminal-bench-science.ai/",
       "leaderboard_url": null,
       "task_format": null,
@@ -723988,6 +724125,10 @@
         {
           "url": "https://blog.google/intl/en-in/products/gemini-4-argon-our-next-era-of-frontier-intelligence",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://terminal-bench-science.ai/announcement",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "Benchmark Constitution 现有 178 条",
@@ -731898,18 +732039,18 @@
       "category": "工具调用与函数调用",
       "provenance": "模型官方报告",
       "description_zh": "官方模型报告的性能表列出的具名评测；具体任务定义待核实。",
-      "organization": null,
+      "organization": "Hong Kong University of Science and Technology",
       "release_date": null,
-      "paper_url": null,
-      "arxiv_id": null,
+      "paper_url": "https://arxiv.org/abs/2510.25726",
+      "arxiv_id": "2510.25726",
       "doi": null,
-      "github_url": null,
-      "hf_dataset": null,
+      "github_url": "https://github.com/hkust-nlp/Toolathlon",
+      "hf_dataset": "https://huggingface.co/datasets/hkust-nlp/Toolathlon",
       "homepage": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "代码仓库标注 MIT。",
       "sources": [
         {
           "url": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
@@ -731922,6 +732063,18 @@
         {
           "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://arxiv.org/abs/2510.25726",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/hkust-nlp/Toolathlon",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://toolathlon.xyz/",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "official model card / release page / system card / technical report",
@@ -732117,7 +732270,8 @@
           }
         }
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "toolbench",
@@ -797279,18 +797433,18 @@
       "category": "视觉推理（数学、谜题、直觉与因果）",
       "provenance": "评测框架",
       "description_zh": "用于评估模型图文理解与跨模态推理能力的评测集。",
-      "organization": null,
+      "organization": "ZeroBench authors",
       "release_date": null,
       "paper_url": "https://arxiv.org/abs/2502.09696",
       "arxiv_id": "2502.09696",
       "doi": null,
-      "github_url": null,
+      "github_url": "https://github.com/jonathan-roberts1/zerobench",
       "hf_dataset": null,
       "homepage": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/249b395de0ab8bc2ca6bac733835f89c4c0ad6d3/src/inspect_evals/zerobench/README.md",
       "leaderboard_url": null,
       "task_format": null,
       "size": null,
-      "license": null,
+      "license": "代码仓库标注 MIT。",
       "sources": [
         {
           "url": "https://github.com/UKGovernmentBEIS/inspect_evals/blob/249b395de0ab8bc2ca6bac733835f89c4c0ad6d3/src/inspect_evals/zerobench/README.md",
@@ -797319,6 +797473,18 @@
         {
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/resolve/main/DeepSeek_V41_Tech_Report.pdf",
           "accessed": "2026-11-07"
+        },
+        {
+          "url": "https://github.com/jonathan-roberts1/zerobench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://zerobench.github.io/",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://huggingface.co/datasets/jonathan-roberts1/zerobench",
+          "accessed": "2026-12-31"
         }
       ],
       "discovered_via": "UK AISI inspect_evals",
@@ -797871,7 +798037,8 @@
             "n": 27
           }
         }
-      }
+      },
+      "in_repo": true
     },
     {
       "id": "zhoblimp",
@@ -798309,6 +798476,154 @@
           }
         }
       }
+    },
+    {
+      "id": "docops",
+      "name": "DocOps",
+      "aliases": [],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "评测智能体能否直接修改 Excel、Word、PowerPoint 和 PDF，并保持文档格式与结构有效。",
+      "organization": "Institute of Software, Chinese Academy of Sciences",
+      "release_date": "arXiv 提交日期为 2026-07-22。",
+      "paper_url": "https://arxiv.org/abs/2607.19865",
+      "arxiv_id": "2607.19865",
+      "doi": null,
+      "github_url": "https://github.com/icip-cas/DocOps",
+      "hf_dataset": null,
+      "homepage": "https://docopsbench.github.io/",
+      "leaderboard_url": "https://docopsbench.github.io/",
+      "task_format": null,
+      "size": null,
+      "license": "代码仓库标注 Apache 2.0。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-31"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "专业知识工作与办公智能体",
+      "in_repo": true
+    },
+    {
+      "id": "evolvingresearch",
+      "name": "EvolvingResearch",
+      "aliases": [
+        "EvolvingResearch-QUP"
+      ],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "多轮深度研究基准，评测用户中途修改需求后，智能体能否继续满足仍有效的要求并遵守新范围。",
+      "organization": "Zhejiang University; Ant Group",
+      "release_date": "arXiv v1 提交日期为 2026-12-24。",
+      "paper_url": "https://arxiv.org/abs/2612.41016",
+      "arxiv_id": "2612.41016",
+      "doi": null,
+      "github_url": "https://github.com/zjukg/EvolvingResearch",
+      "hf_dataset": null,
+      "homepage": "https://github.com/zjukg/EvolvingResearch",
+      "leaderboard_url": "https://github.com/zjukg/EvolvingResearch",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41016",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/zjukg/EvolvingResearch",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-31"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "深度研究与信息检索",
+      "in_repo": true
+    },
+    {
+      "id": "blenderworld",
+      "name": "BlenderWorld",
+      "aliases": [],
+      "domain": "多模态",
+      "subdomain": null,
+      "description_zh": "评测视觉智能体能否根据真实参考，在 Blender 中做出可编辑的三维场景。",
+      "organization": "Alibaba Group; Zhejiang University",
+      "release_date": null,
+      "paper_url": "https://arxiv.org/abs/2610.23986",
+      "arxiv_id": "2610.23986",
+      "doi": null,
+      "github_url": "https://github.com/QwenLM/BlenderWorld",
+      "hf_dataset": "https://huggingface.co/datasets/Qwen/BlenderWorld",
+      "homepage": "https://blenderworld.github.io/",
+      "leaderboard_url": "https://blenderworld.github.io/",
+      "task_format": null,
+      "size": null,
+      "license": "代码仓库标注 MIT。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.23986",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/QwenLM/BlenderWorld",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://blenderworld.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2026-12-31"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "三维与空间理解",
+      "in_repo": true
     }
   ]
 }

@@ -10544,5 +10544,445 @@
     "location": "section 5; named as an analogous public benchmark",
     "accessed": "2026-12-22",
     "counted": false
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 61.1",
+    "accessed": "2026-12-31",
+    "variant": "Terminal-Bench 4.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "swe-atlas",
+    "raw_name": "SWE-Atlas QnA",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 65.6",
+    "accessed": "2026-12-31",
+    "variant": "SWE-Atlas QnA",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "deepswe",
+    "raw_name": "DeepSWE v1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 74.3",
+    "accessed": "2026-12-31",
+    "variant": "DeepSWE v1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 23.9",
+    "accessed": "2026-12-31",
+    "variant": "FrontierCode-AA 2.0",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "nl2repo-bench",
+    "raw_name": "NL2Repo",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 56.2",
+    "accessed": "2026-12-31",
+    "variant": "NL2Repo",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "programbench",
+    "raw_name": "ProgramBench",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 43.3",
+    "accessed": "2026-12-31",
+    "variant": "ProgramBench",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "swe-marathon",
+    "raw_name": "SWE-Marathon v1.2",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 36.7",
+    "accessed": "2026-12-31",
+    "variant": "SWE-Marathon v1.2",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "cwe-bench",
+    "raw_name": "CWE-Bench",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 63.0",
+    "accessed": "2026-12-31",
+    "variant": "CWE-Bench",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "deepsecbench",
+    "raw_name": "DeepsecBench",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 35.4",
+    "accessed": "2026-12-31",
+    "variant": "DeepsecBench",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "frontierswe",
+    "raw_name": "FrontierSWE v2",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 33.2",
+    "accessed": "2026-12-31",
+    "variant": "FrontierSWE v2",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "cybergym-e2e",
+    "raw_name": "CyberGym-E2E",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 82.4",
+    "accessed": "2026-12-31",
+    "variant": "CyberGym-E2E",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench-AA v1.5",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 78.7",
+    "accessed": "2026-12-31",
+    "variant": "AutomationBench-AA v1.5",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "skillsbench",
+    "raw_name": "SkillsBench",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 78.2",
+    "accessed": "2026-12-31",
+    "variant": "SkillsBench",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "toolathlon",
+    "raw_name": "Toolathlon",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 77.2",
+    "accessed": "2026-12-31",
+    "variant": "Toolathlon",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "docops",
+    "raw_name": "DocOps",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 61.3",
+    "accessed": "2026-12-31",
+    "variant": "DocOps",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "browsecomp",
+    "raw_name": "BrowseComp",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 93.0",
+    "accessed": "2026-12-31",
+    "variant": "BrowseComp",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "draco",
+    "raw_name": "Draco",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 86.0",
+    "accessed": "2026-12-31",
+    "variant": "Draco",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "officeqa",
+    "raw_name": "OfficeQAPro v2",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 68.2",
+    "accessed": "2026-12-31",
+    "variant": "OfficeQAPro v2",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "evolvingresearch",
+    "raw_name": "EvolvingResearch-QUP",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 83.5",
+    "accessed": "2026-12-31",
+    "variant": "EvolvingResearch-QUP",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "apex-agents",
+    "raw_name": "APEX-Agents v1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 63.3",
+    "accessed": "2026-12-31",
+    "variant": "APEX-Agents v1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Harvey LAB-AA v1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 18.1",
+    "accessed": "2026-12-31",
+    "variant": "Harvey LAB-AA v1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 39.0",
+    "accessed": "2026-12-31",
+    "variant": "Terminal-Bench-Science 0.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience v1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column accuracy 34.0; hallucination rate 20.8",
+    "accessed": "2026-12-31",
+    "variant": "AA-Omniscience v1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "mmmu-pro",
+    "raw_name": "MMMU-Pro",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 81.6",
+    "accessed": "2026-12-31",
+    "variant": "MMMU-Pro",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "babyvision",
+    "raw_name": "BabyVision (w/CI)",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 92.0",
+    "accessed": "2026-12-31",
+    "variant": "BabyVision (w/CI)",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "zerobench",
+    "raw_name": "ZeroBench (w/CI)",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 58.0",
+    "accessed": "2026-12-31",
+    "variant": "ZeroBench (w/CI)",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 37.1",
+    "accessed": "2026-12-31",
+    "variant": "HLE-Diamond",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "medxpertqa",
+    "raw_name": "MedXpertQA-MM",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 80.3",
+    "accessed": "2026-12-31",
+    "variant": "MedXpertQA-MM",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "chartography",
+    "raw_name": "Chartography_with_tools",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 76.0",
+    "accessed": "2026-12-31",
+    "variant": "Chartography_with_tools",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf (AA v1.1)",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 38.0",
+    "accessed": "2026-12-31",
+    "variant": "GDP.pdf (AA v1.1)",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "jobbench",
+    "raw_name": "JobBench",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 65.6",
+    "accessed": "2026-12-31",
+    "variant": "JobBench",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "gdpval",
+    "raw_name": "GDPval-AA v2.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 1708.0",
+    "accessed": "2026-12-31",
+    "variant": "GDPval-AA v2.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 1633.0",
+    "accessed": "2026-12-31",
+    "variant": "AA-Briefcase v1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "blenderworld",
+    "raw_name": "BlenderWorld",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "model card evaluation table; Ling-3.3-flash column 67.3",
+    "accessed": "2026-12-31",
+    "variant": "BlenderWorld",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index v5.1.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card introduction; score 41",
+    "accessed": "2026-12-31",
+    "variant": "Artificial Analysis Intelligence Index v5.1.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "frontierphysics",
+    "raw_name": "FrontierPhysics",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+    "location": "Artificial Analysis Intelligence Index chart footnote; named as an index component; no separate score in the chart text",
+    "accessed": "2026-12-31",
+    "variant": "FrontierPhysics",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+    "location": "press release; pass rate 61.1%",
+    "accessed": "2026-12-31",
+    "variant": "Terminal-Bench 4.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "frontiercode",
+    "raw_name": "FrontierCode-AA 2.0",
+    "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+    "location": "press release; score rose from 17.4% to 23.9%",
+    "accessed": "2026-12-31",
+    "variant": "FrontierCode-AA 2.0",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "Artificial Analysis Intelligence Index (v5.1.1)",
+    "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+    "location": "press release; score 41",
+    "accessed": "2026-12-31",
+    "variant": "Artificial Analysis Intelligence Index (v5.1.1)",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science 0.1",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card prose; 39.0%",
+    "accessed": "2026-12-31",
+    "variant": "Terminal-Bench-Science 0.1",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "hle",
+    "raw_name": "HLE Diamond",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card prose; 37.1",
+    "accessed": "2026-12-31",
+    "variant": "HLE Diamond",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "automationbench-aa",
+    "raw_name": "AutomationBench-AA",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card prose; 78.7",
+    "accessed": "2026-12-31",
+    "variant": "AutomationBench-AA",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "gdp-pdf",
+    "raw_name": "GDP.pdf",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card prose; 38.0%",
+    "accessed": "2026-12-31",
+    "variant": "GDP.pdf",
+    "counted": true
+  },
+  {
+    "model": "ling-3-3-flash",
+    "benchmark_id": "aa-omniscience",
+    "raw_name": "AA-Omniscience",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash/raw/main/README.md",
+    "location": "model card prose; hallucination rate 20.8%; accuracy 34.0%",
+    "accessed": "2026-12-31",
+    "variant": "AA-Omniscience",
+    "counted": true
   }
 ]

@@ -1,5 +1,23 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2026-12-31 更新
+
+快照日期：2026-12-31。排名对照日是 2026-12-22。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进一家：Ling-3.3-flash（2026-12-26）。移出窗口的是 GPT-6.1 Terra。蚂蚁集团新闻稿署 HANGZHOU, December 26, 2026。开发者变更日志和 Ant Ling 站点同日写发布。Hugging Face 仓库 createdAt 是 2026-12-24T06:30:25.000Z，不提前首发日。模型卡写 560B 总参数、25B 激活，Artificial Analysis Intelligence Index v5.1.1 为 41。它是当前 Ling 系列的最新通用多模态 checkpoint，与已在窗口内的 Mistral 5 Flash（指数 40.4）同属可核对的前沿级 Flash 档，不是同智力加速 SKU。
+
+模型卡评测表计入 Terminal-Bench 4.1（61.1）、SWE-Atlas QnA（65.6）、DeepSWE v1.1（74.3）、FrontierCode-AA 2.0（23.9）、NL2Repo（56.2）、ProgramBench（43.3）、SWE-Marathon v1.2（36.7）、CWE-Bench（63.0）、DeepsecBench（35.4）、FrontierSWE v2（33.2）、CyberGym-E2E（82.4）、AutomationBench-AA v1.5（78.7）、SkillsBench（78.2）、Toolathlon（77.2）、DocOps（61.3）、BrowseComp（93.0）、Draco（86.0）、OfficeQAPro v2（68.2）、EvolvingResearch-QUP（83.5）、APEX-Agents v1.1（63.3）、Harvey LAB-AA v1.1（18.1）、Terminal-Bench-Science 0.1（39.0）、AA-Omniscience v1.1、MMMU-Pro（81.6）、BabyVision（92.0）、ZeroBench（58.0）、HLE-Diamond（37.1）、MedXpertQA-MM（80.3）、Chartography_with_tools（76.0）、GDP.pdf（38.0）、JobBench（65.6）、GDPval-AA v2.1（1708.0）、AA-Briefcase v1.1（1633.0）和 BlenderWorld（67.3）。指数图脚注另点名 FrontierPhysics，图上没有单独分数，只记具名提及。模型卡写明 SkillsBench 和 Toolathlon 的部分题目被改过，分数不与未修改版本合并。
+
+前 10（2026-12-31）：Terminal-Bench 16、Terminal-Bench-Science 16、AutomationBench-AA 15、Humanity’s Last Exam 13、FrontierCode 11、HealthBench 11、Agents’ Last Exam 9、ProgramBench 9、Chartography 8、ExploitBench 8。
+
+对照 2026-12-22：Terminal-Bench 仍是 16，名次仍是 1。Terminal-Bench-Science 仍是 16，名次仍是 2。AutomationBench-AA 从 14 升到 15，名次仍是 3。Humanity’s Last Exam 从 12 升到 13，名次从 5 到 4。FrontierCode 从 10 升到 11，名次从 7 到 5。HealthBench 从 12 降到 11，名次从 4 到 6。Agents’ Last Exam 从 10 降到 9，名次从 6 到 7。ProgramBench 从 8 升到 9，名次从 12 到 8。Chartography 从 7 升到 8，名次从 14 到 9。ExploitBench 从 9 降到 8，名次从 8 到 10。OSWorld 从 9 降到 8，名次从 9 到 13。PostTrainBench 从 9 降到 8，名次从 10 到 14。
+
+名录补上 DocOps、EvolvingResearch、MedXpertQA、BlenderWorld 的档案，并给 Ling 模型卡点名、此前只有名录没有档案页的 NL2Repo-Bench、Toolathlon、OfficeQA、JobBench、BabyVision、ZeroBench、CWE-bench、DeepsecBench、CyberGym-E2E、DRACO、SWE-Marathon 补了档案。DeepsecBench 的题目和答案未公开，档案按未公开记录。
+
+未进入窗口、但已审核的发布：Kimi K3.2 Flash（2026-12-22）官方称为第一个 Flash 模型，并写与前沿模型仍有差距；2026-12-31 查阅时一方 API 已可用，API 上线不重置首发日，按轻量级 Flash 排除。Hy4.1 flash（2026-12-24）仍定位为性价比日常型号，12B 激活，按与 Hy4 flash 相同的轻量规则排除。同日 Hy4 静默更新没有新的首发 checkpoint。MiniCPM-o 5.5 是 35B-A3B 全双工音视频交互模型。Qwen-Image-3.5（2026-12-30）是图像生成模型。SeedWorld 1.0 是世界模型。GLM-5.4 在 2026-12-23 开放权重，首发日仍是 2026-11-23。
+
+未当作新的窗口模型写入的缺口：OpenAI 新闻在 Voyager 之后没有新的通用 checkpoint。Anthropic 新闻室最新模型文仍是 2026-12-21。DeepSeek 更新日志最新模型条目仍是 2026-12-14。SpaceXSI 新闻列表的模型仍停在 Grok 4.7。MiniMax 模型发布说明仍只列 2026-12-03 的 M4。Qwen 研究页在 Qwen4-Max 之后的发布是图像模型。火山方舟公告仍列出 doubao-seed-2-2-turbo-261215，仍然没有单独的首发日期句子和评测表。这些都不是否定未来发布，只是本次没有可写入窗口的首发页和评测。
+
 ## 2026-12-22 更新
 
 快照日期：2026-12-22。排名对照日是 2026-12-19。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**

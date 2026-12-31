@@ -1,0 +1,1057 @@
+{
+  "id": "deepsecbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "DeepsecBench",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "DeepsecBench",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "release_date": {
+      "value": "Vercel 博文日期为 2026-07-27。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "section": {
+      "value": "安全",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "安全",
+        "漏洞发现"
+      ],
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "license": {
+      "value": "deepsec 扫描器仓库标注 Apache 2.0。基准数据本身未公开。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "未公开"
+    },
+    "code_url": {
+      "value": "https://github.com/vercel-labs/deepsec",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_homepage": {
+      "value": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Vercel",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "博文署名 Malte Ubl、Eric Dodds。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "博文写 50 个入口文件和 231 条人工判定发现。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "modalities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "博文写明不披露仓库、提交、文件和发现，以避免训练污染。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "召回加权的 F2：Score = 100 × 5PR/(4P+R)。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "Ling-3.3-flash 模型卡报告 DeepsecBench 为 35.4。该分数是厂商自报，采集于 2026-12-31。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "未完成官方榜全表核验。已记录的分数只来自本次打开的来源。",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/vercel-labs/deepsec",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/vercel-labs/deepsec",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-31",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://vercel.com/blog/deepsecbench-evaluating-model-performance-in-finding-cybersecurity-vulnerabilities",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://vercel.com/ai-gateway/leaderboards/deepsecbench",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/vercel-labs/deepsec",
+        "accessed": "2026-12-31"
+      }
+    ]
+  }
+}

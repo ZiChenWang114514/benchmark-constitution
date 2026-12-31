@@ -1,0 +1,1048 @@
+{
+  "id": "docops",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "DocOps",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "DocOps: A Verifiable Benchmark for Autonomous Agents in Complex Document Operations",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "release_date": {
+      "value": "arXiv 提交日期为 2026-07-22。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "Agent",
+        "文档操作"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "license": {
+      "value": "代码仓库标注 Apache 2.0。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2607.19865",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/icip-cas/DocOps",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://github.com/icip-cas/DocOps",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://docopsbench.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "DocOps: A Verifiable Benchmark for Autonomous Agents in Complex Document Operations",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "中国科学院软件研究所中文信息处理实验室",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "partners": {
+      "value": "论文页面列出中国科学院大学和百度。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Jiazhen Jiang、Boxi Cao、Xianpei Han、Le Sun 等。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "210 个可执行任务：L1 50、L2 40、L3 60、L4 60。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "对原生文档做内容、格式和结构操作。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "Excel、Word、PowerPoint、PDF",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "确定性核验器检查目标后置条件、原生文件有效性和范围外状态是否被保留。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "GitHub 仓库提供任务、核验器和多种执行框架。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2026-12-31",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://docopsbench.github.io/",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "Ling-3.3-flash 模型卡报告 DocOps 为 61.3。该分数是厂商自报，采集于 2026-12-31。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "未完成官方榜全表核验。已记录的分数只来自本次打开的来源。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "项目页列出 jiangjiazhen2025@iscas.ac.cn 与 caoboxi@iscas.ac.cn。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/icip-cas/DocOps/issues",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2607.19865",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2607.19865",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://github.com/icip-cas/DocOps",
+          "accessed": "2026-12-31"
+        },
+        {
+          "url": "https://docopsbench.github.io/",
+          "accessed": "2026-12-31"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2607.19865",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/icip-cas/DocOps",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://docopsbench.github.io/",
+        "accessed": "2026-12-31"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2026-12-31",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2607.19865",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://github.com/icip-cas/DocOps",
+        "accessed": "2026-12-31"
+      },
+      {
+        "url": "https://docopsbench.github.io/",
+        "accessed": "2026-12-31"
+      }
+    ]
+  }
+}
