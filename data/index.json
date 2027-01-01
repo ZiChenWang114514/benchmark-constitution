@@ -1,10 +1,10 @@
 {
   "generated_at": "2027-01-01",
-  "count": 359,
+  "count": 364,
   "per_section": {
     "物理": 28,
     "化学": 22,
-    "生物与医学": 51,
+    "生物与医学": 55,
     "地球与天文": 20,
     "材料": 11,
     "语言": 19,
@@ -14,7 +14,7 @@
     "多模态": 35,
     "Agent": 65,
     "安全": 21,
-    "综合科学": 14,
+    "综合科学": 15,
     "语音": 2,
     "机器人与具身": 8
   },
@@ -11925,6 +11925,162 @@
         },
         {
           "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "hybiobench",
+      "name": "HyBioBench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "生命科学研究",
+        "智能体评测",
+        "基因组学",
+        "单细胞与空间组学",
+        "蛋白质结构"
+      ],
+      "summary": "腾讯混元与腾讯生命科学实验室发布的生命科学研究智能体基准，共 19 道题，其中 17 道以 Harbor 格式公开。端到端科研题要求主指标和全部生物学子指标同时达到冻结的专家门槛；七个模型中 GPT-6 Astra 单次通过率为 78.5%。",
+      "json": "data/benchmarks/hybiobench.json",
+      "content": "content/benchmarks/hybiobench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://github.com/Tencent-Hunyuan/HyBioBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hy.tencent.ai/research/hybiobench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hy.tencent.com/research/hybiobench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "lifesci-harbor-bench",
+      "name": "LifeSci-Harbor-Bench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "生命科学",
+        "衰老与健康寿命",
+        "智能体评测",
+        "干实验研究"
+      ],
+      "summary": "Hugging Face 上的生命科学开放研究任务集，数据集信息与压缩包均计 503 道题，数据卡同时写有 500 题。任务目录含 instruction.md 与校验脚本，但缺少标准 Harbor 的 task.toml、Dockerfile 和 solution/。",
+      "json": "data/benchmarks/lifesci-harbor-bench.json",
+      "content": "content/benchmarks/lifesci-harbor-bench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/mondaycake/lifesci-harbor-bench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "naturebench-harbor",
+      "name": "NatureBench-Harbor",
+      "section": "综合科学",
+      "tags": [
+        "综合科学",
+        "科学机器学习",
+        "编码智能体",
+        "细胞组学",
+        "蛋白质生物学",
+        "生物医学建模"
+      ],
+      "summary": "NatureBench 的 90 道预构建 Harbor 任务，覆盖细胞组学、蛋白质、生物医学建模、分子设计、物理建模和关系推理。抽查任务为 schema_version 1.4，含 instruction.md、task.toml、Dockerfile 与 tests/，未见 solution/ 与 harbor-canary。",
+      "json": "data/benchmarks/naturebench-harbor.json",
+      "content": "content/benchmarks/naturebench-harbor.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "dogmabench",
+      "name": "DogmaBench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "中心法则",
+        "DNA",
+        "RNA",
+        "蛋白质",
+        "跨模态复合体"
+      ],
+      "summary": "46 道跨 DNA、RNA、蛋白质与复合体的长程生物分子研究任务，按 Harbor 格式封装，schema_version 1.4。论文报告 15 种配置的 Pass@1 为 15.2% 至 67.4%；官网榜首 GPT-6.2 Astra 为 67.4%。",
+      "json": "data/benchmarks/dogmabench.json",
+      "content": "content/benchmarks/dogmabench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40388",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/SEEK-Bio/DogmaBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/SEEK-Bio/DogmaBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "computational-biology",
+      "name": "computational-biology",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "计算生物学",
+        "临床基因组",
+        "转化组学",
+        "生物工艺",
+        "代谢工程"
+      ],
+      "summary": "Reactive Labs 发布的 100 道计算生物学 Harbor 任务，覆盖临床基因组、转化组学、生物工艺、代谢菌株设计和药物化学，每组 20 道。抽查任务为 schema_version 1.4，并带 harbor-canary；数据卡未公布模型榜单。",
+      "json": "data/benchmarks/computational-biology.json",
+      "content": "content/benchmarks/computational-biology.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
           "accessed": "2027-01-01"
         }
       ],

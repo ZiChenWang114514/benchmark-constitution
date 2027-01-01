@@ -765137,6 +765137,261 @@
       "provenance": [],
       "assessment": {},
       "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "hybiobench",
+      "name": "HyBioBench",
+      "domain": "生物与医学",
+      "release_date": "2026-11-30",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": 51,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "paper_eligible": true,
+        "collected_at": "2027-01-01",
+        "nearest_benchmarks": [
+          "lab-bench",
+          "bixbench",
+          "dogmabench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "lifesci-harbor-bench",
+      "name": "LifeSci-Harbor-Bench",
+      "domain": "生物与医学",
+      "release_date": "2026-09-06",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": 281,
+        "hf_likes": 0,
+        "paper_eligible": false,
+        "collected_at": "2027-01-01",
+        "nearest_benchmarks": [
+          "lab-bench",
+          "bixbench",
+          "hybiobench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "naturebench-harbor",
+      "name": "NatureBench-Harbor",
+      "domain": "综合科学",
+      "release_date": "2026-08-31",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": 148,
+        "hf_downloads": 7139,
+        "hf_likes": 1,
+        "paper_eligible": true,
+        "collected_at": "2027-01-01",
+        "nearest_benchmarks": [
+          "paperbench",
+          "scicode",
+          "terminal-bench-science"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "dogmabench",
+      "name": "DogmaBench",
+      "domain": "生物与医学",
+      "release_date": "2026-12-24",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": 35,
+        "hf_downloads": 3821,
+        "hf_likes": 3,
+        "paper_eligible": true,
+        "collected_at": "2027-01-01",
+        "nearest_benchmarks": [
+          "hybiobench",
+          "lab-bench",
+          "terminal-bench-science"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
+    },
+    {
+      "rank": null,
+      "id": "computational-biology",
+      "name": "computational-biology",
+      "domain": "生物与医学",
+      "release_date": "2026-12-23",
+      "score": null,
+      "observed_score": null,
+      "components": {
+        "citations_total": null,
+        "citation_velocity": null,
+        "github": null,
+        "huggingface": null,
+        "model_adoption": null,
+        "evaluator_adoption": null,
+        "community": null,
+        "novelty": null,
+        "quality": null,
+        "distinctiveness": null,
+        "headroom": null,
+        "maintenance": null
+      },
+      "raw": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": 1663,
+        "hf_likes": 1,
+        "paper_eligible": false,
+        "collected_at": "2027-01-01",
+        "nearest_benchmarks": [
+          "lab-bench",
+          "bixbench",
+          "hybiobench"
+        ]
+      },
+      "flags": [
+        "insufficient_evidence",
+        "early_signal",
+        "provisional"
+      ],
+      "confidence": {
+        "coverage": 0.0,
+        "label": "low",
+        "official_rank_eligible": false,
+        "rank_eligible": false,
+        "note": "覆盖度是证据完备程度，不是统计置信区间"
+      },
+      "provenance": [],
+      "assessment": {},
+      "assessment_review": null
     }
   ],
   "minimum_ranking_coverage": 0.4,

@@ -278,3 +278,8 @@ BioSecBench,安全,安全 / 生物安全 / 生物与医学,评测生物研究任
 LatchBio Suite,生物与医学,生物与医学 / 生物数据科学智能体,LatchBio 公布的生物研究智能体能力套件。,待核实,
 MolDiscoveryBench,生物与医学,生物与医学 / 药物化学 / 药物发现 / 智能体评测,100 道题重建已发表发现项目中的决策，覆盖六个研发领域；智能体提交后由校验器对照扣留测量，须同时满足全部条件才算通过。共同协议下最强系统通过 31/100。,https://arxiv.org/abs/2612.43443,
 FrontierDrugBench,生物与医学,生物与医学 / 药物发现 / 疾病生物学 / 临床研究,"专家设计的药物发现与开发基准，五领域 1,154 题，另有 42 题 Live Benchmark。论文在无检索、无工具条件下评测 12 个前沿大语言模型；五领域宏观平均最高为 Gemini 4 Argon 的 52.8。",https://arxiv.org/abs/2612.06918,
+HyBioBench,生物与医学,生物与医学 / 生命科学研究 / 智能体评测 / 基因组学,腾讯混元与腾讯生命科学实验室发布的生命科学研究智能体基准，共 19 道题，其中 17 道以 Harbor 格式公开。端到端科研题要求主指标和全部生物学子指标同时达到冻结的专家门槛；七个模型中 GPT-6 Astra 单次通过率为 78.5%。,https://hy.tencent.ai/research/hybiobench,
+LifeSci-Harbor-Bench,生物与医学,生物与医学 / 生命科学 / 衰老与健康寿命 / 智能体评测,Hugging Face 上的生命科学开放研究任务集，数据集信息与压缩包均计 503 道题，数据卡同时写有 500 题。任务目录含 instruction.md 与校验脚本，但缺少标准 Harbor 的 task.toml、Dockerfile 和 solution/。,待核实,
+NatureBench-Harbor,综合科学,综合科学 / 科学机器学习 / 编码智能体 / 细胞组学,NatureBench 的 90 道预构建 Harbor 任务，覆盖细胞组学、蛋白质、生物医学建模、分子设计、物理建模和关系推理。抽查任务为 schema_version 1.4，含 instruction.md、task.toml、Dockerfile 与 tests/，未见 solution/ 与 harbor-canary。,https://arxiv.org/abs/2606.24530,
+DogmaBench,生物与医学,生物与医学 / 中心法则 / DNA / RNA,46 道跨 DNA、RNA、蛋白质与复合体的长程生物分子研究任务，按 Harbor 格式封装，schema_version 1.4。论文报告 15 种配置的 Pass@1 为 15.2% 至 67.4%；官网榜首 GPT-6.2 Astra 为 67.4%。,https://arxiv.org/abs/2612.40388,
+computational-biology,生物与医学,生物与医学 / 计算生物学 / 临床基因组 / 转化组学,Reactive Labs 发布的 100 道计算生物学 Harbor 任务，覆盖临床基因组、转化组学、生物工艺、代谢菌株设计和药物化学，每组 20 道。抽查任务为 schema_version 1.4，并带 harbor-canary；数据卡未公布模型榜单。,待核实,

@@ -1,0 +1,820 @@
+{
+  "id": "computational-biology",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "computational-biology",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "Computational Biology：Reactive Labs 的计算生物学 Harbor 任务集",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "引用块与 Harbor Hub 均写版本 1.0.0。Hub 发布日期为 2026-12-23。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "release_date": {
+      "value": "2026-12-23",
+      "sources": [
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "计算生物学",
+        "临床基因组",
+        "转化组学",
+        "生物工艺",
+        "代谢工程",
+        "药物化学信息"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "数据卡与 Hugging Face 标记为 Apache 2.0。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "code_url": {
+      "value": "https://github.com/reactivelabs-ai",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Reactive Labs",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "authors": {
+      "value": "Reactive Labs",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "Reactive Labs",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "评测智能体能否按标准操作规程、记录和示例数据，完成临床基因组、转化组学、生物工艺发酵、代谢菌株设计和药物化学分析，并在隐藏队列或运行上接受确定性评分。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "数据卡把 100 道题分到五个虚构机构场景：Northgate Clinical Genomics Core、Alderbrook Translational Oncology、Halcyon Biologics Pilot Plant、Kestrel Synthetic Biology、Meridian Medicinal Chemistry，各 20 道。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "抽查任务的 task.toml 将作者写为 Reactive Labs。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ks-13c-mfa-flux-ratio/task.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "quality_control": {
+      "value": "数据卡写明评分在隐藏队列或运行上确定性进行。抽查的 ATAC 题说明写明在 12 个隐藏队列上运行，并给出 log2fc 与 FDR 容差。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "抽查的 task.toml、instruction.md、environment/Dockerfile 和 tests/test.sh 含 harbor-canary 字符串。数据卡未另写训练语料排除声明。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/environment/Dockerfile",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/tests/test.sh",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "Hugging Face 页面写明 100 行。文件列表中 tasks/ 下有 100 个任务目录，五个前缀 ab、hb、ks、mc、ng 各 20 道。Harbor Hub 也写 100 道题。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "智能体阅读 instruction.md 与环境中的规程和示例数据，提交分析脚本、控制策略或审计输出，由离线校验器评分。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "表格、规程文本和示例实验或工艺数据。具体测定因题而异。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英文",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "抽查的两道题 task.toml 均标为 hard。抽查的 ATAC 题智能体时限为 1800 秒。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ks-13c-mfa-flux-ratio/task.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "100 道题的说明、环境数据和参考解随数据集公开。抽查任务的 tests/hidden/ 含评分用隐藏队列文件，这些文件同样出现在公开数据集文件列表中。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "抽查的 ATAC 题以隐藏队列上的重叠与精确匹配综合分计，最终分数取各机制族中的最低分。数据卡只概括为在隐藏队列或运行上确定性评分，没有给出全集统一的单一指标公式。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "数据卡写明分析脚本、控制策略或审计输出由确定性离线校验器评分。各题具体阈值写在该题说明中。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/instruction.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "数据卡给出 harbor run -d reactive-labs/computational-biology 的运行方式。抽查任务关闭互联网，校验环境为 separate。全集统一的模型提示设置未在数据卡中写出。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "任务按 Harbor 格式发布。抽查的 ab-atac-gc-accessibility 与 ks-13c-mfa-flux-ratio 的 task.toml 均为 schema_version 1.4。文件列表显示任务含 instruction.md、task.toml、environment/Dockerfile、solution/ 与 tests/。抽查任务的 tests/ 含 test.sh 和 verify.py，未见 tests/Dockerfile。Harbor Hub 提供同一数据集的运行与下载命令。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/task.toml",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ks-13c-mfa-flux-ratio/task.toml",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/environment/Dockerfile",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/tasks/ab-atac-gc-accessibility/tests/test.sh",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "数据卡没有公布模型榜单或统一提示设置。在缺少官方分数之前，不能把单题说明中的评分公式当成全集总分。数据卡标签含 arxiv:2601.11868，但页面没有把该编号写成一篇对应论文。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "1.0.0。Hugging Face 最近修改记录为 2026-12-31。",
+      "sources": [
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "contamination_and_issues": {
+      "value": "隐藏评分队列位于公开数据集的 tests/hidden/ 中，下载完整数据集的人可以看到这些文件。数据卡引用的 arXiv 编号没有对应论文页链接。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "third_party_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "results": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "coverage_note": {
+      "value": "已打开的数据卡和 Harbor Hub 页面没有给出模型分数。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "sha256": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "pdf_bytes": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "drive_folder": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "other_documents": {
+      "value": [
+        {
+          "title": "computational-biology dataset",
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology"
+        },
+        {
+          "title": "Harbor Hub page",
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology"
+        },
+        {
+          "title": "Reactive Labs GitHub",
+          "url": "https://github.com/reactivelabs-ai"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}

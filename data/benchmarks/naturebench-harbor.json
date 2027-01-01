@@ -1,0 +1,808 @@
+{
+  "id": "naturebench-harbor",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "NatureBench-Harbor",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "NatureBench 的 Harbor 预构建任务集",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/raw/main/dataset.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "Hugging Face 数据集提供 90 道已转换的 NatureBench 任务。dataset.toml 将集合命名为 naturebench/naturebench。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/raw/main/dataset.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "对应论文为 arXiv:2606.24530v2，2026-06-23 提交，2026-07-06 修订。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "Hugging Face 数据集创建于 2026-08-31，最近修改记录为 2026-11-24。论文首次提交为 2026-06-23。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "综合科学",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "科学机器学习",
+        "编码智能体",
+        "细胞组学",
+        "蛋白质生物学",
+        "生物医学建模",
+        "分子设计",
+        "物理建模",
+        "关系推理"
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "数据集 LICENSE 为 MIT，版权记为 Frontis.AI 与清华大学，且只覆盖基准原创贡献。第三方数据仍按各题 licenses/ 目录中的原始许可。数据卡将许可标为 other。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/raw/main/LICENSE",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "openness": {
+      "value": "完全公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2606.24530",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/FrontisAI/NatureBench",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://frontisai.github.io/NatureBench/",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "论文作者单位包括 Horizon Research、Frontis.AI 与清华大学。数据集账号为 FrontisAI。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "论文页面列出 Horizon Research、Frontis.AI 与清华大学。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Yuru Wang、Lejun Cheng、Yuxin Zuo、Sihang Zeng、Bingxiang He、Che Jiang、Junlin Yang、Yuchong Wang、Kaikai Zhao、Weifeng Huang、Kai Tian、Zhenzhao Yuan、Jincheng Zhong、Weizhi Wang、Ning Ding、Bowen Zhou、Kaiyan Zhang。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "FrontisAI",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "评测编码智能体能否在 Nature 系列论文中的科学机器学习问题上达到或超过已发表的当时最优结果，而不是只复现原文方法。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文认为，基于论文的基准多测量复现已发表方法，工程优化基准又不要求自然科学中的领域推理。NatureBench 要求智能体自己找出有竞争力的方法。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "论文写明从 2022 至 2025 年十种 Nature 系列期刊收集约 5,500 篇论文，经三阶段构建与核验得到 90 道题。Hugging Face 清单按六领域计数为细胞组学 31、蛋白质生物学 16、生物医学建模 14、物理建模 13、分子设计 11、关系推理 5。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "论文作者来自 Horizon Research、Frontis.AI 与清华大学。任务由 NatureGym 流程从已发表论文自动构建，关键修正由人工确认。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "论文描述论文筛选、数据获取和任务包构建三个阶段，每阶段结束后有独立复核，关键更正由人工确认。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "论文要求数据公开、评价可全自动，并设置信息防火墙去掉原文方法。Harbor 说明写明单独的校验器读取最终最佳分数并运行有效性裁判。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文写明信息防火墙从任务包中移除来源方法。榜单页写明关闭网页搜索与网页抓取。抽查的两个任务包未见 harbor-canary 字符串。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s41467-025-63412-3.tar.gz",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s42256-022-00447-x.tar.gz",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "Hugging Face 页面写明 90 行，manifest.jsonl 有 90 条，任务压缩包对应 90 个不同题号。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "容器中的科学机器学习任务。智能体阅读任务说明和数据，在工作区生成解答，可多次向评价服务提交，最终由独立校验器给出奖励。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "modalities": {
+      "value": "因来源论文而异，清单中的题目覆盖组学表格、序列、图像、结构和分子等科学机器学习输入。数据卡将语言标为英文。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英文",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "榜单页写明参考设置为每题 4 小时解题预算。Harbor 说明写明 cpu、gpu_low 与 gpu_high 三类算力，gpu_low 需要一张 RTX 3090 或 RTX 4090，gpu_high 需要一张 A800 或 A100。",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "90 道 Harbor 任务包可从该数据集直接下载。抽查压缩包中，评价用真值位于 environment/sidecar/evaluation/ground_truth/，测试输入对智能体可见。原始 NatureBench 数据包另在 FrontisAI/NatureBench。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s41467-025-63412-3.tar.gz",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "主指标是相对已发表最优结果的归一化差距 g。Surpass-SOTA 统计有效任务中 g>0.1 的比例，Match-SOTA 统计 g>=0 的比例。有效性裁判用于发现伪造输出和利用反馈等捷径。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "Harbor 说明写明，有效得分运行的奖励等于最佳综合改进；无分数或裁判判定无效时奖励为 -1。榜单按 Surpass-SOTA、再按 Match-SOTA 排序。",
+      "sources": [
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "论文与榜单页写明关闭网页搜索。Harbor 参考运行默认解题时限 14,400 秒，且不计入评价服务耗时；task.toml 中的智能体时限为 43,200 秒，用作含评价在内的墙钟上限。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s41467-025-63412-3.tar.gz",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "该数据集分发已渲染的 Harbor 任务包。抽查 s41467-025-63412-3 与 s42256-022-00447-x，均含 task.toml（schema_version 1.4）、instruction.md、environment/Dockerfile 和 tests/，没有 solution/ 目录，抽查文件未见 harbor-canary。官方下载脚本、适配器和运行配置在 GitHub 仓库的 harbor/ 目录。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s41467-025-63412-3.tar.gz",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/resolve/main/task_archives/s42256-022-00447-x.tar.gz",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor/raw/main/dataset.toml",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "论文摘要中的最强结果与当前榜单页头条数字不是同一快照：论文 HTML 写 Claude Opus 4.7 在 17.8% 的任务上超过已发表最优，榜单页写最佳 Surpass-SOTA 为 23.3%。比较时需固定参考设置、算力和是否关闭检索。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "Hugging Face 最近修改记录为 2026-11-24，提交哈希 f942d6baa044c33988d1a3e968bf9d7cabeaa5b8。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "arXiv 记录 v1 提交于 2026-06-23，v2 修订于 2026-07-06。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "榜单页写明最佳 Surpass-SOTA 为 23.3%，最佳 Match-SOTA 为 57.8%。发布方未宣布饱和。",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "本次打开的榜单页写出了头条比例，但主表行在抓取结果中为空，因此不把未读到的逐模型分数写入档案。",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "该数据集是 NatureBench 的 Harbor 预构建分发，原始数据包为 https://huggingface.co/datasets/FrontisAI/NatureBench。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://frontisai.github.io/NatureBench/",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "results": {
+      "value": [
+        {
+          "rank": null,
+          "model": "leaderboard headline",
+          "score": 23.3,
+          "unit": "%",
+          "metric": "best Surpass-SOTA",
+          "track": "full 90-task track",
+          "harness": "reference setup",
+          "source_url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01",
+          "result_type": "leaderboard headline"
+        },
+        {
+          "rank": null,
+          "model": "leaderboard headline",
+          "score": 57.8,
+          "unit": "%",
+          "metric": "best Match-SOTA",
+          "track": "full 90-task track",
+          "harness": "reference setup",
+          "source_url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01",
+          "result_type": "leaderboard headline"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "只记录榜单页写出的最佳 Surpass-SOTA 与 Match-SOTA。主表逐模型分数在本次抓取中未显示，故不补录。",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文通讯作者邮箱为 zhangkaiyan@frontis.cn。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/FrontisAI/NatureBench/issues",
+      "sources": [
+        {
+          "url": "https://github.com/FrontisAI/NatureBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2606.24530",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2606.24530",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "drive_folder": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "other_documents": {
+      "value": [
+        {
+          "title": "NatureBench-Harbor dataset",
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor"
+        },
+        {
+          "title": "NatureBench Harbor guide",
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md"
+        },
+        {
+          "title": "NatureBench leaderboard",
+          "url": "https://frontisai.github.io/NatureBench/"
+        },
+        {
+          "title": "Original NatureBench packages",
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/FrontisAI/NatureBench/blob/main/harbor/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://frontisai.github.io/NatureBench/",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.24530",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/FrontisAI/NatureBench",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.24530",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/FrontisAI/NatureBench",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}

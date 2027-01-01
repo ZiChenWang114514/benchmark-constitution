@@ -1,5 +1,125 @@
 [
   {
+    "id": "computational-biology-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-23",
+    "title": "Reactive Labs 发布 computational-biology：100 道计算生物学 Harbor 任务。",
+    "body": "Harbor Hub 将 reactive-labs/computational-biology 标为 2026-12-23 发布，版本 1.0.0。数据卡写明 100 道题，分属临床基因组、转化组学、生物工艺发酵、代谢菌株设计和药物化学，每组 20 道。抽查任务的 task.toml 为 schema_version 1.4，并含 harbor-canary。数据卡与 Hub 页面没有给出模型分数。",
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/reactive-labs/computational-biology/raw/main/README.md",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://hub.harborframework.com/datasets/reactive-labs/computational-biology",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-23",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "dogmabench-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-24",
+    "title": "DogmaBench 发布：46 道中心法则生物分子研究任务，榜首 Pass@1 为 67.4%。",
+    "body": "arXiv:2612.40388v1 于 2026-12-24 提交。论文与仓库写明正式题 46 道，分为 DNA 10、RNA 11、蛋白质 12、跨模态 13，并按 Harbor 格式封装。官网榜单更新日期为 2026-12-21，最高 Resolution Rate 为 GPT-6.2 Astra 的 67.4%。代码仓库为 SEEK-Bio/DogmaBench。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.40388",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/SEEK-Bio/DogmaBench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/SEEK-Bio/DogmaBench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://dogmabench.com/",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-24",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "naturebench-harbor-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-08-31",
+    "title": "NatureBench-Harbor 公开：90 道 Nature 系列论文任务的预构建 Harbor 包。",
+    "body": "Hugging Face 数据集 FrontisAI/NatureBench-Harbor 创建于 2026-08-31，页面与清单均计 90 道题。对应论文 arXiv:2606.24530 于 2026-06-23 提交。抽查任务包含 task.toml、instruction.md、environment/Dockerfile 与 tests/，schema_version 为 1.4，未见 solution/ 目录和 harbor-canary 字符串。榜单页写明最佳 Surpass-SOTA 为 23.3%。",
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/FrontisAI/NatureBench-Harbor",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2606.24530",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://frontisai.github.io/NatureBench/",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-08-31",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "lifesci-harbor-bench-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-09-06",
+    "title": "LifeSci-Harbor-Bench 数据集公开：压缩包计 503 道生命科学开放研究题。",
+    "body": "Hugging Face 数据集 mondaycake/lifesci-harbor-bench 创建于 2026-09-06。数据集信息与下载压缩包均计 503 道题、30 个领域目录，数据卡正文同时出现 500 题的写法。任务包含 instruction.md 与 tests/verify.py，但未见 task.toml、Dockerfile 或 harbor-canary。数据卡未给出模型榜单。",
+    "sources": [
+      {
+        "url": "https://huggingface.co/datasets/mondaycake/lifesci-harbor-bench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/mondaycake/lifesci-harbor-bench/resolve/main/lifesci-harbor-bench.tar.gz",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-09-06",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "hybiobench-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-11-30",
+    "title": "HyBioBench 发布：19 道真实生命科学研究智能体题，公开 17 道 Harbor 任务。",
+    "body": "英文与中文技术博客日期均为 2026-11-30，发起方为腾讯混元与腾讯生命科学实验室。仓库写明共 19 道题，公开 17 道，胸部 X 光判读与临床遗传咨询留作内部评测。端到端科研题的通过线在评测前按专家参考均值减两个标准差冻结。七个模型在 Claude Code 框架下共完成 665 次有效运行，GPT-6 Astra 的端到端单次通过率为 78.5%。",
+    "sources": [
+      {
+        "url": "https://hy.tencent.ai/research/hybiobench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://hy.tencent.com/research/hybiobench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/Tencent-Hunyuan/HyBioBench",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-11-30",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "moldiscoverybench-release",
     "observed_date": "2027-01-01",
     "event_date": "2026-12-27",
