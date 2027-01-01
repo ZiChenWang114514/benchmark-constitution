@@ -1,0 +1,827 @@
+{
+  "id": "cursorbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "CodeBench",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "CodeBench 4.1",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "4.1",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "release_date": {
+      "value": "Cursor 变更日志把 CodeBench 4.1 写在 2026-11-18。",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "代码",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "代码",
+        "编码智能体"
+      ],
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "code_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "dataset_url": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_homepage": {
+      "value": "https://cursor.com/cursorbench",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Cursor / Anysphere",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "maintainer": {
+      "value": "Cursor / Anysphere",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在来自真实 Cursor 会话的含糊、多文件任务上评测编码智能体。",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "question_types": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "modalities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "分数越高越好；榜单同时给出每题成本、token 和步数。",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://cursor.com/cursorbench",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "2027-01-01 查阅的榜单把 GPT-6.3 Astra Max 列为 67.7%，Grok 5 Beta Max 为 67.5%。",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "Grok 5 发布表写 CodeBench 4.1 为 67.5%。Cursor 榜单同日列出 Grok 5 Beta Max 67.5%。两个数字都已记录，不合并。",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "github_issues": {
+      "value": "未公开",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "未公开"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://cursor.com/cursorbench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cursor.com/cursorbench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}

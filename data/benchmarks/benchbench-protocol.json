@@ -224,21 +224,18 @@
       "status": "未公开"
     },
     "official_homepage": {
-      "value": "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab",
+      "value": "https://www.benchling.com/benchbench/protocol",
       "sources": [
         {
+          "url": "https://www.benchling.com/benchbench/protocol",
+          "accessed": "2027-01-01"
+        },
+        {
           "url": "https://arxiv.org/abs/2608.23898",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab",
-          "accessed": "2026-11-10"
-        },
-        {
-          "url": "https://arxiv.org/pdf/2608.23898",
-          "accessed": "2026-11-10"
+          "accessed": "2027-01-01"
         }
-      ]
+      ],
+      "note": "2027-01-01 打开的 BenchBench-Protocol 榜页。此前档案把博客页记为主页。"
     },
     "paper_title": {
       "value": "BenchBench-Protocol: Evaluating Real-World Wet-Lab Protocol Reasoning and Modification",

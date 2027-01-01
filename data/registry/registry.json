@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31",
-  "count": 1882,
+  "generated_at": "2027-01-01",
+  "count": 1888,
   "items": [
     {
       "id": "3-bench",
@@ -78536,8 +78536,8 @@
       "doi": null,
       "github_url": null,
       "hf_dataset": null,
-      "homepage": "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab",
-      "leaderboard_url": "https://www.benchling.com/blog/can-llms-work-in-the-wet-lab",
+      "homepage": "https://www.benchling.com/benchbench/protocol",
+      "leaderboard_url": "https://www.benchling.com/benchbench/protocol",
       "task_format": "开放作答 / 加权评分细则",
       "size": "149 tasks",
       "license": null,
@@ -78553,6 +78553,10 @@
         {
           "url": "https://arxiv.org/pdf/2608.23898",
           "accessed": "2026-11-10"
+        },
+        {
+          "url": "https://www.benchling.com/benchbench/protocol",
+          "accessed": "2027-01-01"
         }
       ],
       "discovered_via": "arXiv / Benchling blog",
@@ -181569,540 +181573,55 @@
     },
     {
       "id": "cursorbench",
-      "name": "CursorBench",
+      "name": "CodeBench",
       "aliases": [
-        "CursorBench 4.0",
-        "cursorbench"
+        "CursorBench",
+        "CursorBench 4.1",
+        "CodeBench",
+        "CodeBench 4.1"
       ],
       "domain": "代码",
-      "subdomain": "模型官方报告中的具名评测",
+      "subdomain": null,
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
-      "category": "代码生成与补全",
+      "category": "软件工程与编码智能体",
       "provenance": "模型官方报告",
-      "description_zh": "基于真实Cursor会话的多文件模糊需求编程评测。",
-      "organization": null,
-      "release_date": null,
+      "description_zh": "在来自真实 Cursor 会话的含糊、多文件任务上评测编码智能体。",
+      "organization": "Cursor / Anysphere",
+      "release_date": "Cursor 变更日志把 CodeBench 4.1 写在 2026-11-18。",
       "paper_url": null,
       "arxiv_id": null,
       "doi": null,
       "github_url": null,
       "hf_dataset": null,
-      "homepage": "https://www.anthropic.com/claude-sonnet-5-5",
-      "leaderboard_url": null,
+      "homepage": "https://cursor.com/cursorbench",
+      "leaderboard_url": "https://cursor.com/cursorbench",
       "task_format": null,
       "size": null,
       "license": null,
       "sources": [
         {
-          "url": "https://www.anthropic.com/claude-sonnet-5-5",
-          "accessed": "2026-11-07"
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
         },
         {
-          "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://www.anthropic.com/claude-opus-5-5",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://x.ai/news/grok-4-7",
-          "accessed": "2026-11-07"
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
         }
       ],
-      "discovered_via": "official model card / release page / system card / technical report",
-      "homepage_note_zh": "此URL为已打开且介绍该评测的厂商报告页，不冒充评测原始独立官网；原始论文与官网待补核。",
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
       "metrics": {
         "citations": null,
-        "citations_by_year": null,
         "gh_stars": null,
-        "gh_stars_per_month": null,
         "hf_downloads": null,
         "hf_likes": null,
-        "provenance": [
-          {
-            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-            "accessed": "2026-11-10",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://platform.claude.com/docs/en/models/fable-5-2/overview",
-            "accessed": "2026-11-10",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/claude-opus-5-5",
-            "accessed": "2026-11-07",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/claude-opus-5-5-system-card",
-            "accessed": "2026-11-07",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://platform.claude.com/docs/en/models/opus-5-5/overview",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/document/claude-fable-5-2-mythos-5-2-system-card",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/claude-sonnet-5-5",
-            "accessed": "2026-11-07",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
-            "accessed": "2026-11-07",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://platform.claude.com/docs/en/models/sonnet-5-5/overview",
-            "accessed": "2026-11-16",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon",
-            "accessed": "2026-11-07",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-4-carbon-developers/",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/model-cards/gemini-4-carbon/",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/evals-methodology/gemini-4-carbon",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://aistudio.google.com/learn/gemini-4-carbon-developer-guide",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://aistudio.google.com/docs/whats-new-gemini-4-carbon",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/gemini/",
-            "accessed": "2026-11-11",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-            "accessed": "2026-11-19",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
-            "accessed": "2026-11-19",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/evals-methodology/gemini-4-neon",
-            "accessed": "2026-11-19",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          },
-          {
-            "url": "https://deepmind.google/models/gemini/",
-            "accessed": "2026-11-19",
-            "fields": [
-              "model_card_mentions"
-            ],
-            "model_ids": [
-              "claude-fable-5-2",
-              "claude-opus-5-5",
-              "claude-sonnet-5-5",
-              "gemini-4-carbon",
-              "gemini-4-neon"
-            ],
-            "input_file": "/workspace/bc/frontier/heat.json"
-          }
-        ],
+        "provenance": [],
         "paper_eligible": false,
-        "collection_status": "pending_or_no_match",
-        "collected_at": "2026-11-25T08:46:13+08:00",
-        "age_months": null,
-        "release_date_basis": null,
-        "release_date_precision": "day_or_missing",
-        "citations_per_month": null,
-        "citation_velocity_smoothed": null,
-        "evaluator_adoptions": null,
-        "community_discussions": null,
-        "issue_activity_90d": null,
-        "third_party_reproductions": null,
-        "issue_threads_90d": null,
-        "paper_shared_registry_entries": 1,
-        "attributed_citations": null,
-        "attributed_citation_velocity": null,
-        "model_card_mentions": 5,
-        "industry_heat": 11.870209149910306,
-        "novelty_text_basis": "registry_description",
-        "nearest_similarity": 0.6124271750450134,
-        "nearest_benchmarks": [
-          "physicianbench",
-          "phage-plasmid-coevolution",
-          "global-mmlu"
-        ],
-        "distinctiveness_score": 100.0,
-        "gh_shared_registry_entries": 1,
-        "hf_shared_registry_entries": 1,
-        "identity_review": null,
-        "resource_mapping_status": "registry_asserted_not_independently_verified",
-        "derived_at": "2026-11-25T08:46:38+08:00",
-        "normalization": {
-          "attributed_citations": {
-            "group": "domain",
-            "n": 166
-          },
-          "attributed_citation_velocity": {
-            "group": "age_unknown",
-            "n": 0
-          },
-          "model_card_mentions": {
-            "group": "domain",
-            "n": 26
-          },
-          "evaluator_adoptions": {
-            "group": "global_small_domain",
-            "n": 14
-          },
-          "gh_stars": {
-            "group": "domain",
-            "n": 30
-          },
-          "gh_stars_per_month": {
-            "group": "global_small_domain",
-            "n": 55
-          },
-          "hf_downloads": {
-            "group": "domain",
-            "n": 57
-          },
-          "hf_likes": {
-            "group": "domain",
-            "n": 57
-          },
-          "community_discussions": {
-            "group": "global_small_domain",
-            "n": 0
-          },
-          "issue_activity_90d": {
-            "group": "global_small_domain",
-            "n": 0
-          },
-          "issue_threads_90d": {
-            "group": "global_small_domain",
-            "n": 7
-          },
-          "third_party_reproductions": {
-            "group": "global_small_domain",
-            "n": 19
-          },
-          "gh_forks": {
-            "group": "domain",
-            "n": 30
-          }
-        }
+        "collected_at": "2027-01-01"
       },
-      "audit_history": []
+      "audit_history": [],
+      "in_repo": true
     },
     {
       "id": "cv-bench",
@@ -798623,6 +798142,323 @@
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "三维与空间理解",
+      "in_repo": true
+    },
+    {
+      "id": "dayjob-finance",
+      "name": "DAYJOB: Finance",
+      "aliases": [
+        "DAYJOB: Finance",
+        "DAYJOB Finance"
+      ],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "评测智能体能否根据简短请求完成长程金融专业工作。",
+      "organization": "Surge AI",
+      "release_date": "arXiv 提交日期为 2026-10-01。",
+      "paper_url": "https://arxiv.org/abs/2610.01306",
+      "arxiv_id": "2610.01306",
+      "doi": null,
+      "github_url": "https://github.com/surge-ai/dayjob",
+      "hf_dataset": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+      "homepage": "https://surgehq.ai/benchmarks/dayjob-finance",
+      "leaderboard_url": "https://surgehq.ai/benchmarks/dayjob-finance",
+      "task_format": null,
+      "size": null,
+      "license": "论文页标注 CC BY 4.0。Hugging Face 样本集未在本次摘录中写出单独许可证句子。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "金融",
+      "in_repo": true
+    },
+    {
+      "id": "deepcve",
+      "name": "DeepCVE",
+      "aliases": [
+        "DeepCVE"
+      ],
+      "domain": "安全",
+      "subdomain": null,
+      "description_zh": "用此前未公开的真实漏洞，评测智能体修补质量和分布外表现。",
+      "organization": "General Analysis",
+      "release_date": "官方页写 Published Dec 3, 2026。",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public",
+      "homepage": "https://deepcve.generalanalysis.com/",
+      "leaderboard_url": "https://deepcve.generalanalysis.com/",
+      "task_format": null,
+      "size": null,
+      "license": "Hugging Face 公开集页面写 Apache 2.0。",
+      "sources": [
+        {
+          "url": "https://deepcve.generalanalysis.com/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://deepcve.generalanalysis.com/blog",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "代码安全与鲁棒性",
+      "in_repo": true
+    },
+    {
+      "id": "gdpx",
+      "name": "GDPx",
+      "aliases": [
+        "GDPx",
+        "GDPx 1.0",
+        "GDPx v1.0"
+      ],
+      "domain": "Agent",
+      "subdomain": null,
+      "description_zh": "在 11 个高价值领域评测前沿模型的通用智能体能力。",
+      "organization": "SemiAnalysis",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://gdpx.semianalysis.com/",
+      "leaderboard_url": "https://gdpx.semianalysis.com/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://gdpx.semianalysis.com/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://gdpx.semianalysis.com/domains",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "通用助理与长程任务",
+      "in_repo": true
+    },
+    {
+      "id": "frontierrsi",
+      "name": "FrontierRSI",
+      "aliases": [
+        "FrontierRSI",
+        "FrontierRSI v1.1",
+        "FrontierRSI v1.2"
+      ],
+      "domain": "代码",
+      "subdomain": null,
+      "description_zh": "评测智能体能否完成改进模型自身所需的研究和工程。",
+      "organization": "Abundant AI",
+      "release_date": "官方变更日志把 v1 发布写在 2026-11-18，把 v1.2 写在 2026-12-31。",
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": "https://github.com/abundant-ai/frontier-rsi",
+      "hf_dataset": null,
+      "homepage": "https://frontier-rsi.org/",
+      "leaderboard_url": "https://frontier-rsi.org/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://frontier-rsi.org/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/abundant-ai/frontier-rsi",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "AI研发与大模型工程",
+      "in_repo": true
+    },
+    {
+      "id": "biosecbench",
+      "name": "BioSecBench",
+      "aliases": [
+        "BioSecBench",
+        "LatchBio BioSecBench",
+        "BioSecBench-Refusal",
+        "BioSecBench-Surveillance",
+        "BioSecBench-Function"
+      ],
+      "domain": "安全",
+      "subdomain": null,
+      "description_zh": "评测生物研究任务中的风险识别、拒答和生物安全分析。",
+      "organization": "LatchBio",
+      "release_date": null,
+      "paper_url": "https://latch.bio/biosecbench-refusal",
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://benchmarks.bio/security",
+      "leaderboard_url": "https://benchmarks.bio/security",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://benchmarks.bio/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://benchmarks.bio/security",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://latch.bio/biosecbench-refusal",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": true,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "危险能力与双用途风险",
+      "in_repo": true
+    },
+    {
+      "id": "latchbio-suite",
+      "name": "LatchBio Suite",
+      "aliases": [
+        "LatchBio Suite"
+      ],
+      "domain": "生物与医学",
+      "subdomain": null,
+      "description_zh": "LatchBio 公布的生物研究智能体能力套件。",
+      "organization": "LatchBio",
+      "release_date": null,
+      "paper_url": null,
+      "arxiv_id": null,
+      "doi": null,
+      "github_url": null,
+      "hf_dataset": null,
+      "homepage": "https://benchmarks.bio/",
+      "leaderboard_url": "https://benchmarks.bio/",
+      "task_format": null,
+      "size": null,
+      "license": null,
+      "sources": [
+        {
+          "url": "https://benchmarks.bio/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": null,
+        "hf_likes": null,
+        "provenance": [],
+        "paper_eligible": false,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "生物医学数据科学智能体",
       "in_repo": true
     }
   ]

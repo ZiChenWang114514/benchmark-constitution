@@ -1,4 +1,4 @@
-{"id": "aa-briefcase", "name": "AA-Briefcase", "domain": "Agent", "aliases": ["AA-Briefcase", "AA Briefcase", "AA-Briefcase v1.1", "AA-Briefcase v1.1 (Elo)"]}
+{"id": "aa-briefcase", "name": "AA-Briefcase", "domain": "Agent", "aliases": ["AA-Briefcase", "AA Briefcase", "AA-Briefcase v1.1", "AA-Briefcase v1.1 (Elo)", "Artificial Analysis Briefcase"]}
 {"id": "aa-lcr", "name": "AA-LCR", "domain": "Agent", "aliases": ["AA-LCR"]}
 {"id": "aa-omniscience", "name": "AA-Omniscience", "domain": "Agent", "aliases": ["AA-Omniscience", "AA Omniscience"]}
 {"id": "aav-capsid-packaging", "name": "AAV Capsid Packaging Prediction", "domain": "生物与医学", "aliases": ["AAV Capsid Packaging Prediction"]}
@@ -31,7 +31,7 @@
 {"id": "bbq", "name": "Bias Benchmark for Question Answering", "domain": "安全", "aliases": ["Bias Benchmark for Question Answering", "BBQ"]}
 {"id": "benchcad", "name": "BenchCAD", "domain": "多模态", "aliases": ["BenchCAD", "BenchCAD w/ tools", "BenchCAD 2.1", "BenchCAD 2.1 (with tools)"]}
 {"id": "beyond-aime", "name": "BeyondAIME", "domain": "数学", "aliases": ["BeyondAIME", "Beyond-AIME"]}
-{"id": "bigcodebench", "name": "BigCodeBench", "domain": "代码", "aliases": ["BigCodeBench"]}
+{"id": "bigcodebench", "name": "BigCodeBench", "domain": "代码", "aliases": ["BigCodeBench", "BigCodeBench Hard"]}
 {"id": "bio-design-tools-meta", "name": "BioDesign Tools", "domain": "安全", "aliases": ["BioDesign Tools", "Meta BDT"]}
 {"id": "biomysterybench", "name": "BioMysteryBench", "domain": "其他", "aliases": ["BioMysteryBench"]}
 {"id": "biotier", "name": "BioTIER", "domain": "安全", "aliases": ["BioTIER"]}
@@ -48,7 +48,7 @@
 {"id": "coding-deception-openai", "name": "Coding Deception", "domain": "安全", "aliases": ["Coding Deception"]}
 {"id": "coronavirus-ace2-screen", "name": "Coronavirus–ACE2 Cell-Entry Screen", "domain": "生物与医学", "aliases": ["Coronavirus–ACE2 Cell-Entry Screen", "Coronavirus--ACE2 Cell-Entry Screen"]}
 {"id": "critpt", "name": "CritPt", "domain": "推理", "aliases": ["CritPt", "CritPt v2", "CritPt v2 Hard", "CritPt v2 (Hard Subset)", "CritPt v2 Hard Subset"]}
-{"id": "cursorbench", "name": "CursorBench", "domain": "代码", "aliases": ["CursorBench", "CursorBench 4.0", "CursorBench 4.1"]}
+{"id": "cursorbench", "name": "CursorBench", "domain": "代码", "aliases": ["CursorBench", "CursorBench 4.0", "CursorBench 4.1", "CodeBench", "CodeBench 4.1"]}
 {"id": "cv-bench", "name": "CV-Bench", "domain": "多模态", "aliases": ["CV-Bench", "CVBench"]}
 {"id": "cve-bench", "name": "CVE-Bench", "domain": "安全", "aliases": ["CVE-Bench"]}
 {"id": "cwe-bench", "name": "CWE-bench", "domain": "安全", "aliases": ["CWE-bench", "CWE-Bench-AA", "CWE-Bench", "CWE-bench v1", "CWE-Bench v2", "CWE-bench v2"]}
@@ -79,14 +79,14 @@
 {"id": "frontiercode", "name": "FrontierCode", "domain": "代码", "aliases": ["FrontierCode", "FrontierCode 1.1", "FrontierCode v1.1", "FrontierCode 2.0", "FrontierCode 2.0-AA", "FrontierCode-AA 2.0"]}
 {"id": "frontiercyber", "name": "FrontierCyber", "domain": "安全", "aliases": ["FrontierCyber"]}
 {"id": "frontiermath", "name": "FrontierMath", "domain": "代码", "aliases": ["FrontierMath"]}
-{"id": "frontierswe", "name": "FrontierSWE", "domain": "代码", "aliases": ["FrontierSWE v2", "FrontierSWE", "FrontierSWE 2"]}
+{"id": "frontierswe", "name": "FrontierSWE", "domain": "代码", "aliases": ["FrontierSWE v2", "FrontierSWE", "FrontierSWE 2", "FrontierSWE V2"]}
 {"id": "gdp-pdf", "name": "GDP.pdf", "domain": "其他", "aliases": ["GDP.pdf", "GDP.PDF", "GDP.pdf AA", "GDP.pdf-AA"]}
 {"id": "gdpval", "name": "GDPval", "domain": "Agent", "aliases": ["GDPval (GDPval-AA v2.1)", "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks", "GDPval", "GDPval-AA", "GDPVal-AA", "GDPVal-AA v2", "GDPval-AA v2.1", "GDPVal-AA rubrics"]}
 {"id": "genebench", "name": "GeneBench", "domain": "生物与医学", "aliases": ["GeneBench / GeneBench Pro", "GeneBench", "GeneBench Pro"]}
 {"id": "google-re-bench", "name": "Google RE-Bench", "domain": "代码", "aliases": ["Google RE-Bench"]}
-{"id": "gpqa", "name": "GPQA", "domain": "推理", "aliases": ["GPQA", "GPQA: A Graduate-Level Google-Proof Q&A Benchmark", "GPQA Diamond", "GPQA-Diamond"]}
+{"id": "gpqa", "name": "GPQA", "domain": "推理", "aliases": ["GPQA", "GPQA: A Graduate-Level Google-Proof Q&A Benchmark", "GPQA Diamond", "GPQA-Diamond", "GPQA Diamond Base"]}
 {"id": "gray-swan-art", "name": "Gray Swan ART", "domain": "安全", "aliases": ["Gray Swan ART"]}
-{"id": "gsm8k", "name": "GSM8K", "domain": "其他", "aliases": ["GSM8K", "Grade School Math 8K"]}
+{"id": "gsm8k", "name": "GSM8K", "domain": "其他", "aliases": ["GSM8K", "Grade School Math 8K", "GSM8K 8-shot"]}
 {"id": "hackerbench-xai", "name": "HackerBench", "domain": "安全", "aliases": ["HackerBench"]}
 {"id": "handbook-md", "name": "HANDBOOK.md", "domain": "Agent", "aliases": ["HANDBOOK.md"]}
 {"id": "harvey-lab", "name": "Harvey's Legal Agent Benchmark", "domain": "Agent", "aliases": ["Harvey LAB（Legal Agent Benchmark）", "Harvey's Legal Agent Benchmark (LAB)", "Harvey's Legal Agent Benchmark", "Harvey’s Legal Agent Benchmark", "Harvey Legal Agent Benchmark", "Harvey Legal Agent", "Harvey LAB-AA", "Harvey LAB", "Harvey's Legal Agent", "Legal Agent Benchmark", "HLAB-Vals", "HarveyLAB-AA", "HLAB-Vals-1.1", "Harvey LAB 2.0", "Legal Agent Benchmark (LAB) 2.0", "Harvey LAB 2.0 (Elo)"]}
@@ -95,7 +95,7 @@
 {"id": "helpbench", "name": "HelpBench", "domain": "语言", "aliases": ["HelpBench"]}
 {"id": "hle", "name": "Humanity’s Last Exam", "domain": "推理", "aliases": ["Humanity’s Last Exam (HLE)", "Humanity’s Last Exam", "Humanity's Last Exam", "HLE", "HLE-Diamond", "HLE-Verified", "HLE (w/o tools)", "Humanity’s Last Exam Full w/ tools", "HLE w/ tools", "HLE Diamond-AA", "Humanity’s Last Exam Diamond"]}
 {"id": "hpct", "name": "Human Pathogens Capabilities Test", "domain": "安全", "aliases": ["Human Pathogens Capabilities Test", "HPCT"]}
-{"id": "humaneval", "name": "HumanEval", "domain": "代码", "aliases": ["HumanEval"]}
+{"id": "humaneval", "name": "HumanEval", "domain": "代码", "aliases": ["HumanEval", "HumanEval+"]}
 {"id": "hummusqa", "name": "HumMusQA", "domain": "语音", "aliases": ["HumMusQA"]}
 {"id": "iconqa", "name": "IconQA", "domain": "多模态", "aliases": ["IconQA"]}
 {"id": "iheval", "name": "IHEval", "domain": "安全", "aliases": ["IHEval"]}
@@ -117,14 +117,14 @@
 {"id": "latchbio-biosafety", "name": "LatchBio’s biosafety benchmark", "domain": "生物与医学", "aliases": ["LatchBio’s biosafety benchmark"]}
 {"id": "lifescibench", "name": "LifeSciBench", "domain": "生物与医学", "aliases": ["LifeSciBench"]}
 {"id": "linuxarena", "name": "LinuxArena", "domain": "安全", "aliases": ["LinuxArena"]}
-{"id": "livecodebench", "name": "LiveCodeBench", "domain": "其他", "aliases": ["LiveCodeBench", "LiveCodeBench v6"]}
+{"id": "livecodebench", "name": "LiveCodeBench", "domain": "其他", "aliases": ["LiveCodeBench", "LiveCodeBench v6", "LiveCodeBench Base"]}
 {"id": "longaudiospan", "name": "LongAudioSpan", "domain": "语音", "aliases": ["LongAudioSpan"]}
-{"id": "longbench-v2", "name": "LongBench-V2", "domain": "语言", "aliases": ["LongBench v2", "LongBench-V2"]}
+{"id": "longbench-v2", "name": "LongBench-V2", "domain": "语言", "aliases": ["LongBench v2", "LongBench-V2", "LongBench-v2", "LongBench-v2 Base"]}
 {"id": "lvbench", "name": "LVBench", "domain": "多模态", "aliases": ["LVBench"]}
 {"id": "lvomnibench", "name": "LVOmniBench", "domain": "多模态", "aliases": ["LVOmniBench"]}
 {"id": "magicdata-ramc", "name": "MagicData-RAMC", "domain": "语音", "aliases": ["MagicData-RAMC"]}
 {"id": "mask", "name": "MASK", "domain": "安全", "aliases": ["MASK"]}
-{"id": "math", "name": "MATH", "domain": "其他", "aliases": ["MATH", "Mathematics Aptitude Test of Heuristics"]}
+{"id": "math", "name": "MATH", "domain": "其他", "aliases": ["MATH", "Mathematics Aptitude Test of Heuristics", "MATH 4-shot"]}
 {"id": "matharena-apex", "name": "MathArena Apex", "domain": "数学", "aliases": ["MathArena Apex", "MathArena-Apex"]}
 {"id": "mbct", "name": "Molecular Biology Capabilities Test", "domain": "安全", "aliases": ["Molecular Biology Capabilities Test", "MBCT"]}
 {"id": "mcp-atlas", "name": "MCP Atlas", "domain": "Agent", "aliases": ["MCP Atlas", "MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers", "MCP-Atlas"]}
@@ -155,7 +155,7 @@
 {"id": "nl2repo-bench", "name": "NL2Repo-Bench", "domain": "代码", "aliases": ["NL2Repo-Bench", "NL2Repo"]}
 {"id": "nucleobench", "name": "Nucleobench", "domain": "生物与医学", "aliases": ["Nucleobench"]}
 {"id": "oai-repo-sabotage", "name": "OAI-repo Sabotage", "domain": "安全", "aliases": ["OAI-repo Sabotage", "OAI-repo-sabotage", "OAI-repoBench"]}
-{"id": "officeqa", "name": "OfficeQA", "domain": "Agent", "aliases": ["OfficeQA", "OfficeQA Pro", "OfficeQA Pro v2"]}
+{"id": "officeqa", "name": "OfficeQA", "domain": "Agent", "aliases": ["OfficeQA", "OfficeQA Pro", "OfficeQA Pro v2", "OfficeQA Pro V2"]}
 {"id": "omnicap-if", "name": "OmniCap-IF", "domain": "多模态", "aliases": ["OmniCap-IF"]}
 {"id": "omnicloze", "name": "OmniCloze", "domain": "多模态", "aliases": ["OmniCloze"]}
 {"id": "omnigaia", "name": "OmniGAIA", "domain": "Agent", "aliases": ["OmniGAIA"]}
@@ -181,7 +181,7 @@
 {"id": "sandbox-bench-openai", "name": "Sandbox Bench", "domain": "安全", "aliases": ["Sandbox Bench"]}
 {"id": "save-bench", "name": "SAVE-Bench", "domain": "安全", "aliases": ["SAVE-Bench"]}
 {"id": "school-of-reward-hacking", "name": "School of Reward Hacking", "domain": "安全", "aliases": ["School of Reward Hacking"]}
-{"id": "scicode", "name": "SciCode", "domain": "其他", "aliases": ["SciCode"]}
+{"id": "scicode", "name": "SciCode", "domain": "其他", "aliases": ["SciCode", "SciCode v3"]}
 {"id": "screenspot-pro", "name": "ScreenSpot-Pro", "domain": "代码", "aliases": ["ScreenSpot-Pro", "ScreenSpot Pro"]}
 {"id": "sec-bench", "name": "SEC-Bench", "domain": "安全", "aliases": ["SEC-Bench", "SEC-Bench Pro", "SEC-bench Pro", "SEC-bench"]}
 {"id": "seqqa", "name": "SeqQA", "domain": "生物与医学", "aliases": ["SeqQA"]}
@@ -196,11 +196,11 @@
 {"id": "sre-bench", "name": "SRE-Bench", "domain": "安全", "aliases": ["SRE Bench（SRE-Bench）", "The Next Challenge for Agentic Cybersecurity: A Realistic, Contamination-Free Reverse Engineering Benchmark", "SRE-Bench"]}
 {"id": "streamingbench", "name": "StreamingBench", "domain": "多模态", "aliases": ["StreamingBench"]}
 {"id": "strongreject", "name": "StrongREJECT", "domain": "安全", "aliases": ["StrongREJECT"]}
-{"id": "supergpqa", "name": "SuperGPQA", "domain": "语言", "aliases": ["SuperGPQA"]}
+{"id": "supergpqa", "name": "SuperGPQA", "domain": "语言", "aliases": ["SuperGPQA", "SuperGPQA CoT Hard"]}
 {"id": "swe-atlas", "name": "SWE Atlas", "domain": "代码", "aliases": ["SWE Atlas", "SWE-Atlas-QnA", "SWE Atlas QnA", "SWE-Atlas", "SWEAtlas CodeBase QnA", "SWE Atlas - Codebase QnA", "SWE Atlas - Refactoring", "SWE Atlas - Test Writing", "SWE-Atlas-QnA-AA"]}
 {"id": "swe-bench", "name": "SWE-bench", "domain": "代码", "aliases": ["SWE-bench", "SWE-bench Verified", "SWE-bench Multilingual", "SWE-bench Multimodal"]}
 {"id": "swe-bench-pro", "name": "SWE-Bench Pro", "domain": "代码", "aliases": ["SWE-Bench Pro", "SWE-Bench Pro V2", "SWE-bench Pro"]}
-{"id": "swe-marathon", "name": "SWE-Marathon", "domain": "代码", "aliases": ["SWE-Marathon", "SWE-Marathon v1.1", "SWE Marathon"]}
+{"id": "swe-marathon", "name": "SWE-Marathon", "domain": "代码", "aliases": ["SWE-Marathon", "SWE-Marathon v1.1", "SWE Marathon", "SWE-Marathon v1.2"]}
 {"id": "tallyqa", "name": "TallyQA", "domain": "多模态", "aliases": ["TallyQA"]}
 {"id": "terminal-bench", "name": "Terminal-Bench", "domain": "代码", "aliases": ["Terminal-Bench", "Terminal Bench", "TerminalBench", "Terminal-bench", "Terminal-Bench 4.0", "Terminal-Bench v2.1", "Terminal-Bench 4.0 (AA)", "Terminal-bench 4.0", "Terminal-Bench 2.1", "Terminal Bench 4.0", "TerminalBench4.0-AA", "Terminal Bench v2.1", "Terminal Bench v4.0", "Terminal-Bench 4.1", "Terminal Bench 4.1", "Terminal-Bench 4.1-AA"]}
 {"id": "terminal-bench-science", "name": "Terminal-Bench-Science", "domain": "综合科学", "aliases": ["Terminal-Bench-Science", "Terminal-Bench Science", "Terminal-Bench-Science 0.1 (AA)", "Terminal-Bench Science 0.1", "Terminal-Bench-Science 0.1", "Terminal-Bench-Science 0.1-AA"]}
@@ -290,10 +290,10 @@
 {"id": "designarena", "name": "DesignArena", "domain": "多模态", "aliases": ["DesignArena", "DesignArena (HTML)"]}
 {"id": "pmpp", "name": "PMPP", "domain": "代码", "aliases": ["PMPP", "PMPP-Hard"]}
 {"id": "frontiercs", "name": "FrontierCS", "domain": "代码", "aliases": ["FrontierCS", "FrontierCS 2", "FrontierCS 2 (FCI)"]}
-{"id": "frontierrsi", "name": "FrontierRSI", "domain": "代码", "aliases": ["FrontierRSI", "FrontierRSI v1.1"]}
+{"id": "frontierrsi", "name": "FrontierRSI", "domain": "代码", "aliases": ["FrontierRSI", "FrontierRSI v1.1", "FrontierRSI v1.2", "FrontierRSI v1.2 (max 150)"]}
 {"id": "rsi-infra-bench", "name": "RSI-Infra Bench", "domain": "代码", "aliases": ["RSI-Infra Bench"]}
 {"id": "vals-index", "name": "Vals Index", "domain": "Agent", "aliases": ["Vals Index", "Vals Index v2.2"]}
-{"id": "gdpx", "name": "GDPx", "domain": "Agent", "aliases": ["GDPx", "GDPx v1.0"]}
+{"id": "gdpx", "name": "GDPx", "domain": "Agent", "aliases": ["GDPx", "GDPx v1.0", "GDPx 1.0"]}
 {"id": "analog-design-bench", "name": "Analog Design Bench", "domain": "其他", "aliases": ["Analog Design Bench"]}
 {"id": "razavi-bench", "name": "Razavi-Bench", "domain": "其他", "aliases": ["Razavi-Bench"]}
 {"id": "vals-finance-index", "name": "Vals Finance Index", "domain": "Agent", "aliases": ["Vals Finance Index"]}
@@ -375,3 +375,22 @@
 {"id": "evolvingresearch", "name": "EvolvingResearch", "domain": "Agent", "aliases": ["EvolvingResearch", "EvolvingResearch-QUP"]}
 {"id": "medxpertqa", "name": "MedXpertQA", "domain": "生物与医学", "aliases": ["MedXpertQA", "MedXpertQA-MM", "MedXpertQA MM"]}
 {"id": "blenderworld", "name": "BlenderWorld", "domain": "多模态", "aliases": ["BlenderWorld"]}
+{"id": "teslabench", "name": "TeslaBench", "domain": "代码", "aliases": ["TeslaBench"]}
+{"id": "dayjob-finance", "name": "DAYJOB: Finance", "domain": "Agent", "aliases": ["DAYJOB: Finance", "DAYJOB Finance"]}
+{"id": "latchbio-suite", "name": "LatchBio Suite", "domain": "生物与医学", "aliases": ["LatchBio Suite"]}
+{"id": "benchbench-protocol", "name": "BenchBench-Protocol", "domain": "生物与医学", "aliases": ["BenchBench-Protocol", "BenchBench-Protocols"]}
+{"id": "deepcve", "name": "DeepCVE", "domain": "安全", "aliases": ["DeepCVE"]}
+{"id": "spacex-gnc-eval", "name": "SpaceX GNC Eval", "domain": "其他", "aliases": ["SpaceX GNC Eval", "SpaceX GNC"]}
+{"id": "biousebench", "name": "BioUseBench", "domain": "安全", "aliases": ["BioUseBench"]}
+{"id": "autointent-bio", "name": "Autointent-Bio", "domain": "安全", "aliases": ["Autointent-Bio", "CBRN / weapons refusals (Autointent-Bio)"]}
+{"id": "biosecbench", "name": "BioSecBench", "domain": "安全", "aliases": ["BioSecBench", "LatchBio BioSecBench", "BioSecBench-Surveillance", "BioSecBench-Function", "BioSecBench Redteam Refusal"]}
+{"id": "cathedralbench", "name": "CathedralBench", "domain": "安全", "aliases": ["CathedralBench"]}
+{"id": "swe-bench-verified", "name": "SWE-bench Verified", "domain": "代码", "aliases": ["SWE-bench Verified", "SWE-bench Verified Func"]}
+{"id": "aider-polyglot", "name": "Aider Polyglot", "domain": "代码", "aliases": ["Aider Polyglot"]}
+{"id": "cruxeval", "name": "CRUXEval", "domain": "代码", "aliases": ["CRUXEval", "CRUXEval-I"]}
+{"id": "mbpp", "name": "MBPP", "domain": "代码", "aliases": ["MBPP", "MBPP+"]}
+{"id": "gsm-symbolic", "name": "GSM-Symbolic", "domain": "数学", "aliases": ["GSM-Symbolic", "GSM-Symbolic P2"]}
+{"id": "triviaqa", "name": "TriviaQA", "domain": "语言", "aliases": ["TriviaQA"]}
+{"id": "uncheatable-eval", "name": "UncheatableEval", "domain": "代码", "aliases": ["UncheatableEval", "UncheatableEval-2026-10", "July-Uncheatable"]}
+{"id": "paloma", "name": "Paloma", "domain": "语言", "aliases": ["Paloma", "Paloma100", "Paloma100 Micro"]}
+{"id": "river-private-eval", "name": "River Private Eval Set", "domain": "综合", "aliases": ["Private Eval Set", "Private Eval Set (Dec 2026)"]}

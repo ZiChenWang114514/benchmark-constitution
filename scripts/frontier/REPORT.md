@@ -1,5 +1,23 @@
 # Benchmark Constitution · Frontier Heat
 
+## 2027-01-01 更新
+
+快照日期：2027-01-01。排名对照日是 2026-12-31。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**
+
+窗口新进一家：Grok 5（2026-12-31）。移出窗口的是 Gemini 4 Carbon。官方新闻列表把 Introducing Grok 5 标为 Product、Dec 31, 2026。发布页署 News Dec 31, 2026，正文写以 beta 形式推出，面向编程、工程和知识工作。文档页模型 ID 为 grok-5-beta，写明测试期 API 仅向选定企业团队开放。发布页写 1.8 万亿参数 looped transformer、100 万亿 token，并写模型卡即将公布。本次没有读到独立模型卡。邀请制测试不重置首发日。它是新的前沿通用 checkpoint，不是同智力加速 SKU。
+
+发布页比较表计入 AA Intelligence Index v5.1.1（60）、GDPx 1.0（30%）、CodeBench 4.1（67.5%）、TeslaBench（85.3%）、SWE-Marathon v1.2（85.0%）、Terminal-Bench 4.1（67.7%）、FrontierSWE V2（71.9%）、FrontierRSI v1.2（83.44）、APEX-Agents（84.0%）、OfficeQA Pro V2（78.9%）、AA-Briefcase v1.1（1822）、DAYJOB: Finance（51.7%）、DeepFinance（63.1%）、Harvey LAB 2.0（2186）、LatchBio Suite（45.1%）、BenchBench-Protocols（64.3%）、Terminal-Bench-Science（78.6%）、HLE-Diamond（60.2%）和 DeepCVE（58.1%）。自然科学相关的具名提及是 Terminal-Bench-Science、LatchBio Suite 和 BenchBench-Protocols。安全表另计入 BioUseBench、Autointent-Bio、BioSecBench 的 Refusal / Surveillance / Function，以及 CathedralBench。Starship 节计入内部的 SpaceX GNC Eval。GDPx 官方榜同日列出 Grok 5 为 29.9%，与发布表的 30% 都已记录，不合并。CodeBench 4.1 与此前档案中的 CursorBench 4.1 是同一 Cursor 榜页，记入同一家族。
+
+前 10（2027-01-01）：Terminal-Bench 16、Terminal-Bench-Science 16、AutomationBench-AA 14、Humanity’s Last Exam 14、FrontierCode 11、HealthBench 10、Harvey's Legal Agent Benchmark 9、ProgramBench 9、AA-Briefcase 8、Agents’ Last Exam 8。
+
+对照 2026-12-31：Terminal-Bench 仍是 16，名次仍是 1。Terminal-Bench-Science 仍是 16，名次仍是 2。AutomationBench-AA 从 15 降到 14，名次仍是 3。Humanity’s Last Exam 从 13 升到 14，名次仍是 4。FrontierCode 仍是 11，名次仍是 5。HealthBench 从 11 降到 10，名次仍是 6。Harvey's Legal Agent Benchmark 从 8 升到 9，名次从 11 到 7。ProgramBench 仍是 9，名次从 8 到 8。AA-Briefcase 从 7 升到 8，名次从 15 到 9。Agents’ Last Exam 从 9 降到 8，名次从 7 到 10。Chartography 从 8 降到 7，名次从 9 到 13。ExploitBench 从 8 降到 7，名次从 10 到 15。
+
+名录补上 CodeBench / CursorBench、DAYJOB: Finance、DeepCVE、GDPx、FrontierRSI、BioSecBench 和 LatchBio Suite 的档案。BenchBench-Protocol 档案补上 2027-01-01 打开的官方榜页。TeslaBench、SpaceX GNC Eval、BioUseBench、Autointent-Bio 和 CathedralBench 写入前沿名录；其中内部题或未公开题集不单建档案页。
+
+未进入窗口、但已审核的发布：River-1-Base（2026-12-31）官方写明是 pretrained base checkpoint，不是 instruction-tuned 或 chat 模型。发布页报告 GPQA Diamond Base 为 57.07%、SciCode v3 子问题为 30.90%。按未后训练的 base checkpoint 排除，评测表已归档。Kimi K3.2 Flash 和 Hy4.1 flash 的官方页仍按轻量 Flash / 日常型号排除；Kimi 权重本次仍未在官方 Hugging Face 组织页看到。MiniCPM-o 5.5 仍是 35B-A3B 全双工音视频交互模型。Qwen-Image-3.5 仍是图像生成模型。Qwen-Audio-4 是语音识别、合成和实时语音型号。SeedWorld 1.0 仍是世界模型。GLM-5.4 博文仍署 2026-11-23。NVIDIA Dory2.0 是 4B 循环语言模型，官方博文署 2026-12-22，按轻量型号排除。
+
+未当作新的窗口模型写入的缺口：OpenAI 新闻在 Voyager 之后没有新的通用 checkpoint。Anthropic 新闻室最新模型文仍是 2026-12-21。DeepSeek 更新日志最新模型条目仍是 2026-12-14；2026-12-25 的条目是搜索 API。Mistral 新闻最新模型条目仍是 2026-12-17。MiniMax 模型发布说明仍只列 2026-12-03 的 M4。Ant Ling 变更日志最新模型仍是 2026-12-26 的 Ling-3.3-flash。LongCat 变更日志最新模型仍是 2026-12-18。火山方舟 Agent Plan 上线表把 doubao-seed-2.2-turbo 的发布日期写成 12.23，模型发布公告仍把它标为新发布，模型 ID 仍是 doubao-seed-2-2-turbo-261215；仍然没有 Seed 团队的首发说明和评测表。这些都不是否定未来发布，只是本次没有可写入窗口的首发页和评测。
+
 ## 2026-12-31 更新
 
 快照日期：2026-12-31。排名对照日是 2026-12-22。**仍是已审核发布宇宙内的暂定下界，不是已证明的全球最新 20。**

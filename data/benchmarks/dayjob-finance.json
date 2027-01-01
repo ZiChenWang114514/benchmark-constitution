@@ -1,0 +1,1052 @@
+{
+  "id": "dayjob-finance",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "DAYJOB: Finance",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "DAYJOB: Finance",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "release_date": {
+      "value": "arXiv 提交日期为 2026-10-01。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "Agent",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "Agent",
+        "金融",
+        "长程专业工作"
+      ],
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "论文页标注 CC BY 4.0。Hugging Face 样本集未在本次摘录中写出单独许可证句子。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2610.01306",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/surge-ai/dayjob",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://surgehq.ai/benchmarks/dayjob-finance",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "DAYJOB: A Benchmark for Long-Horizon Professional Work",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Surge AI",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "authors": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "maintainer": {
+      "value": "Surge AI",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "评测智能体能否根据简短请求完成公司金融、银行、信贷、投资和实物资产等长程金融工作。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "quality_control": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "decontamination": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "完整金融集 80 题。Hugging Face 仓库本次可见 3 道样例题。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "modalities": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "languages": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "difficulty": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "public_hidden_split": {
+      "value": "Hugging Face 写明该仓库含 3 道样例题，完整评测需联系 benchmarks@surgehq.ai。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "题目须满足全部评分细则才算通过；得分是通过题目的百分比。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "prompt_settings": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "official_scripts": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "comparability_warning": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "paper_revision_history": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "saturation": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "contamination_and_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "derivatives": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://surgehq.ai/benchmarks/dayjob-finance",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "results": {
+      "value": "2027-01-01 查阅的官方榜把 Claude Opus 5.6（Adaptive/Max）列为 51.2%。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "Grok 5 发布表报告 DAYJOB: Finance 为 51.7%。官方榜同日列出的领先分数是 51.2%。两个数字都已记录，不合并。",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "benchmarks@surgehq.ai",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/surge-ai/dayjob/issues",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "sha256": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "pdf_bytes": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    },
+    "other_documents": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实"
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.01306",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/abs/2610.01306",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}

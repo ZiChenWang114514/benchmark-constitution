@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31",
-  "count": 350,
+  "generated_at": "2027-01-01",
+  "count": 357,
   "per_section": {
     "物理": 28,
     "化学": 22,
-    "生物与医学": 48,
+    "生物与医学": 49,
     "地球与天文": 20,
     "材料": 11,
     "语言": 19,
     "推理": 18,
     "数学": 11,
-    "代码": 32,
+    "代码": 34,
     "多模态": 35,
-    "Agent": 63,
-    "安全": 19,
+    "Agent": 65,
+    "安全": 21,
     "综合科学": 14,
     "语音": 2,
     "机器人与具身": 8
@@ -11659,6 +11659,204 @@
         }
       ],
       "last_checked": "2026-12-31"
+    },
+    {
+      "id": "cursorbench",
+      "name": "CodeBench",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "编码智能体"
+      ],
+      "summary": "在来自真实 Cursor 会话的含糊、多文件任务上评测编码智能体。",
+      "json": "data/benchmarks/cursorbench.json",
+      "content": "content/benchmarks/cursorbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://cursor.com/cursorbench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "dayjob-finance",
+      "name": "DAYJOB: Finance",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "金融",
+        "长程专业工作"
+      ],
+      "summary": "评测智能体能否根据简短请求完成长程金融专业工作。",
+      "json": "data/benchmarks/dayjob-finance.json",
+      "content": "content/benchmarks/dayjob-finance.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://surgehq.ai/benchmarks/dayjob-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/surgeai/DAYJOB-finance",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2610.01306",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "deepcve",
+      "name": "DeepCVE",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "漏洞修补"
+      ],
+      "summary": "用此前未公开的真实漏洞，评测智能体修补质量和分布外表现。",
+      "json": "data/benchmarks/deepcve.json",
+      "content": "content/benchmarks/deepcve.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://deepcve.generalanalysis.com/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://deepcve.generalanalysis.com/blog",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/GeneralAnalysis/deepcve-public",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "gdpx",
+      "name": "GDPx",
+      "section": "Agent",
+      "tags": [
+        "Agent",
+        "通用智能体"
+      ],
+      "summary": "在 11 个高价值领域评测前沿模型的通用智能体能力。",
+      "json": "data/benchmarks/gdpx.json",
+      "content": "content/benchmarks/gdpx.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://gdpx.semianalysis.com/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://gdpx.semianalysis.com/domains",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "frontierrsi",
+      "name": "FrontierRSI",
+      "section": "代码",
+      "tags": [
+        "代码",
+        "递归自我改进",
+        "科研智能体"
+      ],
+      "summary": "评测智能体能否完成改进模型自身所需的研究和工程。",
+      "json": "data/benchmarks/frontierrsi.json",
+      "content": "content/benchmarks/frontierrsi.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://frontier-rsi.org/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/abundant-ai/frontier-rsi",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "biosecbench",
+      "name": "BioSecBench",
+      "section": "安全",
+      "tags": [
+        "安全",
+        "生物安全",
+        "生物与医学"
+      ],
+      "summary": "评测生物研究任务中的风险识别、拒答和生物安全分析。",
+      "json": "data/benchmarks/biosecbench.json",
+      "content": "content/benchmarks/biosecbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://benchmarks.bio/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://benchmarks.bio/security",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://latch.bio/biosecbench-refusal",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "latchbio-suite",
+      "name": "LatchBio Suite",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "生物数据科学智能体"
+      ],
+      "summary": "LatchBio 公布的生物研究智能体能力套件。",
+      "json": "data/benchmarks/latchbio-suite.json",
+      "content": "content/benchmarks/latchbio-suite.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://benchmarks.bio/",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
     }
   ]
 }

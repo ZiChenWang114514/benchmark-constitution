@@ -1,5 +1,57 @@
 [
   {
+    "id": "grok-5-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-31",
+    "title": "SpaceX Super Intelligence 发布 Grok 5：2026 年 12 月 31 日进入测试，发布表报告 Terminal-Bench-Science 为 78.6%。",
+    "body": "官方新闻列表把 Introducing Grok 5 标为 2026 年 12 月 31 日。发布页写明以 beta 形式推出，是面向编程、工程和知识工作的前沿模型。文档页模型 ID 为 grok-5-beta，测试期 API 仅向选定企业团队开放。发布页写 1.8 万亿参数 looped transformer，Artificial Analysis Intelligence Index v5.1.1 为 60，Terminal-Bench 4.1 为 67.7%，Terminal-Bench-Science 为 78.6%，HLE-Diamond 为 60.2%，BenchBench-Protocols 为 64.3%，LatchBio Suite 为 45.1%。发布页写模型卡即将公布，本次没有读到独立模型卡。该模型进入前沿热度窗口。",
+    "sources": [
+      {
+        "url": "https://x.ai/news",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://docs.x.ai/developers/models/grok-5",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-31",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "river-1-base-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-31",
+    "title": "River AI 发布 River-1-Base：2026 年 12 月 31 日，未后训练的 base checkpoint，不进入前沿热度窗口。",
+    "body": "官方发布页署 2026 年 12 月 31 日。Hugging Face 模型卡写明这是 pretrained base checkpoint，不是 instruction-tuned 或 chat 模型。发布页写 2.66 万亿总参数、每 token 激活 528 亿，并报告 GPQA Diamond Base 为 57.07%、SciCode v3 子问题为 30.90%。窗口收录的是可部署的前沿通用 checkpoint，因此按未后训练的 base checkpoint 排除。",
+    "sources": [
+      {
+        "url": "https://river.ai/river-1-base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "前沿模型",
+    "sort_date": "2026-12-31",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "hy4-1-flash-release",
     "observed_date": "2026-12-31",
     "event_date": "2026-12-24",

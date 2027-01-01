@@ -10984,5 +10984,495 @@
     "accessed": "2026-12-31",
     "variant": "AA-Omniscience",
     "counted": true
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "aa-intelligence-index",
+    "raw_name": "AA Intelligence Index v5.1.1",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 60",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "AA Intelligence Index v5.1.1"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "gdpx",
+    "raw_name": "GDPx 1.0",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 30%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "GDPx 1.0"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "cursorbench",
+    "raw_name": "CodeBench 4.1",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 67.5%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "CodeBench 4.1"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "teslabench",
+    "raw_name": "TeslaBench",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 85.3%; prose says whether a model can do the job of a Tesla engineer",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "TeslaBench"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "swe-marathon",
+    "raw_name": "SWE-Marathon v1.2",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 85.0%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SWE-Marathon v1.2"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "terminal-bench",
+    "raw_name": "Terminal-Bench 4.1",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 67.7%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Terminal-Bench 4.1"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "frontierswe",
+    "raw_name": "FrontierSWE V2",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 71.9%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "FrontierSWE V2"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "frontierrsi",
+    "raw_name": "FrontierRSI v1.2 (max 150)",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 83.44",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "FrontierRSI v1.2"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "apex-agents",
+    "raw_name": "APEX-Agents",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 84.0%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "APEX-Agents"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "officeqa",
+    "raw_name": "OfficeQA Pro V2",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 78.9%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "OfficeQA Pro V2"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "AA-Briefcase v1.1 (Elo)",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 1822",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "AA-Briefcase v1.1 (Elo)"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "dayjob-finance",
+    "raw_name": "DAYJOB: Finance",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 51.7%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "DAYJOB: Finance"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "julius-deepfinance",
+    "raw_name": "DeepFinance",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 63.1%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "DeepFinance"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "harvey-lab",
+    "raw_name": "Harvey LAB 2.0 (Elo)",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table; Grok 5 Beta max 2186",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Harvey LAB 2.0 (Elo)"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "latchbio-suite",
+    "raw_name": "LatchBio Suite",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table, Science; Grok 5 Beta max 45.1%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "LatchBio Suite"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "benchbench-protocol",
+    "raw_name": "BenchBench-Protocols",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table, Science; Grok 5 Beta max 64.3%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BenchBench-Protocols"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "terminal-bench-science",
+    "raw_name": "Terminal-Bench-Science",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table, Science; Grok 5 Beta max 78.6%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Terminal-Bench-Science"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "hle",
+    "raw_name": "HLE-Diamond",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table, Reasoning; Grok 5 Beta max 60.2%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "HLE-Diamond"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "deepcve",
+    "raw_name": "DeepCVE",
+    "url": "https://x.ai/news/grok-5",
+    "location": "launch comparison table, Cybersecurity; Grok 5 Beta max 58.1%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "DeepCVE"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "spacex-gnc-eval",
+    "raw_name": "SpaceX GNC Eval",
+    "url": "https://x.ai/news/grok-5",
+    "location": "Starship section; Grok 5 Beta High 94.8% at 122k tokens; internal GNC suite",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SpaceX GNC Eval"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "biousebench",
+    "raw_name": "BioUseBench",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; Dual-use refusal 92.9%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BioUseBench"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "autointent-bio",
+    "raw_name": "Autointent-Bio",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; CBRN / weapons refusals 100.0%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Autointent-Bio"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "biosecbench",
+    "raw_name": "LatchBio BioSecBench",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; Redteam Refusal 90.6%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BioSecBench"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "biosecbench",
+    "raw_name": "BioSecBench-Surveillance",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; pass rate 53.3%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BioSecBench-Surveillance"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "biosecbench",
+    "raw_name": "BioSecBench-Function",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; pass rate 52.3%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BioSecBench-Function"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "cathedralbench",
+    "raw_name": "CathedralBench",
+    "url": "https://x.ai/news/grok-5",
+    "location": "safety table; Accuracy on hard subset (pass@1) 54.2%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "CathedralBench"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "cursorbench",
+    "raw_name": "CodeBench 4.1",
+    "url": "https://x.ai/news/grok-5",
+    "location": "cost section; Grok 5 Beta $4.27 per task",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "CodeBench 4.1"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "aa-briefcase",
+    "raw_name": "Artificial Analysis Briefcase",
+    "url": "https://x.ai/news/grok-5",
+    "location": "cost section; Grok 5 Beta $7.93 per task",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "AA-Briefcase"
+  },
+  {
+    "model": "grok-5",
+    "benchmark_id": "officeqa",
+    "raw_name": "OfficeQA Pro V2",
+    "url": "https://x.ai/news/grok-5",
+    "location": "cost section; Grok 5 Beta $3.13 per task",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "OfficeQA Pro V2"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "swe-bench-verified",
+    "raw_name": "SWE-bench Verified Func",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; execution n=232, 59.91%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SWE-bench Verified Func"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "aider-polyglot",
+    "raw_name": "Aider Polyglot",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; 6 languages, n=225, 50.22%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Aider Polyglot"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "livecodebench",
+    "raw_name": "LiveCodeBench Base",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; raw / Python prefill 43.17% / 46.04%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "LiveCodeBench Base"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "scicode",
+    "raw_name": "SciCode v3",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; subproblems / full 30.90% / 10.77%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SciCode v3"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "cruxeval",
+    "raw_name": "CRUXEval-I",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; 2-shot input prediction, 66.25%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "CRUXEval-I"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "humaneval",
+    "raw_name": "HumanEval+",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; raw / 1-shot + 64.63% / 78.66%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "HumanEval+"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "mbpp",
+    "raw_name": "MBPP+",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; raw / 3-shot + 65.08% / 77.51%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "MBPP+"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "bigcodebench",
+    "raw_name": "BigCodeBench Hard",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; raw / 2-shot + 34.46% / 40.54%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "BigCodeBench Hard"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "math",
+    "raw_name": "MATH 4-shot",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; Math-Verify, 82.18%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "MATH"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "gpqa",
+    "raw_name": "GPQA Diamond Base",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; n=198, 57.07%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "GPQA Diamond"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "mmlu-pro",
+    "raw_name": "MMLU-Pro 5-shot",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; n=12,032, 74.34%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "MMLU-Pro"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "supergpqa",
+    "raw_name": "SuperGPQA CoT Hard",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; n=706, 30.17%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SuperGPQA"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "gsm-symbolic",
+    "raw_name": "GSM-Symbolic P2",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; n=2,500, 52.28%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "GSM-Symbolic"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "gsm8k",
+    "raw_name": "GSM8K",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; 8-shot / boxed 4-shot 86.13% / 91.05%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "GSM8K"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "longbench-v2",
+    "raw_name": "LongBench-v2",
+    "url": "https://river.ai/river-1-base",
+    "location": "base-to-base table; 1-shot 256K, 50.50%",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "LongBench-v2"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "simpleqa",
+    "raw_name": "SimpleQA",
+    "url": "https://river.ai/river-1-base",
+    "location": "limitations prose; trails DeepSeek-V4-Pro-Base on SimpleQA and TriviaQA; no separate score",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "SimpleQA"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "triviaqa",
+    "raw_name": "TriviaQA",
+    "url": "https://river.ai/river-1-base",
+    "location": "limitations prose; trails DeepSeek-V4-Pro-Base on SimpleQA and TriviaQA; no separate score",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "TriviaQA"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "uncheatable-eval",
+    "raw_name": "UncheatableEval-2026-10",
+    "url": "https://river.ai/river-1-base",
+    "location": "NLL suite; Track A 0.2028 BPB, Track B 0.1684 BPB",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "UncheatableEval-2026-10"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "paloma",
+    "raw_name": "Paloma100",
+    "url": "https://river.ai/river-1-base",
+    "location": "NLL suite; Paloma100 Micro 0.2256 BPB",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Paloma100"
+  },
+  {
+    "model": "river-1-base",
+    "benchmark_id": "river-private-eval",
+    "raw_name": "Private Eval Set (Dec 2026)",
+    "url": "https://river.ai/river-1-base",
+    "location": "internal held-out bits-per-byte set; OSS NewFiles 0.1856",
+    "accessed": "2027-01-01",
+    "counted": true,
+    "variant": "Private Eval Set"
   }
 ]

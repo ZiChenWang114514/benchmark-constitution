@@ -3272,5 +3272,131 @@
         "accessed": "2026-12-31"
       }
     ]
+  },
+  {
+    "id": "grok-5",
+    "name": "Grok 5",
+    "organization": "SpaceX Super Intelligence",
+    "release_date": "2026-12-31",
+    "eligible": true,
+    "sources": [
+      {
+        "url": "https://x.ai/news",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://docs.x.ai/developers/models/grok-5",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方新闻列表把 Introducing Grok 5 标为 Product、Dec 31, 2026。发布页署 News Dec 31, 2026，正文写 We’re launching Grok 5 in beta。文档页模型 ID 为 grok-5-beta，写明 Beta，API 在测试期仅向选定企业团队开放。发布页写模型卡即将公布，本次没有读到独立模型卡。邀请制测试不重置首发日。它是新的前沿通用 checkpoint，不是同智力加速 SKU。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "December 31, 2026; beta",
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "parameters",
+        "value": "1.8 trillion parameter looped transformer, trained on 100 trillion tokens",
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "context_window",
+        "value": "576,000 tokens (input + output); launch post says long context (1M) after the beta",
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "modalities",
+        "value": "Text, Image → Text",
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "pricing_usd_per_mtok",
+        "value": "list $2 input / $6 output / $0.2 cached; beta 50% off",
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "model_id",
+        "value": "grok-5-beta",
+        "url": "https://docs.x.ai/developers/models/grok-5-beta",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "aa_intelligence_index",
+        "value": "60 on Artificial Analysis Intelligence Index v5.1.1, Grok 5 Beta max",
+        "url": "https://x.ai/news/grok-5",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "river-1-base",
+    "name": "River-1-Base",
+    "organization": "River AI",
+    "release_date": "2026-12-31",
+    "eligible": false,
+    "sources": [
+      {
+        "url": "https://river.ai/river-1-base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "benchmarks": [],
+    "note": "官方发布页署 Dec 31, 2026。Hugging Face 仓库 createdAt 是 2026-12-31T02:52:44.000Z。模型卡写明这是 pretrained base checkpoint，不是 instruction-tuned 或 chat 模型；发布页写 River-1-Base is a pure base model。窗口收录的是可部署的前沿通用 checkpoint，因此按未后训练的 base checkpoint 排除，不进入窗口。官方评测表已归档。",
+    "facts": [
+      {
+        "key": "release",
+        "value": "Dec 31, 2026",
+        "url": "https://river.ai/river-1-base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "parameters",
+        "value": "2.66T total, 52.8B active per token",
+        "url": "https://river.ai/river-1-base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "context_window",
+        "value": "native 1M-token context",
+        "url": "https://river.ai/river-1-base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "checkpoint_type",
+        "value": "pretrained base checkpoint, not an instruction-tuned or chat model",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      },
+      {
+        "key": "huggingface_repo_created_at",
+        "value": "2026-12-31T02:52:44.000Z; lastModified 2026-12-31T22:41:14.000Z",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "accessed": "2027-01-01"
+      }
+    ]
   }
 ]

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "window": {
     "from": "2026-08-01",
-    "through": "2026-12-31",
+    "through": "2027-01-01",
     "frontier_launch_extension_from": "2026-07-01"
   },
-  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2026-12-31 这一版把窗口收到当日，并补上 Ling-3.3-flash 模型卡里的证据；原有分数沿用此前的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
+  "note": "近期热门：2026 年 8 月起被评测机构采用、出现在前沿模型发布中，或被快速采纳的基准。2027-01-01 这一版把窗口收到当日，并补上 Grok 5 发布表里的证据；原有分数沿用此前的编辑排序，新入列的条目按同样的 A/B 规则插入。A＝多家机构共同采用；B＝主要由单一机构使用。",
   "items": [
     {
       "slug": "terminal-bench-science",
@@ -93,6 +93,12 @@
           "what": "Ling-3.3-flash 模型卡报告 Terminal-Bench-Science 0.1 为 39.0。",
           "date": "2026-12-26",
           "organization": "Ant Group"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "what": "Grok 5 发布表报告 Terminal-Bench-Science 为 78.6%。",
+          "date": "2026-12-31",
+          "organization": "SpaceX Super Intelligence"
         }
       ]
     },
@@ -316,6 +322,12 @@
           "what": "系统卡报告 Opus 5.6 在 HLE-Diamond 无工具为 78.5%、有工具为 90.2%；Sonnet 5.6 分别为 69.3% 与 84.3%。",
           "date": "2026-12-21",
           "organization": "Anthropic"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "what": "Grok 5 发布表报告 HLE-Diamond 为 60.2%。",
+          "date": "2026-12-31",
+          "organization": "SpaceX Super Intelligence"
         }
       ]
     },
@@ -725,6 +737,12 @@
           "what": "Qwen4-35B-A3B 模型卡的 Benchmark Results 点名 APEX-Agents v1.1，并写明分数引自 Mercor 榜。",
           "date": "2026-12-04",
           "organization": "Alibaba Qwen"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "what": "Grok 5 发布表报告 APEX-Agents 为 84.0%。",
+          "date": "2026-12-31",
+          "organization": "SpaceX Super Intelligence"
         }
       ]
     },
@@ -929,6 +947,12 @@
           "what": "MiniMax-M4 技术报告表 2 报告 Frontier SWE-v2 为 38.8。",
           "date": "2026-12-04",
           "organization": "MiniMax"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "what": "Grok 5 发布表报告 FrontierSWE V2 为 71.9%。",
+          "date": "2026-12-31",
+          "organization": "SpaceX Super Intelligence"
         }
       ]
     },
@@ -1354,6 +1378,12 @@
           "what": "发布页报告 Harvey LAB 2.0 Elo：Opus 5.6 为 2219，Sonnet 5.6 为 2109。",
           "date": "2026-12-21",
           "organization": "Anthropic"
+        },
+        {
+          "url": "https://x.ai/news/grok-5",
+          "what": "Grok 5 发布表报告 Harvey LAB 2.0（Elo）为 2186。",
+          "date": "2026-12-31",
+          "organization": "SpaceX Super Intelligence"
         }
       ]
     },
