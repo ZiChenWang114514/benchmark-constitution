@@ -1,10 +1,10 @@
 {
   "generated_at": "2027-01-01",
-  "count": 357,
+  "count": 359,
   "per_section": {
     "物理": 28,
     "化学": 22,
-    "生物与医学": 49,
+    "生物与医学": 51,
     "地球与天文": 20,
     "材料": 11,
     "语言": 19,
@@ -11853,6 +11853,78 @@
         },
         {
           "url": "https://x.ai/news/grok-5",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "moldiscoverybench",
+      "name": "MolDiscoveryBench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "药物化学",
+        "药物发现",
+        "分子发现决策",
+        "智能体评测"
+      ],
+      "summary": "100 道题重建已发表发现项目中的决策，覆盖六个研发领域；智能体提交后由校验器对照扣留测量，须同时满足全部条件才算通过。共同协议下最强系统通过 31/100。",
+      "json": "data/benchmarks/moldiscoverybench.json",
+      "content": "content/benchmarks/moldiscoverybench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "last_checked": "2027-01-01"
+    },
+    {
+      "id": "frontierdrugbench",
+      "name": "FrontierDrugBench",
+      "section": "生物与医学",
+      "tags": [
+        "生物与医学",
+        "药物发现",
+        "疾病生物学",
+        "分子生物学",
+        "临床研究"
+      ],
+      "summary": "专家设计的药物发现与开发基准，五领域 1,154 题，另有 42 题 Live Benchmark。论文在无检索、无工具条件下评测 12 个前沿大语言模型；五领域宏观平均最高为 Gemini 4 Argon 的 52.8。",
+      "json": "data/benchmarks/frontierdrugbench.json",
+      "content": "content/benchmarks/frontierdrugbench.md",
+      "drive_pdf": {},
+      "drive_intro": {},
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
           "accessed": "2027-01-01"
         }
       ],

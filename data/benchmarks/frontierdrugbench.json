@@ -1,0 +1,864 @@
+{
+  "id": "frontierdrugbench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "FrontierDrugBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "FrontierDrugBench：评测通用大语言模型在药物发现与开发中的内在能力",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "论文 v2 报告五领域 1,154 题，另有单独报告的 42 题 Live Benchmark，合计 1,196 题。公开仓库与数据集发布其中 971 道外部来源题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.06918v2。v1 提交于 2026-12-04，v2 提交于 2026-12-08。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-04（arXiv v1 提交日；v2 为 2026-12-08）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "药物发现",
+        "疾病生物学",
+        "分子生物学",
+        "细胞生物学",
+        "体内研究",
+        "临床研究"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面将论文标为 arXiv 非独占分发许可。GitHub 仓库 LICENSE 与 Hugging Face 数据集卡写明任务说明、输入数据、校验脚本和评分细则按 CC BY 4.0 发布；各题引用的专利和期刊文章仍受其自身条款约束。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.06918",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://oribench.lglab.ac.cn/fdb",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "note": "论文与仓库列出该主页地址。2027-01-01 访问时该站点未能完成连接，主页正文未读到。"
+    },
+    "paper_title": {
+      "value": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "论文封面列出 Lingang Laboratory AI、Shanghai AI Laboratory、Peng Cheng Laboratory、Changping Laboratory、Guangzhou Laboratory、Shanghai Jiao Tong University、Shanghai Jiao Tong University School of Medicine、Fudan University、Zhongshan Hospital, Fudan University、The University of Hong Kong、Westlake University、Alibaba AI Data。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "上述十二家机构共同署名。论文未再区分发起方与协作方。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "authors": {
+      "value": "Duo An, Lei Bai, Mingchen Chen, Yongxing Dai, Guoping Fan, Qiang Gao, Jiayu Gu, Yaowei Jin, Zenghui Lao, Wenbin Liang, Jun Li, Shuya Li, Xiangyu Li, Peicong Lin, Qi Lin, Dong Liu, Xiaodong Liu, Yuehua Liu, Qian Shi, Qingya Shi, Zhen Song, Siqi Sun, Miao Tao, Luyi Tian, Dingyan Wang, Haojie Wang, Ke Wang, Penglei Wang, Junqi Wu, Cuicui Xie, Junda Xie, Tian Xu, Chuhua Yang, Yi You, Yeqing Yu, Bo Yuan, Jian Zhang, Zhiqing Zhang, Ziqiao Zhang, Shuangjia Zheng, Kaixiong Zhou。论文写明按姓氏首字母排序。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "GitHub 组织为 LG-FrontierAI。论文联系人为 Shuangjia Zheng。",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "在不使用检索、代码执行或专用预测工具的零样本设置下，测量通用大语言模型跨疾病生物学、分子生物学、细胞生物学、体内研究和临床研究的科学预测与判断。输出包括分类、排序、数值预测、残基集合、分子坐标和临床判断。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文比较表写明，以实验测量为锚的基准如 MedChemBench 聚焦药物开发的选定阶段；同一大语言模型在药物发现与开发全程的直接生物学预测仍缺少刻画。现有基准更多强调知识推理、临床回答质量，或依赖外部工具的智能体流程。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "来源包括内部湿实验测量和部分未发表数据，以及外部来源，其中包括基准构建前六个月内的专利。分子生物学、细胞生物学和体内研究中的实验性质与设计题覆盖小分子、抗体、多肽和脂质纳米粒。临床研究使用 TREC 2021 Clinical Trials、Synthea 和 HealthBench Main 与 Hard。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "论文写明由实验科学家和药物研发专家定义问题、生物学条件和评分标准，覆盖从疾病机制到临床证据的开发流程。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "review_process": {
+      "value": "论文写明质量控制检查输入是否充分、参考答案是否可追溯，以及所需输出与评分标准是否对齐。更细的双人审核流程未在已读正文中展开。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "quality_control": {
+      "value": "每题配对以实测功能反应、已解析结构、整理后的临床注释或明确标出的计算代理为参考。对来自真实药物开发流程的题目，构建时屏蔽敏感信息和会泄露答案的细节。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "论文把降低答案记忆风险作为数据选择的中心考虑，使用内部测量、未发表数据和构建前六个月内的专利。讨论部分写明来源筛查不能排除训练数据接触。Live Benchmark 当前分析是回顾性的，不能解释为已核实的披露前表现。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "五领域 1,154 题：疾病生物学 200、分子生物学 466、细胞生物学 118、体内研究 120、临床研究 250。另有 42 题 Live Benchmark，不计入五领域平均。合计 1,196 题。其中内部来源 225 题、外部来源 971 题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "题型包括选择与判断、数值预测、序列与集合、三维坐标，以及结构化文本抽取。疾病生物学含选择、排序和数值题；临床研究含患者与试验匹配、电子病历结构化，以及信息不完整时的信息寻求。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "modalities": {
+      "value": [
+        "文本",
+        "序列",
+        "化学结构",
+        "实验上下文",
+        "临床记录"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英文",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "论文另报 35 题硬子集，覆盖特定实验与临床条件下的复杂生物学推断。该子集是现有题库的一部分，不是另增队列。五领域宏观平均最高为 52.8，硬子集最高为 46.5。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "GitHub 与 Hugging Face 写明公开发布 971 道外部来源题，占清单的 81.2%；其余 225 道内部来源题不随公开发布分发。公开子集上的分数不能与论文 1,154 题结果直接比较。Live Benchmark 的 42 题包含在 971 题公开集中。",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "五领域分数先在领域内按题目等权平均，再对五个领域等权平均，显示为 0 到 100。Live Benchmark 分别报告 10 道二元题的准确率和 32 道数值题的 Relative WIS，不并入五领域平均。结构题保留各自的原生指标。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "记录到的执行失败、拒答、解析失败和超时在主生物学领域汇总中记为零；未标记的缺失重复不改记为零。一般模型目标为每题三次记录回答。开放题使用预先规定的评分细则。公开仓库写明本次发布包含题目数据、参考答案和评分器，但不包含评测运行框架。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "当前评测为非智能体：模型直接根据题目提供的证据作答，不使用检索、代码执行或专用预测工具。脚本化多轮输入和模型生成的信息请求仍算在该协议内。论文写明在有记录时使用已记录的最高支持推理设置。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "GitHub 仓库为每道公开题提供 tests/score.py，并共享 benchmark/tasks/_packages/。Hugging Face 数据集卡写明 tests/score.py 是权威评分器。仓库写明不包含评测运行框架。",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "论文分数基于完整 1,154 题五领域评测，公开集只有 971 题且扣留内部题，二者不能直接比较。五领域宏观平均与图 4 的子领域等权平均口径不同。Live Benchmark 不进入五领域平均。专用模型只在匹配子集上比较，不进入通用模型宏观平均。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文为 arXiv v2。公开数据版本在仓库 README 中写为 v1.0，含 971 道公开题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/LG-FrontierAI/FrontierDrugBench/main/README.md",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "arXiv 列出 v1（2026-12-04）和 v2（2026-12-08）。本次阅读的是 v2 全文。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "五领域宏观平均最高为 Gemini 4 Argon 的 52.8，其后为 GPT-6 Astra 50.5、GPT-6.1 Sol 50.1、Claude Opus 5.5 49.3。论文写明在蛋白质结构预测、效力排序和定量体内预测上，大语言模型仍明显落后于专用模型。未宣布饱和。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文写明来源筛查不能排除训练数据接触。Live Benchmark 有输入质量和时间限制：回顾性调用发生在提交截止之后，且有一条记录的提示含有结局信息。Claude Fable 5.1 在疾病生物学上拒答率较高，失败按零分计入。公开集扣留 225 道内部题。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "论文结论写明正在开发互补的研究智能体基准和可执行药物发现环境；已读页面未给出该后续基准的独立发布地址。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01（访问论文 v2；分数来自论文，不是实时投稿榜）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "论文报告了 12 个模型的分数。论文列出的主页在访问日未能打开；GitHub 与 Hugging Face 页面未给出独立实时总榜地址。"
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "results": {
+      "value": [
+        {
+          "rank": 1,
+          "model": "Gemini 4 Argon",
+          "score": 52.8,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文"
+        },
+        {
+          "rank": 2,
+          "model": "GPT-6 Astra",
+          "score": 50.5,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文"
+        },
+        {
+          "rank": 3,
+          "model": "GPT-6.1 Sol",
+          "score": 50.1,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文"
+        },
+        {
+          "rank": 4,
+          "model": "Claude Opus 5.5",
+          "score": 49.3,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文"
+        },
+        {
+          "rank": null,
+          "model": "DeepSeek V4.1 Flash",
+          "score": 47.5,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文；名次未在该句给出"
+        },
+        {
+          "rank": 9,
+          "model": "Claude Fable 5.1",
+          "score": 42.2,
+          "unit": "score",
+          "metric": "five-domain macro-average",
+          "track": "1,154 tasks / five domains / no retrieval or tools",
+          "source_url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01",
+          "result_type": "论文正文"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "论文评测 12 个前沿大语言模型。正文给出了上述模型的五领域宏观平均；其余模型的宏观平均分数在已读正文段落中未逐一写出，故不补全。硬子集排序与五领域排序不同。Live Benchmark 只评测其中 10 个通道。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文联系邮箱为 shuangjia.zheng@sjtu.edu.cn。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "https://github.com/LG-FrontierAI/FrontierDrugBench/issues",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.06918",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "ece645c147d1a2ff33bffa87904ea945a7577719bd0c8b825dfbf10770af516c",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "note": "下载原始字节；未把 PDF 放入仓库。"
+    },
+    "pdf_bytes": {
+      "value": 8299319,
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "other_documents": {
+      "value": [
+        {
+          "title": "GitHub repository",
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench"
+        },
+        {
+          "title": "Hugging Face dataset",
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench"
+        },
+        {
+          "title": "arXiv HTML v2",
+          "url": "https://arxiv.org/html/2612.06918"
+        },
+        {
+          "title": "Homepage listed by the paper",
+          "url": "https://oribench.lglab.ac.cn/fdb"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06918",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06918",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}

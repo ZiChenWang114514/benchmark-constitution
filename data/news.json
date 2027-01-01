@@ -1,5 +1,61 @@
 [
   {
+    "id": "moldiscoverybench-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-27",
+    "title": "MolDiscoveryBench 发布：100 道分子发现决策题，共同协议下最强系统通过 31/100。",
+    "body": "arXiv:2612.43443v1 于 2026-12-27 提交，作者为 Robert Wang 与 Hejia Geng。每题重建已发表发现项目中的一个决策，校验器对照扣留测量，须同时满足全部条件才算通过。官网与 Hugging Face 写明十题完整公开且已退役，其余九十题的完整数据和校验器不公开。论文未给出独立 GitHub 仓库地址。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43443",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/html/2612.43443",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://scienceintelligence.org/bio",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-27",
+    "sort_date_basis": "event_date"
+  },
+  {
+    "id": "frontierdrugbench-release",
+    "observed_date": "2027-01-01",
+    "event_date": "2026-12-04",
+    "title": "FrontierDrugBench 发布：五领域 1,154 题，12 个前沿模型在无检索、无工具条件下评测。",
+    "body": "arXiv:2612.06918 的 v1 提交于 2026-12-04，v2 提交于 2026-12-08。论文报告五领域宏观平均最高为 Gemini 4 Argon 的 52.8。GitHub 与 Hugging Face 公开发布 971 道外部来源题，225 道内部来源题不随公开发布分发。论文将 MedChemBench 列为聚焦药物开发选定阶段的对照基准。",
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.06918",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://arxiv.org/html/2612.06918",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+        "accessed": "2027-01-01"
+      }
+    ],
+    "type": "新基准",
+    "sort_date": "2026-12-04",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "grok-5-release",
     "observed_date": "2027-01-01",
     "event_date": "2026-12-31",

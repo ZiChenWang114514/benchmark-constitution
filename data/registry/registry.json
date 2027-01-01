@@ -1,6 +1,6 @@
 {
   "generated_at": "2027-01-01",
-  "count": 1888,
+  "count": 1890,
   "items": [
     {
       "id": "3-bench",
@@ -798459,6 +798459,145 @@
       "llm_scope": "llm",
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "生物医学数据科学智能体",
+      "in_repo": true
+    },
+    {
+      "id": "moldiscoverybench",
+      "name": "MolDiscoveryBench",
+      "aliases": [
+        "MolDiscoveryBench"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "药物化学与分子发现决策",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "药物化学与药物研发",
+      "provenance": "官方页面/论文检索或其他",
+      "description_zh": "100 道题重建已发表发现项目中的决策，覆盖六个研发领域；智能体提交后由校验器对照扣留测量，须同时满足全部条件才算通过。共同协议下最强系统通过 31/100。",
+      "organization": "Science Intelligence；Embedding Labs",
+      "release_date": "2026-12-27",
+      "paper_url": "https://arxiv.org/abs/2612.43443",
+      "arxiv_id": "2612.43443",
+      "doi": "10.48550/arXiv.2612.43443",
+      "github_url": null,
+      "hf_dataset": "hhhhhhejia/MolDiscoveryBench",
+      "homepage": "https://scienceintelligence.org/bio",
+      "leaderboard_url": "https://scienceintelligence.org/bio",
+      "task_format": "智能体提交并由离线校验器联合判定",
+      "size": "100 tasks",
+      "license": "论文与公开十题为 CC BY 4.0；其余九十题完整数据未发布。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": null,
+      "metrics": {
+        "citations": null,
+        "gh_stars": null,
+        "hf_downloads": 695,
+        "hf_likes": 0,
+        "provenance": [
+          {
+            "url": "https://huggingface.co/api/datasets/hhhhhhejia/MolDiscoveryBench",
+            "accessed": "2027-01-01",
+            "fields": [
+              "hf_downloads",
+              "hf_likes"
+            ]
+          }
+        ],
+        "paper_eligible": true,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
+      "in_repo": true
+    },
+    {
+      "id": "frontierdrugbench",
+      "name": "FrontierDrugBench",
+      "aliases": [
+        "FrontierDrugBench"
+      ],
+      "domain": "生物与医学",
+      "subdomain": "药物发现与开发",
+      "llm_scope": "llm",
+      "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
+      "category": "药物发现",
+      "provenance": "官方页面/论文检索或其他",
+      "description_zh": "专家设计的药物发现与开发基准，五领域 1,154 题，另有 42 题 Live Benchmark。论文在无检索、无工具条件下评测 12 个前沿大语言模型；五领域宏观平均最高为 Gemini 4 Argon 的 52.8。",
+      "organization": "Lingang Laboratory AI 等十二家机构",
+      "release_date": "2026-12-04",
+      "paper_url": "https://arxiv.org/abs/2612.06918",
+      "arxiv_id": "2612.06918",
+      "doi": "10.48550/arXiv.2612.06918",
+      "github_url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+      "hf_dataset": "LG-FrontierAI/FrontierDrugBench",
+      "homepage": "https://oribench.lglab.ac.cn/fdb",
+      "leaderboard_url": null,
+      "task_format": "零样本直接作答，无检索无工具",
+      "size": "1,154 five-domain tasks; 1,196 with Live Benchmark",
+      "license": "公开任务材料为 CC BY 4.0；论文为 arXiv 非独占分发许可。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.06918",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://github.com/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/LG-FrontierAI/FrontierDrugBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "discovered_via": "官方页面 / 论文检索",
+      "homepage_note_zh": "论文与仓库列出该主页地址。2027-01-01 访问时该站点未能完成连接。",
+      "metrics": {
+        "citations": null,
+        "gh_stars": 10,
+        "hf_downloads": 2107,
+        "hf_likes": 1,
+        "provenance": [
+          {
+            "url": "https://api.github.com/repos/LG-FrontierAI/FrontierDrugBench",
+            "accessed": "2027-01-01",
+            "fields": [
+              "gh_stars"
+            ]
+          },
+          {
+            "url": "https://huggingface.co/api/datasets/LG-FrontierAI/FrontierDrugBench",
+            "accessed": "2027-01-01",
+            "fields": [
+              "hf_downloads",
+              "hf_likes"
+            ]
+          }
+        ],
+        "paper_eligible": true,
+        "collected_at": "2027-01-01"
+      },
+      "audit_history": [],
       "in_repo": true
     }
   ]

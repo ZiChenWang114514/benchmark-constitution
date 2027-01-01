@@ -1,0 +1,955 @@
+{
+  "id": "moldiscoverybench",
+  "schema_version": "0.1.0",
+  "editorial_status": "",
+  "basic_info": {
+    "name": {
+      "value": "MolDiscoveryBench",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "full_name": {
+      "value": "MolDiscoveryBench：语言模型智能体能否根据真实实验数据做出药物发现决策",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "version": {
+      "value": "论文与官网均按 100 道分子发现任务报告；公开完整包为其中 10 道已退役题目。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_version": {
+      "value": "arXiv:2612.43443v1，提交日期 2026-12-27。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "release_date": {
+      "value": "2026-12-27",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "section": {
+      "value": "生物与医学",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "subfields": {
+      "value": [
+        "药物化学",
+        "药物发现",
+        "分子发现决策",
+        "智能体评测",
+        "实验测量"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "license": {
+      "value": "arXiv 页面将论文标为 CC BY 4.0。Hugging Face 数据集卡写明公开的十题按 CC BY 4.0 发布；各题所用实验记录另有各自许可，见题目内 SOURCES.md。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "openness": {
+      "value": "部分公开",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_url": {
+      "value": "https://arxiv.org/abs/2612.43443",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "code_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "dataset_url": {
+      "value": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_homepage": {
+      "value": "https://scienceintelligence.org/bio",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_title": {
+      "value": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "organization": {
+    "initiators": {
+      "value": "Science Intelligence；Embedding Labs",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "partners": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "authors": {
+      "value": "Robert Wang（Science Intelligence）、Hejia Geng（Embedding Labs）；论文标注两人同等贡献。通讯作者为 Hejia Geng，邮箱 hejia@embedding.studio。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "maintainer": {
+      "value": "Science Intelligence；Embedding Labs",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "funders": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "design_goals": {
+    "capabilities": {
+      "value": "测量语言模型智能体能否在同一提交里同时满足提名、数值预测和排序等项目要求。论文写明 100 道题覆盖六个研发领域和五项主要能力；五项能力的正式名称与分项题量在已读正文中未完整列出。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "gap_in_prior_benchmarks": {
+      "value": "论文指出，分子预测基准量化单项性质；决策评测还需要说明团队当时知道什么、还能获得哪些证据，以及同一答案必须同时满足哪些要求。单独看各条标准的成功率，会把“同一题上同时达标”和“不同题上各达标一项”混为一谈。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "construction": {
+    "question_sources": {
+      "value": "每题重建已发表发现项目中的一个决策：放出当时可得的证据，扣留其后测量。附录表把题目来源对应到实验记录、读出和划分。影响声明写明题目使用已发表或获许可的实验数据。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "author_background": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "review_process": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "quality_control": {
+      "value": "离线校验器对照隐藏参考答案检查提交。全部 100 道题把校验器的 environment_mode 设为 separate：智能体容器停止后，评分在独立镜像中进行，并关闭网络。校验器的参考数据不挂载到智能体环境。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "decontamination": {
+      "value": "智能体容器的外网访问限制为只允许模型 API 的 CONNECT 代理，以阻止直接查找已发表测量。论文写明隔离不能排除预训练接触；许多扣留测量本身是公开的。按实验日期划分并不能证明模型从未见过答案。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "data_format": {
+    "size": {
+      "value": "100 道题。六个领域题量为：抗体治疗 24、小分子 22、多肽治疗 21、蛋白治疗与靶点 14、酶工程 11、抗体偶联药物 8。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "question_types": {
+      "value": "智能体提交候选名单、排序、逐分子预测，或在预算内请求下一轮测量。通过要求同一提交满足全部门槛。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "modalities": {
+      "value": [
+        "结构化文件",
+        "序列",
+        "三维结构",
+        "分子图"
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "languages": {
+      "value": "英文",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "difficulty": {
+      "value": "论文写明冻结难度带为 76 题 frontier、19 题 hard、5 题 medium、0 题 easy，依据是发表时冻结门槛下的三次校准运行。重新评分后有 13 道题的导出难度带发生变化，公开标签仍保留作溯源。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "public_hidden_split": {
+      "value": "官网写明十题完整公开，其余九十题只公开题面，完整数据和校验器保持关闭。Hugging Face 写明这十题已从基准计分中退役，因为答案已在仓库中，不能把这十题上的分数当作 MolDiscoveryBench 成绩。",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "evaluation": {
+    "metrics": {
+      "value": "严格通过率：每次尝试仅在全部规定条件同时满足时记为通过。官网另给出以 1000 为中心的 Science Intelligence Index，论文主结果仍是严格通过率。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "scoring": {
+      "value": "通过率对尝试的二元奖励取平均。若智能体已提交通过答案，即使随后超时仍算通过；其余超时与完成但未通过分开。校验器在独立容器中运行。连续分数保留与各门槛的距离，但不改变二元通过判定。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "prompt_settings": {
+      "value": "共同协议下九个系统每题一次尝试，时限为题目声明时限的两倍；声明时限不超过一小时的有 81 道题。九个系统使用相同的每题 CPU 和内存限制，不用 GPU。GPT-6.2 Sol 另按每题三次、原声明时限报告，不与共同协议互换。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_scripts": {
+      "value": "Hugging Face 公开十题的 tests/ 校验器。官网写明其余九十题的校验器不公开。未找到单独的官方 GitHub 评测仓库。",
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "comparability_warning": {
+      "value": "GPT-6.2 Sol 使用不同协议，不能与九个单次尝试系统直接比较。公开十题已退役，且不是随机样本。共同协议下每题只有一次尝试，不能据此判断可重复性。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "latest_status": {
+    "checked_at": {
+      "value": "2027-01-01",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "latest_dataset_version": {
+      "value": "论文 v1 对应 100 题。公开数据为 Hugging Face 上十题完整包；其余九十题的完整输入和校验器未发布。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "paper_revision_history": {
+      "value": "arXiv 仅列出 v1，提交日 2026-12-27。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "saturation": {
+      "value": "共同协议下最强系统 GPT-6.3 Astra 通过 31/100。九个系统合计通过 55 道不同题目，其余 45 道全部得零。论文未宣布饱和。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "contamination_and_issues": {
+      "value": "论文写明已发表数据可能省略失败实验，隔离不能排除预训练接触。评测期间有一家提供商替换了端点构建；排行榜上的 DeepSeek V4.1 Flash 行对应构建 deepseek-v4-1-flash-261017。公开十题的答案已发布，因此这些题目不能再用于计分。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "derivatives": {
+      "value": "已读论文、官网和数据集卡未报告衍生基准。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "leaderboard": {
+    "snapshot_date": {
+      "value": "2027-01-01（访问论文与官网；实验运行日期另见论文）",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "official_url": {
+      "value": "https://scienceintelligence.org/bio",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "third_party_url": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "results": {
+      "value": [
+        {
+          "rank": 1,
+          "model": "GPT-6.3 Astra",
+          "score": 31,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Codex",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 2,
+          "model": "Muse Wonder",
+          "score": 19,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Muse Code",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 3,
+          "model": "Claude Sonnet 5.5",
+          "score": 13,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Antigravity CLI",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 4,
+          "model": "DeepSeek V4.1 Flash",
+          "score": 12,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Claude Code",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 4,
+          "model": "Gemini 4 Carbon",
+          "score": 12,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Antigravity CLI",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 4,
+          "model": "Gemini 4 Neon",
+          "score": 12,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Antigravity CLI",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 7,
+          "model": "Kimi K3.1 Pro",
+          "score": 11,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Claude Code",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 8,
+          "model": "Gemini 4 Hydrogen",
+          "score": 10,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Antigravity CLI",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": 9,
+          "model": "GLM-5.4",
+          "score": 3,
+          "unit": "/100",
+          "metric": "strict pass",
+          "track": "common protocol / 1 attempt / 2x time limit",
+          "harness": "Claude Code",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1"
+        },
+        {
+          "rank": null,
+          "model": "GPT-6.2 Sol",
+          "score": 53,
+          "unit": "/300",
+          "metric": "strict pass",
+          "track": "separate protocol / 3 attempts / original time limit",
+          "harness": "Codex (mixed)",
+          "source_url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01",
+          "result_type": "论文表 B1；通过率 0.177"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "coverage_note": {
+      "value": "共同协议九个系统各 100 次尝试。GPT-6.2 Sol 为 300 次尝试，通过 53 次，通过率 0.177，单独列出。早期 GPT-6 Astra 在 6 道题上的校准不进入排行榜。官网 Science Intelligence Index 是另一套评分，不替代严格通过率。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "public_emails": {
+      "value": "论文通讯邮箱为 hejia@embedding.studio。",
+      "sources": [
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "github_issues": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "official_social": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "privacy_policy": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    }
+  },
+  "original_files": {
+    "paper_pdf_url": {
+      "value": "https://arxiv.org/pdf/2612.43443",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "sha256": {
+      "value": "18e77c5c389b080d82d7a0f1fe8356329f1ab8a16dfb02323c238e68e2cd645f",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "note": "下载原始字节；未把 PDF 放入仓库。"
+    },
+    "pdf_bytes": {
+      "value": 3006357,
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    },
+    "drive_folder": {
+      "value": "待核实",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ],
+      "status": "待核实",
+      "note": "已检查所引官方材料，未完成精确核验；不代表官方未公开。"
+    },
+    "other_documents": {
+      "value": [
+        {
+          "title": "MolDiscoveryBench project page",
+          "url": "https://scienceintelligence.org/bio"
+        },
+        {
+          "title": "MolDiscoveryBench ten public tasks",
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench"
+        },
+        {
+          "title": "arXiv HTML",
+          "url": "https://arxiv.org/html/2612.43443"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://scienceintelligence.org/bio",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://huggingface.co/datasets/hhhhhhejia/MolDiscoveryBench",
+          "accessed": "2027-01-01"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.43443",
+          "accessed": "2027-01-01"
+        }
+      ]
+    }
+  },
+  "drive_pdf": {
+    "value": {},
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43443",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://scienceintelligence.org/bio",
+        "accessed": "2027-01-01"
+      }
+    ]
+  },
+  "changelog": {
+    "value": [
+      {
+        "date": "2027-01-01",
+        "change": "初次收录"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://arxiv.org/abs/2612.43443",
+        "accessed": "2027-01-01"
+      },
+      {
+        "url": "https://scienceintelligence.org/bio",
+        "accessed": "2027-01-01"
+      }
+    ]
+  }
+}
