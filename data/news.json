@@ -1,5 +1,33 @@
 [
   {
+    "id": "medchembench-biorxiv-v1",
+    "observed_date": "2027-01-02",
+    "event_date": "2026-12-14",
+    "title": "MedChemBench 方法论文发布于 bioRxiv：99 题，公开协议下 GPT-6 Astra max 为 83.83%。",
+    "body": "bioRxiv 于 2026-12-14 发布 MedChemBench 论文 v1，DOI 10.64898/2026.12.10.773103，作者为 Jeremy Li、Andrew Ho、Suyash Shringarpure、Amelia Liu、Paul Humphries 与 Joy Jiao。论文封面日期为 2026-11-09。论文报告公开协议下 GPT-6 Astra max 为 83.83%。OpenAI 介绍页另报 GPT-6.2 Astra xhigh 为 84.5%，该数字未出现在论文中。更早内部或 v7 分数约为 50%，官方来源未说明与公开协议相同。R&D World 引述 OpenAI 称该基准不会广泛发布。",
+    "sources": [
+      {
+        "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773103v1",
+        "accessed": "2027-01-02"
+      },
+      {
+        "url": "https://openai.com/index/introducing-medchembench/",
+        "accessed": "2027-01-02"
+      },
+      {
+        "url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+        "accessed": "2027-01-02"
+      },
+      {
+        "url": "https://www.rdworldonline.com/openai-medchembench-gpt-6-astra-molecular-structures-compound-selection/",
+        "accessed": "2027-01-02"
+      }
+    ],
+    "type": "论文修订",
+    "sort_date": "2026-12-14",
+    "sort_date_basis": "event_date"
+  },
+  {
     "id": "computational-biology-release",
     "observed_date": "2027-01-01",
     "event_date": "2026-12-23",

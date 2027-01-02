@@ -408316,31 +408316,31 @@
       "scope_reason": "当前收录范围：评测大语言模型、多模态大模型、以大语言模型为骨干的智能体或音频语言模型。",
       "category": "药物化学与药物研发",
       "provenance": "模型官方报告",
-      "description_zh": "多模态化学结构理解、SAR、药物效力/毒性/ADME预测、多参数先导优化、逆合成。",
-      "organization": null,
-      "release_date": null,
-      "paper_url": null,
+      "description_zh": "公开论文描述99道药物化学题，来自117篇论文和专利。公开协议为单轮作答；论文报告GPT-6 Astra max为83.83%。题目、数据和评分代码未公开。更早内部或v7分数与公开分数分轨记录。",
+      "organization": "OpenAI",
+      "release_date": "2026-06-03",
+      "paper_url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773103v1",
       "arxiv_id": null,
-      "doi": null,
+      "doi": "10.64898/2026.12.10.773103",
       "github_url": null,
       "hf_dataset": null,
-      "homepage": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
+      "homepage": "https://openai.com/index/introducing-medchembench/",
       "leaderboard_url": null,
-      "task_format": null,
-      "size": null,
-      "license": null,
+      "task_format": "单轮多模态药物化学问答，无工具",
+      "size": "99",
+      "license": "bioRxiv cc_no；题目、数据与评分代码未公开",
       "sources": [
         {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773103v1",
+          "accessed": "2027-01-02"
+        },
+        {
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2027-01-02"
+        },
+        {
           "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "file:data/index.json (Benchmark Constitution 现有条目)",
-          "accessed": "2026-11-07"
-        },
-        {
-          "url": "https://openai.com/index/gpt-6-astra/",
-          "accessed": "2026-11-07"
+          "accessed": "2027-01-02"
         }
       ],
       "discovered_via": "Benchmark Constitution 现有 178 条",
@@ -408415,7 +408415,7 @@
           "merge_reason": "same canonical ID; independent source occurrence retained as history"
         }
       ],
-      "homepage_note_zh": "此URL为已打开且介绍该评测的厂商报告页，不冒充评测原始独立官网；原始论文与官网待补核。",
+      "homepage_note_zh": "此URL为已打开的官方介绍页，介绍该评测的公开方法与分数；题目与数据未公开。",
       "audit_history": [],
       "metrics": {
         "citations": null,

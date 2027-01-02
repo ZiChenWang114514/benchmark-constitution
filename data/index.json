@@ -5209,24 +5209,38 @@
       "name": "MedChemBench",
       "section": "化学",
       "tags": [],
-      "summary": "多模态化学结构理解、SAR、药物效力/毒性/ADME预测、多参数先导优化、逆合成。",
+      "summary": "公开论文描述99道药物化学题，来自117篇论文和专利。公开协议为单轮作答；论文报告GPT-6 Astra max为83.83%。题目、数据和评分代码未公开。更早内部或v7分数与公开分数分轨记录。",
       "json": "data/benchmarks/medchembench.json",
       "content": "content/benchmarks/medchembench.md",
       "drive_pdf": "待核实",
       "sources": [
         {
-          "url": "https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind/",
-          "accessed": "2026-11-07"
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773103v1",
+          "accessed": "2027-01-02"
+        },
+        {
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "accessed": "2027-01-02"
+        },
+        {
+          "url": "https://cdn.openai.com/pdf/09c4ec60-a32e-4652-837b-1811368a3bb0/medchembench-paper.pdf",
+          "accessed": "2027-01-02"
         }
       ],
-      "last_checked": "2026-11-07",
+      "last_checked": "2027-01-02",
       "cited_2026h2": true,
       "cited_2026h2_evidence": [
         {
-          "url": "https://openai.com/index/gpt-6-astra/",
-          "date": "2026-11-07",
-          "note": "当前GPT-6 Astra正式Science and Health评测表单列MedChemBench，构成H2继续使用证据。",
-          "accessed": "2026-11-07"
+          "url": "https://openai.com/index/introducing-medchembench/",
+          "date": "2026-11-20",
+          "note": "OpenAI发布MedChemBench介绍页，报告公开协议下的厂商自评分。",
+          "accessed": "2027-01-02"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773103v1",
+          "date": "2026-12-14",
+          "note": "bioRxiv发布独立方法论文v1。",
+          "accessed": "2027-01-02"
         }
       ],
       "citation_note": "近期热门证据，来自 data/trending.json；不等于独立复测。",
